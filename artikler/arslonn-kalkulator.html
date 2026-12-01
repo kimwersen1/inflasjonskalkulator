@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Årslønn Kalkulator 2026 – Konverter Årslønn til Månedslønn og Timelønn</title>
+  <meta name="description" content="Gratis årslønn kalkulator 2026: Konverter årslønn til månedslønn, timelønn til årslønn, og månedslønn til årslønn. Se hva lønnen utgjør per time, dag, måned og år.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/arslonn-kalkulator">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --emerald:#065f46;
+      --emerald-dark:#022c22;
+      --emerald-mid:#059669;
+      --emerald-light:#ecfdf5;
+      --emerald-border:#a7f3d0;
+      --text:#1a1a2e;
+      --muted:#6b7280;
+      --bg:#ffffff;
+      --card:#f9fafb;
+      --border:#e5e7eb;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--bg);line-height:1.7}
+    a{color:var(--emerald-mid);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    nav{background:#fff;border-bottom:1px solid var(--border);padding:0 1rem;position:sticky;top:0;z-index:100}
+    .nav-inner{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
+    .nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;color:var(--text)}
+    .nav-links{display:flex;gap:1.5rem;font-size:.9rem}
+    .nav-links a{color:var(--muted)}
+
+    .hero{background:linear-gradient(135deg,var(--emerald-dark) 0%,var(--emerald) 100%);color:#fff;padding:3rem 1rem 2.5rem}
+    .hero-inner{max-width:900px;margin:0 auto}
+    .hero-tag{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:.25rem .9rem;font-size:.8rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;margin-bottom:1rem}
+    .hero h1{font-family:'Syne',sans-serif;font-size:clamp(1.7rem,4vw,2.5rem);font-weight:800;line-height:1.2;margin-bottom:1rem}
+    .hero-sub{font-size:1.05rem;opacity:.9;max-width:620px;margin-bottom:1.5rem}
+    .hero-meta{font-size:.85rem;opacity:.7}
+
+    .content{max-width:900px;margin:0 auto;padding:2rem 1rem}
+    h2{font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:800;color:var(--text);margin:2.5rem 0 1rem}
+    h3{font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:700;color:var(--emerald);margin:1.8rem 0 .7rem}
+    p{margin-bottom:1rem;color:#374151}
+    ul,ol{margin:0 0 1rem 1.5rem}
+    li{margin-bottom:.5rem;color:#374151}
+
+    /* CALCULATOR */
+    .calc-box{background:var(--emerald-light);border:2px solid var(--emerald-border);border-radius:16px;padding:2rem;margin:2rem 0}
+    .calc-box h2{margin-top:0;color:var(--emerald-dark)}
+    .tab-row{display:flex;gap:.5rem;margin-bottom:1.5rem;flex-wrap:wrap}
+    .tab-btn{background:#fff;border:2px solid var(--emerald-border);border-radius:8px;padding:.5rem 1rem;font-family:'DM Sans',sans-serif;font-size:.9rem;font-weight:600;cursor:pointer;color:var(--emerald);transition:all .2s}
+    .tab-btn.active{background:var(--emerald);color:#fff;border-color:var(--emerald)}
+    .tab-btn:hover:not(.active){background:var(--emerald-border)}
+    .calc-panel{display:none}
+    .calc-panel.active{display:block}
+    .input-group{margin-bottom:1.2rem}
+    .input-group label{display:block;font-weight:600;font-size:.9rem;color:var(--emerald-dark);margin-bottom:.4rem}
+    .input-row{display:flex;gap:.8rem;align-items:center}
+    .input-row input{flex:1;padding:.7rem 1rem;border:2px solid var(--emerald-border);border-radius:8px;font-family:'DM Sans',sans-serif;font-size:1rem;outline:none;background:#fff}
+    .input-row input:focus{border-color:var(--emerald)}
+    .input-row select{padding:.7rem 1rem;border:2px solid var(--emerald-border);border-radius:8px;font-family:'DM Sans',sans-serif;font-size:.9rem;background:#fff;outline:none;cursor:pointer}
+    .input-row select:focus{border-color:var(--emerald)}
+    .calc-btn{width:100%;background:var(--emerald);color:#fff;border:none;border-radius:10px;padding:.85rem;font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;cursor:pointer;margin-top:.5rem;transition:background .2s}
+    .calc-btn:hover{background:var(--emerald-dark)}
+    .result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:1.5rem}
+    .result-card{background:#fff;border:1px solid var(--emerald-border);border-radius:10px;padding:1.1rem;text-align:center}
+    .result-label{font-size:.8rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+    .result-value{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:var(--emerald-dark)}
+    .result-note{font-size:.75rem;color:var(--muted);margin-top:.2rem}
+    .hidden{display:none}
+
+    .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin:1.5rem 0}
+    .info-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.3rem}
+    .info-card h3{margin:0 0 .5rem;font-size:1rem;color:var(--emerald)}
+    .info-card p{margin:0;font-size:.88rem;color:#374151}
+
+    .hl-box{background:var(--emerald-light);border-left:4px solid var(--emerald-mid);border-radius:0 10px 10px 0;padding:1.2rem 1.5rem;margin:1.5rem 0}
+    .hl-box strong{color:var(--emerald)}
+
+    .table-wrap{overflow-x:auto;margin:1.5rem 0}
+    table{width:100%;border-collapse:collapse;font-size:.93rem}
+    th{background:var(--emerald);color:#fff;padding:.7rem 1rem;text-align:left;font-weight:600;font-size:.85rem}
+    td{padding:.65rem 1rem;border-bottom:1px solid var(--border)}
+    tr:nth-child(even) td{background:var(--emerald-light)}
+
+    .faq-item{border:1px solid var(--border);border-radius:10px;margin-bottom:.8rem;overflow:hidden}
+    .faq-q{padding:1rem 1.2rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;background:#fff}
+    .faq-q:hover{background:var(--emerald-light)}
+    .faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s}
+    .faq-item.open .faq-a{max-height:400px;padding:1rem 1.2rem}
+    .faq-item.open .faq-arrow{transform:rotate(180deg)}
+    .faq-arrow{transition:transform .3s;color:var(--emerald-mid);font-size:1.1rem}
+
+    .relatert{background:var(--emerald-light);border:1px solid var(--emerald-border);border-radius:12px;padding:1.5rem;margin:2.5rem 0}
+    .relatert h3{font-family:'Syne',sans-serif;color:var(--emerald);margin:0 0 1rem;font-size:1rem}
+    .rl{display:flex;flex-wrap:wrap;gap:.6rem}
+    .rl a{background:#fff;border:1px solid var(--emerald-border);border-radius:20px;padding:.4rem .9rem;font-size:.85rem;color:var(--emerald-mid);font-weight:500}
+    .rl a:hover{background:var(--emerald);color:#fff;text-decoration:none}
+
+    footer{background:#f9fafb;border-top:1px solid var(--border);padding:2rem 1rem;margin-top:3rem}
+    .footer-inner{max-width:900px;margin:0 auto;text-align:center;font-size:.85rem;color:var(--muted)}
+
+    @media(max-width:600px){
+      .hero h1{font-size:1.6rem}
+      .tab-row{gap:.4rem}
+      .tab-btn{font-size:.8rem;padding:.45rem .8rem}
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="/">💰 Inflasjonskalkulator.no</a>
+    <div class="nav-links">
+      <a href="/artikler/">Artikler</a>
+      <a href="/kalkulatorer.html">Kalkulatorer</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-tag">Lønn &amp; Økonomi</div>
+    <h1>Årslønn Kalkulator 2026 – Konverter Mellom Årslønn, Månedslønn og Timelønn</h1>
+    <p class="hero-sub">Beregn årslønn til månedslønn, timelønn til årslønn, og se hva lønnen din gir per time, dag, uke og måned — med ett klikk.</p>
+    <div class="hero-meta">Oppdatert: 1. desember 2026 · Basert på 37,5t arbeidsuke og 230 arbeidsdager</div>
+  </div>
+</div>
+
+<div class="content">
+
+  <!-- KALKULATOR -->
+  <div class="calc-box">
+    <h2>🧮 Årslønn Kalkulator</h2>
+    <div class="tab-row">
+      <button class="tab-btn active" onclick="switchTab('arslonn')">Årslønn → Månedslønn</button>
+      <button class="tab-btn" onclick="switchTab('maned')">Månedslønn → Årslønn</button>
+      <button class="tab-btn" onclick="switchTab('time')">Timelønn → Årslønn</button>
+    </div>
+
+    <!-- Panel 1: Årslønn til månedslønn -->
+    <div class="calc-panel active" id="panel-arslonn">
+      <div class="input-group">
+        <label>Din årslønn (kr)</label>
+        <div class="input-row">
+          <input type="number" id="in-arslonn" placeholder="f.eks. 650000" min="0">
+        </div>
+      </div>
+      <div class="input-group">
+        <label>Arbeidstimer per uke</label>
+        <div class="input-row">
+          <select id="timer-arslonn">
+            <option value="37.5" selected>37,5 timer (standard)</option>
+            <option value="40">40 timer</option>
+            <option value="35">35 timer</option>
+            <option value="30">30 timer</option>
+          </select>
+        </div>
+      </div>
+      <button class="calc-btn" onclick="beregn('arslonn')">Beregn</button>
+      <div class="result-grid hidden" id="res-arslonn">
+        <div class="result-card"><div class="result-label">Per måned</div><div class="result-value" id="r-maned">–</div><div class="result-note">Årslønn ÷ 12</div></div>
+        <div class="result-card"><div class="result-label">Per uke</div><div class="result-value" id="r-uke">–</div><div class="result-note">Årslønn ÷ 52</div></div>
+        <div class="result-card"><div class="result-label">Per dag</div><div class="result-value" id="r-dag">–</div><div class="result-note">Årslønn ÷ 230</div></div>
+        <div class="result-card"><div class="result-label">Per time</div><div class="result-value" id="r-time-fra-ars">–</div><div class="result-note">Årslønn ÷ arbeidstimer</div></div>
+      </div>
+    </div>
+
+    <!-- Panel 2: Månedslønn til årslønn -->
+    <div class="calc-panel" id="panel-maned">
+      <div class="input-group">
+        <label>Din månedslønn (kr)</label>
+        <div class="input-row">
+          <input type="number" id="in-maned" placeholder="f.eks. 54000" min="0">
+        </div>
+      </div>
+      <div class="input-group">
+        <label>Arbeidstimer per uke</label>
+        <div class="input-row">
+          <select id="timer-maned">
+            <option value="37.5" selected>37,5 timer (standard)</option>
+            <option value="40">40 timer</option>
+            <option value="35">35 timer</option>
+            <option value="30">30 timer</option>
+          </select>
+        </div>
+      </div>
+      <button class="calc-btn" onclick="beregn('maned')">Beregn</button>
+      <div class="result-grid hidden" id="res-maned">
+        <div class="result-card"><div class="result-label">Per år</div><div class="result-value" id="r-arslonn">–</div><div class="result-note">Månedslønn × 12</div></div>
+        <div class="result-card"><div class="result-label">Per uke</div><div class="result-value" id="r-uke-m">–</div><div class="result-note">Årslønn ÷ 52</div></div>
+        <div class="result-card"><div class="result-label">Per dag</div><div class="result-value" id="r-dag-m">–</div><div class="result-note">Årslønn ÷ 230</div></div>
+        <div class="result-card"><div class="result-label">Per time</div><div class="result-value" id="r-time-m">–</div><div class="result-note">Årslønn ÷ arbeidstimer</div></div>
+      </div>
+    </div>
+
+    <!-- Panel 3: Timelønn til årslønn -->
+    <div class="calc-panel" id="panel-time">
+      <div class="input-group">
+        <label>Timelønn (kr per time)</label>
+        <div class="input-row">
+          <input type="number" id="in-timelonn" placeholder="f.eks. 350" min="0">
+        </div>
+      </div>
+      <div class="input-group">
+        <label>Arbeidstimer per uke</label>
+        <div class="input-row">
+          <select id="timer-time">
+            <option value="37.5" selected>37,5 timer (standard)</option>
+            <option value="40">40 timer</option>
+            <option value="35">35 timer</option>
+            <option value="30">30 timer</option>
+          </select>
+        </div>
+      </div>
+      <button class="calc-btn" onclick="beregn('time')">Beregn</button>
+      <div class="result-grid hidden" id="res-time">
+        <div class="result-card"><div class="result-label">Per år</div><div class="result-value" id="r-arslonn-t">–</div><div class="result-note">Timelønn × timer × 52</div></div>
+        <div class="result-card"><div class="result-label">Per måned</div><div class="result-value" id="r-maned-t">–</div><div class="result-note">Årslønn ÷ 12</div></div>
+        <div class="result-card"><div class="result-label">Per uke</div><div class="result-value" id="r-uke-t">–</div><div class="result-note">Timelønn × timer</div></div>
+        <div class="result-card"><div class="result-label">Per dag</div><div class="result-value" id="r-dag-t">–</div><div class="result-note">Timelønn × 7,5t</div></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  function fmt(n){return Math.round(n).toLocaleString('nb-NO')+'  kr'}
+  function switchTab(tab){
+    document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.calc-panel').forEach(p=>p.classList.remove('active'));
+    event.target.classList.add('active');
+    document.getElementById('panel-'+tab).classList.add('active');
+  }
+  function beregn(type){
+    if(type==='arslonn'){
+      const a=parseFloat(document.getElementById('in-arslonn').value)||0;
+      const t=parseFloat(document.getElementById('timer-arslonn').value)||37.5;
+      const timer_ar=t*52;
+      document.getElementById('r-maned').textContent=fmt(a/12);
+      document.getElementById('r-uke').textContent=fmt(a/52);
+      document.getElementById('r-dag').textContent=fmt(a/230);
+      document.getElementById('r-time-fra-ars').textContent=fmt(a/timer_ar);
+      document.getElementById('res-arslonn').classList.remove('hidden');
+    } else if(type==='maned'){
+      const m=parseFloat(document.getElementById('in-maned').value)||0;
+      const t=parseFloat(document.getElementById('timer-maned').value)||37.5;
+      const a=m*12;
+      const timer_ar=t*52;
+      document.getElementById('r-arslonn').textContent=fmt(a);
+      document.getElementById('r-uke-m').textContent=fmt(a/52);
+      document.getElementById('r-dag-m').textContent=fmt(a/230);
+      document.getElementById('r-time-m').textContent=fmt(a/timer_ar);
+      document.getElementById('res-maned').classList.remove('hidden');
+    } else if(type==='time'){
+      const tl=parseFloat(document.getElementById('in-timelonn').value)||0;
+      const t=parseFloat(document.getElementById('timer-time').value)||37.5;
+      const a=tl*t*52;
+      const dag=tl*(t/5);
+      document.getElementById('r-arslonn-t').textContent=fmt(a);
+      document.getElementById('r-maned-t').textContent=fmt(a/12);
+      document.getElementById('r-uke-t').textContent=fmt(tl*t);
+      document.getElementById('r-dag-t').textContent=fmt(dag);
+      document.getElementById('res-time').classList.remove('hidden');
+    }
+  }
+  </script>
+
+  <h2>Hva er Årslønn?</h2>
+  <p><strong>Årslønn</strong> er den totale lønnen du mottar fra en arbeidsgiver i løpet av ett kalenderår. I Norge oppgis lønn som regel som bruttoårslønn — det vil si lønnen <em>før</em> skatt og andre trekk.</p>
+  <p>Årslønn inkluderer vanligvis:</p>
+  <ul>
+    <li>Fastlønn (det avtalte grunnbeløpet)</li>
+    <li>Eventuelle faste tillegg (f.eks. skifttillegg, ansiennitetstillegg)</li>
+    <li>Bonuser og provisjoner (noen ganger)</li>
+  </ul>
+  <p>Årslønn inkluderer <em>ikke</em> feriepenger — feriepenger beregnes separat som 10,2 % av feriepengegrunnlaget (12 % for de med avtalefestet fem ukers ferie).</p>
+
+  <div class="hl-box">
+    <strong>Gjennomsnittlig årslønn Norge 2026:</strong> Ca. 650 000–670 000 kr for heltidsansatte. Medianlønn er noe lavere, rundt 575 000–590 000 kr. Se vår detaljerte oversikt over <a href="/artikler/gjennomsnittslonn-norge">gjennomsnittslønn i Norge</a>.
+  </div>
+
+  <h2>Årslønn til Månedslønn – Slik Regner du ut</h2>
+  <p>Konvertering fra årslønn til månedslønn er enkelt:</p>
+  <div class="hl-box">
+    <strong>Formel:</strong> Månedslønn = Årslønn ÷ 12<br>
+    <strong>Eksempel:</strong> 600 000 kr ÷ 12 = <strong>50 000 kr per måned</strong>
+  </div>
+  <p>De fleste arbeidsgivere i Norge betaler lønn <strong>den 20. i måneden</strong>, og det utbetales altså 1/12 av årslønn hver måned.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Årslønn</th><th>Månedslønn</th><th>Ukeslønn</th><th>Dagslønn</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>400 000 kr</td><td>33 333 kr</td><td>7 692 kr</td><td>1 739 kr</td></tr>
+        <tr><td>500 000 kr</td><td>41 667 kr</td><td>9 615 kr</td><td>2 174 kr</td></tr>
+        <tr><td>600 000 kr</td><td>50 000 kr</td><td>11 538 kr</td><td>2 609 kr</td></tr>
+        <tr><td>700 000 kr</td><td>58 333 kr</td><td>13 462 kr</td><td>3 043 kr</td></tr>
+        <tr><td>800 000 kr</td><td>66 667 kr</td><td>15 385 kr</td><td>3 478 kr</td></tr>
+        <tr><td>900 000 kr</td><td>75 000 kr</td><td>17 308 kr</td><td>3 913 kr</td></tr>
+        <tr><td>1 000 000 kr</td><td>83 333 kr</td><td>19 231 kr</td><td>4 348 kr</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Månedslønn til Årslønn – Enkel Omregning</h2>
+  <p>For å gå fra månedslønn til årslønn ganger du ganske enkelt med 12:</p>
+  <div class="hl-box">
+    <strong>Formel:</strong> Årslønn = Månedslønn × 12<br>
+    <strong>Eksempel:</strong> 48 000 kr × 12 = <strong>576 000 kr per år</strong>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Månedslønn</th><th>Årslønn</th><th>Per time (37,5t/uke)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>35 000 kr</td><td>420 000 kr</td><td>215 kr/t</td></tr>
+        <tr><td>40 000 kr</td><td>480 000 kr</td><td>246 kr/t</td></tr>
+        <tr><td>45 000 kr</td><td>540 000 kr</td><td>277 kr/t</td></tr>
+        <tr><td>50 000 kr</td><td>600 000 kr</td><td>308 kr/t</td></tr>
+        <tr><td>55 000 kr</td><td>660 000 kr</td><td>338 kr/t</td></tr>
+        <tr><td>60 000 kr</td><td>720 000 kr</td><td>369 kr/t</td></tr>
+        <tr><td>70 000 kr</td><td>840 000 kr</td><td>431 kr/t</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Timelønn til Årslønn – Slik Regner du ut</h2>
+  <p>For å konvertere timelønn til årslønn trenger du å vite antall arbeidstimer per uke. Standard i Norge er <strong>37,5 timer per uke</strong>, som gir:</p>
+  <div class="hl-box">
+    <strong>Formel:</strong> Årslønn = Timelønn × Timer per uke × 52 uker<br>
+    <strong>Eksempel (350 kr/t, 37,5t):</strong> 350 × 37,5 × 52 = <strong>682 500 kr per år</strong>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Timelønn</th><th>Årslønn (37,5t)</th><th>Årslønn (40t)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>200 kr/t</td><td>390 000 kr</td><td>416 000 kr</td></tr>
+        <tr><td>250 kr/t</td><td>487 500 kr</td><td>520 000 kr</td></tr>
+        <tr><td>300 kr/t</td><td>585 000 kr</td><td>624 000 kr</td></tr>
+        <tr><td>350 kr/t</td><td>682 500 kr</td><td>728 000 kr</td></tr>
+        <tr><td>400 kr/t</td><td>780 000 kr</td><td>832 000 kr</td></tr>
+        <tr><td>500 kr/t</td><td>975 000 kr</td><td>1 040 000 kr</td></tr>
+        <tr><td>600 kr/t</td><td>1 170 000 kr</td><td>1 248 000 kr</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Typiske Årslønn-nivåer i Norge 2026</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>🏫 Lærer / lektor</h3>
+      <p>Adjunkt: 490–580k · Lektor: 530–650k · Lektor med tillegg: 570–720k. <a href="/artikler/laerer-lonn">Se full oversikt →</a></p>
+    </div>
+    <div class="info-card">
+      <h3>🏥 Sykepleier</h3>
+      <p>Sykepleier: 480–580k · Spesialsykepleier: 560–680k · Avdelingssykepleier: 630–750k</p>
+    </div>
+    <div class="info-card">
+      <h3>💻 IT / teknologi</h3>
+      <p>Junior-utvikler: 550–700k · Senior-utvikler: 750–950k · Tech lead / arkitekt: 900k–1,2M</p>
+    </div>
+    <div class="info-card">
+      <h3>🔧 Håndverker</h3>
+      <p>Elektriker: 520–650k · Rørlegger: 530–670k · Tømrer: 490–620k</p>
+    </div>
+    <div class="info-card">
+      <h3>⚖️ Advokat</h3>
+      <p>Advokatfullmektig: 650–800k · Advokat: 800k–1,2M · Partner: 1,2M+</p>
+    </div>
+    <div class="info-card">
+      <h3>🏦 Økonomi / finans</h3>
+      <p>Økonom: 580–750k · Analytiker: 650–850k · Senioransatt finans: 850k–1,3M</p>
+    </div>
+  </div>
+
+  <h2>Årslønn vs. Brutto vs. Netto</h2>
+  <p>Det er viktig å forstå forskjellen mellom disse tre begrepene:</p>
+  <ul>
+    <li><strong>Årslønn (bruttoårslønn):</strong> Det du har avtalt med arbeidsgiver — lønnen <em>før</em> alle trekk.</li>
+    <li><strong>Bruttoinntekt:</strong> Årslønn + andre skattepliktige inntekter (bonus, kapitalinntekter m.m.).</li>
+    <li><strong>Nettolønn:</strong> Det som faktisk settes inn på konto etter skatt og andre trekk. Med 650k årslønn sitter du vanligvis igjen med ca. 450–470k netto.</li>
+  </ul>
+
+  <div class="hl-box">
+    <strong>Typisk skattetrekk 2026:</strong> Med 650 000 kr i årslønn trekkes ca. 28–32 % i skatt (avhengig av fradrag). Effektiv skattesats er lavere enn marginalskatten.
+  </div>
+
+  <h2>Ofte Stilte Spørsmål om Årslønn</h2>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Hva er gjennomsnitlig årslønn i Norge 2026? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>Gjennomsnittlig årslønn for heltidsansatte i Norge er rundt 650 000–670 000 kr i 2026. Medianlønn er noe lavere, ca. 575 000–590 000 kr. Lønnen varierer kraftig etter bransje, utdanning og erfaring.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Hva er 500 000 kr i årslønn per måned? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>500 000 kr i årslønn tilsvarer 41 667 kr per måned (500 000 ÷ 12). Per time med 37,5-timers arbeidsuke blir det 500 000 ÷ 1 950 timer ≈ 256 kr per time.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Inkluderer årslønn feriepenger? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>Nei — årslønn og feriepenger er to separate ting. Feriepenger beregnes som 10,2 % av feriepengegrunnlaget (det du tjente foregående år). I juni/juli utbetales feriepenger i stedet for ordinær månedslønn.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Hva er 350 kr i timelønn som årslønn? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>350 kr × 37,5 timer × 52 uker = 682 500 kr per år, eller ca. 56 875 kr per måned. Med 40-timers uke: 350 × 40 × 52 = 728 000 kr per år.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Hva er minimumslønnen i Norge 2026? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>Norge har ingen generell lovpålagt minstelønn, men mange bransjer har tariffavtalte minstelønnssatser. Eksempel: renholdsbransjen har minstelønn på ca. 220–240 kr/t. Se vår guide om <a href="/artikler/minstelonn-norge">minstelønn i Norge</a>.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Hva er forskjellen på 37,5 og 40 timers arbeidsuke? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>Standard arbeidsuke i Norge er 37,5 timer (7,5 timer per dag). Noen bedrifter, særlig i privat sektor, har 40-timers uke. 40-timers uke gir 2,5 timer mer per uke ≈ 130 timer per år. Velg riktig alternativ i kalkulatoren over.</p></div>
+  </div>
+
+  <script>
+  function toggleFaq(el){
+    const item = el.closest('.faq-item');
+    item.classList.toggle('open');
+  }
+  </script>
+
+  <div class="relatert">
+    <h3>🔗 Relaterte kalkulatorer og artikler</h3>
+    <div class="rl">
+      <a href="/nettolønn-kalkulator">Nettolønnskalkulator</a>
+      <a href="/timelonn-kalkulator">Timelønnskalkulator</a>
+      <a href="/artikler/median-lonn-norge">Medianlønn Norge</a>
+      <a href="/artikler/gjennomsnittslonn-norge">Gjennomsnittslønn</a>
+      <a href="/artikler/laerer-lonn">Lærerlønn 2026</a>
+      <a href="/artikler/tabelltrekk-kalkulator">Tabelltrekk Kalkulator</a>
+      <a href="/skattekalkulator">Skattekalkulator</a>
+      <a href="/">Inflasjonskalkulator</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <p>© 2026 Inflasjonskalkulator.no · <a href="/personvern.html">Personvern</a></p>
+    <p style="margin-top:.5rem">Tallene er basert på 37,5 timers arbeidsuke og 230 arbeidsdager per år. For nøyaktig nettolønnsberegning, bruk vår skattekalkulator.</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Årslønn Kalkulator 2026 – Konverter Årslønn til Månedslønn og Timelønn",
+  "description": "Gratis årslønn kalkulator 2026: Konverter årslønn til månedslønn, timelønn til årslønn, og månedslønn til årslønn. Se hva lønnen utgjør per time, dag, måned og år.",
+  "url": "https://inflasjonskalkulator.no/artikler/arslonn-kalkulator",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+  "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no", "url": "https://inflasjonskalkulator.no"}
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hva er gjennomsnittlig årslønn i Norge 2026?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Gjennomsnittlig årslønn for heltidsansatte i Norge er rundt 650 000–670 000 kr i 2026. Medianlønn er noe lavere, ca. 575 000–590 000 kr."}
+    },
+    {
+      "@type": "Question",
+      "name": "Hva er 500 000 kr i årslønn per måned?",
+      "acceptedAnswer": {"@type": "Answer", "text": "500 000 kr i årslønn tilsvarer 41 667 kr per måned (500 000 ÷ 12). Per time med 37,5-timers arbeidsuke blir det ca. 256 kr per time."}
+    },
+    {
+      "@type": "Question",
+      "name": "Inkluderer årslønn feriepenger?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Nei — årslønn og feriepenger er to separate ting. Feriepenger beregnes som 10,2 % av feriepengegrunnlaget fra foregående år."}
+    },
+    {
+      "@type": "Question",
+      "name": "Hva er 350 kr i timelønn som årslønn?",
+      "acceptedAnswer": {"@type": "Answer", "text": "350 kr × 37,5 timer × 52 uker = 682 500 kr per år, eller ca. 56 875 kr per måned."}
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
