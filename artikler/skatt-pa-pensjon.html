@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skatt på Pensjon 2026 – Hva Skatter du av Alderspensjon?</title>
+  <meta name="description" content="Hva er skatt på pensjon i 2026? Se skattetrekk på alderspensjon fra NAV, pensjonsfradrag, skattetrinn og beregn skatt på din pensjon. Oppdatert for 2026.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/skatt-pa-pensjon">
+  <meta property="og:title" content="Skatt på Pensjon 2026 – Alderspensjon og Skattetrekk">
+  <meta property="og:description" content="Komplett guide til skatt på pensjon 2026: hva skatter du, pensjonsfradrag, skattetrinn og kalkulator for pensjonsbeskatning.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://inflasjonskalkulator.no/artikler/skatt-pa-pensjon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --teal: #0d6e6e;
+      --teal-dark: #064a4a;
+      --teal-mid: #1a9090;
+      --teal-light: #e6f4f4;
+      --teal-border: #99d6d6;
+      --text: #1a1a2e;
+      --muted: #4b5563;
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --amber: #d97706;
+      --amber-light: #fffbeb;
+      --green: #059669;
+      --green-light: #ecfdf5;
+      --red: #dc2626;
+      --red-light: #fef2f2;
+      --purple: #5b21b6;
+      --purple-light: #f5f3ff;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+      font-size: 1rem;
+    }
+    a { color: var(--teal-mid); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* NAV */
+    .site-nav {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .site-nav .logo {
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--teal);
+      text-decoration: none;
+    }
+    .site-nav .back {
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin-left: auto;
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, var(--teal-dark) 0%, var(--teal) 60%, var(--teal-mid) 100%);
+      color: #fff;
+      padding: 3.5rem 1.5rem 2.5rem;
+      text-align: center;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 20px;
+      padding: 0.25rem 1rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.9rem, 5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+      max-width: 760px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      opacity: 0.88;
+      max-width: 600px;
+      margin: 0 auto 2rem;
+    }
+    .stat-row {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+    }
+    .stat-item { text-align: center; }
+    .stat-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 2rem;
+      font-weight: 800;
+      display: block;
+    }
+    .stat-label {
+      font-size: 0.8rem;
+      opacity: 0.75;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    /* MAIN */
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+    .article-meta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+    .meta-tag {
+      background: var(--teal-light);
+      color: var(--teal);
+      border-radius: 20px;
+      padding: 0.2rem 0.75rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--teal-dark);
+      margin: 2.5rem 0 1rem;
+    }
+    h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin: 1.5rem 0 0.5rem;
+    }
+    p { margin-bottom: 1rem; color: var(--text); }
+
+    /* HIGHLIGHT BOX */
+    .highlight-box {
+      background: var(--teal-light);
+      border-left: 4px solid var(--teal-mid);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+    }
+    .highlight-box strong { color: var(--teal-dark); }
+
+    .amber-box {
+      background: var(--amber-light);
+      border-left: 4px solid var(--amber);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+    }
+
+    /* CTA BOX */
+    .cta-box {
+      background: linear-gradient(135deg, var(--teal-dark), var(--teal));
+      color: #fff;
+      border-radius: 12px;
+      padding: 1.75rem 1.5rem;
+      text-align: center;
+      margin: 2rem 0;
+    }
+    .cta-box h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.25rem;
+      color: #fff;
+      margin: 0 0 0.5rem;
+    }
+    .cta-box p {
+      font-size: 0.95rem;
+      opacity: 0.85;
+      color: #fff;
+      margin: 0 0 1rem;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--teal-dark);
+      font-weight: 700;
+      font-family: 'Syne', sans-serif;
+      padding: 0.7rem 1.75rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1rem;
+    }
+    .cta-btn:hover { opacity: 0.92; }
+
+    /* CARD GRID */
+    .card-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    @media (max-width: 540px) { .card-grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+    .card h3 {
+      font-size: 1rem;
+      margin: 0 0 0.75rem;
+    }
+    .card ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .card ul li {
+      font-size: 0.9rem;
+      display: flex;
+      gap: 0.5rem;
+      align-items: flex-start;
+    }
+    .card ul li::before {
+      content: '•';
+      color: var(--teal-mid);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .card.green-card { border-top: 3px solid var(--green); }
+    .card.teal-card { border-top: 3px solid var(--teal-mid); }
+    .card.amber-card { border-top: 3px solid var(--amber); }
+    .card.purple-card { border-top: 3px solid var(--purple); }
+
+    /* TABLE */
+    .table-wrap { overflow-x: auto; margin: 1.5rem 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    thead th {
+      background: var(--teal);
+      color: #fff;
+      padding: 0.75rem 1rem;
+      text-align: left;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 0.7rem 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    tbody tr:nth-child(even) td { background: var(--surface); }
+    tbody tr:last-child td { border-bottom: none; }
+    .td-highlight { font-weight: 600; color: var(--teal); }
+    .td-bold { font-weight: 700; }
+
+    /* EXAMPLE CALCULATION */
+    .calc-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+    }
+    .calc-box h3 {
+      font-family: 'Syne', sans-serif;
+      margin: 0 0 1rem;
+      color: var(--teal-dark);
+    }
+    .calc-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.4rem 0;
+      font-size: 0.93rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .calc-row:last-child { border-bottom: none; }
+    .calc-row.total {
+      font-weight: 700;
+      font-family: 'Syne', sans-serif;
+      border-top: 2px solid var(--teal);
+      padding-top: 0.75rem;
+      margin-top: 0.25rem;
+    }
+    .calc-row .label { color: var(--muted); }
+    .calc-row .value { font-weight: 600; }
+    .calc-row .value.deduct { color: var(--red); }
+    .calc-row .value.final { color: var(--teal); font-size: 1.1rem; }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin: 1.5rem 0;
+    }
+    details {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    summary {
+      padding: 1rem 1.25rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--surface);
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: '+';
+      font-size: 1.3rem;
+      color: var(--teal-mid);
+      font-weight: 400;
+      flex-shrink: 0;
+    }
+    details[open] summary::after { content: '−'; }
+    details[open] summary { background: var(--teal-light); }
+    .faq-answer {
+      padding: 1rem 1.25rem;
+      font-size: 0.93rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+
+    /* RELATERT */
+    .relatert { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+    .relatert h2 { margin-top: 0; }
+    .rl { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .rl a {
+      background: var(--teal-light);
+      color: var(--teal);
+      border: 1px solid var(--teal-border);
+      border-radius: 20px;
+      padding: 0.35rem 0.9rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .rl a:hover { background: var(--teal-border); }
+
+    @media (max-width: 600px) {
+      .hero { padding: 2.5rem 1rem 2rem; }
+      .stat-row { gap: 1.25rem; }
+      .container { padding: 1.5rem 1rem 3rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <a href="/" class="logo">Inflasjonskalkulator.no</a>
+  <a href="/artikler" class="back">← Alle artikler</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-tag">Pensjon og skatt</div>
+  <h1>Skatt på Pensjon 2026 – Alt om Skattetrekk på Alderspensjon</h1>
+  <p>Pensjon skattlegges som alminnelig inntekt, men pensjonister har særskilte fradrag som reduserer skatten. Her forklarer vi alt om skatt på pensjon i 2026.</p>
+  <div class="stat-row">
+    <div class="stat-item">
+      <span class="stat-num">22 %</span>
+      <span class="stat-label">Skatt alminnelig inntekt</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">5,1 %</span>
+      <span class="stat-label">Trygdeavgift pensjon</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">119 740</span>
+      <span class="stat-label">Pensjonsfradrag 2026 (kr)</span>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="article-meta">
+    <span class="meta-tag">Pensjon</span>
+    <span>Oppdatert: desember 2026</span>
+    <span>Skattesatser 2026</span>
+  </div>
+
+  <p>Pensjonsinntekt – enten fra NAV (alderspensjon), AFP eller tjenestepensjon – er skattepliktig inntekt i Norge. Pensjonister betaler imidlertid lavere trygdeavgift enn lønnstakere, og det er et eget <strong>pensjonsfradrag</strong> som reduserer skatten betydelig for lave og middels pensjonsinntekter.</p>
+
+  <div class="highlight-box">
+    <strong>Kort oppsummert:</strong> Pensjon skattlegges med 22 % + trinnskatt, akkurat som lønn. Men trygdeavgiften er kun 5,1 % (mot 7,9 % for lønnstakere), og du har rett til pensjonsfradraget på inntil 119 740 kr som reduserer skatten din direkte.
+  </div>
+
+  <div class="cta-box">
+    <h3>Beregn din skatt på pensjon</h3>
+    <p>Bruk skattekalkulator for å se eksakt hva du betaler i skatt på pensjonen din i 2026</p>
+    <a href="/skattekalkulator" class="cta-btn">Åpne skattekalkulator →</a>
+  </div>
+
+  <h2>Hvilken skatt betaler pensjonister i 2026?</h2>
+  <p>Pensjonsinntekt beskattes gjennom tre skatteelementer – alle beregnet av bruttopensjonen din:</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Skatteelement</th>
+          <th>Sats 2026</th>
+          <th>Merknad</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Trygdeavgift (pensjon)</td>
+          <td class="td-highlight">5,1 %</td>
+          <td>Lavere enn for lønnstakere (7,9 %)</td>
+        </tr>
+        <tr>
+          <td>Fellesskatt / kommuneskatt</td>
+          <td class="td-highlight">22 %</td>
+          <td>Av alminnelig inntekt etter fradrag</td>
+        </tr>
+        <tr>
+          <td>Trinnskatt trinn 1</td>
+          <td class="td-highlight">1,7 %</td>
+          <td>Inntekt 217 400–306 050 kr</td>
+        </tr>
+        <tr>
+          <td>Trinnskatt trinn 2</td>
+          <td class="td-highlight">4,0 %</td>
+          <td>Inntekt 306 050–697 150 kr</td>
+        </tr>
+        <tr>
+          <td>Trinnskatt trinn 3</td>
+          <td class="td-highlight">13,4 %</td>
+          <td>Inntekt 697 150–1 500 000 kr</td>
+        </tr>
+        <tr>
+          <td>Trinnskatt trinn 4</td>
+          <td class="td-highlight">16,4 %</td>
+          <td>Inntekt over 1 500 000 kr</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="amber-box">
+    <strong>Merk om trinnskatt og pensjon:</strong> Trinnskatten beregnes av brutto pensjonsinntekt – altså før pensjonsfradrag og personfradrag. Pensjonsfradraget påvirker kun beregningen av alminnelig inntekt (22 %-skatten), ikke trinnskatten.
+  </div>
+
+  <h2>Pensjonsfradraget 2026 – den viktigste fordelen</h2>
+  <p>Pensjonsfradraget er et særskilt skattefradrag som kun pensjonister har rett til. Det er ikke et fradrag i inntekten, men et <strong>direkte fradrag i skatten</strong> – noe som gjør det svært gunstig for de med lav til middels pensjon.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Pensjonsinntekt</th>
+          <th>Pensjonsfradrag</th>
+          <th>Effektiv skattereduksjon</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Under 254 000 kr</td>
+          <td class="td-highlight">Fullt fradrag (119 740 kr)</td>
+          <td>Svært lav eller ingen skatt</td>
+        </tr>
+        <tr>
+          <td>254 000 – 507 000 kr</td>
+          <td class="td-highlight">Gradvis avtrapping</td>
+          <td>Fradraget reduseres med 15,3 % av overskytende</td>
+        </tr>
+        <tr>
+          <td>Over 507 000 kr</td>
+          <td class="td-highlight">Gradvis avtrapping</td>
+          <td>Fradraget reduseres videre med 6 % av overskytende</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>Pensjonsfradraget er 119 740 kr for 2026. Det trappes ned jo høyere pensjonen er, og det er null ved svært høy pensjon. I praksis betyr dette at pensjonister med lav pensjon (under ca. 254 000 kr) betaler svært lite eller ingenting i 22 %-skatt.</p>
+
+  <h2>Eksempelberegninger – skatt på pensjon i 2026</h2>
+
+  <div class="calc-box">
+    <h3>Eksempel 1: Pensjon 250 000 kr per år</h3>
+    <div class="calc-row">
+      <span class="label">Brutto alderspensjon</span>
+      <span class="value">250 000 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">Trygdeavgift (5,1 %)</span>
+      <span class="value deduct">– 12 750 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">Alminnelig inntekt</span>
+      <span class="value">250 000 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">– Personfradrag</span>
+      <span class="value deduct">– 109 950 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">– Pensjonsfradrag (fullt)</span>
+      <span class="value deduct">– 119 740 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">Skattepliktig alminnelig inntekt</span>
+      <span class="value">≈ 20 310 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">22 %-skatt</span>
+      <span class="value deduct">– 4 468 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">Trinnskatt (under trinn 1-grensen)</span>
+      <span class="value">0 kr</span>
+    </div>
+    <div class="calc-row total">
+      <span class="label">Total skatt</span>
+      <span class="value final">≈ 17 218 kr (6,9 %)</span>
+    </div>
+  </div>
+
+  <div class="calc-box">
+    <h3>Eksempel 2: Pensjon 400 000 kr per år</h3>
+    <div class="calc-row">
+      <span class="label">Brutto alderspensjon</span>
+      <span class="value">400 000 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">Trygdeavgift (5,1 %)</span>
+      <span class="value deduct">– 20 400 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">Alminnelig inntekt</span>
+      <span class="value">400 000 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">– Personfradrag</span>
+      <span class="value deduct">– 109 950 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">– Pensjonsfradrag (avtrappet, ca.)</span>
+      <span class="value deduct">– 97 400 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">Skattepliktig alminnelig inntekt</span>
+      <span class="value">≈ 192 650 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">22 %-skatt</span>
+      <span class="value deduct">– 42 383 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">Trinnskatt trinn 1 (1,7 %)</span>
+      <span class="value deduct">– 3 160 kr</span>
+    </div>
+    <div class="calc-row total">
+      <span class="label">Total skatt</span>
+      <span class="value final">≈ 65 943 kr (16,5 %)</span>
+    </div>
+  </div>
+
+  <div class="calc-box">
+    <h3>Eksempel 3: Pensjon 600 000 kr per år</h3>
+    <div class="calc-row">
+      <span class="label">Brutto alderspensjon</span>
+      <span class="value">600 000 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">Trygdeavgift (5,1 %)</span>
+      <span class="value deduct">– 30 600 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">– Personfradrag + pensjonsfradrag (liten andel igjen)</span>
+      <span class="value deduct">– ca. 130 000 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">22 %-skatt</span>
+      <span class="value deduct">– ca. 103 400 kr</span>
+    </div>
+    <div class="calc-row">
+      <span class="label">Trinnskatt (trinn 1 + 2)</span>
+      <span class="value deduct">– ca. 15 400 kr</span>
+    </div>
+    <div class="calc-row total">
+      <span class="label">Total skatt</span>
+      <span class="value final">≈ 149 400 kr (24,9 %)</span>
+    </div>
+  </div>
+
+  <h2>Pensjon vs. lønn – hva er skatt-forskjellen?</h2>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Element</th>
+          <th>Lønnstaker</th>
+          <th>Pensjonist</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Trygdeavgift</td>
+          <td>7,9 %</td>
+          <td class="td-highlight">5,1 % (lavere)</td>
+        </tr>
+        <tr>
+          <td>Minstefradrag</td>
+          <td>45 %, maks 104 450 kr</td>
+          <td class="td-highlight">40 %, maks 90 800 kr</td>
+        </tr>
+        <tr>
+          <td>Pensjonsfradrag</td>
+          <td>Nei</td>
+          <td class="td-highlight">Ja – inntil 119 740 kr</td>
+        </tr>
+        <tr>
+          <td>Personfradrag</td>
+          <td>109 950 kr</td>
+          <td>109 950 kr (samme)</td>
+        </tr>
+        <tr>
+          <td>Trinnskatt</td>
+          <td>Ja, fra 217 400 kr</td>
+          <td>Ja, fra 217 400 kr (samme)</td>
+        </tr>
+        <tr>
+          <td>Fellesskatt / 22 %-skatt</td>
+          <td>22 %</td>
+          <td>22 % (samme)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Skattetrekk på alderspensjon fra NAV</h2>
+  <p>NAV trekker skatt direkte av alderspensjonen din hver måned – akkurat som en arbeidsgiver trekker skatt av lønn. Trekkprosenten beregnes automatisk basert på ditt skattekort.</p>
+
+  <div class="card-grid">
+    <div class="card teal-card">
+      <h3>🏛️ Slik fungerer skattetrekket</h3>
+      <ul>
+        <li>NAV bruker skattekortopplysninger fra Skatteetaten</li>
+        <li>Skatten trekkes automatisk fra månedlig utbetaling</li>
+        <li>Avregnes i skatteoppgjøret hvert år</li>
+        <li>Du kan endre trekket via skattemelding/forhåndsfastsetting</li>
+      </ul>
+    </div>
+    <div class="card amber-card">
+      <h3>📋 Praktiske tips</h3>
+      <ul>
+        <li>Sjekk skattekortet ditt på skatteetaten.no</li>
+        <li>Meld fra om endringer i pensjonsinntekten</li>
+        <li>Har du tjenestepensjon fra privat sektor? Begge trekker skatt</li>
+        <li>Etterbetaling fra NAV kan gi ekstra skatt ett enkelt år</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Pensjon og arbeidsinntekt – ekstraskatt?</h2>
+  <p>Mange pensjonister jobber ved siden av pensjonen. Da legges pensjonsinntekt og lønnsinntekt <strong>sammen</strong> for skatteberegning. Dette kan bety at du havner i høyere trinnskatt-trinn.</p>
+
+  <div class="highlight-box">
+    <strong>Eksempel:</strong> Du har 300 000 kr i pensjon og tjener 200 000 kr i jobb = 500 000 kr total inntekt. Trinnsskatten beregnes av totalinntekten. Du beholder alle pensjonsfradrag-fordeler, men mer av trinnsskatt betales.
+  </div>
+
+  <p>Pensjonsfradraget forsvinner ikke ved arbeidsinntekt, men det er viktig å forstå at hele samlet inntekt brukes for trinnskatteberegningen. Du bør oppdatere skattekortet ditt hos Skatteetaten dersom du begynner å jobbe ved siden av pensjonen.</p>
+
+  <h2>Pensjon fra privat tjenestepensjon vs. NAV</h2>
+  <p>Mange norske pensjonister mottar pensjon fra to eller flere steder: alderspensjon fra NAV, AFP (avtalefestet pensjon), og/eller tjenestepensjon fra tidligere arbeidsgiver.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Pensjonstype</th>
+          <th>Skattemessig behandling</th>
+          <th>Trygdeavgift</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Alderspensjon fra NAV</td>
+          <td>Alminnelig inntekt (22 % + trinnskatt)</td>
+          <td class="td-highlight">5,1 %</td>
+        </tr>
+        <tr>
+          <td>AFP (private sektor)</td>
+          <td>Alminnelig inntekt (22 % + trinnskatt)</td>
+          <td class="td-highlight">5,1 %</td>
+        </tr>
+        <tr>
+          <td>Tjenestepensjon (privat)</td>
+          <td>Alminnelig inntekt (22 % + trinnskatt)</td>
+          <td class="td-highlight">5,1 %</td>
+        </tr>
+        <tr>
+          <td>Tjenestepensjon (offentlig)</td>
+          <td>Alminnelig inntekt (22 % + trinnskatt)</td>
+          <td class="td-highlight">5,1 %</td>
+        </tr>
+        <tr>
+          <td>IPS (Individuell pensjonssparing)</td>
+          <td>Alminnelig inntekt ved uttak</td>
+          <td class="td-highlight">5,1 %</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="amber-box">
+    <strong>Flere utbetalere av pensjon:</strong> Hvis du mottar pensjon fra flere steder (f.eks. NAV + tjenestepensjon fra tidligere arbeidsgiver), er det risiko for at det ikke trekkes nok skatt totalt. Vurder å oppdatere skattekortet ditt for å unngå restskatt ved skatteoppgjøret.
+  </div>
+
+  <h2>Pensjon ved 62 år – særregler?</h2>
+  <p>Mange tar ut pensjon fra 62 år (AFP eller tjenestepensjon). Skattemessig behandles dette likt med alderspensjon fra NAV. Du har rett til pensjonsfradraget allerede fra 62 år så lenge inntekten er pensjonsinntekt som kvalifiserer.</p>
+
+  <p>Husk at pensjon fra NAV normalt tidligst kan tas ut fra 62 år dersom du oppfyller vilkårene, og at dette kan kombineres med videre arbeid uten avkorting for de fleste.</p>
+
+  <h2>Ofte stilte spørsmål (FAQ)</h2>
+  <div class="faq-list">
+    <details>
+      <summary>Hva er skatt på pensjon i 2026?</summary>
+      <div class="faq-answer">Pensjon skattlegges som alminnelig inntekt med 22 % + trinnskatt, samt trygdeavgift på 5,1 %. Effektiv skatteprosent varierer mye avhengig av pensjonsstørrelsen: en pensjon på 250 000 kr kan gi bare ca. 7 % effektiv skatt takket være pensjonsfradraget, mens en pensjon på 600 000 kr gir rundt 25 % effektiv skatt.</div>
+    </details>
+    <details>
+      <summary>Hva er pensjonsfradraget i 2026?</summary>
+      <div class="faq-answer">Pensjonsfradraget er 119 740 kr i 2026. Det er et direkte fradrag i skatten (ikke i inntekten), og gjelder for pensjonister med alderspensjon, AFP eller tjenestepensjon. Fradraget trappes gradvis ned ved høyere pensjonsinntekt og er ikke aktuelt for svært høye pensjoner.</div>
+    </details>
+    <details>
+      <summary>Betaler pensjonister lavere skatt enn lønnstakere?</summary>
+      <div class="faq-answer">Ja, pensjonister har fordeler som gjør at de normalt betaler noe lavere skatt enn en lønnstaker med tilsvarende inntekt. Trygdeavgiften er 5,1 % (mot 7,9 % for lønn), og pensjonister har et eget pensjonsfradrag som lønnstakere ikke har. For lave og middels pensjonsinntekter er skattebyrden markant lavere enn for tilsvarende lønnsinntekt.</div>
+    </details>
+    <details>
+      <summary>Skatt på alderspensjon fra NAV – hva er satsen?</summary>
+      <div class="faq-answer">Alderspensjon fra NAV beskattes med 22 % (alminnelig inntekt) + trinnskatt etter inntektstrinnene + 5,1 % trygdeavgift. Du trekkes automatisk for skatt av NAV basert på skattekortet ditt. Pensjonsfradraget på 119 740 kr reduserer 22 %-skatten betydelig. For en minstepensjon på ca. 196 000–220 000 kr vil du normalt ikke betale 22 %-skatt i det hele tatt.</div>
+    </details>
+    <details>
+      <summary>Kan jeg beregne skatt på pensjonen min?</summary>
+      <div class="faq-answer">Ja, bruk skattekalkulator på inflasjonskalkulator.no for å beregne eksakt hva du betaler i skatt på pensjonen din. Legg inn brutto pensjonsinntekt som "inntekt" og velg "pensjonist" – kalkulatoren tar hensyn til pensjonsfradraget, trygdeavgiftsatsene og alle trinnskatter for 2026. Skatteetaten har også en offisiell kalkulator på skatteetaten.no.</div>
+    </details>
+  </div>
+
+  <div class="relatert">
+    <h2>Relaterte kalkulatorer og artikler</h2>
+    <div class="rl">
+      <a href="/skattekalkulator">Skattekalkulator 2026</a>
+      <a href="/pensjonskalkulator">Pensjonskalkulator</a>
+      <a href="/artikler/pensjonsalder-norge">Pensjonsalder i Norge</a>
+      <a href="/artikler/skatteoppgjor-2026">Skatteoppgjøret 2026</a>
+      <a href="/artikler/skattekort-guide">Skattekort 2026</a>
+      <a href="/artikler/grunnbelop-2026">Grunnbeløpet 2026</a>
+      <a href="/artikler/uforetrygd-satser">Uføretrygd satser</a>
+      <a href="/nettolonn-kalkulator">Nettolønnskalkulator</a>
+    </div>
+  </div>
+</main>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Skatt på Pensjon 2026 – Hva Skatter du av Alderspensjon?",
+  "description": "Hva er skatt på pensjon i 2026? Se skattetrekk på alderspensjon fra NAV, pensjonsfradrag, skattetrinn og beregn skatt på din pensjon.",
+  "url": "https://inflasjonskalkulator.no/artikler/skatt-pa-pensjon",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "author": {
+    "@type": "Organization",
+    "name": "Inflasjonskalkulator.no"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Inflasjonskalkulator.no",
+    "url": "https://inflasjonskalkulator.no"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hva er skatt på pensjon i 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pensjon skattlegges som alminnelig inntekt med 22 % + trinnskatt, samt trygdeavgift på 5,1 %. Effektiv skatteprosent varierer: en pensjon på 250 000 kr gir ca. 7 % effektiv skatt takket være pensjonsfradraget, mens 600 000 kr gir rundt 25 %."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva er pensjonsfradraget i 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pensjonsfradraget er 119 740 kr i 2026. Det er et direkte fradrag i skatten (ikke i inntekten), og gjelder for pensjonister med alderspensjon, AFP eller tjenestepensjon. Det trappes gradvis ned ved høyere pensjonsinntekt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Betaler pensjonister lavere skatt enn lønnstakere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja, pensjonister betaler normalt lavere skatt enn lønnstakere med tilsvarende inntekt. Trygdeavgiften er 5,1 % (mot 7,9 % for lønn), og pensjonister har et eget pensjonsfradrag på 119 740 kr som lønnstakere ikke har."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Skatt på alderspensjon fra NAV – hva er satsen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Alderspensjon fra NAV beskattes med 22 % + trinnskatt + 5,1 % trygdeavgift. NAV trekker automatisk skatt basert på skattekortet ditt. Pensjonsfradraget på 119 740 kr reduserer 22 %-skatten betydelig, og for minstepensjon er 22 %-skatten normalt null."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan jeg beregne skatt på pensjonen min?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja, bruk skattekalkulator på inflasjonskalkulator.no for å beregne eksakt hva du betaler i skatt på pensjonen din i 2026. Kalkulatoren tar hensyn til pensjonsfradraget, trygdeavgiftsatser og alle trinnskatter."
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
