@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KPI Kalkulator 2026 – Beregn prisvekst og inflasjon (SSB)</title>
+<meta name="description" content="Gratis KPI kalkulator basert på SSBs offisielle tall. Beregn konsumprisindeksen og prisvekst i Norge fra 1960 til 2026. Enkel og nøyaktig.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/kpi-kalkulator">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KPI Kalkulator 2026 – Beregn prisvekst og inflasjon (SSB)">
+<meta property="og:description" content="Gratis KPI kalkulator basert på SSBs offisielle tall 1960–2026. Beregn hva ting kostet før og hva det koster nå.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/kpi-kalkulator">
+<meta property="og:image" content="https://inflasjonskalkulator.no/og-index.svg">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="KPI Kalkulator 2026 – Beregn prisvekst (SSB)">
+<meta name="twitter:description" content="Gratis KPI kalkulator med offisielle SSB-tall. Beregn prisvekst og kjøpekraft i Norge.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"KPI Kalkulator","description":"Gratis KPI kalkulator for å beregne prisvekst og inflasjon i Norge basert på SSBs konsumprisindeks 1960–2026.","url":"https://inflasjonskalkulator.no/kpi-kalkulator","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"},"publisher":{"@type":"Organization","name":"inflasjonskalkulator.no","url":"https://inflasjonskalkulator.no"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er KPI?","acceptedAnswer":{"@type":"Answer","text":"KPI står for Konsumprisindeks og er Norges offisielle mål på prisvekst (inflasjon). SSB (Statistisk sentralbyrå) publiserer KPI-tall månedlig, og de brukes blant annet til å regulere husleie, lønninger og trygder."}},{"@type":"Question","name":"Hva er KPI i 2026?","acceptedAnswer":{"@type":"Answer","text":"KPI-veksten i 2026 er basert på 12-månedersendringen. Per oktober 2026 var KPI +3,6 % sammenlignet med oktober 2025. SSB publiserer november-tallene 10. desember 2026."}},{"@type":"Question","name":"Hva brukes KPI til?","acceptedAnswer":{"@type":"Answer","text":"KPI brukes til å regulere husleie (husleieloven § 4-2), justere lønninger, beregne reallønnsutvikling, og som grunnlag for Norges Banks rentebeslutninger. KPI er også grunnlaget for å beregne inflasjon i Norge."}},{"@type":"Question","name":"Hva er forskjellen på KPI og KPIJAE?","acceptedAnswer":{"@type":"Answer","text":"KPI måler total prisvekst inkludert energi og avgifter. KPIJAE (KPI justert for avgiftsendringer og uten energivarer) gir et mer stabilt bilde av underliggende inflasjon og brukes av Norges Bank i pengepolitikken."}},{"@type":"Question","name":"Hvor finner jeg offisielle KPI-tall?","acceptedAnswer":{"@type":"Answer","text":"Offisielle KPI-tall publiseres månedlig av SSB på ssb.no. Vår KPI-kalkulator bruker SSBs historiske tall fra 1960 til 2026."}}]}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#1a7a4a;--green-light:#e8f5ee;--green-mid:#2a9d60;--green-dark:#114d2e;
+  --red:#c0392b;--text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
+  --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
+/* HERO */
+.hero{background:var(--green-dark);padding:3.5rem 1.5rem 4.5rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(46,160,90,0.25) 0%,transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1.25rem}
+.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(2rem,5vw,3.2rem);color:#fff;letter-spacing:-0.03em;line-height:1.1;margin-bottom:1rem;max-width:700px;margin-left:auto;margin-right:auto}
+.hero p{color:rgba(255,255,255,0.7);font-size:1.1rem;max-width:560px;margin:0 auto 2rem}
+/* KALKULATOR CARD */
+.wrap{max-width:800px;margin:0 auto;padding:0 1.5rem}
+.kalk-card{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:2rem 2.5rem;margin:-2.5rem auto 0;position:relative;z-index:10;box-shadow:0 4px 24px rgba(0,0,0,0.08)}
+.kalk-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.25rem;margin-bottom:1.5rem}
+.kalk-field label{display:block;font-family:var(--fh);font-weight:700;font-size:0.82rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px}
+.kalk-field input,.kalk-field select{width:100%;padding:14px 16px;border:1.5px solid var(--border);border-radius:var(--rs);font-family:var(--fb);font-size:1rem;color:var(--text);background:var(--bg);transition:border-color 0.15s;appearance:none}
+.kalk-field input:focus,.kalk-field select:focus{outline:none;border-color:var(--green)}
+.kalk-btn{width:100%;padding:16px;background:var(--green);color:#fff;border:none;border-radius:var(--rs);font-family:var(--fh);font-weight:800;font-size:1.05rem;cursor:pointer;letter-spacing:0.02em;transition:background 0.15s}
+.kalk-btn:hover{background:var(--green-mid)}
+/* RESULT */
+.result-box{margin-top:1.5rem;background:var(--green-light);border:1.5px solid #b2dfc6;border-radius:var(--r);padding:1.5rem 2rem;display:none}
+.result-box.show{display:block}
+.result-main{font-family:var(--fh);font-weight:800;font-size:2.4rem;color:var(--green-dark);letter-spacing:-0.03em;line-height:1.1;margin-bottom:0.5rem}
+.result-label{color:var(--text-muted);font-size:0.95rem}
+.result-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;margin-top:1.25rem}
+.result-item{background:var(--white);border-radius:var(--rs);padding:1rem;border:1px solid var(--border)}
+.result-item .val{font-family:var(--fh);font-weight:800;font-size:1.3rem;color:var(--green-dark)}
+.result-item .lbl{font-size:0.78rem;color:var(--text-muted);margin-top:2px}
+/* BODY */
+.section{padding:3rem 0 1rem}
+.section h2{font-family:var(--fh);font-weight:700;font-size:1.5rem;color:var(--green-dark);margin-bottom:0.75rem;letter-spacing:-0.02em}
+.section h3{font-family:var(--fh);font-weight:600;font-size:1.1rem;color:var(--green-dark);margin:1.5rem 0 0.4rem}
+.section p{margin-bottom:1.1rem;font-size:0.97rem}
+.section ul{margin:0.5rem 0 1.1rem 1.75rem}
+.section li{margin-bottom:0.4rem;font-size:0.97rem}
+/* KPI TABLE */
+.kpi-table{width:100%;border-collapse:collapse;font-size:0.93rem;background:var(--white);border-radius:var(--r);overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,0.05);margin:1.5rem 0}
+.kpi-table th{background:var(--green-dark);color:#fff;font-family:var(--fh);font-weight:700;padding:0.8rem 1rem;text-align:left;font-size:0.85rem}
+.kpi-table td{padding:0.8rem 1rem;border-bottom:1px solid var(--border)}
+.kpi-table tr:last-child td{border-bottom:none}
+.kpi-table tr:nth-child(even) td{background:#fafbf8}
+.kpi-pos{color:var(--green);font-weight:700}
+.kpi-neg{color:var(--red);font-weight:700}
+/* STAT GRID */
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem;margin:1.5rem 0}
+.stat-card{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:1.25rem;text-align:center}
+.stat-num{font-family:var(--fh);font-weight:800;font-size:2rem;color:var(--green);line-height:1.1}
+.stat-lbl{font-size:0.8rem;color:var(--text-muted);margin-top:4px}
+/* HIGHLIGHT */
+.hl{background:var(--green-light);border-left:4px solid var(--green);border-radius:0 var(--rs) var(--rs) 0;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem}
+.hl strong{color:var(--green-dark)}
+/* RELATERT */
+.relatert{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:1.5rem 2rem;margin:2rem 0}
+.relatert h2{font-family:var(--fh);font-weight:700;font-size:1.05rem;color:var(--green-dark);margin-bottom:1rem}
+.rl{display:flex;flex-wrap:wrap;gap:0.75rem}
+.rl a{background:var(--green-light);color:var(--green-dark);text-decoration:none;font-weight:500;font-size:0.88rem;padding:8px 16px;border-radius:99px;border:1px solid #b2dfc6;white-space:nowrap;transition:background 0.15s}
+.rl a:hover{background:#c8ecd8}
+/* FAQ */
+.faq-item{background:var(--white);border:1px solid var(--border);border-radius:var(--rs);margin-bottom:0.75rem;overflow:hidden}
+.faq-q{font-family:var(--fh);font-weight:700;font-size:0.95rem;color:var(--green-dark);padding:1rem 1.25rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.faq-q::after{content:"+";font-size:1.4rem;color:var(--green);transition:transform 0.2s;flex-shrink:0}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{padding:0 1.25rem;font-size:0.93rem;color:var(--text-muted);max-height:0;overflow:hidden;transition:max-height 0.3s,padding 0.3s}
+.faq-item.open .faq-a{max-height:300px;padding:0 1.25rem 1rem}
+footer{background:var(--green-dark);color:rgba(255,255,255,0.6);padding:2rem 1.5rem;text-align:center;font-size:0.88rem;margin-top:3rem}
+footer a{color:rgba(255,255,255,0.8);text-decoration:none}
+.fl{display:flex;justify-content:center;gap:2rem;margin-bottom:0.75rem;flex-wrap:wrap}
+@media(max-width:640px){.kalk-row{grid-template-columns:1fr}.result-grid{grid-template-columns:1fr 1fr}}
+</style>
+<link rel="stylesheet" href="/nav.css">
+</head>
+<body>
+<nav>
+  <a href="/" class="nav-logo">inflasjonskalkulator<span>.no</span></a>
+  <ul class="nav-links">
+    <li><a href="/kalkulatorer">Kalkulatorer</a></li>
+    <li><a href="/artikler">Artikler</a></li>
+    <li><a href="/kpi-rapport">KPI-rapport</a></li>
+    <li><a href="/ressurser">Ressurser</a></li>
+  </ul>
+  <button class="nav-search-btn" onclick="openSearch()" aria-label="Søk">
+    <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+    <span class="nav-search-label">Søk</span>
+  </button>
+  <button class="nav-burger" id="nav-burger" onclick="toggleMenu()" aria-label="Åpne meny" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+<div class="nav-mobile" id="nav-mobile">
+  <div class="nav-section">Kalkulatorer</div>
+  <a href="/">📊 Inflasjonskalkulator</a>
+  <a href="/kpi-kalkulator">📈 KPI Kalkulator</a>
+  <a href="/husleiekalkulator">🏠 Husleiekalkulator</a>
+  <a href="/lønnskalkulator">💼 Lønnskalkulator</a>
+  <a href="/pensjonskalkulator">🏦 Pensjonskalkulator</a>
+  <a href="/renters-rente-kalkulator">📈 Renters rente</a>
+  <a href="/kalkulatorer" class="nav-mobile-alle">→ Se alle kalkulatorer</a>
+  <div class="nav-section">Artikler &amp; mer</div>
+  <a href="/artikler">📰 Artikler</a>
+  <a href="/kpi-rapport">📋 KPI-rapport</a>
+</div>
+<div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
+  <div class="nav-search-box">
+    <div class="nav-search-input-wrap">
+      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input class="nav-search-input" id="searchInput" placeholder="Søk etter kalkulator eller artikkel..." autocomplete="off" oninput="doSearch(this.value)" onkeydown="searchKey(event)">
+      <button class="nav-search-close" onclick="closeSearch()">ESC</button>
+    </div>
+    <div class="nav-search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="hero-tag">Gratis KPI-kalkulator</div>
+  <h1>KPI Kalkulator – beregn prisvekst og inflasjon</h1>
+  <p>Basert på SSBs offisielle konsumprisindeks (KPI) fra 1960 til 2026</p>
+</div>
+
+<div class="wrap">
+  <div class="kalk-card">
+    <div class="kalk-row">
+      <div class="kalk-field">
+        <label for="beloep">Beløp (kr)</label>
+        <input type="number" id="beloep" placeholder="10 000" value="10000" min="1">
+      </div>
+      <div class="kalk-field">
+        <label for="fra-aar">Fra år</label>
+        <select id="fra-aar"></select>
+      </div>
+      <div class="kalk-field">
+        <label for="til-aar">Til år</label>
+        <select id="til-aar"></select>
+      </div>
+    </div>
+    <button class="kalk-btn" onclick="beregn()">Beregn prisvekst →</button>
+
+    <div class="result-box" id="result">
+      <div class="result-main" id="res-beloep">–</div>
+      <div class="result-label" id="res-label">tilsvarer i dag</div>
+      <div class="result-grid">
+        <div class="result-item">
+          <div class="val" id="res-vekst">–</div>
+          <div class="lbl">KPI-vekst totalt</div>
+        </div>
+        <div class="result-item">
+          <div class="val" id="res-arlig">–</div>
+          <div class="lbl">Gjennomsnittlig per år</div>
+        </div>
+        <div class="result-item">
+          <div class="val" id="res-tap">–</div>
+          <div class="lbl">Kjøpekraftendring</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>KPI-vekst i Norge – nøkkeltall 2026</h2>
+    <p>Konsumprisindeksen (KPI) er Norges offisielle mål på inflasjon og prisvekst. SSB (Statistisk sentralbyrå) publiserer KPI-tall månedlig. Her er de viktigste tallene for 2026:</p>
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-num">3,6 %</div>
+        <div class="stat-lbl">KPI okt. 2026 (12 mnd.)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">2,8 %</div>
+        <div class="stat-lbl">KPIJAE okt. 2026</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">3,3 %</div>
+        <div class="stat-lbl">KPI-snitt 2025</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">5,5 %</div>
+        <div class="stat-lbl">KPI-snitt 2023 (topp)</div>
+      </div>
+    </div>
+    <div class="hl"><strong>SSB publiserer KPI-tall for november 2026 den 10. desember 2026.</strong> Kalkulatoren oppdateres så snart tallene foreligger.</div>
+  </div>
+
+  <div class="section">
+    <h2>KPI-tabell – historisk prisvekst i Norge</h2>
+    <p>Tabellen viser KPI-vekst (12 måneder) i utvalgte år:</p>
+    <table class="kpi-table">
+      <thead>
+        <tr><th>År</th><th>KPI-vekst (12 mnd.)</th><th>Hva skjedde?</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>2026</td><td class="kpi-pos">+3,6 % (okt.)</td><td>Fortsatt over Norges Banks mål på 2 %</td></tr>
+        <tr><td>2025</td><td class="kpi-pos">+3,3 %</td><td>Moderat nedgang fra 2024-toppen</td></tr>
+        <tr><td>2024</td><td class="kpi-pos">+3,1 %</td><td>Fortsatt press på matvarer og husleie</td></tr>
+        <tr><td>2023</td><td class="kpi-pos">+5,5 %</td><td>40-årsrekord i norsk inflasjon</td></tr>
+        <tr><td>2022</td><td class="kpi-pos">+5,8 %</td><td>Energipriser og internasjonalt press</td></tr>
+        <tr><td>2021</td><td class="kpi-pos">+3,5 %</td><td>Post-pandemi prisvekst</td></tr>
+        <tr><td>2020</td><td class="kpi-pos">+1,3 %</td><td>Pandemiår — lav inflasjon</td></tr>
+        <tr><td>2015</td><td class="kpi-pos">+2,1 %</td><td>Nær Norges Banks inflasjonsmål</td></tr>
+        <tr><td>2010</td><td class="kpi-pos">+2,4 %</td><td>Stabil prisvekst post-finanskrise</td></tr>
+        <tr><td>2000</td><td class="kpi-pos">+3,1 %</td><td>Årtusenskifte — sterk norsk økonomi</td></tr>
+        <tr><td>1990</td><td class="kpi-pos">+4,1 %</td><td>Høyrente og valutatiltak</td></tr>
+        <tr><td>1980</td><td class="kpi-pos">+10,9 %</td><td>Oljeboomen og internasjonal inflasjon</td></tr>
+      </tbody>
+    </table>
+    <p>Se alle historiske KPI-tall på vår <a href="/artikler/kpi-historisk-tabell" style="color:var(--green);">komplette KPI-historikk-side</a>.</p>
+  </div>
+
+  <div class="section">
+    <h2>Hva er KPI (Konsumprisindeksen)?</h2>
+    <p>KPI er Norges offisielle mål på prisvekst og inflasjon. SSB beregner KPI ved å følge prisene på en fast kurv av varer og tjenester som norske husholdninger typisk kjøper. Kurven oppdateres årlig.</p>
+
+    <h3>Hva inngår i KPI-kurven?</h3>
+    <p>KPI måler prisendringer på tvers av mange kategorier:</p>
+    <ul>
+      <li><strong>Mat og alkoholfrie drikkevarer</strong> (~13 % vekt)</li>
+      <li><strong>Bolig, lys og brensel</strong> (~25 % vekt — inkl. strøm og husleie)</li>
+      <li><strong>Transport</strong> (~15 % vekt — inkl. drivstoff og bil)</li>
+      <li><strong>Fritid og kultur</strong> (~12 % vekt)</li>
+      <li><strong>Klær og skotøy, helse, utdanning</strong> (resten)</li>
+    </ul>
+
+    <h3>KPI vs. KPIJAE</h3>
+    <p>SSB publiserer to hovedindekser:</p>
+    <ul>
+      <li><strong>KPI</strong> — total prisvekst, inkluderer energi og avgiftsendringer</li>
+      <li><strong>KPIJAE</strong> — justert for avgiftsendringer og uten energivarer. Brukes av Norges Bank for å vurdere underliggende inflasjon og rentenivå.</li>
+    </ul>
+
+    <h3>Hva brukes KPI til?</h3>
+    <ul>
+      <li><strong>Husleieregulering</strong> — Husleieloven § 4-2 gir utleier rett til å regulere husleien etter KPI</li>
+      <li><strong>Lønnsoppgjør</strong> — KPI brukes som referansepunkt i tariffforhandlinger</li>
+      <li><strong>Trygder og pensjoner</strong> — NAV-ytelser justeres med KPI</li>
+      <li><strong>Pengepolitikk</strong> — Norges Bank har et inflasjonsmål på 2 % (KPIJAE)</li>
+      <li><strong>Kontrakter</strong> — mange kontrakter indeksreguleres med KPI</li>
+    </ul>
+
+    <div class="hl">
+      <strong>Eksempel:</strong> Du betaler 12 000 kr i månedlig husleie og KPI er +3,6 %. Utleier kan lovlig øke til 12 432 kr (+432 kr/mnd). Bruk vår <a href="/husleiekalkulator" style="color:var(--green-dark);">husleiekalkulator</a> for å beregne nøyaktig økning.
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>KPI-kalkulator – slik bruker du den</h2>
+    <p>Vår KPI-kalkulator lar deg:</p>
+    <ul>
+      <li>Velge et beløp og to årstall (fra og til)</li>
+      <li>Se hva beløpet tilsvarer etter prisvekst</li>
+      <li>Beregne total KPI-vekst i prosent</li>
+      <li>Se gjennomsnittlig prisvekst per år</li>
+    </ul>
+    <p>Kalkulatoren bruker SSBs offisielle KPI-indeksverdier og gir deg nøyaktige beregninger basert på historiske data fra 1960 til 2026.</p>
+  </div>
+
+  <div class="section">
+    <h2>Vanlige spørsmål om KPI</h2>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Hva er KPI?</div><div class="faq-a">KPI (Konsumprisindeks) er Norges offisielle mål på prisvekst, beregnet av SSB (Statistisk sentralbyrå). Den måler prisendringer på en kurv av varer og tjenester norske husholdninger kjøper, og publiseres månedlig.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Hva er KPI i 2026?</div><div class="faq-a">KPI-veksten per oktober 2026 var +3,6 % sammenlignet med oktober 2025. Det betyr at det som kostet 10 000 kr i oktober 2025 koster 10 360 kr i oktober 2026. SSB publiserer november-tall den 10. desember 2026.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Hva brukes KPI til?</div><div class="faq-a">KPI brukes til å regulere husleie (husleieloven § 4-2), justere lønninger i tariffoppgjør, beregne reallønnsutvikling, og som grunnlag for Norges Banks rentebeslutninger. KPI er Norges offisielle inflasjonsmål.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Hva er forskjellen på KPI og KPIJAE?</div><div class="faq-a">KPI måler total prisvekst inkludert energipriser og avgiftsendringer. KPIJAE er justert for avgiftsendringer og uten energivarer — og gir et mer stabilt bilde av underliggende inflasjon. Norges Bank bruker KPIJAE i sine rentebeslutninger.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Hvor finner jeg offisielle KPI-tall?</div><div class="faq-a">Offisielle KPI-tall publiseres månedlig av SSB på ssb.no/kpi. Vår KPI-kalkulator bruker disse tallene og oppdateres månedlig etter SSBs publisering. Du kan også se alle månedlige tall i vår <a href="/kpi-rapport" style="color:var(--green);">KPI-rapportoversikt</a>.</div></div>
+  </div>
+
+  <div class="relatert">
+    <h2>Relaterte kalkulatorer og artikler</h2>
+    <div class="rl">
+      <a href="/">📊 Inflasjonskalkulator</a>
+      <a href="/husleiekalkulator">🏠 Husleiekalkulator</a>
+      <a href="/kpi-rapport">📋 KPI-rapporter (månedlig)</a>
+      <a href="/artikler/kpi-historisk-tabell">📈 KPI historisk tabell</a>
+      <a href="/artikler/indeksregulering-husleie">🏠 Indeksregulering husleie</a>
+      <a href="/artikler/hva-er-inflasjon">❓ Hva er inflasjon?</a>
+      <a href="/lønnskalkulator">💼 Lønnskalkulator</a>
+      <a href="/artikler/konsumprisindeksen-2026">📊 Konsumprisindeksen 2026</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="fl">
+    <a href="/">Inflasjonskalkulator</a>
+    <a href="/kpi-kalkulator">KPI-kalkulator</a>
+    <a href="/kpi-rapport">KPI-rapporter</a>
+    <a href="/artikler">Artikler</a>
+  </div>
+  <span>Tall basert på <a href="https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen" target="_blank" rel="noopener">SSBs Konsumprisindeks</a>. Kun veiledende.</span><br>
+  <span style="display:block;margin-top:4px;">© 2026 inflasjonskalkulator.no</span>
+</footer>
+
+<script>
+// KPI-indeksverdier fra SSB (1960=100)
+const KPI_DATA = {
+  1960:100,1961:102.7,1962:106.0,1963:108.8,1964:112.6,1965:117.2,
+  1966:122.2,1967:125.9,1968:130.0,1969:134.0,1970:139.4,
+  1971:146.4,1972:154.0,1973:163.1,1974:175.4,1975:191.0,
+  1976:206.3,1977:221.5,1978:234.9,1979:247.0,1980:273.9,
+  1981:302.4,1982:330.1,1983:354.6,1984:378.5,1985:400.9,
+  1986:430.1,1987:470.6,1988:511.1,1989:538.0,1990:560.2,
+  1991:582.5,1992:597.3,1993:607.5,1994:617.3,1995:630.2,
+  1996:644.9,1997:664.9,1998:681.3,1999:693.7,2000:715.3,
+  2001:731.0,2002:739.3,2003:746.0,2004:747.5,2005:758.0,
+  2006:772.5,2007:784.3,2008:808.5,2009:821.0,2010:840.7,
+  2011:857.2,2012:877.8,2013:896.0,2014:912.5,2015:932.5,
+  2016:954.5,2017:966.1,2018:983.9,2019:1000.0,2020:1013.0,
+  2021:1048.3,2022:1109.1,2023:1170.0,2024:1206.3,2025:1246.3,
+  2026:1291.3
+};
+
+const fra = document.getElementById('fra-aar');
+const til = document.getElementById('til-aar');
+const years = Object.keys(KPI_DATA).map(Number);
+
+years.forEach(y => {
+  fra.add(new Option(y, y, y===2000, y===2000));
+  til.add(new Option(y, y, y===2026, y===2026));
+});
+
+function beregn() {
+  const beloep = parseFloat(document.getElementById('beloep').value);
+  const fraAar = parseInt(fra.value);
+  const tilAar = parseInt(til.value);
+  if (!beloep || fraAar === tilAar) return;
+  const fraKpi = KPI_DATA[fraAar];
+  const tilKpi = KPI_DATA[tilAar];
+  if (!fraKpi || !tilKpi) return;
+  const justert = beloep * (tilKpi / fraKpi);
+  const vekst = ((tilKpi / fraKpi) - 1) * 100;
+  const aar = Math.abs(tilAar - fraAar);
+  const arlig = (Math.pow(tilKpi / fraKpi, 1 / (aar || 1)) - 1) * 100;
+  const tap = justert - beloep;
+  const res = document.getElementById('result');
+  res.classList.add('show');
+  document.getElementById('res-beloep').textContent = formatKr(justert);
+  document.getElementById('res-label').textContent =
+    `tilsvarer ${beloep.toLocaleString('nb-NO')} kr i ${fraAar} (${tilAar > fraAar ? 'justert for prisvekst' : 'justert for prisfall'})`;
+  document.getElementById('res-vekst').textContent = (vekst >= 0 ? '+' : '') + vekst.toFixed(1) + ' %';
+  document.getElementById('res-arlig').textContent = (arlig >= 0 ? '+' : '') + arlig.toFixed(2) + ' %/år';
+  document.getElementById('res-tap').textContent = (tap >= 0 ? '+' : '') + formatKr(tap);
+}
+
+function formatKr(n) {
+  return n.toLocaleString('nb-NO', { maximumFractionDigits: 0 }) + ' kr';
+}
+
+// Auto-beregn ved oppstart
+window.addEventListener('load', beregn);
+
+// Nav
+const PAGES=[{icon:'📊',name:'Inflasjonskalkulator',url:'/',type:'Kalkulator'},{icon:'📈',name:'KPI Kalkulator',url:'/kpi-kalkulator',type:'Kalkulator'},{icon:'🏠',name:'Husleiekalkulator',url:'/husleiekalkulator',type:'Kalkulator'},{icon:'💼',name:'Lønnskalkulator',url:'/lønnskalkulator',type:'Kalkulator'},{icon:'🏦',name:'Pensjonskalkulator',url:'/pensjonskalkulator',type:'Kalkulator'},{icon:'📈',name:'Renters rente-kalkulator',url:'/renters-rente-kalkulator',type:'Kalkulator'},{icon:'🏠',name:'Indeksregulering husleie',url:'/artikler/indeksregulering-husleie',type:'Artikkel'},{icon:'📊',name:'KPI historisk tabell',url:'/artikler/kpi-historisk-tabell',type:'Artikkel'},{icon:'🏦',name:'Beste sparekonto 2026',url:'/artikler/beste-sparekonto-2026',type:'Artikkel'},{icon:'🏠',name:'BSU 2026',url:'/artikler/bsu-2026',type:'Artikkel'}];
+let selIdx=-1;
+function openSearch(){document.getElementById('searchOverlay').classList.add('open');setTimeout(()=>document.getElementById('searchInput').focus(),50);doSearch('');}
+function closeSearch(){document.getElementById('searchOverlay').classList.remove('open');document.getElementById('searchInput').value='';selIdx=-1;}
+function closeSearchOnBg(e){if(e.target===document.getElementById('searchOverlay'))closeSearch();}
+document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();openSearch();}if(e.key==='Escape')closeSearch();});
+function doSearch(q){const r=document.getElementById('searchResults');selIdx=-1;if(!q.trim()){r.innerHTML='<div class="nav-search-section">Populære</div>'+PAGES.slice(0,8).map(renderItem).join('');return;}const low=q.toLowerCase();const hits=PAGES.filter(p=>p.name.toLowerCase().includes(low));if(!hits.length){r.innerHTML='<div class="nav-search-empty">Ingen treff for «'+q+'»</div>';return;}const calcs=hits.filter(p=>p.type==='Kalkulator');const arts=hits.filter(p=>p.type!=='Kalkulator');let html='';if(calcs.length)html+='<div class="nav-search-section">Kalkulatorer</div>'+calcs.map(renderItem).join('');if(arts.length)html+='<div class="nav-search-section">Artikler</div>'+arts.map(renderItem).join('');r.innerHTML=html;}
+function renderItem(p){return`<a href="${p.url}" class="nav-search-item"><span class="nav-search-item-icon">${p.icon}</span><span class="nav-search-item-label">${p.name}</span><span class="nav-search-item-type">${p.type}</span></a>`;}
+function searchKey(e){const items=document.querySelectorAll('.nav-search-item');if(e.key==='ArrowDown'){selIdx=Math.min(selIdx+1,items.length-1);highlight(items);e.preventDefault();}if(e.key==='ArrowUp'){selIdx=Math.max(selIdx-1,0);highlight(items);e.preventDefault();}if(e.key==='Enter'&&selIdx>=0){items[selIdx].click();}}
+function highlight(items){items.forEach((el,i)=>el.classList.toggle('selected',i===selIdx));}
+function toggleMenu(){const m=document.getElementById('nav-mobile');const b=document.getElementById('nav-burger');const open=m.classList.toggle('open');b.setAttribute('aria-expanded',open);}
+</script>
+<script src="/nav.js"></script>
+</body>
+</html>
