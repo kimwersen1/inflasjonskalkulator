@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terminbeløp Kalkulator – Beregn månedlig lånebetaling 2026</title>
+<meta name="description" content="Beregn terminbeløp (månedlig betaling) på lån. Se renter, avdrag og total lånekostnad. Fungerer for boliglån, forbrukslån og billån. Gratis og rask kalkulator.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/terminbelop-kalkulator">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Terminbeløp Kalkulator – Månedlig lånebetaling 2026">
+<meta property="og:description" content="Beregn hva du betaler per måned på lånet ditt. Se avdrag, renter og total kostnad.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/terminbelop-kalkulator">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Terminbeløp Kalkulator","url":"https://inflasjonskalkulator.no/terminbelop-kalkulator","description":"Beregn månedlig terminbeløp på lån, inkludert renter og avdrag. Annuitetslån og serielån.","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"},"datePublished":"2026-12-01"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er et terminbeløp?","acceptedAnswer":{"@type":"Answer","text":"Et terminbeløp er det beløpet du betaler per betalingsperiode (vanligvis per måned) på et lån. For et annuitetslån er terminbeløpet likt gjennom hele løpetiden. Det består av to deler: avdrag (nedbetaling av lånebeløpet) og renter (kostnaden for å låne pengene)."}},{"@type":"Question","name":"Hva er forskjellen på annuitetslån og serielån?","acceptedAnswer":{"@type":"Answer","text":"Ved et annuitetslån er terminbeløpet likt gjennom hele løpetiden. Rentedelen synker og avdragsdelen øker for hvert termin. Ved et serielån er avdraget likt gjennom hele løpetiden, men rentedelen synker, noe som betyr at det totale terminbeløpet synker over tid. Serielån er billigst totalt, men terminbeløpet er høyest i starten."}},{"@type":"Question","name":"Hva er månedlig rente?","acceptedAnswer":{"@type":"Answer","text":"Månedlig rente beregnes fra nominell rente delt på 12. Eksempel: 5 % nominell rente = 5 % / 12 = 0,4167 % per måned. Effektiv rente inkluderer alle gebyrer og kostnader og er alltid høyere enn nominell rente."}},{"@type":"Question","name":"Hvor mye kan jeg låne?","acceptedAnswer":{"@type":"Answer","text":"Bankene beregner normalt at du kan låne inntil 5 × brutto årslønn. Med en årslønn på 600 000 kr kan du låne maksimalt 3 millioner kr til bolig, forutsatt at du tåler en renteøkning på minst 3 prosentpoeng og ikke har for mye annen gjeld. Bruk kalkulatoren til å se hva terminbeløpet blir."}},{"@type":"Question","name":"Hva er effektiv rente?","acceptedAnswer":{"@type":"Answer","text":"Effektiv rente inkluderer nominell rente pluss alle gebyrer (etableringsgebyr, termingebyr, etc.) omregnet til en årlig prosentsats. Effektiv rente er alltid lik eller høyere enn nominell rente og er det beste sammenligningsgrunnlaget mellom ulike lån."}}]}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#1a7a4a;--green-light:#e8f5ee;--green-mid:#2a9d60;--green-dark:#114d2e;
+  --navy:#1e3a5f;--navy-light:#eff6ff;--navy-mid:#2563b0;--navy-dark:#0f2040;
+  --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
+  --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+header{background:var(--green-dark);padding:16px 20px;display:flex;align-items:center;gap:12px}
+header a{color:#fff;font-family:var(--fh);font-weight:700;font-size:1.1rem}
+.hero{background:linear-gradient(135deg,var(--navy-dark) 0%,var(--navy-mid) 100%);color:#fff;padding:48px 20px 40px;text-align:center}
+.hero h1{font-family:var(--fh);font-size:clamp(1.8rem,5vw,2.8rem);font-weight:800;margin-bottom:12px}
+.hero p{font-size:1.1rem;opacity:.92;max-width:560px;margin:0 auto}
+.container{max-width:760px;margin:0 auto;padding:0 16px}
+.card{background:var(--white);border-radius:var(--r);border:1px solid var(--border);padding:28px 24px;margin:24px 0;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.card h2{font-family:var(--fh);font-size:1.2rem;font-weight:700;margin-bottom:20px;color:var(--navy-dark)}
+
+/* Tabs */
+.tabs{display:flex;gap:0;margin-bottom:20px;border-radius:var(--rs);overflow:hidden;border:1px solid var(--border)}
+.tab{flex:1;padding:11px;text-align:center;background:var(--bg);font-family:var(--fh);font-size:.88rem;font-weight:700;cursor:pointer;border:none;color:var(--text-muted);transition:all .15s}
+.tab.active{background:var(--navy);color:#fff}
+
+/* Form */
+.form-group{margin-bottom:18px}
+label{display:block;font-size:.9rem;font-weight:600;color:var(--text-muted);margin-bottom:6px}
+.input-wrap{position:relative;display:flex;align-items:center}
+.input-wrap input{width:100%;padding:11px 60px 11px 14px;border:1px solid var(--border);border-radius:var(--rs);font-family:var(--fb);font-size:1rem;background:var(--white);color:var(--text);outline:none;transition:border-color .15s}
+.input-wrap input:focus{border-color:var(--navy-mid)}
+.input-wrap .unit{position:absolute;right:14px;color:var(--text-muted);font-size:.88rem;font-weight:600;pointer-events:none}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:480px){.form-row{grid-template-columns:1fr}}
+.calc-btn{width:100%;padding:14px;background:var(--navy);color:#fff;border:none;border-radius:var(--rs);font-family:var(--fh);font-size:1rem;font-weight:700;cursor:pointer;transition:background .15s;margin-top:4px}
+.calc-btn:hover{background:var(--navy-mid)}
+
+/* Resultater */
+.result-box{background:var(--navy-light);border:1.5px solid var(--navy-mid);border-radius:var(--rs);padding:20px;margin-top:20px;display:none}
+.result-box.show{display:block}
+.result-main{font-family:var(--fh);font-size:2.4rem;font-weight:800;color:var(--navy);text-align:center}
+.result-label{text-align:center;color:var(--text-muted);font-size:.9rem;margin-bottom:16px;margin-top:2px}
+.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:480px){.result-grid{grid-template-columns:1fr 1fr}}
+.result-tile{background:var(--white);border-radius:var(--rs);padding:12px 14px;border:1px solid var(--border);text-align:center}
+.result-tile .val{font-family:var(--fh);font-size:1.1rem;font-weight:800;color:var(--navy)}
+.result-tile .lbl{font-size:.78rem;color:var(--text-muted);margin-top:2px}
+
+/* Amortization bar */
+.amort-bar{margin:16px 0;background:var(--border);border-radius:4px;height:12px;overflow:hidden}
+.amort-bar-rente{height:100%;background:var(--navy-mid);float:left;border-radius:4px 0 0 4px;transition:width .4s}
+.amort-bar-avdrag{height:100%;background:var(--green-mid);float:left;border-radius:0 4px 4px 0;transition:width .4s}
+.bar-legend{display:flex;gap:16px;font-size:.82rem;color:var(--text-muted);margin-top:6px}
+.leg{display:flex;align-items:center;gap:5px}
+.leg-dot{width:10px;height:10px;border-radius:50%}
+
+/* Amortization schedule table */
+.sched-toggle{background:none;border:1px solid var(--navy-mid);color:var(--navy);font-family:var(--fh);font-size:.88rem;font-weight:700;padding:9px 18px;border-radius:var(--rs);cursor:pointer;margin-top:12px;transition:all .15s}
+.sched-toggle:hover{background:var(--navy-light)}
+.sched-wrap{margin-top:12px;max-height:360px;overflow-y:auto;border-radius:var(--rs);border:1px solid var(--border)}
+.sched-table{width:100%;border-collapse:collapse;font-size:.82rem}
+.sched-table th{background:var(--navy-dark);color:#fff;font-family:var(--fh);font-size:.78rem;text-align:right;padding:8px 10px;position:sticky;top:0}
+.sched-table th:first-child{text-align:left}
+.sched-table td{padding:7px 10px;border-bottom:1px solid var(--border);text-align:right}
+.sched-table td:first-child{text-align:left;font-weight:600}
+.sched-table tr:hover td{background:var(--navy-light)}
+
+/* Info */
+h2.section-h{font-family:var(--fh);font-size:1.3rem;font-weight:700;color:var(--green-dark);margin:36px 0 14px}
+h3.sub-h{font-family:var(--fh);font-size:1.05rem;font-weight:700;color:var(--navy-dark);margin:22px 0 10px}
+p{margin-bottom:14px;line-height:1.7}
+ul{padding-left:20px;margin-bottom:14px}
+ul li{margin-bottom:6px;line-height:1.6}
+.info-box{background:var(--navy-light);border-left:4px solid var(--navy-mid);border-radius:0 var(--rs) var(--rs) 0;padding:14px 18px;margin:18px 0;font-size:.93rem}
+.info-box strong{color:var(--navy)}
+
+/* Eksempel-scenariotabell */
+.info-table{width:100%;border-collapse:collapse;font-size:.9rem;margin:12px 0}
+.info-table th{background:var(--navy-light);color:var(--navy-dark);font-family:var(--fh);font-size:.85rem;text-align:left;padding:9px 12px;border-bottom:2px solid var(--navy-mid)}
+.info-table td{padding:9px 12px;border-bottom:1px solid var(--border)}
+.info-table tr:last-child td{border-bottom:none}
+.info-table tr:hover td{background:var(--navy-light)}
+.strong-col{font-weight:700;color:var(--navy-dark)}
+
+/* Relatert */
+.rl{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 32px}
+.rl a{background:var(--green-light);color:var(--green-dark);border:1px solid #c3dbc8;border-radius:40px;padding:7px 16px;font-size:.9rem;font-weight:600;transition:background .15s}
+.rl a:hover{background:#d4eddb;text-decoration:none}
+
+footer{background:var(--green-dark);color:#a8c4b0;text-align:center;padding:28px 20px;font-size:.88rem;margin-top:48px}
+footer a{color:#c8dece}
+</style>
+</head>
+<body>
+<header>
+  <a href="/">📊 inflasjonskalkulator.no</a>
+</header>
+
+<div class="hero">
+  <h1>Terminbeløp Kalkulator 2026</h1>
+  <p>Beregn hva du betaler per måned på lånet ditt. Se avdrag, renter og total lånekostnad for annuitetslån og serielån.</p>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <div class="tabs">
+      <button class="tab active" onclick="setTab('ann',this)">Annuitetslån</button>
+      <button class="tab" onclick="setTab('serie',this)">Serielån</button>
+    </div>
+    <div id="tab-desc" style="font-size:.88rem;color:var(--text-muted);margin-bottom:18px;padding:10px 14px;background:var(--navy-light);border-radius:var(--rs)">
+      <strong>Annuitetslån:</strong> Fast månedlig betaling hele løpetiden. Vanligst for boliglån og forbrukslån.
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="laan">Lånebeløp</label>
+        <div class="input-wrap">
+          <input type="number" id="laan" placeholder="f.eks. 3000000" value="3000000" min="1000" max="100000000" oninput="beregn()">
+          <span class="unit">kr</span>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="rente">Nominell rente</label>
+        <div class="input-wrap">
+          <input type="number" id="rente" placeholder="f.eks. 5.0" value="5.0" min="0" max="30" step="0.1" oninput="beregn()">
+          <span class="unit">%</span>
+        </div>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label for="aar">Nedbetalingstid</label>
+        <div class="input-wrap">
+          <input type="number" id="aar" placeholder="f.eks. 25" value="25" min="1" max="40" oninput="beregn()">
+          <span class="unit">år</span>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="gebyr">Termingebyr</label>
+        <div class="input-wrap">
+          <input type="number" id="gebyr" placeholder="f.eks. 50" value="50" min="0" max="1000" oninput="beregn()">
+          <span class="unit">kr/mnd</span>
+        </div>
+      </div>
+    </div>
+    <button class="calc-btn" onclick="beregn()">Beregn terminbeløp</button>
+
+    <div class="result-box show" id="result">
+      <div class="result-main" id="res-termin">–</div>
+      <div class="result-label">Månedlig terminbeløp (inkl. gebyr)</div>
+      <div class="result-grid">
+        <div class="result-tile"><div class="val" id="res-rente">–</div><div class="lbl">Renter (1. termin)</div></div>
+        <div class="result-tile"><div class="val" id="res-avdrag">–</div><div class="lbl">Avdrag (1. termin)</div></div>
+        <div class="result-tile"><div class="val" id="res-total">–</div><div class="lbl">Totalt betalt</div></div>
+        <div class="result-tile"><div class="val" id="res-rentekost">–</div><div class="lbl">Total rentekostnad</div></div>
+        <div class="result-tile"><div class="val" id="res-eff">–</div><div class="lbl">Effektiv rente (est.)</div></div>
+        <div class="result-tile"><div class="val" id="res-terminantall">–</div><div class="lbl">Antall terminer</div></div>
+      </div>
+
+      <!-- Rente/avdrag-fordeling -->
+      <div style="margin-top:16px">
+        <div style="font-size:.85rem;font-weight:600;color:var(--text-muted);margin-bottom:6px">Fordeling av terminbeløp (1. termin)</div>
+        <div class="amort-bar">
+          <div class="amort-bar-rente" id="bar-rente"></div>
+          <div class="amort-bar-avdrag" id="bar-avdrag"></div>
+        </div>
+        <div class="bar-legend">
+          <div class="leg"><div class="leg-dot" style="background:var(--navy-mid)"></div>Renter (<span id="leg-rente-pst">–</span>)</div>
+          <div class="leg"><div class="leg-dot" style="background:var(--green-mid)"></div>Avdrag (<span id="leg-avdrag-pst">–</span>)</div>
+        </div>
+      </div>
+
+      <button class="sched-toggle" onclick="toggleSched()">📋 Vis full nedbetalingsplan</button>
+      <div class="sched-wrap" id="sched-wrap" style="display:none">
+        <table class="sched-table">
+          <thead>
+            <tr>
+              <th style="text-align:left">År</th>
+              <th>Terminbeløp</th>
+              <th>Renter</th>
+              <th>Avdrag</th>
+              <th>Restgjeld</th>
+            </tr>
+          </thead>
+          <tbody id="sched-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Info-seksjon -->
+  <h2 class="section-h">Hva er et terminbeløp?</h2>
+  <p>Et <strong>terminbeløp</strong> er det beløpet du betaler per betalingsperiode – vanligvis per måned – på et lån. Terminbeløpet består av to deler:</p>
+  <ul>
+    <li><strong>Avdrag</strong> – den delen som går til å betale ned selve lånebeløpet (gjelden)</li>
+    <li><strong>Renter</strong> – kostnaden du betaler for å bruke bankens penger</li>
+  </ul>
+  <p>I tillegg kan det komme et <strong>termingebyr</strong> (typisk 30–75 kr per måned) som dekker bankens administrasjonskostnader.</p>
+
+  <h2 class="section-h">Annuitetslån vs. serielån</h2>
+
+  <h3 class="sub-h">Annuitetslån – fast terminbeløp</h3>
+  <p>Ved et <strong>annuitetslån</strong> er terminbeløpet det samme gjennom hele løpetiden. I starten går mesteparten av terminbeløpet til å betale renter. Over tid øker avdragsdelen og rentedelen synker. Annuitetslån er det klart vanligste låneformen for boliglån i Norge.</p>
+
+  <h3 class="sub-h">Serielån – synkende terminbeløp</h3>
+  <p>Ved et <strong>serielån</strong> er avdraget likt per måned gjennom hele løpetiden, men rentene synker (fordi restgjelden reduseres). Dermed synker terminbeløpet over tid. Serielån er rimeligere totalt – du betaler mindre i renter – men terminbeløpet er høyest i starten og krever bedre likviditet.</p>
+
+  <table class="info-table">
+    <thead>
+      <tr>
+        <th>Lånetype</th>
+        <th>Terminbeløp</th>
+        <th>Total rentekostnad</th>
+        <th>Passer for</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Annuitetslån</strong></td>
+        <td>Likt gjennom løpetiden</td>
+        <td>Høyere enn serielån</td>
+        <td>Forutsigbar økonomi</td>
+      </tr>
+      <tr>
+        <td><strong>Serielån</strong></td>
+        <td>Høy i starten, synker over tid</td>
+        <td>Lavest – raskere nedbetaling</td>
+        <td>Ønsker å spare renter</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 class="section-h">Eksempler på terminbeløp</h2>
+  <p>Her er eksempler på månedlig terminbeløp for ulike lånebeløp og renter (annuitetslån, 25 års løpetid):</p>
+
+  <table class="info-table">
+    <thead>
+      <tr>
+        <th>Lånebeløp</th>
+        <th>Rente 4 %</th>
+        <th>Rente 5 %</th>
+        <th>Rente 6 %</th>
+        <th>Rente 7 %</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>1 000 000 kr</strong></td><td>5 278 kr</td><td>5 846 kr</td><td>6 443 kr</td><td>7 068 kr</td></tr>
+      <tr><td><strong>2 000 000 kr</strong></td><td>10 556 kr</td><td>11 693 kr</td><td>12 886 kr</td><td>14 136 kr</td></tr>
+      <tr class="info-table tr:hover td"><td><strong>3 000 000 kr</strong></td><td class="strong-col">15 834 kr</td><td class="strong-col">17 539 kr</td><td class="strong-col">19 329 kr</td><td class="strong-col">21 204 kr</td></tr>
+      <tr><td><strong>4 000 000 kr</strong></td><td>21 112 kr</td><td>23 386 kr</td><td>25 772 kr</td><td>28 272 kr</td></tr>
+      <tr><td><strong>5 000 000 kr</strong></td><td>26 390 kr</td><td>29 232 kr</td><td>32 215 kr</td><td>35 340 kr</td></tr>
+    </tbody>
+  </table>
+
+  <h2 class="section-h">Effektiv rente forklart</h2>
+  <p><strong>Effektiv rente</strong> tar med alle kostnader ved lånet – nominell rente, termingebyr, etableringsgebyr og eventuelle andre kostnader. Effektiv rente er alltid lik eller høyere enn nominell rente og er det beste sammenligningsgrunnlaget mellom ulike banktilbud.</p>
+  <div class="info-box">
+    <strong>Eksempel:</strong> Et lån på 3 millioner kr med nominell rente 5 %, termingebyr 50 kr og etableringsgebyr 2 500 kr gir en effektiv rente på ca. 5,07 %. Jo lavere lånebeløp og jo kortere løpetid, jo mer påvirker gebyrene effektiv rente.
+  </div>
+
+  <h2 class="section-h">Ofte stilte spørsmål</h2>
+
+  <h3 class="sub-h">Hva skjer med terminbeløpet når renten øker?</h3>
+  <p>Ved flytende rente (variabel rente) vil terminbeløpet øke umiddelbart når banken setter opp renten. En renteøkning på 1 prosentpoeng øker terminbeløpet med ca. 500–600 kr per million i lånebeløp (ved 25 års løpetid).</p>
+
+  <h3 class="sub-h">Kan jeg betale ekstra avdrag?</h3>
+  <p>Ja – de fleste banker tillater ekstra avdrag uten ekstra kostnader på lån med flytende rente. Ekstra avdrag reduserer restgjelden og dermed fremtidige rentekostnader. Du kan velge å betale ned lånet raskere, eller beholde samme terminbeløp men forkorte løpetiden.</p>
+
+  <h3 class="sub-h">Hva er betalingsfri periode?</h3>
+  <p>Mange banker tilbyr "avdragsfrihet" (betalingsfrihet på avdrag) i perioder. Du betaler da kun renter + termingebyr, men ikke avdrag. Gjelden reduseres ikke i denne perioden. Betalingsfrihet brukes gjerne ved permisjon, mellom jobber eller ved uforutsette kostnader.</p>
+
+  <h3 class="sub-h">Hva er maksimal nedbetalingstid på boliglån?</h3>
+  <p>Boliglånforskriften i Norge setter maksimal nedbetalingstid til <strong>30 år</strong> for lån med pant i bolig. Mange velger 20–25 år for å redusere total rentekostnad. Avdragsfrihet i de første 5 år kan innvilges av banken under visse betingelser.</p>
+
+  <!-- Relatert -->
+  <h2 class="section-h">Relaterte kalkulatorer</h2>
+  <div class="rl">
+    <a href="/boliglånskalkulator">🏡 Boliglånskalkulator</a>
+    <a href="/skattekalkulator">💰 Skattekalkulator</a>
+    <a href="/inflasjonsberegner">📈 Inflasjonsberegner</a>
+    <a href="/renters-rente-kalkulator">📊 Renters rente</a>
+    <a href="/6g-kalkulator">🔢 6G Kalkulator</a>
+    <a href="/kalkulatorer">🧮 Alle kalkulatorer</a>
+  </div>
+
+</div><!-- /container -->
+
+<footer>
+  <p>inflasjonskalkulator.no – Gratis finanskalkulatorer for Norge</p>
+  <p style="margin-top:8px"><a href="/">Hjem</a> · <a href="/kalkulatorer">Alle kalkulatorer</a> · <a href="/artikler">Artikler</a></p>
+  <p style="margin-top:12px;font-size:.8rem;opacity:.7">Kalkulatoren er kun veiledende. Kontakt banken for nøyaktige lånetilbud.</p>
+</footer>
+
+<script>
+let currentTab = 'ann';
+
+function setTab(tab, el){
+  currentTab = tab;
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  el.classList.add('active');
+  const desc = document.getElementById('tab-desc');
+  if(tab === 'ann'){
+    desc.innerHTML = '<strong>Annuitetslån:</strong> Fast månedlig betaling hele løpetiden. Vanligst for boliglån og forbrukslån.';
+  } else {
+    desc.innerHTML = '<strong>Serielån:</strong> Fast avdrag, men rentedelen synker. Terminbeløpet er høyest i starten og synker over tid.';
+  }
+  beregn();
+}
+
+function fmt(n){return Math.round(n).toLocaleString('nb-NO');}
+function fmtD(n){return n.toLocaleString('nb-NO',{minimumFractionDigits:2,maximumFractionDigits:2});}
+
+let schedData = [];
+
+function beregn(){
+  const P = parseFloat(document.getElementById('laan').value);
+  const r_nom = parseFloat(document.getElementById('rente').value);
+  const aar = parseFloat(document.getElementById('aar').value);
+  const gebyr = parseFloat(document.getElementById('gebyr').value) || 0;
+  if(!P || !r_nom || !aar || P <= 0 || r_nom <= 0 || aar <= 0) return;
+
+  const n = aar * 12;
+  const r = r_nom / 100 / 12; // monthly rate
+
+  let termin, rente1, avdrag1;
+  schedData = [];
+
+  if(currentTab === 'ann'){
+    // Annuitetslån
+    termin = P * r * Math.pow(1+r, n) / (Math.pow(1+r, n) - 1);
+    rente1 = P * r;
+    avdrag1 = termin - rente1;
+
+    let rest = P;
+    let totalRenter = 0;
+    for(let i = 1; i <= n; i++){
+      const renter_i = rest * r;
+      const avdrag_i = termin - renter_i;
+      rest -= avdrag_i;
+      totalRenter += renter_i;
+      if(i % 12 === 0 || i === 1){
+        schedData.push({
+          aar: i === 1 ? 'År 1 (mnd 1)' : 'År ' + (i/12),
+          termin: fmt(termin + gebyr),
+          renter: fmt(renter_i),
+          avdrag: fmt(avdrag_i),
+          rest: fmt(Math.max(0, rest))
+        });
+      }
+    }
+    document.getElementById('res-termin').textContent = fmt(termin + gebyr) + ' kr';
+    document.getElementById('res-rente').textContent = fmt(rente1) + ' kr';
+    document.getElementById('res-avdrag').textContent = fmt(avdrag1) + ' kr';
+    document.getElementById('res-total').textContent = fmt((termin + gebyr) * n) + ' kr';
+    document.getElementById('res-rentekost').textContent = fmt(totalRenter + gebyr * n) + ' kr';
+
+    // Effektiv rente (Newton approx)
+    const eff = Math.pow(1 + r_nom/100/12, 12) - 1 + (gebyr * 12 / P);
+    document.getElementById('res-eff').textContent = fmtD(eff * 100) + ' %';
+
+    // Bar
+    const rentePst = (rente1 / (termin)) * 100;
+    document.getElementById('bar-rente').style.width = rentePst + '%';
+    document.getElementById('bar-avdrag').style.width = (100 - rentePst) + '%';
+    document.getElementById('leg-rente-pst').textContent = Math.round(rentePst) + ' %';
+    document.getElementById('leg-avdrag-pst').textContent = Math.round(100-rentePst) + ' %';
+
+  } else {
+    // Serielån
+    avdrag1 = P / n;
+    rente1 = P * r;
+    termin = avdrag1 + rente1;
+
+    let rest = P;
+    let totalRenter = 0;
+    let totalBetalt = 0;
+    for(let i = 1; i <= n; i++){
+      const renter_i = rest * r;
+      const avdrag_i = P / n;
+      const termin_i = avdrag_i + renter_i;
+      rest -= avdrag_i;
+      totalRenter += renter_i;
+      totalBetalt += termin_i + gebyr;
+      if(i % 12 === 0 || i === 1){
+        schedData.push({
+          aar: i === 1 ? 'År 1 (mnd 1)' : 'År ' + (i/12),
+          termin: fmt(termin_i + gebyr),
+          renter: fmt(renter_i),
+          avdrag: fmt(avdrag_i),
+          rest: fmt(Math.max(0, rest))
+        });
+      }
+    }
+    document.getElementById('res-termin').textContent = fmt(termin + gebyr) + ' kr*';
+    document.getElementById('res-rente').textContent = fmt(rente1) + ' kr';
+    document.getElementById('res-avdrag').textContent = fmt(avdrag1) + ' kr';
+    document.getElementById('res-total').textContent = fmt(totalBetalt) + ' kr';
+    document.getElementById('res-rentekost').textContent = fmt(totalRenter + gebyr * n) + ' kr';
+    document.getElementById('res-eff').textContent = '–';
+
+    const rentePst = (rente1 / termin) * 100;
+    document.getElementById('bar-rente').style.width = rentePst + '%';
+    document.getElementById('bar-avdrag').style.width = (100 - rentePst) + '%';
+    document.getElementById('leg-rente-pst').textContent = Math.round(rentePst) + ' %';
+    document.getElementById('leg-avdrag-pst').textContent = Math.round(100-rentePst) + ' %';
+  }
+
+  document.getElementById('res-terminantall').textContent = n + ' mnd';
+  document.getElementById('result').classList.add('show');
+  renderSched();
+}
+
+function renderSched(){
+  const tbody = document.getElementById('sched-body');
+  tbody.innerHTML = '';
+  schedData.forEach(r => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td>${r.aar}</td><td>${r.termin} kr</td><td>${r.renter} kr</td><td>${r.avdrag} kr</td><td>${r.rest} kr</td>`;
+    tbody.appendChild(tr);
+  });
+}
+
+function toggleSched(){
+  const wrap = document.getElementById('sched-wrap');
+  wrap.style.display = wrap.style.display === 'none' ? 'block' : 'none';
+}
+
+window.addEventListener('DOMContentLoaded', () => beregn());
+</script>
+</body>
+</html>
