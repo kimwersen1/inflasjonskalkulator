@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lønnsvekst 2026 – Historikk, Reallønn og Prognose | Inflasjonskalkulator.no</title>
+  <meta name="description" content="Oversikt over lønnsvekst i Norge 2026: historisk lønnsvekst siste 10 år, reallønnsvekst, lønnsvekst per sektor og kalkulator for å beregne kjøpekraftutvikling.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/lonnsvekst">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Lønnsvekst 2026 – Historikk, Reallønn og Prognose",
+    "description": "Oversikt over lønnsvekst i Norge 2026: historisk lønnsvekst siste 10 år, reallønnsvekst, lønnsvekst per sektor og kalkulator for kjøpekraftutvikling.",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+    "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no", "logo": {"@type": "ImageObject", "url": "https://inflasjonskalkulator.no/favicon.ico"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://inflasjonskalkulator.no/artikler/lonnsvekst"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Hva er lønnsveksten i 2026?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Lønnsveksten i Norge for 2026 anslås til ca. 4,5–5,0 % nominelt. Reallønnsveksten (lønnsvekst minus inflasjon) forventes å bli positiv, da inflasjonen er ventet å ligge rundt 3–3,5 %. Dette betyr at kjøpekraften øker noe for de fleste lønnsmottakere."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er forskjellen på lønnsvekst og reallønnsvekst?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Lønnsvekst (nominell) er den prosentvise økningen i lønn i kroner. Reallønnsvekst er lønnsveksten justert for inflasjon — det vil si om kjøpekraften faktisk øker. Eksempel: 5 % lønnsvekst og 4 % inflasjon gir ca. 1 % reallønnsvekst. Bare reallønnsvekst forteller deg om du faktisk har fått mer å kjøpe for."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hvem bestemmer lønnsveksten i Norge?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Lønnsveksten i Norge fastsettes gjennom lønnsoppgjørene mellom arbeidstakerorganisasjonene (LO, YS, m.fl.) og arbeidstakerorganisasjonene (NHO, Virke, m.fl.), samt tariffavtaler i offentlig sektor. Frontfagsmodellen sørger for at konkurranseutsatt industri forhandler først og setter normen for resten av arbeidslivet."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hvor stor er lønnsveksten i offentlig vs. privat sektor?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Privat sektor har historisk hatt noe høyere lønnsvekst enn offentlig sektor i gode tider, men offentlig sektor henter gjerne inn forskjellen i nedgangstider. Frontfagsmodellen innebærer at offentlig sektor normalt ikke skal ha høyere lønnsvekst enn det som er bærekraftig for norsk konkurranseutsatt næringsliv."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er frontfagsmodellen?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Frontfagsmodellen er Norges system for lønnsforhandlinger der konkurranseutsatt sektor (spesielt industrien, representert av Fellesforbundet og Norsk Industri) forhandler lønn først og setter normen for resten av lønnsoppgjørene. Hensikten er å sikre at lønnsveksten ikke overstiger det som er bærekraftig for norsk industri i internasjonal konkurranse."}
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --teal:#0f766e;
+      --teal-dark:#0d4f4a;
+      --teal-mid:#14b8a6;
+      --teal-light:#f0fdfa;
+      --teal-border:#99f6e4;
+      --text:#1a1a1a;
+      --text-secondary:#555;
+      --bg:#fff;
+      --card-bg:#f9fafb;
+      --border:#e5e7eb;
+      --radius:12px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--bg);line-height:1.7;font-size:1rem}
+    a{color:var(--teal);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    .nav{background:var(--teal-dark);padding:.85rem 1.5rem;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
+    .nav a{color:#fff;font-size:.93rem;opacity:.85;transition:opacity .2s}
+    .nav a:hover{opacity:1;text-decoration:none}
+    .nav a.brand{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;opacity:1}
+
+    .hero{background:linear-gradient(135deg,var(--teal-dark) 0%,var(--teal) 100%);color:#fff;padding:3rem 1.5rem 2.5rem;text-align:center}
+    .hero .tag{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:20px;font-size:.8rem;font-weight:600;padding:.3rem .9rem;margin-bottom:1rem;letter-spacing:.03em}
+    .hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.2;margin-bottom:.75rem}
+    .hero p{font-size:1.05rem;opacity:.9;max-width:600px;margin:0 auto 1.5rem}
+    .hero .meta{font-size:.85rem;opacity:.7}
+
+    .container{max-width:800px;margin:0 auto;padding:0 1rem}
+    .content{padding:2.5rem 0 3rem}
+
+    .faktaboks{background:var(--teal-light);border:1.5px solid var(--teal-border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin-bottom:2.5rem}
+    .faktaboks h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;color:var(--teal-dark);margin-bottom:1rem}
+    .fakta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.85rem}
+    .fakta-item{background:#fff;border-radius:8px;padding:.85rem 1rem;border:1px solid var(--teal-border)}
+    .fakta-item .label{font-size:.78rem;font-weight:600;color:var(--teal);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+    .fakta-item .value{font-size:1.1rem;font-weight:700;color:var(--teal-dark)}
+    .fakta-item .note{font-size:.78rem;color:var(--text-secondary);margin-top:.15rem}
+
+    /* Kalkulator */
+    .kalkulator{background:var(--card-bg);border:1.5px solid var(--teal-border);border-radius:var(--radius);padding:1.75rem;margin:2rem 0}
+    .kalkulator h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.2rem;color:var(--teal-dark);margin-bottom:.5rem}
+    .kalkulator p{font-size:.9rem;color:var(--text-secondary);margin-bottom:1.25rem}
+    .input-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+    .input-group{display:flex;flex-direction:column;gap:.35rem}
+    .input-group label{font-size:.85rem;font-weight:600;color:var(--text)}
+    .input-group input{border:1.5px solid var(--border);border-radius:8px;padding:.6rem .9rem;font-size:.95rem;font-family:'DM Sans',sans-serif;transition:border-color .2s;width:100%}
+    .input-group input:focus{outline:none;border-color:var(--teal-mid)}
+    .btn-calc{background:var(--teal);color:#fff;border:none;border-radius:8px;padding:.75rem 2rem;font-size:1rem;font-weight:600;font-family:'DM Sans',sans-serif;cursor:pointer;transition:background .2s;width:100%;margin-top:.5rem}
+    .btn-calc:hover{background:var(--teal-dark)}
+    .resultat{background:var(--teal-light);border:1.5px solid var(--teal-border);border-radius:8px;padding:1.25rem;margin-top:1.25rem;display:none}
+    .resultat.vis{display:block}
+    .res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.85rem}
+    .res-card{background:#fff;border-radius:8px;padding:.85rem 1rem;border:1px solid var(--teal-border);text-align:center}
+    .rc-label{font-size:.75rem;font-weight:600;color:var(--teal);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.4rem}
+    .rc-val{font-size:1.3rem;font-weight:800;color:var(--teal-dark)}
+    .rc-sub{font-size:.78rem;color:var(--text-secondary);margin-top:.2rem}
+
+    .section{margin-bottom:2.5rem}
+    .section h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:var(--teal-dark);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:2px solid var(--teal-border)}
+    .section h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1.05rem;color:var(--teal);margin:1.25rem 0 .6rem}
+    .section p{margin-bottom:.9rem;color:var(--text)}
+    .section ul{padding-left:1.4rem;margin-bottom:.9rem}
+    .section li{margin-bottom:.4rem}
+
+    .tbl-wrap{overflow-x:auto;margin:1rem 0}
+    table{width:100%;border-collapse:collapse;font-size:.93rem}
+    thead{background:var(--teal);color:#fff}
+    th{padding:.7rem 1rem;text-align:left;font-weight:600}
+    td{padding:.6rem 1rem;border-bottom:1px solid var(--border)}
+    tr:last-child td{border-bottom:none}
+    tr:nth-child(even) td{background:var(--teal-light)}
+    .hl{background:var(--teal-light)!important;font-weight:600}
+    .pos{color:#059669;font-weight:600}
+    .neg{color:#dc2626;font-weight:600}
+
+    .info-box{background:var(--teal-light);border-left:4px solid var(--teal-mid);border-radius:0 8px 8px 0;padding:1rem 1.25rem;margin:1.25rem 0;font-size:.93rem}
+    .info-box strong{color:var(--teal-dark)}
+
+    .faq{margin-top:2.5rem}
+    .faq h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:var(--teal-dark);margin-bottom:1.25rem;padding-bottom:.5rem;border-bottom:2px solid var(--teal-border)}
+    details{border:1px solid var(--border);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden}
+    summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:.5rem;background:var(--card-bg)}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:'＋';font-size:1.1rem;color:var(--teal);flex-shrink:0}
+    details[open] summary::after{content:'－'}
+    details[open] summary{background:var(--teal-light)}
+    .faq-body{padding:1rem 1.25rem;font-size:.95rem;color:var(--text)}
+    .faq-body p{margin-bottom:.6rem}
+
+    .relatert{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin-top:2.5rem}
+    .relatert h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.06em;margin-bottom:1rem}
+    .rl{display:flex;flex-wrap:wrap;gap:.6rem}
+    .rl a{background:#fff;border:1.5px solid var(--border);border-radius:20px;padding:.4rem 1rem;font-size:.88rem;font-weight:500;color:var(--text);transition:border-color .2s,color .2s}
+    .rl a:hover{border-color:var(--teal-mid);color:var(--teal);text-decoration:none}
+
+    footer{background:var(--teal-dark);color:rgba(255,255,255,.75);text-align:center;padding:1.5rem;font-size:.85rem;margin-top:3rem}
+    footer a{color:rgba(255,255,255,.85)}
+
+    @media(max-width:600px){
+      .input-row{grid-template-columns:1fr}
+      .fakta-grid{grid-template-columns:1fr 1fr}
+      .res-grid{grid-template-columns:1fr 1fr}
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="/" class="brand">💹 Inflasjonskalkulator.no</a>
+  <a href="/kalkulatorer">Alle kalkulatorer</a>
+  <a href="/artikler/">Artikler</a>
+</nav>
+
+<div class="hero">
+  <div class="container">
+    <div class="tag">Lønn &amp; Økonomi</div>
+    <h1>Lønnsvekst 2026</h1>
+    <p>Historisk lønnsvekst i Norge, reallønnsvekst, lønnsvekst per sektor og kalkulator for å beregne kjøpekraftutvikling.</p>
+    <div class="meta">Oppdatert desember 2026 · 6 min lesetid</div>
+  </div>
+</div>
+
+<div class="container content">
+
+  <!-- Faktaboks -->
+  <div class="faktaboks">
+    <h2>📈 Lønnsvekst i Norge – nøkkeltall 2026</h2>
+    <div class="fakta-grid">
+      <div class="fakta-item">
+        <div class="label">Nominell lønnsvekst 2026</div>
+        <div class="value">~4,5–5,0 %</div>
+        <div class="note">Lønnsoppgjøret 2026 (anslag)</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Inflasjon (KPI) 2026</div>
+        <div class="value">~3,0–3,5 %</div>
+        <div class="note">Prisstigning 2026 (anslag)</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Reallønnsvekst 2026</div>
+        <div class="value">~1,0–1,5 %</div>
+        <div class="note">Kjøpekraft øker noe</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Gjennomsnitt siste 10 år</div>
+        <div class="value">~3,2 % nominelt</div>
+        <div class="note">2016–2026 gjennomsnitt</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kalkulator -->
+  <div class="kalkulator">
+    <h2>🧮 Kjøpekraftkalkulator</h2>
+    <p>Beregn hva lønnen din er verdt i reelle termer sammenlignet med et referanseår.</p>
+    <div class="input-row">
+      <div class="input-group">
+        <label for="lonn-da">Lønn da (kr/år)</label>
+        <input type="number" id="lonn-da" placeholder="f.eks. 500000" value="500000">
+      </div>
+      <div class="input-group">
+        <label for="lonn-na">Lønn nå (kr/år)</label>
+        <input type="number" id="lonn-na" placeholder="f.eks. 650000" value="650000">
+      </div>
+    </div>
+    <div class="input-row">
+      <div class="input-group">
+        <label for="aar-fra">Fra år</label>
+        <input type="number" id="aar-fra" placeholder="f.eks. 2016" value="2016" min="2000" max="2026">
+      </div>
+      <div class="input-group">
+        <label for="aar-til">Til år</label>
+        <input type="number" id="aar-til" placeholder="f.eks. 2026" value="2026" min="2000" max="2026">
+      </div>
+    </div>
+    <button class="btn-calc" onclick="beregnKjopekraft()">Beregn kjøpekraft</button>
+
+    <div class="resultat" id="res">
+      <div class="res-grid">
+        <div class="res-card">
+          <div class="rc-label">Nominell lønnsvekst</div>
+          <div class="rc-val" id="r-nom">—</div>
+          <div class="rc-sub">Over perioden</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">KPI-vekst (inflasjon)</div>
+          <div class="rc-val" id="r-kpi">—</div>
+          <div class="rc-sub">Over perioden</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">Reallønnsvekst</div>
+          <div class="rc-val" id="r-real">—</div>
+          <div class="rc-sub">Kjøpekraftøkning</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">Lønn i dag-kroner</div>
+          <div class="rc-val" id="r-reallonn">—</div>
+          <div class="rc-sub">Justert for inflasjon</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Historisk lønnsvekst -->
+  <div class="section">
+    <h2>Historisk lønnsvekst i Norge</h2>
+    <p>Lønnsveksten i Norge har variert mye over tid, særlig påvirket av oljepris, internasjonal økonomi og lønnsoppgjørene. Her er oversikten over nominell lønnsvekst og reallønnsvekst siste 10+ år:</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>År</th><th>Nominell lønnsvekst</th><th>KPI (inflasjon)</th><th>Reallønnsvekst</th><th>Kommentar</th></tr></thead>
+        <tbody>
+          <tr><td>2015</td><td>2,8 %</td><td>2,1 %</td><td class="pos">+0,7 %</td><td>Oljeprisfall, moderat vekst</td></tr>
+          <tr><td>2016</td><td>1,7 %</td><td>3,6 %</td><td class="neg">−1,8 %</td><td>Lavkonjunktur, reallønnsfall</td></tr>
+          <tr><td>2017</td><td>2,3 %</td><td>1,8 %</td><td class="pos">+0,5 %</td><td>Moderat fremgang</td></tr>
+          <tr><td>2018</td><td>2,8 %</td><td>2,7 %</td><td class="pos">+0,1 %</td><td>Nær nullvekst i reallønn</td></tr>
+          <tr><td>2019</td><td>3,5 %</td><td>2,2 %</td><td class="pos">+1,3 %</td><td>God reallønnsvekst</td></tr>
+          <tr><td>2020</td><td>2,2 %</td><td>1,3 %</td><td class="pos">+0,9 %</td><td>Covid – lavt lønnsoppgjør</td></tr>
+          <tr><td>2021</td><td>3,0 %</td><td>3,5 %</td><td class="neg">−0,5 %</td><td>Inflasjon tok igjen lønn</td></tr>
+          <tr><td>2022</td><td>4,2 %</td><td>5,8 %</td><td class="neg">−1,5 %</td><td>Energikrise, reallønnsfall</td></tr>
+          <tr><td>2023</td><td>5,5 %</td><td>5,5 %</td><td class="pos">0,0 %</td><td>Nullvekst i reallønn</td></tr>
+          <tr><td>2024</td><td>5,2 %</td><td>3,1 %</td><td class="pos">+2,0 %</td><td>God reallønnsvekst igjen</td></tr>
+          <tr><td>2025</td><td>4,8 %</td><td>3,0 %</td><td class="pos">+1,7 %</td><td>Positiv reallønnsvekst</td></tr>
+          <tr class="hl"><td>2026 (anslag)</td><td>~4,5–5,0 %</td><td>~3,0–3,5 %</td><td class="pos">~+1,0–1,5 %</td><td>Moderat positiv realvekst</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:.85rem;color:var(--text-secondary)">Kilde: SSB (Statistisk sentralbyrå) og NHO/LO-statistikk. 2026 er anslag basert på lønnsoppgjøret og SSBs prognoser.</p>
+
+    <div class="info-box">
+      <strong>Legg merke til:</strong> Det kan gå år med reallønnsfall — som 2016, 2021 og 2022 — der lønnen økte nominelt men prisveksten var høyere. I slike perioder kjøper du faktisk <em>mindre</em> for lønnen din, selv om den er høyere i kroner.
+    </div>
+  </div>
+
+  <!-- Hva er reallønnsvekst -->
+  <div class="section">
+    <h2>Reallønnsvekst – hva er det?</h2>
+    <p>Reallønnsvekst er lønnsveksten justert for inflasjon. Det forteller deg om kjøpekraften din faktisk øker.</p>
+    <p><strong>Formel:</strong> Reallønnsvekst ≈ Nominell lønnsvekst − Inflasjon (KPI)</p>
+
+    <div class="info-box">
+      <strong>Eksempel:</strong> Lønnen din øker fra 600 000 til 630 000 kr (+5 %). Inflasjonen er 4 %. Din reallønnsvekst er ca. 1 %. Du har fått 5 % mer i kroner, men bare 1 % mer kjøpekraft — resten spises opp av prisøkninger.
+    </div>
+
+    <h3>Nominell vs. real – hva betyr det?</h3>
+    <p><strong>Nominell lønn</strong> er beløpet i kroner — det som vises på lønnsslippen. <strong>Reallønn</strong> er kjøpekraften — hva pengene faktisk kan kjøpe. For din privatøkonomi er det reallønn som teller.</p>
+    <p>Et eksempel: I 1990 var gjennomsnittslønnen i Norge ca. 180 000 kr per år. I 2026 er den ca. 700 000 kr — nesten fire ganger så høy nominelt. Men en stor del av forskjellen skyldes inflasjon; realveksten er langt mindre dramatisk.</p>
+  </div>
+
+  <!-- Lønnsvekst per sektor -->
+  <div class="section">
+    <h2>Lønnsvekst per sektor 2024–2026</h2>
+    <p>Lønnsveksten varierer mellom ulike sektorer og yrkesgrupper. Her er en oversikt:</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Sektor</th><th>Lønnsvekst 2024</th><th>Lønnsvekst 2025</th><th>Lønnsvekst 2026 (anslag)</th></tr></thead>
+        <tbody>
+          <tr><td>Industri (frontfaget)</td><td>5,0 %</td><td>5,0 %</td><td>4,5–5,0 %</td></tr>
+          <tr><td>Privat sektor totalt</td><td>5,3 %</td><td>5,0 %</td><td>4,5–5,0 %</td></tr>
+          <tr><td>Stat (inkl. helseforetak)</td><td>5,2 %</td><td>4,8 %</td><td>4,5–5,0 %</td></tr>
+          <tr><td>Kommune og fylke</td><td>5,1 %</td><td>4,8 %</td><td>4,5–5,0 %</td></tr>
+          <tr><td>Finans og forsikring</td><td>5,8 %</td><td>5,5 %</td><td>5,0–5,5 %</td></tr>
+          <tr><td>IT og teknologi</td><td>6,0 %</td><td>5,5 %</td><td>5,0–6,0 %</td></tr>
+          <tr><td>Handel og service</td><td>4,8 %</td><td>4,5 %</td><td>4,0–4,5 %</td></tr>
+          <tr><td>Byggebransjen</td><td>5,0 %</td><td>4,8 %</td><td>4,5–5,0 %</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:.85rem;color:var(--text-secondary)">Basert på SSB-statistikk og lønnsoppgjørsresultater. Anslag for 2026.</p>
+
+    <h3>Frontraten og frontfagsmodellen</h3>
+    <p>I Norge bestemmes lønnsveksten i stor grad av <strong>frontfagsmodellen</strong>. Konkurranseutsatt industri (frontfaget) forhandler lønn først, og resultatet der setter normen for resten av arbeidslivet.</p>
+    <p>Hensikten er å sørge for at samlet lønnsvekst i Norge ikke overstiger det norsk industri kan bære i internasjonal konkurranse — det som kalles <em>bærekraftig lønnsvekst</em>.</p>
+  </div>
+
+  <!-- Lønnsvekst siste 10 år -->
+  <div class="section">
+    <h2>Lønnsvekst siste 10 år – akkumulert</h2>
+    <p>Hva har lønn- og prisveksten vært siden 2016?</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Periode</th><th>Akkumulert nominell lønnsvekst</th><th>Akkumulert KPI-vekst</th><th>Akkumulert reallønnsvekst</th></tr></thead>
+        <tbody>
+          <tr><td>5 år (2021–2026)</td><td>ca. +24 %</td><td>ca. +21 %</td><td class="pos">ca. +2,5 %</td></tr>
+          <tr><td>10 år (2016–2026)</td><td>ca. +38 %</td><td>ca. +28 %</td><td class="pos">ca. +8 %</td></tr>
+          <tr><td>20 år (2006–2026)</td><td>ca. +100 %</td><td>ca. +55 %</td><td class="pos">ca. +29 %</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:.85rem;color:var(--text-secondary)">Estimater basert på SSB-data. Faktisk utvikling avhenger av yrke, sektor og individuelle lønnsforhandlinger.</p>
+
+    <div class="info-box">
+      <strong>Hva betyr dette for deg?</strong> Tjente du 500 000 kr i 2016 og lønn + prisvekst har fulgt gjennomsnittet, er lønnen din i dag ca. 690 000 kr (+38 %) nominelt. Justert for inflasjon (+28 %) er realverdien ca. 540 000 kr i 2016-kroner — altså ca. 8 % høyere kjøpekraft på ti år.
+    </div>
+  </div>
+
+  <!-- Prognose 2026 -->
+  <div class="section">
+    <h2>Lønnsvekstprognose 2026</h2>
+    <p>Basert på lønnsoppgjøret i 2026 og makroøkonomiske prognoser fra SSB og Norges Bank, forventes lønnsveksten i Norge å ligge på <strong>4,5–5,0 %</strong> nominelt for hele 2026.</p>
+
+    <ul>
+      <li>Frontfaget (Fellesforbundet/Norsk Industri) forhandlet en ramme på ca. 4,8 % for 2026</li>
+      <li>SSBs KPI-anslag for 2026 er ca. 3,0–3,5 %</li>
+      <li>Reallønnsveksten anslås dermed til ca. 1,0–1,5 %</li>
+      <li>Offentlig sektor følger frontfaget med tilsvarende ramme</li>
+    </ul>
+
+    <p>Etter to år med nullvekst eller reallønnsfall (2022–2023) er dette en positiv utvikling for norske arbeidstakere. Kjøpekraften er på vei oppover, men er fortsatt lavere enn for fem år siden justert for akkumulert inflasjon.</p>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq">
+    <h2>Ofte stilte spørsmål om lønnsvekst</h2>
+
+    <details>
+      <summary>Hva er lønnsveksten i 2026?</summary>
+      <div class="faq-body">
+        <p>Lønnsveksten i Norge for 2026 anslås til ca. <strong>4,5–5,0 %</strong> nominelt, basert på lønnsoppgjøret og SSBs prognoser. Reallønnsveksten (lønnsvekst minus inflasjon) forventes å bli ca. 1,0–1,5 %, siden inflasjonen er ventet å ligge rundt 3,0–3,5 %.</p>
+        <p>Det betyr at de fleste norske arbeidstakere vil oppleve en moderat økning i kjøpekraft i 2026.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva er forskjellen på lønnsvekst og reallønnsvekst?</summary>
+      <div class="faq-body">
+        <p>Lønnsvekst (nominell) er den prosentvise økningen i lønn i kroner — det du ser på lønnsslippen. Reallønnsvekst er lønnsveksten justert for inflasjon: forteller deg om kjøpekraften faktisk øker.</p>
+        <p>Eksempel: 5 % lønnsvekst og 4 % inflasjon gir ca. 1 % reallønnsvekst. Bare reallønnsvekst forteller om du faktisk har fått mer å kjøpe for.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hvem bestemmer lønnsveksten i Norge?</summary>
+      <div class="faq-body">
+        <p>Lønnsveksten fastsettes gjennom lønnsoppgjørene mellom arbeidstakerorganisasjonene (LO, YS, Unio, Akademikerne) og arbeidsgiverorganisasjonene (NHO, Virke, Spekter), samt tariffavtaler i offentlig sektor.</p>
+        <p><strong>Frontfagsmodellen</strong> innebærer at konkurranseutsatt industri (Fellesforbundet / Norsk Industri) forhandler først og setter normen for resten av lønnsoppgjørene.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hvor stor er lønnsveksten i offentlig vs. privat sektor?</summary>
+      <div class="faq-body">
+        <p>Privat sektor har historisk hatt noe høyere lønnsvekst enn offentlig sektor i gode tider, men offentlig sektor henter gjerne inn forskjellen i nedgangstider. Frontfagsmodellen innebærer at offentlig sektor normalt ikke skal ha høyere lønnsvekst enn det som er bærekraftig for norsk konkurranseutsatt næringsliv.</p>
+        <p>I 2024 og 2025 var lønnsveksten omtrent den samme i privat og offentlig sektor (ca. 5 % begge steder).</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva er frontfagsmodellen?</summary>
+      <div class="faq-body">
+        <p>Frontfagsmodellen er Norges system for lønnsforhandlinger der <strong>konkurranseutsatt sektor</strong> (spesielt industrien, representert av Fellesforbundet og Norsk Industri) forhandler lønn først og setter normen for resten av lønnsoppgjørene.</p>
+        <p>Hensikten er å sikre at lønnsveksten ikke overstiger det som er bærekraftig for norsk industri i internasjonal konkurranse — altså hindre at norsk næringsliv taper konkurransekraft på grunn av for høy lønnsvekst.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- Relatert -->
+  <div class="relatert">
+    <h2>Relaterte kalkulatorer og artikler</h2>
+    <div class="rl">
+      <a href="/artikler/lonnsoppgjor-2026">Lønnsoppgjøret 2026</a>
+      <a href="/">Inflasjonskalkulator</a>
+      <a href="/artikler/gjennomsnittslonn-norge">Gjennomsnittslønn Norge</a>
+      <a href="/artikler/median-lonn-norge">Medianlønn Norge</a>
+      <a href="/artikler/arslonn-kalkulator">Årslønn kalkulator</a>
+      <a href="/artikler/minstelonn-norge">Minstelønn Norge</a>
+      <a href="/artikler/skatteoppgjor-2026">Skatteoppgjør 2026</a>
+      <a href="/kalkulatorer">Alle kalkulatorer</a>
+    </div>
+  </div>
+
+</div><!-- /container -->
+
+<footer>
+  <p>© 2026 Inflasjonskalkulator.no · <a href="/personvern">Personvern</a> · Innholdet er veiledende. Tall er basert på SSB og offisielle lønnsoppgjørsresultater.</p>
+</footer>
+
+<script>
+// KPI-indeks: 2016=100 (basert på SSB-data)
+const kpiData = {
+  2016: 100,
+  2017: 101.8,
+  2018: 104.3,
+  2019: 106.6,
+  2020: 108.0,
+  2021: 111.8,
+  2022: 118.3,
+  2023: 124.8,
+  2024: 128.7,
+  2025: 132.6,
+  2026: 136.6
+};
+
+function fmt(n) {
+  return Math.round(n).toLocaleString('no-NO') + ' kr';
+}
+
+function beregnKjopekraft() {
+  const lonnDa = parseFloat(document.getElementById('lonn-da').value) || 500000;
+  const lonnNa = parseFloat(document.getElementById('lonn-na').value) || 650000;
+  const aarFra = parseInt(document.getElementById('aar-fra').value) || 2016;
+  const aarTil = parseInt(document.getElementById('aar-til').value) || 2026;
+
+  const kpiFra = kpiData[aarFra] || kpiData[2016];
+  const kpiTil = kpiData[aarTil] || kpiData[2026];
+  const kpiVekst = ((kpiTil / kpiFra) - 1) * 100;
+
+  const nomVekst = ((lonnNa / lonnDa) - 1) * 100;
+  const realVekst = ((lonnNa / lonnDa) / (kpiTil / kpiFra) - 1) * 100;
+
+  // Hva er lønna nå justert for inflasjon (i aarFra-kroner)
+  const realLonn = lonnNa / (kpiTil / kpiFra);
+
+  document.getElementById('r-nom').textContent = nomVekst.toFixed(1) + ' %';
+  document.getElementById('r-kpi').textContent = kpiVekst.toFixed(1) + ' %';
+
+  const rr = document.getElementById('r-real');
+  rr.textContent = (realVekst >= 0 ? '+' : '') + realVekst.toFixed(1) + ' %';
+  rr.style.color = realVekst >= 0 ? '#059669' : '#dc2626';
+
+  document.getElementById('r-reallonn').textContent = fmt(realLonn);
+
+  document.getElementById('res').classList.add('vis');
+}
+</script>
+
+</body>
+</html>
