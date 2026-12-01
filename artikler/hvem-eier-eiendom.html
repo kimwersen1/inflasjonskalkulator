@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hvem Eier Eiendom? Finn Eier med GNR/BNR og Kartverket (Gratis)</title>
+  <meta name="description" content="Lur på hvem som eier en eiendom? Finn eier gratis via Kartverket, Seeiendom og matrikkelen. Se slik søker du på gnr/bnr, adresse eller gnr bnr 2026.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/hvem-eier-eiendom">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --teal:#0d6e6e;
+      --teal-dark:#134e4a;
+      --teal-mid:#0f9696;
+      --teal-light:#f0fdfa;
+      --teal-border:#99f6e4;
+      --text:#1a1a2e;
+      --muted:#6b7280;
+      --bg:#ffffff;
+      --card:#f9fafb;
+      --border:#e5e7eb;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--bg);line-height:1.7}
+    a{color:var(--teal-mid);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    nav{background:#fff;border-bottom:1px solid var(--border);padding:0 1rem;position:sticky;top:0;z-index:100}
+    .nav-inner{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
+    .nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;color:var(--text)}
+    .nav-links{display:flex;gap:1.5rem;font-size:.9rem}
+    .nav-links a{color:var(--muted)}
+
+    .hero{background:linear-gradient(135deg,var(--teal-dark) 0%,var(--teal) 100%);color:#fff;padding:3rem 1rem 2.5rem}
+    .hero-inner{max-width:900px;margin:0 auto}
+    .hero-tag{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:.25rem .9rem;font-size:.8rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;margin-bottom:1rem}
+    .hero h1{font-family:'Syne',sans-serif;font-size:clamp(1.7rem,4vw,2.5rem);font-weight:800;line-height:1.2;margin-bottom:1rem}
+    .hero-sub{font-size:1.05rem;opacity:.9;max-width:620px;margin-bottom:1.5rem}
+    .hero-meta{font-size:.85rem;opacity:.7}
+
+    .quick-facts{background:var(--teal-light);border:1px solid var(--teal-border);border-radius:12px;padding:1.5rem;margin:2rem 0}
+    .quick-facts h2{font-family:'Syne',sans-serif;font-size:1.1rem;color:var(--teal);margin-bottom:1rem}
+    .facts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+    .fact-item{background:#fff;border:1px solid var(--teal-border);border-radius:8px;padding:1rem}
+    .fact-label{font-size:.8rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+    .fact-value{font-family:'Syne',sans-serif;font-size:1.2rem;font-weight:800;color:var(--teal)}
+    .fact-note{font-size:.8rem;color:var(--muted);margin-top:.2rem}
+
+    .content{max-width:900px;margin:0 auto;padding:2rem 1rem}
+    h2{font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:800;color:var(--text);margin:2.5rem 0 1rem}
+    h3{font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:700;color:var(--teal);margin:1.8rem 0 .7rem}
+    p{margin-bottom:1rem;color:#374151}
+    ul,ol{margin:0 0 1rem 1.5rem}
+    li{margin-bottom:.5rem;color:#374151}
+
+    .step-cards{display:grid;gap:1.2rem;margin:1.5rem 0}
+    .step-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.3rem;display:flex;gap:1rem}
+    .step-num{background:var(--teal);color:#fff;border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:1rem;flex-shrink:0;margin-top:.1rem}
+    .step-content h3{margin:0 0 .4rem;font-size:1rem;color:var(--teal)}
+    .step-content p{margin:0;font-size:.92rem}
+
+    .service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;margin:1.5rem 0}
+    .service-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.3rem}
+    .service-card h3{margin:0 0 .5rem;font-size:1rem;color:var(--teal)}
+    .service-tag{display:inline-block;background:var(--teal-light);color:var(--teal);border:1px solid var(--teal-border);border-radius:12px;padding:.15rem .7rem;font-size:.78rem;font-weight:600;margin-bottom:.6rem}
+    .service-card p{margin:0;font-size:.88rem;color:#374151}
+
+    .hl-box{background:var(--teal-light);border-left:4px solid var(--teal-mid);border-radius:0 10px 10px 0;padding:1.2rem 1.5rem;margin:1.5rem 0}
+    .hl-box strong{color:var(--teal)}
+
+    .table-wrap{overflow-x:auto;margin:1.5rem 0}
+    table{width:100%;border-collapse:collapse;font-size:.93rem}
+    th{background:var(--teal);color:#fff;padding:.7rem 1rem;text-align:left;font-weight:600;font-size:.85rem}
+    td{padding:.65rem 1rem;border-bottom:1px solid var(--border)}
+    tr:nth-child(even) td{background:var(--teal-light)}
+    tr:hover td{background:#ccfbf1}
+
+    .faq-item{border:1px solid var(--border);border-radius:10px;margin-bottom:.8rem;overflow:hidden}
+    .faq-q{padding:1rem 1.2rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;background:#fff}
+    .faq-q:hover{background:var(--teal-light)}
+    .faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s}
+    .faq-item.open .faq-a{max-height:400px;padding:1rem 1.2rem}
+    .faq-item.open .faq-arrow{transform:rotate(180deg)}
+    .faq-arrow{transition:transform .3s;color:var(--teal-mid);font-size:1.1rem}
+
+    .info-box{background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:1.2rem 1.5rem;margin:1.5rem 0}
+    .info-box strong{color:#c2410c}
+
+    .relatert{background:var(--teal-light);border:1px solid var(--teal-border);border-radius:12px;padding:1.5rem;margin:2.5rem 0}
+    .relatert h3{font-family:'Syne',sans-serif;color:var(--teal);margin:0 0 1rem;font-size:1rem}
+    .rl{display:flex;flex-wrap:wrap;gap:.6rem}
+    .rl a{background:#fff;border:1px solid var(--teal-border);border-radius:20px;padding:.4rem .9rem;font-size:.85rem;color:var(--teal-mid);font-weight:500}
+    .rl a:hover{background:var(--teal);color:#fff;text-decoration:none}
+
+    footer{background:#f9fafb;border-top:1px solid var(--border);padding:2rem 1rem;margin-top:3rem}
+    .footer-inner{max-width:900px;margin:0 auto;text-align:center;font-size:.85rem;color:var(--muted)}
+
+    @media(max-width:600px){
+      .facts-grid{grid-template-columns:1fr 1fr}
+      .hero h1{font-size:1.6rem}
+      .step-card{flex-direction:column;gap:.6rem}
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="/">💰 Inflasjonskalkulator.no</a>
+    <div class="nav-links">
+      <a href="/artikler/">Artikler</a>
+      <a href="/kalkulatorer.html">Kalkulatorer</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-tag">Eiendom &amp; Bolig</div>
+    <h1>Hvem Eier Eiendom? Finn Eier med GNR/BNR og Kartverket (Gratis)</h1>
+    <p class="hero-sub">Lur på hvem som eier en tomt, leilighet eller næringsbygg? Se slik finner du eier gratis via Kartverket, Seeiendom og matrikkelen i 2026.</p>
+    <div class="hero-meta">Oppdatert: 1. desember 2026 · Basert på Kartverkets offisielle tjenester</div>
+  </div>
+</div>
+
+<div class="content">
+
+  <div class="quick-facts">
+    <h2>🏠 Finn Eier – Rask Oversikt</h2>
+    <div class="facts-grid">
+      <div class="fact-item">
+        <div class="fact-label">Raskeste metode</div>
+        <div class="fact-value">Seeiendom.no</div>
+        <div class="fact-note">Gratis, søk på adresse</div>
+      </div>
+      <div class="fact-item">
+        <div class="fact-label">Offentlig register</div>
+        <div class="fact-value">Matrikkelen</div>
+        <div class="fact-note">Kartverkets offisielle eiendomsregister</div>
+      </div>
+      <div class="fact-item">
+        <div class="fact-label">Søk med</div>
+        <div class="fact-value">GNR/BNR</div>
+        <div class="fact-note">Gårds- og bruksnummer</div>
+      </div>
+      <div class="fact-item">
+        <div class="fact-label">Kostnad</div>
+        <div class="fact-value">Gratis</div>
+        <div class="fact-note">Eieropplysninger er offentlig informasjon</div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Slik Finner du Hvem som Eier en Eiendom</h2>
+  <p>Det er fullt mulig å finne ut hvem som eier en eiendom i Norge — og det er gratis. Eierinformasjon er offentlig tilgjengelig via Kartverkets matrikkelen, som registrerer alle eiendommer i landet.</p>
+  <p>Her er de tre enkleste metodene:</p>
+
+  <div class="step-cards">
+    <div class="step-card">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <h3>Bruk Seeiendom.no (raskest)</h3>
+        <p>Gå til <strong>seeiendom.no</strong> og søk på adressen. Du får opp eier, gnr/bnr, areal og mer. Gratis og krever ikke innlogging.</p>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <h3>Bruk Kartverkets nettstedet</h3>
+        <p>Gå til <strong>kartverket.no</strong> og søk i Norgeskart eller eiendomsregisteret. Du kan søke på gnr/bnr eller adresse og se hvem som er hjemmelshaver.</p>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <h3>Bruk Kommunens kart</h3>
+        <p>De fleste kommuner har egne kartportaler der du kan klikke på en eiendom og se eierinformasjon direkte på kartet.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>Søk på GNR og BNR – Hva Betyr det?</h2>
+  <p>Alle eiendommer i Norge er registrert med et <strong>gårds- og bruksnummer (gnr/bnr)</strong>. Dette er eiendommens unike ID i matrikkelen:</p>
+  <ul>
+    <li><strong>GNR (gårdsnummer):</strong> Angir hvilken eiendom/gård i kommunen</li>
+    <li><strong>BNR (bruksnummer):</strong> Angir hvilken del av gården</li>
+    <li><strong>SNR (seksjonsnummer):</strong> For sameier og leiligheter</li>
+    <li><strong>FNR (festenummer):</strong> For festetomter</li>
+  </ul>
+  <p>Et eksempel: Gnr. 42, bnr. 7 i Oslo betyr gård 42, bruk 7 — denne kombinasjonen identifiserer én bestemt eiendom i Oslo kommune.</p>
+
+  <div class="hl-box">
+    <strong>Finn gnr/bnr for en adresse:</strong> Vet du adressen men ikke gnr/bnr? Søk på adressen på seeiendom.no eller kartverket.no — gnr/bnr vises automatisk i eiendomsinfoen.
+  </div>
+
+  <h2>Tjenester for å Finne Eier av Eiendom</h2>
+  <div class="service-grid">
+    <div class="service-card">
+      <div class="service-tag">Gratis</div>
+      <h3>Seeiendom.no</h3>
+      <p>Kartverkets forbrukertjeneste. Søk på adresse eller klikk i kart. Viser eier, areal, byggeår, heftelser og mer. Enkleste alternativ for privatpersoner.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-tag">Gratis</div>
+      <h3>Norgeskart.no</h3>
+      <p>Kartverkets kartløsning. Klikk på en eiendom i kartet for å se gnr/bnr og grunnleggende eiendomsinfo. God for å navigere seg frem til riktig eiendom.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-tag">Gratis</div>
+      <h3>Kommunens kartportal</h3>
+      <p>Søk på "[din kommune] kart" for å finne kommunens eget kartsystem. Mange kommuner (Oslo, Bergen, Trondheim) har detaljerte kartportaler med eierinformasjon.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-tag">Gratis / Betalt</div>
+      <h3>Ambita Infoland</h3>
+      <p>Profesjonell tjeneste for eiendomsdata. Gratis grunnoppslag, betalt for utvidede rapporter som tinglyste heftelser og servitutter.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-tag">Gratis</div>
+      <h3>Proff.no</h3>
+      <p>For næringseiendom eid av et selskap kan du søke på selskapsnavnet på proff.no for å se hvem som eier selskapet som igjen eier eiendommen.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-tag">Betalt</div>
+      <h3>FINN Eiendom / Eiendomsmeglere</h3>
+      <p>Vil du ha en fullstendig eiendomsrapport med takst, pantedokumenter og historikk kan en megler bestille dette gjennom profesjonelle registre.</p>
+    </div>
+  </div>
+
+  <h2>Steg-for-Steg: Finn Eier på Seeiendom.no</h2>
+  <ol>
+    <li>Gå til <strong>seeiendom.no</strong> i nettleseren</li>
+    <li>Skriv inn adressen i søkefeltet øverst (f.eks. "Karl Johans gate 1, Oslo")</li>
+    <li>Klikk på riktig eiendom i søkeresultatet</li>
+    <li>Du kommer til eiendommens side. Rull ned til seksjonen <strong>"Eier"</strong></li>
+    <li>Her finner du navn på hjemmelshaver (registrert eier)</li>
+    <li>Du ser også gnr/bnr, areal, type eiendom og evt. heftelser</li>
+  </ol>
+
+  <div class="info-box">
+    <strong>Merk:</strong> Seeiendom.no viser <em>hjemmelshaver</em>, altså den som har tinglyst eiendomsretten. I noen tilfeller kan dette avvike fra faktisk eier — f.eks. ved arv der skjøte ennå ikke er tinglyst.
+  </div>
+
+  <h2>Slik Søker du på GNR og BNR</h2>
+  <p>Hvis du kjenner gnr/bnr men ikke adressen, kan du bruke dette direkte:</p>
+  <ul>
+    <li>På <strong>seeiendom.no</strong>: Søk i formatet "gnr/bnr [kommunenavn]", f.eks. "42/7 Oslo"</li>
+    <li>På <strong>kartverket.no</strong>: Velg "Eiendomsoppslag" og fyll inn kommunenummer + gnr + bnr</li>
+    <li>På <strong>kommunens kart</strong>: Se etter et eget søkefelt for gnr/bnr eller matrikkelnummer</li>
+  </ul>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Hva du kjenner</th>
+          <th>Anbefalt tjeneste</th>
+          <th>Søkemetode</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Adresse</td><td>Seeiendom.no</td><td>Skriv inn gate + nummer + sted</td></tr>
+        <tr><td>GNR/BNR</td><td>Seeiendom.no / Kartverket</td><td>Format "gnr/bnr kommunenavn"</td></tr>
+        <tr><td>Tomten på kart</td><td>Norgeskart.no</td><td>Klikk direkte på tomten i kartet</td></tr>
+        <tr><td>Næringsbygg / selskap</td><td>Proff.no + Seeiendom</td><td>Finn selskapet, deretter eiendommen</td></tr>
+        <tr><td>Leilighet i sameie</td><td>Seeiendom.no</td><td>Søk på adresse, velg seksjonsnummer</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Hvem er Hjemmelshaver og Hvem er Eier?</h2>
+  <p>Det er viktig å forstå forskjellen mellom <strong>hjemmelshaver</strong> og faktisk eier:</p>
+  <ul>
+    <li><strong>Hjemmelshaver:</strong> Den som har tinglyst eiendomsretten hos Kartverket. Dette er det offentlige registret viser.</li>
+    <li><strong>Faktisk eier:</strong> Den som i realiteten eier eiendommen. Dette kan avvike fra hjemmelshaver ved:
+      <ul>
+        <li>Arv som ikke er tinglyst ennå</li>
+        <li>Separasjon/skilsmisse der boligen ikke er overdratt formelt</li>
+        <li>Avtaler om salg der skjøte ikke er tinglyst</li>
+      </ul>
+    </li>
+  </ul>
+  <p>I de aller fleste tilfeller er hjemmelshaver og faktisk eier samme person. Er du i tvil om faktisk eierforhold, bør du kontakte en advokat.</p>
+
+  <h2>Heftelser og Pantegjelder – Se hva som Hviler på Eiendommen</h2>
+  <p>Utover hvem som eier eiendommen, kan det være greit å sjekke hvilke <strong>heftelser</strong> som er registrert. Heftelser er tinglyste rettigheter andre har i eiendommen:</p>
+  <ul>
+    <li><strong>Pantegjeld:</strong> Boliglån og andre lån med sikkerhet i eiendommen</li>
+    <li><strong>Servitutter:</strong> Bruksrettigheter, f.eks. rett til ferdsel over tomten</li>
+    <li><strong>Forkjøpsretter:</strong> Noen har rett til å kjøpe eiendommen foran andre</li>
+    <li><strong>Leierett:</strong> Tinglyste leieavtaler</li>
+  </ul>
+  <p>Heftelser vises på seeiendom.no og i Ambita Infoland. For en fullstendig grunnboksutskrift kan du bestille dette fra Kartverket for en liten avgift.</p>
+
+  <h2>Finn Hvem som Eier en Tomt (Ledig Areal)</h2>
+  <p>Lurer du på hvem som eier en ubebygget tomt, en skogsbit eller ledig land? Fremgangsmåten er den samme:</p>
+  <ol>
+    <li>Gå til <strong>norgeskart.no</strong></li>
+    <li>Naviger til det aktuelle området i kartet</li>
+    <li>Klikk på arealet — dette vil vise eiendommens gnr/bnr</li>
+    <li>Bruk gnr/bnr i Seeiendom.no for å se hvem som er hjemmelshaver</li>
+  </ol>
+
+  <div class="hl-box">
+    <strong>Tips til naboer:</strong> Vil du vite hvem naboen din er, kan du enkelt finne dette via seeiendom.no. I Norge er eierinformasjon offentlig, og det er ikke noe ulovlig i å søke opp hvem som eier en nærliggende eiendom.
+  </div>
+
+  <h2>Eiendom Eid av Firma eller Selskap</h2>
+  <p>Mange eiendommer eies av aksjeselskaper (AS) eller andre juridiske enheter. I dette tilfellet viser matrikkelen selskapets organisasjonsnummer som eier, ikke en privatperson.</p>
+  <p>For å finne hvem som <em>kontrollerer</em> selskapet:</p>
+  <ol>
+    <li>Finn selskapsnavnet/org.nr via Seeiendom.no</li>
+    <li>Søk på selskapet i <strong>proff.no</strong> eller <strong>brreg.no</strong> (Brønnøysundregistrene)</li>
+    <li>Der ser du aksjonærer, styremedlemmer og reelle rettighetshavere</li>
+  </ol>
+
+  <h2>Ofte Stilte Spørsmål om Hvem som Eier Eiendom</h2>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Kan jeg finne ut hvem som eier en eiendom gratis? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>Ja! Eierinformasjon er offentlig i Norge. Du kan finne ut hvem som eier en eiendom helt gratis via seeiendom.no (Kartverkets tjeneste) eller norgeskart.no. Søk på adressen eller gnr/bnr, og du vil se navn på hjemmelshaver, areal og annen grunnleggende eiendomsinfo uten å betale noe.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Hva er GNR og BNR? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>GNR (gårdsnummer) og BNR (bruksnummer) er eiendommens unike identifikasjonsnummer i matrikkelen (Norges offisielle eiendomsregister). Alle eiendommer i Norge har et slikt gnr/bnr. For leiligheter i sameie finnes det i tillegg et seksjonsnummer (SNR). Du finner gnr/bnr ved å søke på adressen på seeiendom.no.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Hva er matrikkelen? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>Matrikkelen er Norges offisielle register over alle eiendommer, adresser og bygninger. Den forvaltes av Kartverket og inneholder informasjon om eiendomsgrenser, areal, eiere (hjemmelshavere), bygninger og mer. Matrikkelen er grunnlaget for all eiendomsregistrering i Norge.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Er det lovlig å søke opp hvem som eier en eiendom? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>Ja, absolutt. Eierinformasjon er offentlig tilgjengelig informasjon i Norge, regulert av matrikkelloven. Det er fullt lovlig å søke opp hvem som eier en eiendom for ethvert legitimt formål — som nabohenvendelser, kjøpsvurderinger eller juridiske avklaringer. Kartverket gjør denne informasjonen aktivt tilgjengelig for allmennheten.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Hva gjør jeg om eiendommen eies av et firma? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>Hvis eiendommen eies av et selskap, finner du selskapsnavnet og org.nr. på seeiendom.no. Du kan deretter søke på selskapet i Brønnøysundregistrene (brreg.no) eller proff.no for å finne ut hvem som eier og driver selskapet — styremedlemmer, aksjonærer og reelle rettighetshavere.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Hvorfor kan hjemmelshaver og faktisk eier være forskjellig? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>Hjemmelshaveren er den som har tinglyst eiendomsretten. Faktisk eier kan avvike ved arv der skjøtet ennå ikke er tinglyst, ved separasjon/skilsmisse der boligen ikke formelt er overdratt, eller ved salgsavtaler der tinglysning er forsinket. I de fleste tilfeller er hjemmelshaver og faktisk eier samme person.</p></div>
+  </div>
+
+  <script>
+  function toggleFaq(el){
+    const item = el.closest('.faq-item');
+    item.classList.toggle('open');
+  }
+  </script>
+
+  <div class="relatert">
+    <h3>🔗 Relaterte artikler</h3>
+    <div class="rl">
+      <a href="/artikler/husleieoekning-2026">Husleieøkning 2026</a>
+      <a href="/artikler/indeksregulering-husleie">Indeksregulering Husleie</a>
+      <a href="/artikler/skatteoppgjor-2026">Skatteoppgjør 2026</a>
+      <a href="/artikler/grunnbelop-2026">Grunnbeløp 2026</a>
+      <a href="/artikler/arbeidsmiljoloven">Arbeidsmiljøloven</a>
+      <a href="/">Inflasjonskalkulator</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <p>© 2026 Inflasjonskalkulator.no · <a href="/personvern.html">Personvern</a></p>
+    <p style="margin-top:.5rem">Informasjonen er basert på Kartverkets offentlige tjenester. For juridiske avklaringer om eiendomsrett, kontakt en advokat.</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Hvem Eier Eiendom? Finn Eier med GNR/BNR og Kartverket (Gratis)",
+  "description": "Lur på hvem som eier en eiendom? Finn eier gratis via Kartverket, Seeiendom og matrikkelen. Se slik søker du på gnr/bnr, adresse eller gnr bnr 2026.",
+  "url": "https://inflasjonskalkulator.no/artikler/hvem-eier-eiendom",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+  "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no", "url": "https://inflasjonskalkulator.no"}
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kan jeg finne ut hvem som eier en eiendom gratis?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Ja! Eierinformasjon er offentlig i Norge. Du kan finne ut hvem som eier en eiendom helt gratis via seeiendom.no (Kartverkets tjeneste) eller norgeskart.no. Søk på adressen eller gnr/bnr."}
+    },
+    {
+      "@type": "Question",
+      "name": "Hva er GNR og BNR?",
+      "acceptedAnswer": {"@type": "Answer", "text": "GNR (gårdsnummer) og BNR (bruksnummer) er eiendommens unike identifikasjonsnummer i matrikkelen (Norges offisielle eiendomsregister). Alle eiendommer i Norge har et slikt gnr/bnr."}
+    },
+    {
+      "@type": "Question",
+      "name": "Er det lovlig å søke opp hvem som eier en eiendom?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Ja, absolutt. Eierinformasjon er offentlig tilgjengelig informasjon i Norge, regulert av matrikkelloven. Det er fullt lovlig å søke opp hvem som eier en eiendom for ethvert legitimt formål."}
+    },
+    {
+      "@type": "Question",
+      "name": "Hva er matrikkelen?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Matrikkelen er Norges offisielle register over alle eiendommer, adresser og bygninger. Den forvaltes av Kartverket og inneholder informasjon om eiendomsgrenser, areal, eiere (hjemmelshavere) og bygninger."}
+    },
+    {
+      "@type": "Question",
+      "name": "Hva gjør jeg om eiendommen eies av et firma?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Finn selskapsnavnet og org.nr. på seeiendom.no. Søk deretter på selskapet i Brønnøysundregistrene (brreg.no) eller proff.no for å finne hvem som eier og driver selskapet."}
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
