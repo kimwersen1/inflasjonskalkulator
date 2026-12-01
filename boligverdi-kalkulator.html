@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boligverdi Kalkulator 2026 – Estimer verdien av boligen din</title>
+<meta name="description" content="Estimer boligverdien din basert på kvadratmeterpris i din by eller kommune. Gratis boligverdi kalkulator for 2026 – for leilighet, rekkehus og enebolig.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/boligverdi-kalkulator">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Boligverdi Kalkulator 2026 – Estimer verdien av boligen din">
+<meta property="og:description" content="Beregn estimert boligverdi basert på kvadratmeterpris, boligtype og beliggenhet. Gratis og rask kalkulator.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/boligverdi-kalkulator">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Boligverdi Kalkulator","url":"https://inflasjonskalkulator.no/boligverdi-kalkulator","description":"Estimer boligverdien din basert på kvadratmeterpris i din by eller kommune i 2026. For leilighet, rekkehus og enebolig.","applicationCategory":"UtilityApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"},"datePublished":"2026-12-01"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er boligverdien min?","acceptedAnswer":{"@type":"Answer","text":"Boligverdien beregnes oftest som kvadratmetertall multiplisert med gjennomsnittlig kvadratmeterpris i ditt område. Kalkulatoren bruker oppdaterte gjennomsnittspriser fra Eiendom Norge for 2026. Merk at dette er et estimat — faktisk verdi avhenger av beliggenhet, standard, planløsning og markedet akkurat nå."}},{"@type":"Question","name":"Hva er formuesverdien av boligen?","acceptedAnswer":{"@type":"Answer","text":"Skatteetaten beregner formuesverdien av primærbolig til 25% av antatt markedsverdi (fra 2024). For sekundærbolig brukes 100% av markedsverdi. Kalkulatoren viser begge verdiene automatisk."}},{"@type":"Question","name":"Hvilken kvadratmeterpris bruker kalkulatoren?","acceptedAnswer":{"@type":"Answer","text":"Kalkulatoren bruker gjennomsnittlige kvadratmeterpriser fra Eiendom Norges statistikk for 2026, fordelt på by og boligtype. Disse er indikative og kan avvike fra faktiske priser i ditt nabolag."}},{"@type":"Question","name":"Hva er forskjellen på P-rom og BRA?","acceptedAnswer":{"@type":"Answer","text":"P-rom (primærrom) er boligens primære bruksareal, som soverom, stue, kjøkken og bad. BRA (bruksareal) inkluderer i tillegg boder og tekniske rom. Boligpriser oppgis oftest per P-rom/BRA-m²."}},{"@type":"Question","name":"Kan jeg bruke boligverdien til å søke lån?","acceptedAnswer":{"@type":"Answer","text":"Bankene gjennomfører en egen takst eller e-takst (verdivurdering) av boligen din. Kalkulatorens estimat kan gi deg en indikasjon, men er ikke tilstrekkelig som dokumentasjon overfor banken."}}]}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#1a7a4a;--green-light:#e8f5ee;--green-mid:#2a9d60;--green-dark:#114d2e;
+  --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
+  --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
+nav.topnav{background:var(--green-dark);padding:0.75rem 1.5rem;display:flex;align-items:center;gap:1.5rem}
+nav.topnav a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.9rem;font-weight:500}
+nav.topnav a:hover{color:#fff}
+nav.topnav .logo{font-family:var(--fh);font-weight:800;color:#fff;font-size:1.05rem;margin-right:auto}
+@media(max-width:600px){nav.topnav .hide-sm{display:none}}
+.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(46,160,90,0.25) 0%,transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
+.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,4.5vw,2.6rem);color:#fff;letter-spacing:-0.03em;line-height:1.15;margin-bottom:0.75rem}
+.hero p{color:rgba(255,255,255,0.65);font-size:1rem;max-width:520px;margin:0 auto}
+.wrap{max-width:800px;margin:0 auto;padding:0 1.5rem}
+/* KALKULATOR */
+.kalk-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);padding:2rem;margin:2rem 0;box-shadow:0 2px 8px rgba(0,0,0,0.05)}
+.kalk-card h2{font-family:var(--fh);font-weight:700;font-size:1.2rem;color:var(--green-dark);margin-bottom:1.5rem}
+.kalk-label{font-size:0.85rem;font-weight:600;color:var(--text-muted);margin-bottom:0.3rem;display:block}
+.kalk-input,.kalk-select{width:100%;padding:0.65rem 0.9rem;border:1.5px solid var(--border);border-radius:var(--rs);font-size:1rem;font-family:var(--fb);background:#fafaf8;color:var(--text);margin-bottom:1rem}
+.kalk-input:focus,.kalk-select:focus{outline:none;border-color:var(--green)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:500px){.grid2{grid-template-columns:1fr}}
+/* RESULTAT */
+.resultat{background:var(--green-dark);color:#fff;border-radius:var(--r);padding:1.75rem;text-align:center;margin:1.5rem 0}
+.resultat .val{font-family:var(--fh);font-size:2.5rem;font-weight:800;color:#6ee09e;line-height:1}
+.resultat .lbl{color:rgba(255,255,255,0.65);font-size:0.9rem;margin-top:0.4rem}
+.res-row{display:flex;justify-content:center;gap:2rem;margin-top:1.25rem;flex-wrap:wrap}
+.res-mini{text-align:center}
+.res-mini .v{font-family:var(--fh);font-size:1rem;font-weight:700;color:#a7f3d0}
+.res-mini .l{font-size:0.75rem;color:rgba(255,255,255,0.5)}
+/* PRISTABELL */
+.pris-tabell{width:100%;border-collapse:collapse;font-size:0.85rem;background:var(--white);border-radius:var(--r);overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,0.05);margin:1rem 0}
+.pris-tabell th{background:var(--green-dark);color:#fff;font-family:var(--fh);font-weight:700;padding:0.6rem 0.8rem;text-align:left;font-size:0.78rem}
+.pris-tabell td{padding:0.5rem 0.8rem;border-bottom:1px solid var(--border);font-size:0.83rem}
+.pris-tabell tr:last-child td{border-bottom:none}
+.pris-tabell tr:nth-child(even) td{background:#f7f8f5}
+/* INNHOLD */
+.content{padding:1rem 0 2rem}
+.content h2{font-family:var(--fh);font-weight:700;font-size:1.3rem;color:var(--green-dark);margin:2rem 0 0.6rem;letter-spacing:-0.02em}
+.content p{margin-bottom:1rem;font-size:0.97rem}
+.content ul{margin:0.5rem 0 1rem 1.75rem}
+.content li{margin-bottom:0.4rem;font-size:0.97rem}
+.disclaimer{background:#fffbf0;border:1.5px solid #f0d060;border-radius:var(--rs);padding:0.9rem 1.1rem;font-size:0.85rem;color:#7a6000;margin:1rem 0}
+/* FAQ */
+.faq-list{margin:1rem 0}
+details{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);margin-bottom:0.6rem;overflow:hidden}
+details summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:0.95rem;color:var(--green-dark)}
+details summary::after{content:'▼';font-size:0.7rem;color:var(--text-muted);transition:transform .2s}
+details[open] summary::after{transform:rotate(180deg)}
+details .faq-body{padding:0 1.25rem 1rem;font-size:0.93rem;color:var(--text)}
+.rl{display:flex;flex-wrap:wrap;gap:0.5rem;margin:1rem 0}
+.rl a{background:var(--green-light);color:var(--green-dark);text-decoration:none;font-size:0.85rem;font-weight:600;padding:6px 14px;border-radius:99px;border:1.5px solid #c0dbc8;transition:background .15s}
+.rl a:hover{background:#d0ead9}
+footer{background:var(--green-dark);color:rgba(255,255,255,0.6);text-align:center;padding:2rem 1.5rem;font-size:0.85rem;margin-top:3rem}
+footer a{color:rgba(255,255,255,0.75);text-decoration:none}
+</style>
+</head>
+<body>
+<nav class="topnav">
+  <a href="/" class="logo">inflasjonskalkulator.no</a>
+  <a href="/kalkulatorer">Kalkulatorer</a>
+  <a href="/artikler" class="hide-sm">Artikler</a>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-tag">Bolig · Kalkulator</div>
+    <h1>Boligverdi Kalkulator 2026</h1>
+    <p>Estimer verdien av boligen din basert på gjennomsnittlig kvadratmeterpris i din by eller kommune.</p>
+  </div>
+</div>
+
+<div class="wrap">
+
+<div class="kalk-card">
+  <h2>🏠 Estimer boligverdien din</h2>
+
+  <div class="grid2">
+    <div>
+      <label class="kalk-label">By / område</label>
+      <select class="kalk-select" id="by" onchange="oppdaterPris()">
+        <option value="oslo">Oslo</option>
+        <option value="baerum">Bærum</option>
+        <option value="asker">Asker</option>
+        <option value="bergen">Bergen</option>
+        <option value="stavanger">Stavanger / Sandnes</option>
+        <option value="trondheim">Trondheim</option>
+        <option value="kristiansand">Kristiansand</option>
+        <option value="tromsoe">Tromsø</option>
+        <option value="fredrikstad">Fredrikstad / Sarpsborg</option>
+        <option value="drammen">Drammen</option>
+        <option value="lillehammer">Lillehammer</option>
+        <option value="hamar">Hamar</option>
+        <option value="bodoe">Bodø</option>
+        <option value="alesund">Ålesund</option>
+        <option value="ostlandet">Øvrig Østlandet</option>
+        <option value="vestlandet">Øvrig Vestlandet</option>
+        <option value="landet">Resten av landet</option>
+      </select>
+    </div>
+    <div>
+      <label class="kalk-label">Boligtype</label>
+      <select class="kalk-select" id="boligtype" onchange="oppdaterPris()">
+        <option value="leilighet">Leilighet</option>
+        <option value="rekkehus">Rekkehus / tomannsbolig</option>
+        <option value="enebolig">Enebolig</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div>
+      <label class="kalk-label">Areal (m² – BRA/P-rom)</label>
+      <input type="number" class="kalk-input" id="areal" value="75" min="10" max="1000" oninput="beregn()">
+    </div>
+    <div>
+      <label class="kalk-label">Kvadratmeterpris (kr/m²)</label>
+      <input type="number" class="kalk-input" id="kvm-pris" value="80000" min="10000" max="300000" oninput="beregn()">
+    </div>
+  </div>
+
+  <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:1.5rem">
+    Prisen over er satt automatisk fra valgt by og boligtype. Du kan justere den manuelt.
+  </p>
+
+  <div class="resultat">
+    <div class="val" id="res-verdi">6 000 000 kr</div>
+    <div class="lbl">Estimert markedsverdi</div>
+    <div class="res-row">
+      <div class="res-mini"><div class="v" id="res-prim">1 500 000 kr</div><div class="l">Formuesverdi primærbolig (25%)</div></div>
+      <div class="res-mini"><div class="v" id="res-sek">6 000 000 kr</div><div class="l">Formuesverdi sekundærbolig (100%)</div></div>
+      <div class="res-mini"><div class="v" id="res-kvm">80 000 kr</div><div class="l">Kr per m²</div></div>
+    </div>
+  </div>
+
+  <div class="disclaimer">
+    ⚠️ <strong>Estimat:</strong> Kalkulatoren gir et indikativt anslag basert på gjennomsnittspriser. Faktisk verdi avhenger av beliggenhet, standard og markedsforhold. For nøyaktig verdi, bestill en e-takst eller verdivurdering hos megler.
+  </div>
+</div>
+
+<div class="kalk-card" style="margin-top:0">
+  <h2>📊 Gjennomsnittlige kvadratmeterpriser 2026</h2>
+  <table class="pris-tabell">
+    <thead><tr><th>By / område</th><th>Leilighet (kr/m²)</th><th>Rekkehus (kr/m²)</th><th>Enebolig (kr/m²)</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Oslo</strong></td><td>96 000</td><td>82 000</td><td>75 000</td></tr>
+      <tr><td>Bærum</td><td>88 000</td><td>76 000</td><td>68 000</td></tr>
+      <tr><td>Asker</td><td>74 000</td><td>66 000</td><td>60 000</td></tr>
+      <tr><td><strong>Bergen</strong></td><td>62 000</td><td>55 000</td><td>49 000</td></tr>
+      <tr><td>Stavanger / Sandnes</td><td>52 000</td><td>47 000</td><td>43 000</td></tr>
+      <tr><td><strong>Trondheim</strong></td><td>58 000</td><td>52 000</td><td>46 000</td></tr>
+      <tr><td>Kristiansand</td><td>44 000</td><td>40 000</td><td>36 000</td></tr>
+      <tr><td>Tromsø</td><td>50 000</td><td>44 000</td><td>39 000</td></tr>
+      <tr><td>Fredrikstad / Sarpsborg</td><td>36 000</td><td>33 000</td><td>29 000</td></tr>
+      <tr><td>Drammen</td><td>46 000</td><td>41 000</td><td>36 000</td></tr>
+      <tr><td>Bodø</td><td>42 000</td><td>38 000</td><td>33 000</td></tr>
+      <tr><td>Ålesund</td><td>38 000</td><td>34 000</td><td>30 000</td></tr>
+      <tr><td>Resten av landet</td><td>28 000</td><td>24 000</td><td>20 000</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.5rem">Kilde: Eiendom Norge / Eiendomsverdi, gjennomsnitt 2026. Priser er indikative.</p>
+</div>
+
+<div class="content">
+
+<h2>Hva påvirker boligverdien?</h2>
+<p>Boligverdien avhenger av mange faktorer utover kvadratmeterprisen i området:</p>
+<ul>
+  <li><strong>Beliggenhet</strong> — nærhet til kollektivtransport, skoler, sentrum og grøntområder</li>
+  <li><strong>Standard og alder</strong> — nyere og oppgraderte boliger selges gjerne over gjennomsnittet</li>
+  <li><strong>Planløsning</strong> — funksjonelle og lyse rom gir høyere verdi</li>
+  <li><strong>Etasje og utsikt</strong> — øverste etasje og sjøutsikt kan gi betydelig premie</li>
+  <li><strong>Fellesgjeld</strong> — for leiligheter i borettslag reduserer høy fellesgjeld kjøpernes budsjett</li>
+  <li><strong>Markedstidspunkt</strong> — boligprisene varierer med rentenivå og sesong</li>
+</ul>
+
+<h2>Formuesverdi og skatt</h2>
+<p>Skatteetaten beregner formuesverdien av boliger til en fastsatt andel av antatt markedsverdi:</p>
+<ul>
+  <li><strong>Primærbolig</strong> (der du bor): 25% av markedsverdi (fra skatteåret 2024)</li>
+  <li><strong>Sekundærbolig</strong> (utleiebolig, fritidsbolig eiet som vanlig bolig): 100% av markedsverdi</li>
+  <li><strong>Fritidsbolig</strong>: Fastsatt etter egen regel, ikke markedsverdi</li>
+</ul>
+<p>Formuesskatt betales på formue over 1 700 000 kr (2026). Satsen er 1,0% (kommunal 0,7% + statlig 0,3%).</p>
+
+<h2>Ofte stilte spørsmål</h2>
+<div class="faq-list">
+  <details>
+    <summary>Hva er boligverdien min?</summary>
+    <div class="faq-body">Boligverdien beregnes oftest som kvadratmetertall multiplisert med gjennomsnittlig kvadratmeterpris i ditt område. Kalkulatoren bruker oppdaterte gjennomsnittspriser fra Eiendom Norge for 2026. Merk at dette er et estimat — faktisk verdi avhenger av beliggenhet, standard, planløsning og markedet akkurat nå.</div>
+  </details>
+  <details>
+    <summary>Hva er formuesverdien av boligen?</summary>
+    <div class="faq-body">Skatteetaten beregner formuesverdien av primærbolig til 25% av antatt markedsverdi (fra 2024). For sekundærbolig brukes 100% av markedsverdi. Kalkulatoren viser begge verdiene automatisk.</div>
+  </details>
+  <details>
+    <summary>Hva er forskjellen på P-rom og BRA?</summary>
+    <div class="faq-body">P-rom (primærrom) er boligens primære bruksareal, som soverom, stue, kjøkken og bad. BRA (bruksareal) inkluderer i tillegg boder og tekniske rom. Boligpriser oppgis oftest per P-rom/BRA-m².</div>
+  </details>
+  <details>
+    <summary>Kan jeg bruke boligverdien til å søke lån?</summary>
+    <div class="faq-body">Bankene gjennomfører en egen takst eller e-takst (verdivurdering) av boligen din. Kalkulatorens estimat kan gi deg en indikasjon, men er ikke tilstrekkelig som dokumentasjon overfor banken.</div>
+  </details>
+  <details>
+    <summary>Hvilken kvadratmeterpris bruker kalkulatoren?</summary>
+    <div class="faq-body">Kalkulatoren bruker gjennomsnittlige kvadratmeterpriser fra Eiendom Norges statistikk for 2026, fordelt på by og boligtype. Disse er indikative og kan avvike fra faktiske priser i ditt nabolag.</div>
+  </details>
+</div>
+
+<h2>Se også</h2>
+<div class="rl">
+  <a href="/boliglånskalkulator">Boliglånskalkulator</a>
+  <a href="/termin-kalkulator">Termin Kalkulator</a>
+  <a href="/formuesskatt-kalkulator">Formuesskatt Kalkulator</a>
+  <a href="/eiendomsskatt-kalkulator">Eiendomsskatt Kalkulator</a>
+  <a href="/renters-rente-kalkulator">Renters rente</a>
+  <a href="/kalkulatorer">Alle kalkulatorer</a>
+</div>
+
+</div>
+</div>
+
+<footer>
+  <p>&copy; 2026 inflasjonskalkulator.no &mdash; <a href="/">Hjem</a> · <a href="/kalkulatorer">Kalkulatorer</a> · <a href="/artikler">Artikler</a></p>
+</footer>
+
+<script>
+// Kvadratmeterpriser per by og boligtype (kr/m²)
+const PRISER = {
+  oslo:        { leilighet: 96000, rekkehus: 82000, enebolig: 75000 },
+  baerum:      { leilighet: 88000, rekkehus: 76000, enebolig: 68000 },
+  asker:       { leilighet: 74000, rekkehus: 66000, enebolig: 60000 },
+  bergen:      { leilighet: 62000, rekkehus: 55000, enebolig: 49000 },
+  stavanger:   { leilighet: 52000, rekkehus: 47000, enebolig: 43000 },
+  trondheim:   { leilighet: 58000, rekkehus: 52000, enebolig: 46000 },
+  kristiansand:{ leilighet: 44000, rekkehus: 40000, enebolig: 36000 },
+  tromsoe:     { leilighet: 50000, rekkehus: 44000, enebolig: 39000 },
+  fredrikstad: { leilighet: 36000, rekkehus: 33000, enebolig: 29000 },
+  drammen:     { leilighet: 46000, rekkehus: 41000, enebolig: 36000 },
+  lillehammer: { leilighet: 38000, rekkehus: 34000, enebolig: 30000 },
+  hamar:       { leilighet: 32000, rekkehus: 29000, enebolig: 25000 },
+  bodoe:       { leilighet: 42000, rekkehus: 38000, enebolig: 33000 },
+  alesund:     { leilighet: 38000, rekkehus: 34000, enebolig: 30000 },
+  ostlandet:   { leilighet: 34000, rekkehus: 30000, enebolig: 26000 },
+  vestlandet:  { leilighet: 30000, rekkehus: 27000, enebolig: 23000 },
+  landet:      { leilighet: 28000, rekkehus: 24000, enebolig: 20000 },
+};
+
+function fmt(n) {
+  return Math.round(n).toLocaleString('nb-NO') + ' kr';
+}
+
+function oppdaterPris() {
+  const by = document.getElementById('by').value;
+  const type = document.getElementById('boligtype').value;
+  const pris = PRISER[by]?.[type] ?? 40000;
+  document.getElementById('kvm-pris').value = pris;
+  beregn();
+}
+
+function beregn() {
+  const areal = parseFloat(document.getElementById('areal').value) || 0;
+  const kvmPris = parseFloat(document.getElementById('kvm-pris').value) || 0;
+  const verdi = areal * kvmPris;
+  document.getElementById('res-verdi').textContent = fmt(verdi);
+  document.getElementById('res-prim').textContent = fmt(verdi * 0.25);
+  document.getElementById('res-sek').textContent = fmt(verdi);
+  document.getElementById('res-kvm').textContent = Math.round(kvmPris).toLocaleString('nb-NO') + ' kr';
+}
+
+// Init
+oppdaterPris();
+</script>
+</body>
+</html>
