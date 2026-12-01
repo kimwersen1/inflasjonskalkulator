@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AFP 2026 – Hva er Avtalefestet Pensjon? Regler og Beregning</title>
+  <meta name="description" content="Hva er AFP (avtalefestet pensjon)? Se regler for AFP privat og offentlig sektor, hvem som har rett til AFP, og hvordan AFP beregnes i 2026.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/afp-pensjon">
+  <meta property="og:title" content="AFP – Avtalefestet Pensjon 2026: Regler, Beregning og Rettigheter">
+  <meta property="og:description" content="Komplett guide til AFP (avtalefestet pensjon) i 2026. Hvem har rett til AFP, hva er forskjellen på privat og offentlig AFP, og hvor mye får du?">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://inflasjonskalkulator.no/artikler/afp-pensjon">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #92400e;
+      --gold-dark: #78350f;
+      --gold-mid: #d97706;
+      --gold-light: #fffbeb;
+      --gold-border: #fde68a;
+      --text: #1a1a2e;
+      --muted: #4b5563;
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --green: #15803d;
+      --green-light: #f0fdf4;
+      --blue: #1d4ed8;
+      --blue-light: #eff6ff;
+      --red: #dc2626;
+      --red-light: #fef2f2;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+      font-size: 1rem;
+    }
+    a { color: var(--gold-mid); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .site-nav {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .site-nav .logo {
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--gold-dark);
+      text-decoration: none;
+    }
+    .site-nav .back {
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin-left: auto;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--gold-dark) 0%, #b45309 50%, var(--gold) 100%);
+      color: #fff;
+      padding: 3.5rem 1.5rem 2.5rem;
+      text-align: center;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 20px;
+      padding: 0.25rem 1rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.9rem, 5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+      max-width: 760px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      opacity: 0.88;
+      max-width: 600px;
+      margin: 0 auto 2rem;
+    }
+    .stat-row {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+    }
+    .stat-item { text-align: center; }
+    .stat-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 2rem;
+      font-weight: 800;
+      display: block;
+    }
+    .stat-label {
+      font-size: 0.8rem;
+      opacity: 0.75;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+    .article-meta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+    .meta-tag {
+      background: var(--gold-light);
+      color: var(--gold-dark);
+      border-radius: 20px;
+      padding: 0.2rem 0.75rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--gold-dark);
+      margin: 2.5rem 0 1rem;
+    }
+    h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin: 1.5rem 0 0.5rem;
+    }
+    p { margin-bottom: 1rem; color: var(--text); }
+    ul, ol { padding-left: 1.5rem; margin-bottom: 1rem; }
+    li { margin-bottom: 0.4rem; }
+
+    /* COMPARISON CARDS */
+    .sector-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      margin: 1.5rem 0;
+    }
+    .sector-card {
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+    .sector-card.privat {
+      background: var(--gold-light);
+      border: 2px solid var(--gold-border);
+    }
+    .sector-card.offentlig {
+      background: var(--blue-light);
+      border: 2px solid #bfdbfe;
+    }
+    .sc-title {
+      font-family: 'Syne', sans-serif;
+      font-size: 1rem;
+      font-weight: 800;
+      margin-bottom: 0.75rem;
+    }
+    .sector-card.privat .sc-title { color: var(--gold-dark); }
+    .sector-card.offentlig .sc-title { color: var(--blue); }
+    .sc-item {
+      font-size: 0.88rem;
+      margin-bottom: 0.4rem;
+      color: var(--muted);
+    }
+    .sc-item strong { color: var(--text); }
+
+    /* HIGHLIGHT BOX */
+    .highlight-box {
+      background: var(--gold-light);
+      border-left: 4px solid var(--gold-mid);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+    }
+    .highlight-box strong { color: var(--gold-dark); }
+
+    .green-box {
+      background: var(--green-light);
+      border-left: 4px solid var(--green);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+    }
+
+    .blue-box {
+      background: var(--blue-light);
+      border-left: 4px solid var(--blue);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+    }
+
+    .red-box {
+      background: var(--red-light);
+      border-left: 4px solid var(--red);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+    }
+
+    /* BIG STAT */
+    .big-stat-box {
+      background: linear-gradient(135deg, var(--gold-dark), #b45309);
+      color: #fff;
+      border-radius: 12px;
+      padding: 1.75rem 1.5rem;
+      text-align: center;
+      margin: 1.5rem 0;
+    }
+    .bs-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 2.75rem;
+      font-weight: 800;
+      display: block;
+      line-height: 1;
+    }
+    .bs-label {
+      font-size: 0.95rem;
+      opacity: 0.85;
+      margin-top: 0.4rem;
+    }
+
+    /* TABLE */
+    .table-wrap { overflow-x: auto; margin: 1.5rem 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    thead th {
+      background: var(--gold);
+      color: #fff;
+      padding: 0.75rem 1rem;
+      text-align: left;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 0.7rem 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    tbody tr:nth-child(even) td { background: var(--surface); }
+    tbody tr:last-child td { border-bottom: none; }
+    .td-highlight { font-weight: 600; color: var(--gold-dark); }
+    .td-green { color: var(--green); font-weight: 600; }
+    .td-red { color: var(--red); font-weight: 600; }
+
+    /* REQUIREMENT LIST */
+    .req-list {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+    }
+    .req-list h3 { margin-top: 0; color: var(--gold-dark); }
+    .req-item {
+      display: flex;
+      gap: 0.75rem;
+      align-items: flex-start;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.93rem;
+    }
+    .req-item:last-child { border-bottom: none; }
+    .req-check { color: var(--green); font-size: 1.2rem; flex-shrink: 0; }
+    .req-x { color: var(--red); font-size: 1.2rem; flex-shrink: 0; }
+
+    /* CTA */
+    .cta-box {
+      background: linear-gradient(135deg, var(--gold-dark), #b45309);
+      color: #fff;
+      border-radius: 12px;
+      padding: 1.75rem 1.5rem;
+      text-align: center;
+      margin: 2rem 0;
+    }
+    .cta-box h3 { font-family: 'Syne', sans-serif; font-size: 1.25rem; color: #fff; margin: 0 0 0.5rem; }
+    .cta-box p { font-size: 0.95rem; opacity: 0.85; color: #fff; margin: 0 0 1rem; }
+    .cta-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--gold-dark);
+      font-weight: 700;
+      font-family: 'Syne', sans-serif;
+      padding: 0.7rem 1.75rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1rem;
+    }
+
+    /* FAQ */
+    .faq-list { display: flex; flex-direction: column; gap: 0.5rem; margin: 1.5rem 0; }
+    details { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+    summary {
+      padding: 1rem 1.25rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--surface);
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: '+'; font-size: 1.3rem; color: var(--gold-mid); font-weight: 400; flex-shrink: 0; }
+    details[open] summary::after { content: '−'; }
+    details[open] summary { background: var(--gold-light); }
+    .faq-answer { padding: 1rem 1.25rem; font-size: 0.93rem; color: var(--muted); border-top: 1px solid var(--border); background: #fff; }
+
+    /* RELATERT */
+    .relatert { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+    .relatert h2 { margin-top: 0; }
+    .rl { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .rl a {
+      background: var(--gold-light);
+      color: var(--gold-dark);
+      border: 1px solid var(--gold-border);
+      border-radius: 20px;
+      padding: 0.35rem 0.9rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .rl a:hover { background: var(--gold-border); }
+
+    @media (max-width: 600px) {
+      .hero { padding: 2.5rem 1rem 2rem; }
+      .stat-row { gap: 1.25rem; }
+      .container { padding: 1.5rem 1rem 3rem; }
+      .sector-cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <a href="/" class="logo">Inflasjonskalkulator.no</a>
+  <a href="/artikler" class="back">← Alle artikler</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-tag">Pensjon</div>
+  <h1>AFP – Avtalefestet Pensjon 2026: Regler, Beregning og Rettigheter</h1>
+  <p>AFP (avtalefestet pensjon) er en ekstra pensjonsordning for ansatte i bedrifter med tariffavtale. Se hvem som har rett til AFP og hva du kan få.</p>
+  <div class="stat-row">
+    <div class="stat-item">
+      <span class="stat-num">62 år</span>
+      <span class="stat-label">Tidligste AFP-alder (privat)</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">~1 600</span>
+      <span class="stat-label">Kr/mnd ekstra (snitt privat)</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">Livsvarig</span>
+      <span class="stat-label">AFP i privat sektor</span>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="article-meta">
+    <span class="meta-tag">Pensjon</span>
+    <span>Oppdatert: desember 2026</span>
+    <span>Kilde: Fellesordningen AFP, SPK, NAV.no</span>
+  </div>
+
+  <p>AFP – avtalefestet pensjon – er en pensjonsordning som finnes i mange tariffavtaler i Norge. Den gir ansatte muligheten til å ta ut ekstra pensjon fra fylte 62 år. Det finnes to helt ulike AFP-ordninger: én for privat sektor og én for offentlig sektor. De fungerer svært forskjellig.</p>
+
+  <div class="highlight-box">
+    <strong>Hva er AFP?</strong> AFP (avtalefestet pensjon) er en ekstra pensjonsytelse for ansatte i virksomheter med tariffavtale som inkluderer AFP. I privat sektor er AFP et livsvarig tillegg til alderspensjonen. I offentlig sektor er AFP et tidligpensjonsalternativ for ansatte som ønsker å gå av mellom 62 og 67 år.
+  </div>
+
+  <h2>Privat AFP vs. offentlig AFP – viktige forskjeller</h2>
+
+  <div class="sector-cards">
+    <div class="sector-card privat">
+      <div class="sc-title">AFP Privat sektor</div>
+      <div class="sc-item"><strong>Hva:</strong> Livsvarig tillegg til alderspensjon</div>
+      <div class="sc-item"><strong>Fra alder:</strong> 62 år</div>
+      <div class="sc-item"><strong>Kombineres med:</strong> Jobb og alderspensjon</div>
+      <div class="sc-item"><strong>Utbetales av:</strong> Fellesordningen for AFP</div>
+      <div class="sc-item"><strong>Mister du den:</strong> Aldri (livsvarig)</div>
+      <div class="sc-item"><strong>Ny ordning fra:</strong> 2011 (gammel ordning var uttaksbasert)</div>
+    </div>
+    <div class="sector-card offentlig">
+      <div class="sc-title">AFP Offentlig sektor</div>
+      <div class="sc-item"><strong>Hva:</strong> Tidligpensjon (62–67 år)</div>
+      <div class="sc-item"><strong>Fra alder:</strong> 62 år</div>
+      <div class="sc-item"><strong>Kombineres med:</strong> Begrenset (pensjonsreduksjon)</div>
+      <div class="sc-item"><strong>Utbetales av:</strong> SPK / KLP</div>
+      <div class="sc-item"><strong>Opphører:</strong> Ved 67 år (overgang til alderspensjon)</div>
+      <div class="sc-item"><strong>Ny ordning fra:</strong> 2025 (ny offentlig AFP)</div>
+    </div>
+  </div>
+
+  <h2>Hvem har rett til AFP i privat sektor?</h2>
+  <p>For å ha rett til AFP i privat sektor må du oppfylle en rekke vilkår. Reglene er strenge — og mange mister retten til AFP uten å vite det.</p>
+
+  <div class="req-list">
+    <h3>Krav for AFP privat sektor (alle må være oppfylt)</h3>
+    <div class="req-item">
+      <span class="req-check">✓</span>
+      <div><strong>Jobber i AFP-bedrift:</strong> Bedriften din har tariffavtale som inkluderer AFP. Sjekk med din arbeidsgiver eller fagforening.</div>
+    </div>
+    <div class="req-item">
+      <span class="req-check">✓</span>
+      <div><strong>3 år i AFP-bedrift:</strong> Jobbet sammenhengende i AFP-tilknyttet bedrift de siste 3 årene frem til uttak (eller pensjonsalder).</div>
+    </div>
+    <div class="req-item">
+      <span class="req-check">✓</span>
+      <div><strong>7 av de siste 9 år i AFP-bedrift:</strong> I de 9 årene rett før du tar ut AFP, må du ha jobbet i AFP-bedrift i minst 7 av disse.</div>
+    </div>
+    <div class="req-item">
+      <span class="req-check">✓</span>
+      <div><strong>Reell arbeidstaker:</strong> Du må ha en faktisk arbeidskontrakt i bedriften — ikke selvstendig næringsdrivende eller likestilt.</div>
+    </div>
+    <div class="req-item">
+      <span class="req-check">✓</span>
+      <div><strong>Inntektskrav:</strong> Gjennomsnittlig inntekt de siste 3 år må være minst 1 G (ca. 124 028 kr i 2026).</div>
+    </div>
+    <div class="req-item">
+      <span class="req-x">✗</span>
+      <div><strong>Ikke AFP fra offentlig sektor:</strong> Du kan ikke kombinere privat AFP med offentlig AFP.</div>
+    </div>
+  </div>
+
+  <div class="red-box">
+    <strong>Vanlig felle:</strong> Mange mister retten til AFP fordi de kortvarig bytter til en bedrift uten AFP-avtale (f.eks. en kortvarig stilling i et konsulentfirma uten tariffavtale). Selv ett brudd i de siste 3 år kan koste deg AFP-retten.
+  </div>
+
+  <h2>Hva er AFP-kalkulator og hva kan du få?</h2>
+  <p>AFP-beløpet beregnes individuelt basert på din pensjonsopptjening. I privat sektor beregnes AFP som:</p>
+
+  <div class="big-stat-box">
+    <span class="bs-num">0,314 %</span>
+    <div class="bs-label">av all pensjonsgivende inntekt opp til 7,1 G per år — multiplisert med antall år — er AFP-faktoren</div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Årslønn</th>
+          <th>Estimert AFP/år (privat)</th>
+          <th>Estimert AFP/mnd</th>
+          <th>Forutsetning</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>400 000 kr</td>
+          <td class="td-highlight">~12 500 kr</td>
+          <td>~1 040 kr/mnd</td>
+          <td>35 år opptjening</td>
+        </tr>
+        <tr>
+          <td>500 000 kr</td>
+          <td class="td-highlight">~17 000 kr</td>
+          <td>~1 420 kr/mnd</td>
+          <td>35 år opptjening</td>
+        </tr>
+        <tr>
+          <td>600 000 kr</td>
+          <td class="td-highlight">~21 000 kr</td>
+          <td>~1 750 kr/mnd</td>
+          <td>35 år opptjening</td>
+        </tr>
+        <tr>
+          <td>700 000 kr</td>
+          <td class="td-highlight">~24 500 kr</td>
+          <td>~2 040 kr/mnd</td>
+          <td>35 år opptjening (maks 7,1 G)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p><small>Estimater. Bruk Fellesordningens offisielle AFP-kalkulator på afp.no for nøyaktig beregning.</small></p>
+
+  <div class="green-box">
+    <strong>AFP kalkulator:</strong> Den beste måten å beregne din AFP på er å bruke Fellesordningens kalkulator på <a href="https://www.afp.no" rel="noopener">afp.no</a>. Der logger du inn med BankID og ser din nøyaktige AFP-opptjening basert på dine faktiske inntektsdata.
+  </div>
+
+  <h2>Kan du jobbe og ta ut AFP samtidig?</h2>
+  <p>En av de store fordelene med privat AFP er at du <strong>kan jobbe like mye som du vil</strong> og likevel beholde full AFP. Det er ingen avkorting basert på inntekt i privat sektor (ny ordning etter 2011).</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th></th>
+          <th>AFP Privat</th>
+          <th>AFP Offentlig</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="td-highlight">Jobbe ved siden av AFP</td>
+          <td class="td-green">✓ Fritt — ingen avkorting</td>
+          <td>Avkortet mot inntekt</td>
+        </tr>
+        <tr>
+          <td class="td-highlight">Kombinere med alderspensjon</td>
+          <td class="td-green">✓ Ja, ubegrenset</td>
+          <td>Ja, fra 67 år</td>
+        </tr>
+        <tr>
+          <td class="td-highlight">Livsvarig ytelse</td>
+          <td class="td-green">✓ Ja</td>
+          <td>Nei (stopper ved 67 år)</td>
+        </tr>
+        <tr>
+          <td class="td-highlight">Kan utsette uttak</td>
+          <td class="td-green">✓ Ja — øker AFP</td>
+          <td>Ja, men komplisert</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>AFP i offentlig sektor – ny ordning fra 2025</h2>
+  <p>Fra 1. januar 2025 fikk offentlig sektor en ny AFP-ordning. Den nye ordningen ligner mer på privat AFP — AFP blir et livsvarig tillegg for de som tjener opp rettigheter fra 2020 og fremover.</p>
+
+  <div class="blue-box">
+    <strong>To ordninger parallelt:</strong> Offentlige ansatte som er født i 1963 eller tidligere og har opptjening under gammel ordning, kan velge mellom gammel og ny AFP-modell. For de fleste er ny ordning mer lønnsom dersom de fortsetter å jobbe etter 62 år.
+  </div>
+
+  <h3>Krav for AFP i offentlig sektor (ny ordning)</h3>
+  <ul>
+    <li>Ansatt i offentlig sektor (stat, fylke, kommune, helseforetak)</li>
+    <li>Minst 7 av de siste 9 år i offentlig sektor ved uttak</li>
+    <li>Aktiv stilling (ikke deltid under 20 %) de siste 3 år</li>
+    <li>Fylt 62 år</li>
+    <li>Ikke tatt ut AFP fra privat sektor</li>
+  </ul>
+
+  <h2>AFP og skatt</h2>
+  <p>AFP er skattepliktig inntekt på lik linje med lønn og pensjon. Du betaler ordinær inntektsskatt av AFP-utbetalingene. Merk at:</p>
+  <ul>
+    <li>AFP fra privat sektor gir <strong>ikke</strong> rett til pensjonsfradrag (det er ikke «pensjonsinntekt» i skattelovens forstand)</li>
+    <li>AFP fra offentlig sektor behandles som pensjonsinntekt og gir rett til pensjonsfradrag</li>
+    <li>Kombinasjon av AFP + arbeidsinntekt betyr at du betaler trygdeavgift av begge deler</li>
+  </ul>
+
+  <div class="cta-box">
+    <h3>Beregn din pensjon og nettolønn</h3>
+    <p>Se hva du får utbetalt netto etter skatt</p>
+    <a href="/pensjonsalder-kalkulator" class="cta-btn">Åpne pensjonskalkulator →</a>
+  </div>
+
+  <h2>AFP-regelen flest misforstår</h2>
+  <p>En av de mest søkte frasene er «AFP-regelen flest misforstår». Det handler om følgende:</p>
+
+  <div class="highlight-box">
+    <strong>Den vanligste misforståelsen:</strong> Mange tror at de «sparer opp» AFP og at de uansett vil få pengene de har opptjent dersom de jobber i AFP-bedrift. Det stemmer <em>ikke</em>. AFP i privat sektor er en <em>rettighetsbasert</em> ytelse — ikke en sparekonto. Mister du retten (f.eks. ved å bytte til en bedrift uten AFP-avtale), mister du <em>all</em> opptjening, uansett hvor mange år du har bygd opp.
+  </div>
+
+  <p>Det betyr: Dersom du jobber i AFP-bedrift i 25 år og så tar ett år i en bedrift uten AFP — og deretter pensjonerer deg — mister du hele AFP. Retten til AFP vurderes kun på <em>uttakstidspunktet</em>.</p>
+
+  <h2>Ofte stilte spørsmål (FAQ)</h2>
+  <div class="faq-list">
+    <details>
+      <summary>Hva er AFP (avtalefestet pensjon)?</summary>
+      <div class="faq-answer">AFP (avtalefestet pensjon) er en ekstra pensjonsordning for ansatte i virksomheter med tariffavtale. I privat sektor er AFP et livsvarig tillegg til alderspensjonen som du kan ta ut fra fylte 62 år. I offentlig sektor er det en tidligpensjonsordning (62–67 år) som nylig ble omgjort til å ligne mer på privat AFP. Du kan jobbe fritt ved siden av privat AFP uten avkorting.</div>
+    </details>
+    <details>
+      <summary>Hvem har rett til AFP i privat sektor?</summary>
+      <div class="faq-answer">Du har rett til AFP i privat sektor dersom: bedriften din har tariffavtale med AFP, du har jobbet i AFP-bedrift de siste 3 år sammenhengende, jobbet i AFP-bedrift 7 av de siste 9 år, og har hatt gjennomsnittsinntekt på minst 1 G de siste 3 år. Alle vilkår må være oppfylt ved uttakstidspunktet.</div>
+    </details>
+    <details>
+      <summary>Kan jeg jobbe og ta ut AFP?</summary>
+      <div class="faq-answer">Ja — i privat sektor kan du jobbe fullt ut ved siden av AFP uten at AFP-beløpet avkortes. Dette er en av de store fordelene med privat AFP etter 2011. I offentlig sektor er det mer komplisert, og inntekt over et visst nivå kan redusere AFP-utbetalingen.</div>
+    </details>
+    <details>
+      <summary>Hva er AFP-kalkulator og hvor finner jeg den?</summary>
+      <div class="faq-answer">En AFP-kalkulator lar deg estimere hva du vil få i AFP basert på din inntektshistorikk. Den offisielle og mest nøyaktige er Fellesordningens kalkulator på afp.no — der logger du inn med BankID og ser din faktiske AFP-opptjening. Nordea, Storebrand og andre banker har også uoffisielle estimatkalkulatorer.</div>
+    </details>
+    <details>
+      <summary>Hva skjer med AFP hvis jeg slutter i AFP-bedrift?</summary>
+      <div class="faq-answer">Dersom du slutter i en AFP-bedrift og begynner i en bedrift uten AFP-avtale, vil du over tid miste retten til AFP — fordi vilkåret om de siste 3 år og 7 av 9 år ikke lenger vil være oppfylt ved pensjonsalder. AFP er ikke en sparekonto; du mister all opptjening dersom kravene ikke er oppfylt ved uttakstidspunktet.</div>
+    </details>
+  </div>
+
+  <div class="relatert">
+    <h2>Relaterte artikler og kalkulatorer</h2>
+    <div class="rl">
+      <a href="/artikler/pensjonsalder-norge">Pensjonsalder 2026</a>
+      <a href="/artikler/skatt-pa-pensjon">Skatt på pensjon</a>
+      <a href="/artikler/uforetrygd-satser">Uføretrygd satser</a>
+      <a href="/artikler/grunnbelop-2026">Grunnbeløp (G) 2026</a>
+      <a href="/artikler/dagpenger-satser">Dagpenger satser</a>
+      <a href="/artikler/nav-utbetalingsdatoer">NAV utbetalingsdatoer</a>
+      <a href="/artikler/arbeidsavklaringspenger">Arbeidsavklaringspenger</a>
+      <a href="/nettolonn-kalkulator">Nettolønnskalkulator</a>
+      <a href="/skattekalkulator">Skattekalkulator</a>
+    </div>
+  </div>
+</main>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "AFP – Avtalefestet Pensjon 2026: Regler, Beregning og Rettigheter",
+  "description": "Hva er AFP (avtalefestet pensjon)? Se regler for AFP privat og offentlig sektor, hvem som har rett til AFP, og hvordan AFP beregnes i 2026.",
+  "url": "https://inflasjonskalkulator.no/artikler/afp-pensjon",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "author": {
+    "@type": "Organization",
+    "name": "Inflasjonskalkulator.no"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Inflasjonskalkulator.no",
+    "url": "https://inflasjonskalkulator.no"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hva er AFP (avtalefestet pensjon)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AFP (avtalefestet pensjon) er en ekstra pensjonsordning for ansatte i virksomheter med tariffavtale. I privat sektor er AFP et livsvarig tillegg til alderspensjonen fra 62 år. I offentlig sektor er det en tidligpensjonsordning. Du kan jobbe fritt ved siden av privat AFP uten avkorting."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvem har rett til AFP i privat sektor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Du har rett til AFP i privat sektor dersom bedriften har tariffavtale med AFP, du har jobbet i AFP-bedrift de siste 3 år, og i 7 av de siste 9 år, og har hatt gjennomsnittsinntekt på minst 1 G de siste 3 år."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan jeg jobbe og ta ut AFP?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja — i privat sektor kan du jobbe fullt ut ved siden av AFP uten at AFP-beløpet avkortes. Dette er en av de store fordelene med privat AFP etter 2011."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva er AFP-kalkulator og hvor finner jeg den?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En AFP-kalkulator lar deg estimere hva du vil få i AFP. Den offisielle kalkulatoren finner du på afp.no der du logger inn med BankID for å se din faktiske AFP-opptjening."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva skjer med AFP hvis jeg slutter i AFP-bedrift?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dersom du slutter i en AFP-bedrift og begynner i en bedrift uten AFP-avtale, vil du over tid miste retten til AFP. AFP er ikke en sparekonto; du mister all opptjening dersom kravene ikke er oppfylt ved uttakstidspunktet."
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
