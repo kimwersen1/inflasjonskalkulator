@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bompenge Kalkulator 2026 – Beregn bompenger på norske veier</title>
+<meta name="description" content="Beregn bompenger for reisen din på norske veier i 2026. Velg kjøretøy, bomstasjon og antall passeringer. Gratis bompengekalkulator med AutoPASS-rabatt.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/bompenge-kalkulator">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bompenge Kalkulator 2026 – Beregn bompenger på norske veier">
+<meta property="og:description" content="Beregn hva bompenger koster for din reise. Kalkulatoren inkluderer AutoPASS-rabatt og viser månedlig og årlig kostnad.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/bompenge-kalkulator">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Bompenge Kalkulator","url":"https://inflasjonskalkulator.no/bompenge-kalkulator","description":"Beregn bompenger for norske veier med AutoPASS-rabatt. Kalkulatoren viser kostnad per passering, per dag, per måned og per år.","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"},"datePublished":"2026-12-01"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er AutoPASS-rabatt?","acceptedAnswer":{"@type":"Answer","text":"AutoPASS er det norske elektroniske betalingssystemet for bompenger. Med en AutoPASS-brikke i bilen får du automatisk rabatt på bompenger — vanligvis 10–20% avhengig av bompengeselskap. I tillegg slipper du å stoppe i betalingsautomater. AutoPASS-brikken koster typisk 200–300 kr og er koblet til en avtale med et bompengeselskap."}},{"@type":"Question","name":"Hva koster bompenger i Norge?","acceptedAnswer":{"@type":"Answer","text":"Bompengesatser varierer mye avhengig av strekning og kjøretøytype. Typiske satser i 2026: personbil uten AutoPASS 15–80 kr per passering, med AutoPASS 12–65 kr. Tunge kjøretøy betaler mer. El-biler betaler halv sats i de fleste bomringer, men noen bomringer har opphevet elbilrabatt etter 2023. Konkrete satser finner du på bompengeselskapets egne nettsider."}},{"@type":"Question","name":"Betaler el-biler bompenger?","acceptedAnswer":{"@type":"Answer","text":"Ja, el-biler betaler bompenger i Norge, men med rabatt. Fra 2023 besluttet Stortinget at el-biler kan belastes opp til 50% av ordinær sats i by-bomringene. Mange bomselskaper har innført halv sats for el-biler. Hydrogen-biler og andre nullutslippsbiler har tilsvarende regler. Sjekk det aktuelle bompengeselskapets nettsider for gjeldende satser for el-biler."}},{"@type":"Question","name":"Hva er månedstaket for bompenger?","acceptedAnswer":{"@type":"Answer","text":"Mange bompengeselskaper har et månedlig tak på antall passeringer du betaler for. Når du har passert et visst antall ganger i måneden, er resten gratis. Typisk tak er 60–80 passeringer per kjøretøy per måned. Dette er særlig relevant for pendlere som passerer bommen mange ganger daglig. Kalkulatoren tar ikke hensyn til månedstaket — sjekk ditt bompengeselskap for konkrete regler."}},{"@type":"Question","name":"Kan jeg trekke bompenger på skatten?","acceptedAnswer":{"@type":"Answer","text":"Nei, bompenger til og fra jobb er ikke fradragsberettiget på skatten i Norge. Derimot er det reisefradrag for pendlere (reiseavstand over 9 km til jobb, fradrag for 22 øre per km over 9 km), men dette er uavhengig av om du betaler bompenger. Kjøregodtgjørelse fra arbeidsgiver dekker noen ganger bompenger — sjekk din arbeidsavtale."}}]}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#1a7a4a;--green-light:#e8f5ee;--green-mid:#2a9d60;--green-dark:#114d2e;
+  --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
+  --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
+nav.topnav{background:var(--green-dark);padding:0.75rem 1.5rem;display:flex;align-items:center;gap:1.5rem}
+nav.topnav a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.9rem;font-weight:500}
+nav.topnav a:hover{color:#fff}
+nav.topnav .logo{font-family:var(--fh);font-weight:800;color:#fff;font-size:1.05rem;margin-right:auto}
+@media(max-width:600px){nav.topnav .hide-sm{display:none}}
+.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(46,160,90,0.25) 0%,transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
+.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,4.5vw,2.6rem);color:#fff;letter-spacing:-0.03em;line-height:1.15;margin-bottom:0.75rem}
+.hero p{color:rgba(255,255,255,0.65);font-size:1rem;max-width:520px;margin:0 auto}
+.wrap{max-width:800px;margin:0 auto;padding:0 1.5rem}
+.kalk-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);padding:2rem;margin:2rem 0;box-shadow:0 2px 8px rgba(0,0,0,0.05)}
+.kalk-card h2{font-family:var(--fh);font-weight:700;font-size:1.2rem;color:var(--green-dark);margin-bottom:1.5rem}
+.kalk-label{font-size:0.85rem;font-weight:600;color:var(--text-muted);margin-bottom:0.3rem;display:block}
+.kalk-input,.kalk-select{width:100%;padding:0.65rem 0.9rem;border:1.5px solid var(--border);border-radius:var(--rs);font-size:1rem;font-family:var(--fb);background:#fafaf8;color:var(--text);margin-bottom:1rem}
+.kalk-input:focus,.kalk-select:focus{outline:none;border-color:var(--green)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:500px){.grid2{grid-template-columns:1fr}}
+/* HURTIGVALG */
+.hurtig{display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:0.75rem}
+.hurtig button{background:var(--green-light);border:1.5px solid var(--border);border-radius:99px;padding:4px 12px;font-size:0.82rem;font-weight:600;color:var(--green-dark);cursor:pointer;transition:background .15s}
+.hurtig button:hover,.hurtig button.active{background:var(--green);color:#fff;border-color:var(--green)}
+/* STREKNING-TABELL */
+.strekn-table{width:100%;border-collapse:collapse;font-size:0.85rem;background:var(--white);border-radius:var(--r);overflow:hidden;margin:0.5rem 0 1rem}
+.strekn-table th{background:var(--green-dark);color:#fff;font-family:var(--fh);font-weight:700;padding:0.6rem 0.8rem;text-align:left;font-size:0.78rem}
+.strekn-table td{padding:0.5rem 0.8rem;border-bottom:1px solid var(--border)}
+.strekn-table tr:last-child td{border-bottom:none}
+.strekn-table tr:nth-child(even) td{background:#f7f8f5}
+.strekn-table td input[type=number]{width:70px;border:1px solid var(--border);border-radius:6px;padding:3px 6px;font-size:0.85rem;text-align:center}
+.strekn-table td .btn-remove{background:none;border:none;color:#c00;cursor:pointer;font-size:1rem;padding:2px 4px}
+/* CHECKBOX */
+.check-row{display:flex;align-items:center;gap:0.6rem;margin-bottom:0.75rem}
+.check-row input[type=checkbox]{width:18px;height:18px;accent-color:var(--green);cursor:pointer}
+.check-row label{font-size:0.9rem;color:var(--text);cursor:pointer}
+/* RESULTAT */
+.resultat{background:var(--green-dark);color:#fff;border-radius:var(--r);padding:1.75rem;text-align:center;margin:1.5rem 0}
+.resultat .res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:1rem;margin-top:1rem}
+.res-box{background:rgba(255,255,255,0.08);border-radius:var(--rs);padding:0.9rem}
+.res-box .v{font-family:var(--fh);font-size:1.3rem;font-weight:800;color:#6ee09e}
+.res-box .l{font-size:0.75rem;color:rgba(255,255,255,0.55);margin-top:0.3rem}
+/* INNHOLD */
+.content{padding:1rem 0 2rem}
+.content h2{font-family:var(--fh);font-weight:700;font-size:1.3rem;color:var(--green-dark);margin:2rem 0 0.6rem;letter-spacing:-0.02em}
+.content p{margin-bottom:1rem;font-size:0.97rem}
+.content ul{margin:0.5rem 0 1rem 1.75rem}
+.content li{margin-bottom:0.4rem;font-size:0.97rem}
+.disclaimer{background:#fffbf0;border:1.5px solid #f0d060;border-radius:var(--rs);padding:0.9rem 1.1rem;font-size:0.85rem;color:#7a6000;margin:1rem 0}
+/* BOMRINGER TABELL */
+.ref-table{width:100%;border-collapse:collapse;font-size:0.82rem;margin:1rem 0}
+.ref-table th{background:#f0f4f0;font-family:var(--fh);font-weight:700;padding:0.5rem 0.75rem;text-align:left;border-bottom:2px solid var(--border);font-size:0.78rem;color:var(--green-dark)}
+.ref-table td{padding:0.45rem 0.75rem;border-bottom:1px solid var(--border)}
+.ref-table tr:last-child td{border-bottom:none}
+.ref-table td:not(:first-child){text-align:center}
+.faq-list{margin:1rem 0}
+details{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);margin-bottom:0.6rem;overflow:hidden}
+details summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:0.95rem;color:var(--green-dark)}
+details summary::after{content:'▼';font-size:0.7rem;color:var(--text-muted);transition:transform .2s}
+details[open] summary::after{transform:rotate(180deg)}
+details .faq-body{padding:0 1.25rem 1rem;font-size:0.93rem;color:var(--text)}
+.rl{display:flex;flex-wrap:wrap;gap:0.5rem;margin:1rem 0}
+.rl a{background:var(--green-light);color:var(--green-dark);text-decoration:none;font-size:0.85rem;font-weight:600;padding:6px 14px;border-radius:99px;border:1px solid var(--border);transition:background .15s}
+.rl a:hover{background:#d0ead9}
+footer{background:var(--green-dark);color:rgba(255,255,255,0.55);text-align:center;padding:2rem 1.5rem;font-size:0.85rem;margin-top:3rem}
+footer a{color:rgba(255,255,255,0.7);text-decoration:none}
+footer a:hover{color:#fff}
+.add-btn{background:var(--green);color:#fff;border:none;border-radius:var(--rs);padding:0.5rem 1.1rem;font-size:0.9rem;font-weight:600;cursor:pointer;font-family:var(--fb);margin-bottom:0.5rem}
+.add-btn:hover{background:var(--green-mid)}
+</style>
+</head>
+<body>
+<nav class="topnav">
+  <span class="logo">🛣️ inflasjonskalkulator.no</span>
+  <a href="/" class="hide-sm">Hjem</a>
+  <a href="/kalkulatorer" class="hide-sm">Kalkulatorer</a>
+  <a href="/kjøregodtgjørelse-kalkulator" class="hide-sm">Kjøregodtgjørelse</a>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-tag">Bompenge Kalkulator</div>
+    <h1>Bompenge Kalkulator 2026</h1>
+    <p>Beregn hva bompenger koster for din daglige reise eller kjøretur. Legg inn satser og antall passeringer, og se månedlig og årlig kostnad.</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="kalk-card">
+    <h2>🚗 Beregn bompengekostandene</h2>
+
+    <label class="kalk-label">Kjøretøytype</label>
+    <div class="hurtig" id="kjoretoyHurtig">
+      <button class="active" onclick="settKjoretoey('personbil')" data-v="personbil">Personbil</button>
+      <button onclick="settKjoretoey('elbil')" data-v="elbil">Elbil (50% rabatt)</button>
+      <button onclick="settKjoretoey('tung')" data-v="tung">Tung kjøretøy (3,5t+)</button>
+    </div>
+
+    <div class="check-row">
+      <input type="checkbox" id="autopass" checked onchange="beregn()">
+      <label for="autopass">Jeg har AutoPASS-brikke (10–20% rabatt)</label>
+    </div>
+
+    <div style="margin:1.25rem 0 0.5rem">
+      <strong style="font-family:var(--fh);font-size:0.95rem;color:var(--green-dark)">Bompasseringer</strong>
+      <p style="font-size:0.82rem;color:var(--text-muted);margin:0.25rem 0 0.75rem">Legg til passeringer med sats (uten rabatter) og antall ganger per dag</p>
+    </div>
+
+    <div style="overflow-x:auto">
+      <table class="strekn-table" id="strekTable">
+        <thead><tr><th>Strekning / bom</th><th>Sats (kr, uten rabatt)</th><th>Passeringer/dag</th><th></th></tr></thead>
+        <tbody id="strekBody"></tbody>
+      </table>
+    </div>
+    <button class="add-btn" onclick="leggTilRad()">+ Legg til passering</button>
+
+    <div class="grid2" style="margin-top:1rem">
+      <div>
+        <label class="kalk-label">Kjøredager per uke</label>
+        <div class="hurtig" id="dagerHurtig">
+          <button onclick="settDager(5)" data-v="5" class="active">5 dager</button>
+          <button onclick="settDager(7)" data-v="7">7 dager</button>
+        </div>
+        <input class="kalk-input" type="number" id="kjoreDager" value="5" min="1" max="7" oninput="syncDager();beregn()">
+      </div>
+      <div>
+        <label class="kalk-label">Uker per år med kjøring</label>
+        <input class="kalk-input" type="number" id="ukerAar" value="46" min="1" max="52" oninput="beregn()">
+      </div>
+    </div>
+
+    <div class="resultat">
+      <div style="color:rgba(255,255,255,0.65);font-size:0.9rem;margin-bottom:0.5rem">Estimert bompengekostand</div>
+      <div class="res-grid">
+        <div class="res-box"><div class="v" id="res-dag">–</div><div class="l">Per kjøredag</div></div>
+        <div class="res-box"><div class="v" id="res-uke">–</div><div class="l">Per uke</div></div>
+        <div class="res-box"><div class="v" id="res-mnd">–</div><div class="l">Per måned</div></div>
+        <div class="res-box"><div class="v" id="res-aar">–</div><div class="l">Per år</div></div>
+      </div>
+    </div>
+
+    <div class="disclaimer">ℹ️ Kalkulatoren bruker satsene du legger inn. Faktiske satser varierer per bomselskap og strekning. Rabatter er veiledende — sjekk ditt bompengeselskap for nøyaktige satser.</div>
+  </div>
+
+  <div class="kalk-card" style="padding:1.5rem">
+    <h2>📋 Typiske bompengesatser 2026 (veiledende)</h2>
+    <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:1rem">Personbil med AutoPASS. Priser kan ha endret seg — sjekk aktuelle bomselskaper.</p>
+    <div style="overflow-x:auto">
+      <table class="ref-table">
+        <thead><tr><th>Bomring / strekning</th><th>Lav sats</th><th>Høy sats</th><th>Elbil</th></tr></thead>
+        <tbody>
+          <tr><td>Oslo Bomring (indre)</td><td>6 kr</td><td>22 kr</td><td>50%</td></tr>
+          <tr><td>Oslo Bomring (ytre)</td><td>5 kr</td><td>18 kr</td><td>50%</td></tr>
+          <tr><td>Fjellinjen (Oslo)</td><td>6 kr</td><td>22 kr</td><td>50%</td></tr>
+          <tr><td>Vegamot (Trondheim)</td><td>8 kr</td><td>19 kr</td><td>50%</td></tr>
+          <tr><td>Bomvegselskap Vest (Bergen)</td><td>9 kr</td><td>26 kr</td><td>50%</td></tr>
+          <tr><td>North Sea Road (Stavanger)</td><td>12 kr</td><td>35 kr</td><td>50%</td></tr>
+          <tr><td>Ryfast tunnel</td><td>42 kr</td><td>42 kr</td><td>50%</td></tr>
+          <tr><td>Rennfast</td><td>50 kr</td><td>50 kr</td><td>50%</td></tr>
+          <tr><td>Fjord1 ferge (alternativ vei)</td><td>80 kr</td><td>120 kr</td><td>50%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:0.8rem;color:var(--text-muted)">Kilde: Fjellinjen, Vegamot, Bomvegselskap Vest, Ferde (veiledende 2026)</p>
+  </div>
+
+  <div class="content">
+    <h2>Hva er bompenger i Norge?</h2>
+    <p>Bompenger er avgifter du betaler for å kjøre gjennom bomstasjoner på norske veier, tunneler og broer. Pengene brukes til å finansiere utbygging og vedlikehold av veier og kollektivtrafikk. Norge er ett av landene med flest bomstasjoner per innbygger i verden.</p>
+
+    <h2>AutoPASS — spar penger med brikke</h2>
+    <p>AutoPASS er det elektroniske betalingssystemet for norske bommer. Med en AutoPASS-brikke skjer betalingen automatisk uten å stoppe. Du får rabatt (vanligvis 10–20% avhengig av bomselskap) og slipper fakturagebyr. Brikken koster 200–300 kr og er koblet til en avtale med et bompengeselskap (Fremtind, Fjellinjen, Vegamot m.fl.).</p>
+
+    <h2>El-biler og bompenger</h2>
+    <p>Etter Stortingets vedtak kan el-biler belastes opptil 50% av ordinær sats i by-bomringene. I praksis varierer det: noen bomringer tar halv sats av el-biler, andre har egne satser. Kalkulatoren inkluderer 50% el-bilrabatt som et veiledende estimat.</p>
+
+    <h2>Månedlig tak og frikort</h2>
+    <p>Mange bompengeselskaper har et månedlig tak. Når du har passert et visst antall ganger, betaler du ikke mer den måneden. Typisk tak er 60–80 passeringer per kjøretøy per måned. Pensjonister og andre grupper kan søke om redusert sats i noen bomringer.</p>
+
+    <h2>Reisefradrag og bompenger</h2>
+    <p>Bompenger kan ikke trekkes fra på skatten direkte. Du kan imidlertid kreve reisefradrag (minstefradraget) som pendler, basert på avstand — uavhengig av om du passerer bommer. Noen arbeidsgivere gir kjøregodtgjørelse som dekker bompenger.</p>
+  </div>
+
+  <section>
+    <h2 style="font-family:var(--fh);font-weight:700;font-size:1.3rem;color:var(--green-dark);margin:1.5rem 0 0.75rem">Vanlige spørsmål om bompenger</h2>
+    <div class="faq-list">
+      <details><summary>Hva er AutoPASS-rabatt?</summary><div class="faq-body">AutoPASS er det norske elektroniske betalingssystemet for bompenger. Med en AutoPASS-brikke i bilen får du automatisk rabatt på bompenger — vanligvis 10–20% avhengig av bompengeselskap. I tillegg slipper du å stoppe i betalingsautomater. AutoPASS-brikken koster typisk 200–300 kr.</div></details>
+      <details><summary>Hva koster bompenger i Norge?</summary><div class="faq-body">Bompengesatser varierer mye avhengig av strekning og kjøretøytype. Typiske satser i 2026: personbil uten AutoPASS 15–80 kr per passering, med AutoPASS 12–65 kr. Tunge kjøretøy betaler mer. El-biler betaler halv sats i de fleste bomringer.</div></details>
+      <details><summary>Betaler el-biler bompenger?</summary><div class="faq-body">Ja, el-biler betaler bompenger i Norge, men med rabatt. Fra 2023 besluttet Stortinget at el-biler kan belastes opp til 50% av ordinær sats i by-bomringene. Mange bomselskaper har innført halv sats for el-biler. Sjekk det aktuelle bompengeselskapets nettsider for gjeldende satser.</div></details>
+      <details><summary>Hva er månedstaket for bompenger?</summary><div class="faq-body">Mange bompengeselskaper har et månedlig tak på antall passeringer du betaler for. Når du har passert et visst antall ganger i måneden, er resten gratis. Typisk tak er 60–80 passeringer per kjøretøy per måned. Dette er særlig relevant for pendlere som passerer bommen mange ganger daglig.</div></details>
+      <details><summary>Kan jeg trekke bompenger på skatten?</summary><div class="faq-body">Nei, bompenger til og fra jobb er ikke fradragsberettiget på skatten i Norge. Derimot er det reisefradrag for pendlere (reiseavstand over 9 km til jobb, fradrag for 22 øre per km over 9 km), men dette er uavhengig av om du betaler bompenger.</div></details>
+    </div>
+  </section>
+
+  <section>
+    <h2 style="font-family:var(--fh);font-weight:700;font-size:1.1rem;color:var(--green-dark);margin:2rem 0 0.5rem">Relaterte kalkulatorer</h2>
+    <div class="rl">
+      <a href="/kjøregodtgjørelse-kalkulator">🚗 Kjøregodtgjørelse</a>
+      <a href="/nettolønn-kalkulator">💰 Nettolønnskalkulator</a>
+      <a href="/sparekalkulator">🏦 Sparekalkulator</a>
+      <a href="/kalori-kalkulator">🏃 Kalorikalalkulator</a>
+      <a href="/kalkulatorer">📋 Alle kalkulatorer</a>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <p>inflasjonskalkulator.no &nbsp;·&nbsp; <a href="/personvern">Personvern</a> &nbsp;·&nbsp; Satser er veiledende — sjekk aktuelt bompengeselskap</p>
+</footer>
+
+<script>
+let kjoretoey = 'personbil';
+let rader = [];
+let radId = 0;
+
+const FORHANDS_RADER = [
+  {navn:'Jobb tur (bom)', sats:22, antall:1},
+  {navn:'Jobb retur (bom)', sats:22, antall:1},
+];
+
+function settKjoretoey(v){
+  kjoretoey = v;
+  document.querySelectorAll('#kjoretoyHurtig button').forEach(b=>b.classList.toggle('active', b.dataset.v===v));
+  beregn();
+}
+
+function settDager(v){
+  document.getElementById('kjoreDager').value = v;
+  document.querySelectorAll('#dagerHurtig button').forEach(b=>b.classList.toggle('active', parseInt(b.dataset.v)===v));
+  beregn();
+}
+
+function syncDager(){
+  const v = parseInt(document.getElementById('kjoreDager').value)||5;
+  document.querySelectorAll('#dagerHurtig button').forEach(b=>b.classList.toggle('active', parseInt(b.dataset.v)===v));
+}
+
+function fmt(n){return new Intl.NumberFormat('no-NO',{maximumFractionDigits:0}).format(Math.round(n)) + ' kr';}
+
+function leggTilRad(navn='', sats=20, antall=1){
+  const id = ++radId;
+  rader.push({id, navn, sats, antall});
+  renderTabell();
+  beregn();
+}
+
+function fjernRad(id){
+  rader = rader.filter(r=>r.id!==id);
+  renderTabell();
+  beregn();
+}
+
+function oppdaterRad(id, felt, verdi){
+  const rad = rader.find(r=>r.id===id);
+  if(rad){ rad[felt] = felt==='navn'?verdi:parseFloat(verdi)||0; }
+  beregn();
+}
+
+function renderTabell(){
+  const tbody = document.getElementById('strekBody');
+  tbody.innerHTML = '';
+  rader.forEach(r=>{
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td><input type="text" value="${r.navn}" placeholder="F.eks. E18 innfart Oslo" style="width:160px;border:1px solid var(--border);border-radius:6px;padding:4px 7px;font-size:0.85rem;" oninput="oppdaterRad(${r.id},'navn',this.value)"></td>
+      <td><input type="number" value="${r.sats}" min="0" step="1" oninput="oppdaterRad(${r.id},'sats',this.value)"></td>
+      <td><input type="number" value="${r.antall}" min="0" max="20" step="1" oninput="oppdaterRad(${r.id},'antall',this.value)"></td>
+      <td><button class="btn-remove" onclick="fjernRad(${r.id})" title="Fjern">✕</button></td>
+    `;
+    tbody.appendChild(tr);
+  });
+}
+
+function beregn(){
+  const harAutopass = document.getElementById('autopass').checked;
+  const kjoreDager = parseFloat(document.getElementById('kjoreDager').value)||5;
+  const ukerAar = parseFloat(document.getElementById('ukerAar').value)||46;
+
+  // Beregn rabattfaktor
+  let rabatt = 1.0;
+  if(kjoretoey === 'elbil') rabatt *= 0.5;
+  if(harAutopass) rabatt *= 0.85; // 15% AutoPASS rabatt (veiledende)
+  if(kjoretoey === 'tung') rabatt = harAutopass ? 2.5 * 0.9 : 2.5; // tunge kjøretøy ~2.5x sats
+
+  let totalPerDag = 0;
+  rader.forEach(r=>{
+    const netto = r.sats * r.antall * (kjoretoey==='tung' ? 2.5 : 1) * (kjoretoey==='elbil' ? 0.5 : 1) * (harAutopass ? 0.85 : 1);
+    totalPerDag += netto;
+  });
+
+  const perUke = totalPerDag * kjoreDager;
+  const perMnd = perUke * (ukerAar / 12);
+  const perAar = perUke * ukerAar;
+
+  document.getElementById('res-dag').textContent = fmt(totalPerDag);
+  document.getElementById('res-uke').textContent = fmt(perUke);
+  document.getElementById('res-mnd').textContent = fmt(perMnd);
+  document.getElementById('res-aar').textContent = fmt(perAar);
+}
+
+// Init
+FORHANDS_RADER.forEach(r=>leggTilRad(r.navn, r.sats, r.antall));
+beregn();
+</script>
+</body>
+</html>
