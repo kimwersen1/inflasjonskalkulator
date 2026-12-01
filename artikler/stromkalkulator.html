@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strømkalkulator 2026 – Beregn Strømforbruk og Strømkostnad | Inflasjonskalkulator.no</title>
+  <meta name="description" content="Interaktiv strømkalkulator 2026: beregn strømforbruk per måned, årsforbruk og strømkostnad. Se hva hvitevarer bruker, og finn ut hva du betaler for strøm.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/stromkalkulator">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Strømkalkulator 2026 – Beregn Strømforbruk og Strømkostnad",
+    "description": "Bruk vår gratis strømkalkulator til å beregne strømforbruket ditt og se hva strømregningen din bør være. Finn ut hva hvitevarer og apparater bruker i kWh.",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+    "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no", "logo": {"@type": "ImageObject", "url": "https://inflasjonskalkulator.no/favicon.ico"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://inflasjonskalkulator.no/artikler/stromkalkulator"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Hva er normalt strømforbruk i en norsk bolig?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Gjennomsnittlig strømforbruk i norske husholdninger er ca. 16 000–20 000 kWh per år, men varierer mye med boligstørrelse, antall beboere og oppvarmingstype. En leilighet bruker typisk 5 000–10 000 kWh/år. Et rekkehus 10 000–16 000 kWh/år. En enebolig 16 000–25 000 kWh/år. Hus med varmepumpe bruker typisk 30–50 % mindre enn hus med direkte elektrisk oppvarming."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva koster en kWh strøm i Norge i 2026?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Strømprisen i Norge varierer med spotpris (elbørsen Nord Pool), nettleie og avgifter. I 2026 ligger typisk total strømpris for husholdninger (inkl. nettleie og avgifter) på 1,20–1,80 kr/kWh avhengig av region og sesong. Spotprisen alene varierer fra under 0,50 kr/kWh til over 2 kr/kWh i kalde perioder. Sjekk din strømleverandørs pris for nøyaktige tall."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva bruker mest strøm i hjemmet?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Oppvarming (panelovner, varmekabler) står for 50–70 % av strømforbruket i norske boliger. Varmtvannsberederen er nest største forbruk (ca. 15–20 %). Belysning (5–10 %), kjøleskap/fryser (5–10 %), vaskemaskin og tørketrommel (3–5 %) utgjør resten. Det mest effektive sparetiltaket er å installere en varmepumpe, som reduserer oppvarmingskostnaden med 50–70 %."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er strømstøtte og hvem får det?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Strømstøtteordningen ble innført i desember 2021 og er forlenget inn i 2026. Husholdninger får støtte når spotprisen overstiger 73 øre/kWh (inkl. mva.). Støtten dekker 90 % av spotprisen som overstiger denne grensen, beregnet per kWh for de første 5 000 kWh per måned. Støtten trekkes automatisk fra strøm- og nettleiefakturaen din."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hvordan beregner jeg strømforbruket mitt?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Du kan beregne strømforbruket ved å lese av strømmåleren (AMS-måleren) din. Differansen i kWh mellom to måleavlesninger er forbruket i perioden. Du kan også logge inn på Min Side hos strømleverandøren din for å se timesforbruk og månedlig historikk. Vår strømkalkulator hjelper deg å estimere forbruket basert på apparater og brukstid."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er nettleie og må jeg betale det?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Nettleie er betaling for å bruke strømnettet – selve transporten av strøm hjem til deg. Du betaler nettleie uavhengig av hvilken strømleverandør du har, fordi nettet eies av et regionalt nettselskap (monopol). Nettleien består av et fastledd (kr/mnd) og et energiledd (øre/kWh). I 2026 er typisk nettleie 30–60 øre/kWh + fastledd på 100–300 kr/mnd, avhengig av nettselskap og region."}
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --green:#15803d;
+      --green-dark:#14532d;
+      --green-mid:#16a34a;
+      --green-light:#f0fdf4;
+      --green-border:#bbf7d0;
+      --text:#1a1a1a;
+      --text-secondary:#555;
+      --bg:#fff;
+      --card-bg:#f9fafb;
+      --border:#e5e7eb;
+      --radius:12px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--bg);line-height:1.7;font-size:1rem}
+    a{color:var(--green);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    .nav{background:var(--green-dark);padding:.85rem 1.5rem;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
+    .nav a{color:#fff;font-size:.93rem;opacity:.85;transition:opacity .2s}
+    .nav a:hover{opacity:1;text-decoration:none}
+    .nav a.brand{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;opacity:1}
+
+    .hero{background:linear-gradient(135deg,var(--green-dark) 0%,var(--green-mid) 100%);color:#fff;padding:3rem 1.5rem 2.5rem;text-align:center}
+    .hero .tag{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:20px;font-size:.8rem;font-weight:600;padding:.3rem .9rem;margin-bottom:1rem;letter-spacing:.03em}
+    .hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.2;margin-bottom:.75rem}
+    .hero p{font-size:1.05rem;opacity:.9;max-width:600px;margin:0 auto 1.5rem}
+    .hero .meta{font-size:.85rem;opacity:.7}
+
+    .container{max-width:800px;margin:0 auto;padding:0 1rem}
+    .content{padding:2.5rem 0 3rem}
+
+    .faktaboks{background:var(--green-light);border:1.5px solid var(--green-border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin-bottom:2.5rem}
+    .faktaboks h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;color:var(--green-dark);margin-bottom:1rem}
+    .fakta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.85rem}
+    .fakta-item{background:#fff;border-radius:8px;padding:.85rem 1rem;border:1px solid var(--green-border)}
+    .fakta-item .label{font-size:.78rem;font-weight:600;color:var(--green);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+    .fakta-item .value{font-size:1.1rem;font-weight:700;color:var(--green-dark)}
+    .fakta-item .note{font-size:.78rem;color:var(--text-secondary);margin-top:.15rem}
+
+    .kalkulator{background:var(--card-bg);border:1.5px solid var(--green-border);border-radius:var(--radius);padding:1.75rem;margin:2rem 0}
+    .kalkulator h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.2rem;color:var(--green-dark);margin-bottom:.5rem}
+    .kalkulator p{font-size:.9rem;color:var(--text-secondary);margin-bottom:1.25rem}
+    .input-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+    .input-group{display:flex;flex-direction:column;gap:.35rem}
+    .input-group label{font-size:.85rem;font-weight:600;color:var(--text)}
+    .input-group input, .input-group select{border:1.5px solid var(--border);border-radius:8px;padding:.6rem .9rem;font-size:.95rem;font-family:'DM Sans',sans-serif;transition:border-color .2s;width:100%;background:#fff}
+    .input-group input:focus, .input-group select:focus{outline:none;border-color:var(--green-mid)}
+    .input-hint{font-size:.78rem;color:var(--text-secondary);margin-top:.2rem}
+    .btn-calc{background:var(--green);color:#fff;border:none;border-radius:8px;padding:.75rem 2rem;font-size:1rem;font-weight:600;font-family:'DM Sans',sans-serif;cursor:pointer;transition:background .2s;width:100%;margin-top:.5rem}
+    .btn-calc:hover{background:var(--green-dark)}
+    .resultat{background:var(--green-light);border:1.5px solid var(--green-border);border-radius:8px;padding:1.25rem;margin-top:1.25rem;display:none}
+    .resultat.vis{display:block}
+    .res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.85rem}
+    .res-card{background:#fff;border-radius:8px;padding:.85rem 1rem;border:1px solid var(--green-border);text-align:center}
+    .rc-label{font-size:.75rem;font-weight:600;color:var(--green);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.4rem}
+    .rc-val{font-size:1.3rem;font-weight:800;color:var(--green-dark)}
+    .rc-sub{font-size:.78rem;color:var(--text-secondary);margin-top:.2rem}
+    .res-note{font-size:.85rem;color:var(--text-secondary);margin-top:.9rem;padding-top:.75rem;border-top:1px solid var(--green-border)}
+    .res-note strong{color:var(--green-dark)}
+
+    /* Apparat-kalkulator */
+    .apparat-kalk{background:var(--card-bg);border:1.5px solid var(--green-border);border-radius:var(--radius);padding:1.75rem;margin:2rem 0}
+    .apparat-kalk h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.2rem;color:var(--green-dark);margin-bottom:.5rem}
+    .apparat-kalk p{font-size:.9rem;color:var(--text-secondary);margin-bottom:1rem}
+    .apparatrad{display:grid;grid-template-columns:2fr 1fr 1fr 80px;gap:.5rem;align-items:center;margin-bottom:.6rem;font-size:.88rem}
+    .apparatrad.header{font-weight:600;color:var(--text-secondary);font-size:.78rem;text-transform:uppercase;letter-spacing:.03em;margin-bottom:.8rem}
+    .apparatrad input{border:1.5px solid var(--border);border-radius:6px;padding:.4rem .6rem;font-family:'DM Sans',sans-serif;font-size:.88rem;background:#fff;width:100%}
+    .apartsumrad{display:flex;justify-content:space-between;padding:.7rem .5rem;background:var(--green-light);border:1px solid var(--green-border);border-radius:8px;margin-top:1rem;font-weight:700;color:var(--green-dark)}
+
+    .section{margin-bottom:2.5rem}
+    .section h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:var(--green-dark);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:2px solid var(--green-border)}
+    .section h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1.05rem;color:var(--green);margin:1.25rem 0 .6rem}
+    .section p{margin-bottom:.9rem;color:var(--text)}
+    .section ul{padding-left:1.4rem;margin-bottom:.9rem}
+    .section li{margin-bottom:.4rem}
+
+    .tbl-wrap{overflow-x:auto;margin:1rem 0}
+    table{width:100%;border-collapse:collapse;font-size:.93rem}
+    thead{background:var(--green);color:#fff}
+    th{padding:.7rem 1rem;text-align:left;font-weight:600}
+    td{padding:.6rem 1rem;border-bottom:1px solid var(--border)}
+    tr:last-child td{border-bottom:none}
+    tr:nth-child(even) td{background:var(--green-light)}
+    .hl{background:var(--green-light)!important;font-weight:700}
+    .pos{color:#059669;font-weight:600}
+    .strong{font-weight:700}
+
+    .info-box{background:var(--green-light);border-left:4px solid var(--green-mid);border-radius:0 8px 8px 0;padding:1rem 1.25rem;margin:1.25rem 0;font-size:.93rem}
+    .info-box strong{color:var(--green-dark)}
+
+    .faq{margin-top:2.5rem}
+    .faq h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:var(--green-dark);margin-bottom:1.25rem;padding-bottom:.5rem;border-bottom:2px solid var(--green-border)}
+    details{border:1px solid var(--border);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden}
+    summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:.5rem;background:var(--card-bg)}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:'＋';font-size:1.1rem;color:var(--green);flex-shrink:0}
+    details[open] summary::after{content:'－'}
+    details[open] summary{background:var(--green-light)}
+    .faq-body{padding:1rem 1.25rem;font-size:.95rem;color:var(--text)}
+    .faq-body p{margin-bottom:.6rem}
+
+    .relatert{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin-top:2.5rem}
+    .relatert h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.06em;margin-bottom:1rem}
+    .rl{display:flex;flex-wrap:wrap;gap:.6rem}
+    .rl a{background:#fff;border:1.5px solid var(--border);border-radius:20px;padding:.4rem 1rem;font-size:.88rem;font-weight:500;color:var(--text);transition:border-color .2s,color .2s}
+    .rl a:hover{border-color:var(--green-mid);color:var(--green);text-decoration:none}
+
+    footer{background:var(--green-dark);color:rgba(255,255,255,.75);text-align:center;padding:1.5rem;font-size:.85rem;margin-top:3rem}
+    footer a{color:rgba(255,255,255,.85)}
+
+    @media(max-width:600px){
+      .input-row{grid-template-columns:1fr}
+      .fakta-grid{grid-template-columns:1fr 1fr}
+      .res-grid{grid-template-columns:1fr 1fr}
+      .apparatrad{grid-template-columns:1fr 1fr}
+      .apparatrad.header{display:none}
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="/" class="brand">💹 Inflasjonskalkulator.no</a>
+  <a href="/kalkulatorer">Alle kalkulatorer</a>
+  <a href="/artikler/">Artikler</a>
+</nav>
+
+<div class="hero">
+  <div class="container">
+    <div class="tag">Strøm &amp; Energi</div>
+    <h1>Strømkalkulator 2026</h1>
+    <p>Beregn strømforbruket ditt, se hva apparater koster å bruke, og finn ut hva din strømregning bør være.</p>
+    <div class="meta">Oppdatert desember 2026 · Basert på typiske norske strømpriser</div>
+  </div>
+</div>
+
+<div class="container">
+<div class="content">
+
+  <!-- FAKTABOKS -->
+  <div class="faktaboks">
+    <h2>⚡ Strøm i Norge 2026 – nøkkeltall</h2>
+    <div class="fakta-grid">
+      <div class="fakta-item">
+        <div class="label">Gjennomsnittspris (inkl. nettleie)</div>
+        <div class="value">1,20–1,80 kr/kWh</div>
+        <div class="note">Varierer med region og sesong</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Gjennomsnittlig årsforbruk</div>
+        <div class="value">16 000–20 000 kWh</div>
+        <div class="note">Norsk gjennomsnittshusholdning</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Strømstøtte-grense</div>
+        <div class="value">73 øre/kWh</div>
+        <div class="note">90 % støtte over denne grensen</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Mva. på strøm</div>
+        <div class="value">25 %</div>
+        <div class="note">Privatkunder betaler full mva.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STRØMKALKULATOR -->
+  <div class="kalkulator">
+    <h2>🔌 Strømkalkulator – beregn din strømregning</h2>
+    <p>Oppgi forbruk og strømpris for å se hva strøm koster deg per måned og år.</p>
+
+    <div class="input-row">
+      <div class="input-group">
+        <label for="forbrukMode">Oppgi forbruk som</label>
+        <select id="forbrukMode" onchange="toggleForbrukMode()">
+          <option value="maaned">kWh per måned</option>
+          <option value="aar">kWh per år</option>
+        </select>
+      </div>
+      <div class="input-group">
+        <label for="kwh" id="kwhLabel">Strømforbruk (kWh/mnd)</label>
+        <input type="number" id="kwh" placeholder="f.eks. 1500" min="0">
+        <div class="input-hint">Typisk leilighet: 500–900 kWh/mnd</div>
+      </div>
+    </div>
+    <div class="input-row">
+      <div class="input-group">
+        <label for="spotpris">Spotpris strøm (øre/kWh)</label>
+        <input type="number" id="spotpris" placeholder="f.eks. 90" step="1" min="0">
+        <div class="input-hint">Se Nord Pool eller din leverandørs app</div>
+      </div>
+      <div class="input-group">
+        <label for="nettleie">Nettleie (øre/kWh)</label>
+        <input type="number" id="nettleie" placeholder="f.eks. 45" step="1" min="0">
+        <div class="input-hint">Typisk 30–60 øre/kWh</div>
+      </div>
+    </div>
+    <div class="input-row">
+      <div class="input-group">
+        <label for="fastledd">Fastledd nettleie (kr/mnd)</label>
+        <input type="number" id="fastledd" placeholder="f.eks. 150" min="0">
+        <div class="input-hint">Se fakturaen din</div>
+      </div>
+      <div class="input-group">
+        <label for="paaslagSelect">Leverandørpåslag (øre/kWh)</label>
+        <input type="number" id="paaslagSelect" placeholder="f.eks. 2" step="0.5" min="0" value="2">
+        <div class="input-hint">Strømleverandørens påslag over spotpris</div>
+      </div>
+    </div>
+
+    <button class="btn-calc" onclick="beregnStrom()">Beregn strømregning</button>
+
+    <div class="resultat" id="res">
+      <div class="res-grid">
+        <div class="res-card">
+          <div class="rc-label">Forbruk per mnd</div>
+          <div class="rc-val" id="resMndKwh">–</div>
+          <div class="rc-sub">kWh</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">Strøm + nettleie (mnd)</div>
+          <div class="rc-val" id="resMndKr">–</div>
+          <div class="rc-sub">ekskl. mva.</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">Totalt inkl. mva. (mnd)</div>
+          <div class="rc-val" id="resMndMva">–</div>
+          <div class="rc-sub">inkl. 25 % mva.</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">Årsregning inkl. mva.</div>
+          <div class="rc-val" id="resAarMva">–</div>
+          <div class="rc-sub">estimert årsbeløp</div>
+        </div>
+      </div>
+      <div class="res-note" id="resNote"></div>
+    </div>
+  </div>
+
+  <!-- APPARAT-KALKULATOR -->
+  <div class="apparat-kalk">
+    <h2>🏠 Apparatkalkulator – hva koster dine apparater?</h2>
+    <p>Oppgi pris per kWh og brukstid for å se hva enkeltapparater koster deg per måned. Rediger watt og timer direkte.</p>
+
+    <div class="apparatrad header">
+      <span>Apparat</span>
+      <span>Watt (W)</span>
+      <span>Timer/dag</span>
+      <span>Mnd-kost</span>
+    </div>
+    <div id="apparatListe"></div>
+
+    <div class="input-row" style="margin-top:1rem">
+      <div class="input-group">
+        <label for="aparatPris">Strømpris for apparatberegning (øre/kWh)</label>
+        <input type="number" id="aparatPris" value="150" placeholder="150" min="1">
+        <div class="input-hint">Totalpris inkl. nettleie og mva.</div>
+      </div>
+    </div>
+    <button class="btn-calc" onclick="beregnApparater()">Oppdater beregning</button>
+
+    <div class="apartsumrad" id="aparatSum" style="display:none">
+      <span>Estimert månedskostnad for valgte apparater:</span>
+      <span id="aparatSumVerdi">–</span>
+    </div>
+  </div>
+
+  <!-- FORBRUK-TABELL -->
+  <div class="section">
+    <h2>Typisk strømforbruk per boligtype</h2>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Boligtype</th>
+            <th>Årsforbruk (kWh)</th>
+            <th>Mnd-forbruk (kWh)</th>
+            <th>Årsregning (1,50 kr/kWh)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Liten leilighet (under 50 m²)</td>
+            <td>4 000–7 000</td>
+            <td>330–580</td>
+            <td>6 000–10 500 kr</td>
+          </tr>
+          <tr>
+            <td>Leilighet (50–80 m²)</td>
+            <td>7 000–11 000</td>
+            <td>580–920</td>
+            <td>10 500–16 500 kr</td>
+          </tr>
+          <tr>
+            <td class="hl">Rekkehus/tomannsbolig (80–130 m²)</td>
+            <td class="hl">11 000–17 000</td>
+            <td class="hl">920–1 420</td>
+            <td class="hl">16 500–25 500 kr</td>
+          </tr>
+          <tr>
+            <td>Enebolig (130–200 m²)</td>
+            <td>16 000–25 000</td>
+            <td>1 330–2 080</td>
+            <td>24 000–37 500 kr</td>
+          </tr>
+          <tr>
+            <td>Stor enebolig (over 200 m²)</td>
+            <td>22 000–35 000</td>
+            <td>1 830–2 920</td>
+            <td>33 000–52 500 kr</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:.8rem;color:var(--text-secondary)">* Beregnet med 1,50 kr/kWh total (inkl. nettleie og mva.). Faktisk forbruk varierer med oppvarmingstype, isolasjon, beliggenhet og antall beboere.</p>
+  </div>
+
+  <!-- APPARATER TABELL -->
+  <div class="section">
+    <h2>Strømforbruk per apparat – nyttig oversikt</h2>
+    <p>Her er typisk effekt og årsforbruk for vanlige husholdningsapparater:</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Apparat</th>
+            <th>Effekt (W)</th>
+            <th>Typisk bruk</th>
+            <th>Årsforbruk (kWh)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="strong">Panelovn (1 stk)</td>
+            <td>500–2 000 W</td>
+            <td>8 t/dag vinter</td>
+            <td>730–2 920 kWh</td>
+          </tr>
+          <tr>
+            <td class="strong">Varmepumpe (luft/luft)</td>
+            <td>500–2 500 W</td>
+            <td>8 t/dag vinter</td>
+            <td>400–1 200 kWh (COP ~3)</td>
+          </tr>
+          <tr>
+            <td class="strong">Varmtvannsbereder</td>
+            <td>2 000–3 000 W</td>
+            <td>2–4 t/dag</td>
+            <td>2 500–4 000 kWh</td>
+          </tr>
+          <tr>
+            <td>Kjøleskap</td>
+            <td>100–200 W</td>
+            <td>Kontinuerlig</td>
+            <td>200–350 kWh</td>
+          </tr>
+          <tr>
+            <td>Fryser</td>
+            <td>100–200 W</td>
+            <td>Kontinuerlig</td>
+            <td>200–350 kWh</td>
+          </tr>
+          <tr>
+            <td>Vaskemaskin</td>
+            <td>1 500–2 500 W</td>
+            <td>4 vask/uke</td>
+            <td>200–400 kWh</td>
+          </tr>
+          <tr>
+            <td>Tørketrommel</td>
+            <td>2 000–3 500 W</td>
+            <td>3 ganger/uke</td>
+            <td>400–700 kWh</td>
+          </tr>
+          <tr>
+            <td>Oppvaskmaskin</td>
+            <td>1 200–1 800 W</td>
+            <td>1 gang/dag</td>
+            <td>200–300 kWh</td>
+          </tr>
+          <tr>
+            <td>TV (55")</td>
+            <td>80–150 W</td>
+            <td>4 t/dag</td>
+            <td>120–220 kWh</td>
+          </tr>
+          <tr>
+            <td>PC/bærbar</td>
+            <td>20–80 W</td>
+            <td>6 t/dag</td>
+            <td>44–175 kWh</td>
+          </tr>
+          <tr>
+            <td>LED-lyspære (1 stk)</td>
+            <td>5–15 W</td>
+            <td>5 t/dag</td>
+            <td>9–27 kWh</td>
+          </tr>
+          <tr>
+            <td>El-bil lading (hjemmelader)</td>
+            <td>7 200–22 000 W</td>
+            <td>3 t/dag (snitt)</td>
+            <td>2 600–8 000 kWh</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- STRØMSTØTTE -->
+  <div class="section">
+    <h2>Strømstøtte 2026 – slik fungerer det</h2>
+    <p>Strømstøtteordningen ble innført i desember 2021 og er forlenget inn i 2026. Ordningen gir automatisk støtte når strømprisen er høy:</p>
+    <ul>
+      <li><strong>Grense:</strong> Støtten utløses når månedlig gjennomsnittspris (spotpris) overstiger 73 øre/kWh (inkl. mva.)</li>
+      <li><strong>Støttesats:</strong> Staten dekker 90 % av spotprisen som overstiger 73 øre/kWh</li>
+      <li><strong>Volum:</strong> Gjelder de første 5 000 kWh per måned per husholdning</li>
+      <li><strong>Utbetaling:</strong> Trekkes automatisk fra strømleverandøren på fakturaen</li>
+    </ul>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Spotpris (inkl. mva.)</th>
+            <th>Støtte per kWh</th>
+            <th>Din kostnad per kWh</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Under 73 øre</td>
+            <td>0 øre</td>
+            <td>Spotpris + nettleie</td>
+          </tr>
+          <tr>
+            <td>1,00 kr</td>
+            <td>24,3 øre</td>
+            <td>75,7 øre + nettleie</td>
+          </tr>
+          <tr class="hl">
+            <td>1,50 kr</td>
+            <td>69,3 øre</td>
+            <td>80,7 øre + nettleie</td>
+          </tr>
+          <tr>
+            <td>2,00 kr</td>
+            <td>114,3 øre</td>
+            <td>85,7 øre + nettleie</td>
+          </tr>
+          <tr>
+            <td>2,50 kr</td>
+            <td>159,3 øre</td>
+            <td>90,7 øre + nettleie</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="info-box">
+      <strong>💡 Tips:</strong> Strømstøtten begrenser hva du faktisk betaler for strøm når spotprisen er høy. Nettleien dekkes ikke av ordningen, men nettleien har falt for mange etter endringer i tarifffstrukturen fra 2022.
+    </div>
+  </div>
+
+  <!-- SPARETIPS -->
+  <div class="section">
+    <h2>5 effektive tiltak for å spare strøm</h2>
+
+    <h3>1. Installer varmepumpe (luft/luft)</h3>
+    <p>En luft/luft-varmepumpe er det mest effektive strømsparetiltaket for de fleste norske boliger. COP (effektivitetsfaktor) på 3–4 betyr at du får 3–4 kWh varme per kWh strøm du bruker. Besparelse: 30–60 % av oppvarmingskostnaden, typisk 5 000–15 000 kr/år.</p>
+
+    <h3>2. Senk varmetemperaturen</h3>
+    <p>En grad lavere innetemperatur sparer ca. 5 % strøm på oppvarming. Fra 22 °C til 20 °C er en besparelse på ca. 10 %. Om natten og når du er bortreist: senk til 15–17 °C.</p>
+
+    <h3>3. Bytt til LED-belysning</h3>
+    <p>En LED-pære bruker 80–90 % mindre strøm enn en gammeldags glødepære. Et hus med 20 pærer kan spare 300–600 kWh per år – opptil 900 kr/år ved 1,50 kr/kWh.</p>
+
+    <h3>4. Varm opp varmtvann om natten</h3>
+    <p>Mange varmtvannsberedere kan programmeres til å varme vann nattestid (kl. 22–06) når spotprisen typisk er lavere. Dette kan spare 500–1 500 kr/år avhengig av prisdifferansen.</p>
+
+    <h3>5. Tørk klær utendørs eller på stativet</h3>
+    <p>Tørketrommel er en av de største strømsluket etter oppvarming og varmtvann. Å tørke klær på stativ fremfor tørketrommel kan spare 400–700 kWh/år – opp til 1 000 kr/år.</p>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq">
+    <h2>Ofte stilte spørsmål om strøm og strømkalkulator</h2>
+
+    <details>
+      <summary>Hva er normalt strømforbruk i en norsk bolig?</summary>
+      <div class="faq-body">
+        <p>Gjennomsnittlig strømforbruk i norske husholdninger er ca. 16 000–20 000 kWh per år, men varierer mye med boligstørrelse, antall beboere og oppvarmingstype. En leilighet bruker typisk 5 000–10 000 kWh/år. Et rekkehus 10 000–16 000 kWh/år. En enebolig 16 000–25 000 kWh/år. Hus med varmepumpe bruker typisk 30–50 % mindre enn hus med direkte elektrisk oppvarming.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva koster en kWh strøm i Norge i 2026?</summary>
+      <div class="faq-body">
+        <p>Strømprisen i Norge varierer med spotpris (elbørsen Nord Pool), nettleie og avgifter. I 2026 ligger typisk total strømpris for husholdninger (inkl. nettleie og avgifter) på 1,20–1,80 kr/kWh avhengig av region og sesong. Spotprisen alene varierer fra under 0,50 kr/kWh til over 2 kr/kWh i kalde perioder. Sjekk din strømleverandørs pris for nøyaktige tall.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva bruker mest strøm i hjemmet?</summary>
+      <div class="faq-body">
+        <p>Oppvarming (panelovner, varmekabler) står for 50–70 % av strømforbruket i norske boliger. Varmtvannsberederen er nest største forbruk (ca. 15–20 %). Belysning (5–10 %), kjøleskap/fryser (5–10 %), vaskemaskin og tørketrommel (3–5 %) utgjør resten. Det mest effektive sparetiltaket er å installere en varmepumpe, som reduserer oppvarmingskostnaden med 50–70 %.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva er strømstøtte og hvem får det?</summary>
+      <div class="faq-body">
+        <p>Strømstøtteordningen ble innført i desember 2021 og er forlenget inn i 2026. Husholdninger får støtte når spotprisen overstiger 73 øre/kWh (inkl. mva.). Støtten dekker 90 % av spotprisen som overstiger denne grensen, beregnet per kWh for de første 5 000 kWh per måned. Støtten trekkes automatisk fra strøm- og nettleiefakturaen din.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hvordan beregner jeg strømforbruket mitt?</summary>
+      <div class="faq-body">
+        <p>Du kan beregne strømforbruket ved å lese av strømmåleren (AMS-måleren) din. Differansen i kWh mellom to måleavlesninger er forbruket i perioden. Du kan også logge inn på Min Side hos strømleverandøren din for å se timesforbruk og månedlig historikk. Vår strømkalkulator hjelper deg å estimere forbruket basert på apparater og brukstid.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva er nettleie og må jeg betale det?</summary>
+      <div class="faq-body">
+        <p>Nettleie er betaling for å bruke strømnettet – selve transporten av strøm hjem til deg. Du betaler nettleie uavhengig av hvilken strømleverandør du har, fordi nettet eies av et regionalt nettselskap (monopol). Nettleien består av et fastledd (kr/mnd) og et energiledd (øre/kWh). I 2026 er typisk nettleie 30–60 øre/kWh + fastledd på 100–300 kr/mnd, avhengig av nettselskap og region.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- RELATERT -->
+  <div class="relatert">
+    <h2>Relaterte kalkulatorer og artikler</h2>
+    <div class="rl">
+      <a href="/inflasjonskalkulator">Inflasjonskalkulator</a>
+      <a href="/artikler/indeksregulering-husleie">Indeksregulering husleie</a>
+      <a href="/artikler/konsumprisindeksen-2026">Konsumprisindeksen 2026</a>
+      <a href="/husleiekalkulator">Husleiekalkulator</a>
+      <a href="/artikler/skattefradrag-boliglaan">Skattefradrag boliglån</a>
+      <a href="/artikler/formuesskatt">Formuesskatt 2026</a>
+      <a href="/sparekalkulator">Sparekalkulator</a>
+    </div>
+  </div>
+
+</div><!-- /content -->
+</div><!-- /container -->
+
+<footer>
+  <p>© 2026 Inflasjonskalkulator.no · <a href="/personvern">Personvern</a></p>
+  <p style="margin-top:.4rem;font-size:.8rem;opacity:.7">Strømpriser er veiledende. Faktiske priser avhenger av leverandør, region og spotpris. Sjekk din strømleverandør for nøyaktige priser.</p>
+</footer>
+
+<script>
+  var APPARATER = [
+    {navn:'Panelovn (1 500 W)', watt:1500, timer:6},
+    {navn:'Varmtvannsbereder (2 500 W)', watt:2500, timer:3},
+    {navn:'Kjøleskap', watt:150, timer:24},
+    {navn:'Vaskemaskin', watt:2000, timer:0.5},
+    {navn:'Tørketrommel', watt:2500, timer:0.5},
+    {navn:'TV (55")', watt:100, timer:4},
+    {navn:'PC/laptop', watt:50, timer:6},
+    {navn:'Belysning (totalt)', watt:200, timer:5}
+  ];
+
+  function buildApparatListe() {
+    var container = document.getElementById('apparatListe');
+    container.innerHTML = '';
+    APPARATER.forEach(function(a, i) {
+      var row = document.createElement('div');
+      row.className = 'apparatrad';
+      row.innerHTML =
+        '<span>' + a.navn + '</span>' +
+        '<input type="number" id="aw'+i+'" value="'+a.watt+'" min="0" placeholder="W">' +
+        '<input type="number" id="at'+i+'" value="'+a.timer+'" min="0" step="0.5" placeholder="t/dag">' +
+        '<span id="ac'+i+'" style="font-weight:600;color:var(--green-dark)">–</span>';
+      container.appendChild(row);
+    });
+  }
+
+  function beregnApparater() {
+    var pris = (parseFloat(document.getElementById('aparatPris').value) || 150) / 100; // kr/kWh
+    var total = 0;
+    APPARATER.forEach(function(a, i) {
+      var w = parseFloat(document.getElementById('aw'+i).value) || 0;
+      var t = parseFloat(document.getElementById('at'+i).value) || 0;
+      var kwhMnd = (w / 1000) * t * 30;
+      var kost = kwhMnd * pris;
+      total += kost;
+      var el = document.getElementById('ac'+i);
+      if (el) el.textContent = Math.round(kost) + ' kr';
+    });
+    var sumEl = document.getElementById('aparatSum');
+    document.getElementById('aparatSumVerdi').textContent = Math.round(total).toLocaleString('nb-NO') + ' kr/mnd';
+    sumEl.style.display = 'flex';
+  }
+
+  function fmt(n) { return Math.round(n).toLocaleString('nb-NO') + ' kr'; }
+
+  function toggleForbrukMode() {
+    var mode = document.getElementById('forbrukMode').value;
+    var label = document.getElementById('kwhLabel');
+    var input = document.getElementById('kwh');
+    if (mode === 'aar') {
+      label.textContent = 'Strømforbruk (kWh/år)';
+      input.placeholder = 'f.eks. 18000';
+    } else {
+      label.textContent = 'Strømforbruk (kWh/mnd)';
+      input.placeholder = 'f.eks. 1500';
+    }
+  }
+
+  function beregnStrom() {
+    var mode = document.getElementById('forbrukMode').value;
+    var kwhInput = parseFloat(document.getElementById('kwh').value) || 0;
+    var kwhMnd = mode === 'aar' ? kwhInput / 12 : kwhInput;
+
+    var spot = parseFloat(document.getElementById('spotpris').value) || 0;    // øre/kWh
+    var nett = parseFloat(document.getElementById('nettleie').value) || 0;    // øre/kWh
+    var fast = parseFloat(document.getElementById('fastledd').value) || 0;    // kr/mnd
+    var paaslagOere = parseFloat(document.getElementById('paaslagSelect').value) || 0;
+
+    if (kwhMnd <= 0) { alert('Fyll inn strømforbruk.'); return; }
+    if (spot <= 0 && nett <= 0) { alert('Fyll inn strømpris og/eller nettleie.'); return; }
+
+    var totalOere = spot + nett + paaslagOere;  // øre/kWh
+    var energikostMnd = kwhMnd * (totalOere / 100); // kr
+    var totalUtenMva = energikostMnd + fast;
+    var totalMedMva = totalUtenMva * 1.25;
+    var aarMedMva = totalMedMva * 12;
+
+    document.getElementById('resMndKwh').textContent = Math.round(kwhMnd).toLocaleString('nb-NO') + ' kWh';
+    document.getElementById('resMndKr').textContent = fmt(totalUtenMva);
+    document.getElementById('resMndMva').textContent = fmt(totalMedMva);
+    document.getElementById('resAarMva').textContent = fmt(aarMedMva);
+
+    var prisPrkwh = (totalOere / 100 * 1.25).toFixed(2);
+    document.getElementById('resNote').innerHTML =
+      '<strong>Din totalpris:</strong> ca. ' + prisPrkwh + ' kr/kWh (inkl. mva.) · ' +
+      '<strong>Årsforbruk:</strong> ca. ' + Math.round(kwhMnd * 12).toLocaleString('nb-NO') + ' kWh';
+
+    document.getElementById('res').classList.add('vis');
+    beregnApparater();
+  }
+
+  buildApparatListe();
+  beregnApparater();
+</script>
+
+</body>
+</html>
