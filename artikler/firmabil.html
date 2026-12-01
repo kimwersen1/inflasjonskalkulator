@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Firmabil 2026 – Skatt, Fordelsbeskatning og Kalkulator | Inflasjonskalkulator.no</title>
+  <meta name="description" content="Komplett guide til firmabil og skatt 2026: fordelsbeskatning kalkulator, listepris-regler, el-bil fordeler og hva firmabil egentlig koster deg i skatt.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/firmabil">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Firmabil 2026 – Skatt, Fordelsbeskatning og Kalkulator",
+    "description": "Alt om firmabil og skatt i Norge 2026: slik beregnes fordelsbeskatning, listepris-regler, el-bil fordeler og interaktiv kalkulator.",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+    "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no", "logo": {"@type": "ImageObject", "url": "https://inflasjonskalkulator.no/favicon.ico"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://inflasjonskalkulator.no/artikler/firmabil"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Hva er fordelsbeskatning av firmabil?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Fordelsbeskatning av firmabil betyr at du som ansatt betaler inntektsskatt på en beregnet fordel av å disponere arbeidsgivers bil privat. Fordelen settes til en prosent av bilens listepris som ny: 30 % av de første 338 800 kr og 20 % av verdien over det. Beregnet fordel legges til lønnen din og beskattes med din marginale skattesats (typisk 22–47 %)."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er listeprisen på en firmabil?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Listeprisen er bilens offisielle norske pris som ny med standardutstyr, slik den sto i prislisten den dagen bilen ble registrert. Listeprisen inkluderer engangsavgift og mva, men ikke ekstrautstyr som ikke er med i standardpakken. Det er denne prisen – ikke bilens nåværende markedsverdi – som brukes som grunnlag for fordelsbeskatning gjennom hele eiertiden."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er satsen for fordelsbeskatning av firmabil i 2026?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Fordel av firmabil fastsettes til 30 % av bilens listepris som ny for de første 338 800 kr, og 20 % av det overskytende. For en firmabil med listepris 450 000 kr beregnes fordelen slik: 338 800 × 30 % = 101 640 kr + (450 000 − 338 800) × 20 % = 22 240 kr. Total fordel: 123 880 kr, som skattlegges som lønn."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er fordelen med el-firmabil vs. bensin/diesel firmabil?",
+        "acceptedAnswer": {"@type": "Answer", "text": "For elbiler og ladbare hybrider reduseres listeprisen for fordelsbeskatning med et fast beløp (nedslagsbeløp) per 2026. Dette gjør at beregnet fordel – og dermed skatten du betaler – blir lavere for el-firmabil enn for fossile biler med samme listepris. I tillegg slipper el-firmabileier (og arbeidsgiver) engangsavgift, noe som gjør anskaffelsesprisen lavere."}
+      },
+      {
+        "@type": "Question",
+        "name": "Kan jeg trekke fra kjøring mellom hjem og jobb med firmabil?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Nei. Reisefradraget (pendlerfradraget) gjelder kun for kjøring med privatbil. Hvis du bruker firmabil til og fra jobb, får du ikke reisefradrag for den strekningen. Du betaler fordelsbeskatning av bilen i stedet, som dekker skattleggingen av den private fordelen, inkludert kjøring mellom hjem og arbeid."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva lønner seg – firmabil eller privat bil med godtgjørelse?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Det avhenger av kjøremengde, biltype og lønnsnivå. Med høy privat kjøring (over 15 000–20 000 km/år privat) er firmabil gjerne gunstig, spesielt for dyre biler der du ville betalt mer i renter, avskrivning og driftsutgifter med privatbil. Med lav privat kjøring og moderat bil kan bilgodtgjørelse (skattefri opp til 4,20 kr/km) lønne seg bedre. Bruk kalkulatoren over til å sammenligne begge alternativene."}
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --rose:#be123c;
+      --rose-dark:#881337;
+      --rose-mid:#e11d48;
+      --rose-light:#fff1f2;
+      --rose-border:#fecdd3;
+      --text:#1a1a1a;
+      --text-secondary:#555;
+      --bg:#fff;
+      --card-bg:#f9fafb;
+      --border:#e5e7eb;
+      --radius:12px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--bg);line-height:1.7;font-size:1rem}
+    a{color:var(--rose);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    .nav{background:var(--rose-dark);padding:.85rem 1.5rem;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
+    .nav a{color:#fff;font-size:.93rem;opacity:.85;transition:opacity .2s}
+    .nav a:hover{opacity:1;text-decoration:none}
+    .nav a.brand{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;opacity:1}
+
+    .hero{background:linear-gradient(135deg,var(--rose-dark) 0%,var(--rose-mid) 100%);color:#fff;padding:3rem 1.5rem 2.5rem;text-align:center}
+    .hero .tag{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:20px;font-size:.8rem;font-weight:600;padding:.3rem .9rem;margin-bottom:1rem;letter-spacing:.03em}
+    .hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.2;margin-bottom:.75rem}
+    .hero p{font-size:1.05rem;opacity:.9;max-width:600px;margin:0 auto 1.5rem}
+    .hero .meta{font-size:.85rem;opacity:.7}
+
+    .container{max-width:800px;margin:0 auto;padding:0 1rem}
+    .content{padding:2.5rem 0 3rem}
+
+    .faktaboks{background:var(--rose-light);border:1.5px solid var(--rose-border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin-bottom:2.5rem}
+    .faktaboks h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;color:var(--rose-dark);margin-bottom:1rem}
+    .fakta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.85rem}
+    .fakta-item{background:#fff;border-radius:8px;padding:.85rem 1rem;border:1px solid var(--rose-border)}
+    .fakta-item .label{font-size:.78rem;font-weight:600;color:var(--rose);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+    .fakta-item .value{font-size:1.1rem;font-weight:700;color:var(--rose-dark)}
+    .fakta-item .note{font-size:.78rem;color:var(--text-secondary);margin-top:.15rem}
+
+    .kalkulator{background:var(--card-bg);border:1.5px solid var(--rose-border);border-radius:var(--radius);padding:1.75rem;margin:2rem 0}
+    .kalkulator h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.2rem;color:var(--rose-dark);margin-bottom:.5rem}
+    .kalkulator p{font-size:.9rem;color:var(--text-secondary);margin-bottom:1.25rem}
+    .input-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+    .input-group{display:flex;flex-direction:column;gap:.35rem}
+    .input-group label{font-size:.85rem;font-weight:600;color:var(--text)}
+    .input-group input, .input-group select{border:1.5px solid var(--border);border-radius:8px;padding:.6rem .9rem;font-size:.95rem;font-family:'DM Sans',sans-serif;transition:border-color .2s;width:100%;background:#fff}
+    .input-group input:focus, .input-group select:focus{outline:none;border-color:var(--rose-mid)}
+    .input-hint{font-size:.78rem;color:var(--text-secondary);margin-top:.2rem}
+    .btn-calc{background:var(--rose);color:#fff;border:none;border-radius:8px;padding:.75rem 2rem;font-size:1rem;font-weight:600;font-family:'DM Sans',sans-serif;cursor:pointer;transition:background .2s;width:100%;margin-top:.5rem}
+    .btn-calc:hover{background:var(--rose-dark)}
+    .resultat{background:var(--rose-light);border:1.5px solid var(--rose-border);border-radius:8px;padding:1.25rem;margin-top:1.25rem;display:none}
+    .resultat.vis{display:block}
+    .res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.85rem}
+    .res-card{background:#fff;border-radius:8px;padding:.85rem 1rem;border:1px solid var(--rose-border);text-align:center}
+    .rc-label{font-size:.75rem;font-weight:600;color:var(--rose);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.4rem}
+    .rc-val{font-size:1.3rem;font-weight:800;color:var(--rose-dark)}
+    .rc-sub{font-size:.78rem;color:var(--text-secondary);margin-top:.2rem}
+    .res-note{font-size:.85rem;color:var(--text-secondary);margin-top:.9rem;padding-top:.75rem;border-top:1px solid var(--rose-border)}
+    .res-note strong{color:var(--rose-dark)}
+
+    .section{margin-bottom:2.5rem}
+    .section h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:var(--rose-dark);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:2px solid var(--rose-border)}
+    .section h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1.05rem;color:var(--rose);margin:1.25rem 0 .6rem}
+    .section p{margin-bottom:.9rem;color:var(--text)}
+    .section ul{padding-left:1.4rem;margin-bottom:.9rem}
+    .section li{margin-bottom:.4rem}
+
+    .tbl-wrap{overflow-x:auto;margin:1rem 0}
+    table{width:100%;border-collapse:collapse;font-size:.93rem}
+    thead{background:var(--rose);color:#fff}
+    th{padding:.7rem 1rem;text-align:left;font-weight:600}
+    td{padding:.6rem 1rem;border-bottom:1px solid var(--border)}
+    tr:last-child td{border-bottom:none}
+    tr:nth-child(even) td{background:var(--rose-light)}
+    .hl{background:var(--rose-light)!important;font-weight:700}
+    .pos{color:#059669;font-weight:600}
+    .neg{color:#dc2626;font-weight:600}
+    .strong{font-weight:700}
+
+    .info-box{background:var(--rose-light);border-left:4px solid var(--rose-mid);border-radius:0 8px 8px 0;padding:1rem 1.25rem;margin:1.25rem 0;font-size:.93rem}
+    .info-box strong{color:var(--rose-dark)}
+
+    .eksempel{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.5rem;margin:1.25rem 0}
+    .eksempel h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--rose-dark);margin-bottom:.75rem}
+    .eks-steg{display:flex;flex-direction:column;gap:.5rem}
+    .eks-rad{display:flex;justify-content:space-between;align-items:center;padding:.4rem .5rem;border-radius:6px;font-size:.93rem}
+    .eks-rad:nth-child(even){background:rgba(0,0,0,.03)}
+    .eks-rad.sum{background:var(--rose-light);font-weight:700;border:1px solid var(--rose-border);margin-top:.4rem}
+    .eks-rad span:first-child{color:var(--text-secondary)}
+    .eks-rad span:last-child{font-weight:600;color:var(--rose-dark)}
+    .eks-rad.sum span{color:var(--rose-dark)}
+
+    .faq{margin-top:2.5rem}
+    .faq h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:var(--rose-dark);margin-bottom:1.25rem;padding-bottom:.5rem;border-bottom:2px solid var(--rose-border)}
+    details{border:1px solid var(--border);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden}
+    summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:.5rem;background:var(--card-bg)}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:'＋';font-size:1.1rem;color:var(--rose);flex-shrink:0}
+    details[open] summary::after{content:'－'}
+    details[open] summary{background:var(--rose-light)}
+    .faq-body{padding:1rem 1.25rem;font-size:.95rem;color:var(--text)}
+    .faq-body p{margin-bottom:.6rem}
+
+    .relatert{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin-top:2.5rem}
+    .relatert h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.06em;margin-bottom:1rem}
+    .rl{display:flex;flex-wrap:wrap;gap:.6rem}
+    .rl a{background:#fff;border:1.5px solid var(--border);border-radius:20px;padding:.4rem 1rem;font-size:.88rem;font-weight:500;color:var(--text);transition:border-color .2s,color .2s}
+    .rl a:hover{border-color:var(--rose-mid);color:var(--rose);text-decoration:none}
+
+    footer{background:var(--rose-dark);color:rgba(255,255,255,.75);text-align:center;padding:1.5rem;font-size:.85rem;margin-top:3rem}
+    footer a{color:rgba(255,255,255,.85)}
+
+    @media(max-width:600px){
+      .input-row{grid-template-columns:1fr}
+      .fakta-grid{grid-template-columns:1fr 1fr}
+      .res-grid{grid-template-columns:1fr 1fr}
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="/" class="brand">💹 Inflasjonskalkulator.no</a>
+  <a href="/kalkulatorer">Alle kalkulatorer</a>
+  <a href="/artikler/">Artikler</a>
+</nav>
+
+<div class="hero">
+  <div class="container">
+    <div class="tag">Skatt &amp; Bil</div>
+    <h1>Firmabil 2026 – Skatt og Fordelsbeskatning</h1>
+    <p>Hva koster firmabilen deg i skatt? Beregn fordelsbeskatningen din, forstå listepris-reglene og sammenlign firmabil mot bilgodtgjørelse.</p>
+    <div class="meta">Oppdatert desember 2026 · Skatteetaten regler 2026</div>
+  </div>
+</div>
+
+<div class="container">
+<div class="content">
+
+  <!-- FAKTABOKS -->
+  <div class="faktaboks">
+    <h2>🚗 Firmabil 2026 – nøkkeltall</h2>
+    <div class="fakta-grid">
+      <div class="fakta-item">
+        <div class="label">Sats – opp til 338 800 kr</div>
+        <div class="value">30 %</div>
+        <div class="note">Av bilens listepris som ny</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Sats – over 338 800 kr</div>
+        <div class="value">20 %</div>
+        <div class="note">Av den overskytende listeprisen</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Listeprisen brukes</div>
+        <div class="value">Alltid</div>
+        <div class="note">Uavhengig av bilens alder eller verdi</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Skattlegging</div>
+        <div class="value">Som lønn</div>
+        <div class="note">Fordel beskattes med marginalskatt</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KALKULATOR -->
+  <div class="kalkulator">
+    <h2>🧮 Firmabil skatt-kalkulator 2026</h2>
+    <p>Beregn hva firmabilen koster deg i skatt per år basert på bilens listepris og din skattesats.</p>
+
+    <div class="input-row">
+      <div class="input-group">
+        <label for="listepris">Bilens listepris som ny (kr)</label>
+        <input type="number" id="listepris" placeholder="f.eks. 450000" min="0">
+        <div class="input-hint">Pris fra ny med standardutstyr, inkl. mva og engangsavgift</div>
+      </div>
+      <div class="input-group">
+        <label for="biltype">Biltype</label>
+        <select id="biltype">
+          <option value="normal">Bensin/diesel/hybrid</option>
+          <option value="el">Elbil (nedsatt fordel)</option>
+        </select>
+        <div class="input-hint">Elbiler har lavere beregnet fordel</div>
+      </div>
+    </div>
+    <div class="input-row">
+      <div class="input-group">
+        <label for="skattesats">Din marginale skattesats</label>
+        <select id="skattesats">
+          <option value="0.22">22 % (inntekt under ca. 206 400 kr)</option>
+          <option value="0.3178" selected>31,78 % (inntekt 206 400–292 850 kr)</option>
+          <option value="0.3378">33,78 % (inntekt 292 850–670 000 kr)</option>
+          <option value="0.4378">43,78 % (inntekt 670 000–937 900 kr)</option>
+          <option value="0.4678">46,78 % (inntekt over 937 900 kr)</option>
+        </select>
+      </div>
+    </div>
+
+    <button class="btn-calc" onclick="beregnFirmabil()">Beregn firmabil-skatt</button>
+
+    <div class="resultat" id="res">
+      <div class="res-grid">
+        <div class="res-card">
+          <div class="rc-label">Beregnet fordel</div>
+          <div class="rc-val" id="resFordel">–</div>
+          <div class="rc-sub">Legges til inntekt</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">Skatt per år</div>
+          <div class="rc-val" id="resSkatt">–</div>
+          <div class="rc-sub">Ekstra skatt du betaler</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">Skatt per måned</div>
+          <div class="rc-val" id="resMnd">–</div>
+          <div class="rc-sub">Gjennomsnitt per måned</div>
+        </div>
+      </div>
+      <div class="res-note" id="resNote"></div>
+    </div>
+  </div>
+
+  <!-- FORDELSBESKATNING -->
+  <div class="section">
+    <h2>Slik fungerer fordelsbeskatning av firmabil</h2>
+    <p>Når du disponerer arbeidsgivers bil til privat kjøring, betaler du inntektsskatt på en beregnet fordel. Fordelen fastsettes som en prosentandel av bilens <strong>listepris som ny</strong> – uavhengig av bilens alder, markedsverdi eller faktisk privat bruk.</p>
+
+    <h3>Formel for beregnet fordel (2026)</h3>
+    <p>Fordelen beregnes som:</p>
+    <ul>
+      <li><strong>30 %</strong> av de første <strong>338 800 kr</strong> av listeprisen</li>
+      <li><strong>20 %</strong> av listeprisen som overstiger 338 800 kr</li>
+    </ul>
+
+    <div class="eksempel">
+      <h3>📌 Eksempel 1: Firmabil med listepris 350 000 kr</h3>
+      <div class="eks-steg">
+        <div class="eks-rad">
+          <span>30 % av 338 800 kr</span>
+          <span>101 640 kr</span>
+        </div>
+        <div class="eks-rad">
+          <span>20 % av (350 000 − 338 800) = 11 200 kr</span>
+          <span>2 240 kr</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Beregnet fordel (legges til lønn)</span>
+          <span>103 880 kr</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Ekstra skatt (marginalskatt 33,78 %)</span>
+          <span>35 090 kr/år</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Ekstra skatt per måned</span>
+          <span>2 924 kr/mnd</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="eksempel">
+      <h3>📌 Eksempel 2: Firmabil med listepris 650 000 kr</h3>
+      <div class="eks-steg">
+        <div class="eks-rad">
+          <span>30 % av 338 800 kr</span>
+          <span>101 640 kr</span>
+        </div>
+        <div class="eks-rad">
+          <span>20 % av (650 000 − 338 800) = 311 200 kr</span>
+          <span>62 240 kr</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Beregnet fordel (legges til lønn)</span>
+          <span>163 880 kr</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Ekstra skatt (marginalskatt 43,78 %)</span>
+          <span>71 747 kr/år</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Ekstra skatt per måned</span>
+          <span>5 979 kr/mnd</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LISTEPRIS-TABELL -->
+  <div class="section">
+    <h2>Firmabil-skattetabell 2026</h2>
+    <p>Tabellen nedenfor viser beregnet fordel og estimert skattekostnad for vanlige listepriser, basert på 33,78 % marginalskatt (gjennomsnittlig lønnsmottaker).</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Listepris (ny)</th>
+            <th>Beregnet fordel</th>
+            <th>Skatt/år (33,78 %)</th>
+            <th>Skatt/mnd</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>200 000 kr</td><td>60 000 kr</td><td>20 268 kr</td><td>1 689 kr</td></tr>
+          <tr><td>300 000 kr</td><td>90 000 kr</td><td>30 402 kr</td><td>2 534 kr</td></tr>
+          <tr><td>338 800 kr</td><td>101 640 kr</td><td>34 334 kr</td><td>2 861 kr</td></tr>
+          <tr><td>400 000 kr</td><td>113 880 kr</td><td>38 468 kr</td><td>3 206 kr</td></tr>
+          <tr><td>500 000 kr</td><td>133 880 kr</td><td>45 224 kr</td><td>3 769 kr</td></tr>
+          <tr><td>600 000 kr</td><td>153 880 kr</td><td>51 981 kr</td><td>4 332 kr</td></tr>
+          <tr><td>700 000 kr</td><td>173 880 kr</td><td>58 737 kr</td><td>4 895 kr</td></tr>
+          <tr><td>800 000 kr</td><td>193 880 kr</td><td>65 494 kr</td><td>5 458 kr</td></tr>
+          <tr><td>1 000 000 kr</td><td>233 880 kr</td><td>79 005 kr</td><td>6 584 kr</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:.85rem;color:var(--text-secondary)">Merk: Tabellen bruker 33,78 % marginalskatt. Din sats avhenger av total inntekt. Faktisk skatt kan variere.</p>
+  </div>
+
+  <!-- ELBIL -->
+  <div class="section">
+    <h2>Elbil som firmabil – fordeler og regler 2026</h2>
+    <p>Elbiler og ladbare hybrider er skjermet mot noen av kostnadene ved firmabel, men fordelene er gradvis blitt redusert de siste årene.</p>
+
+    <h3>Redusert fordelsbeskatning for elbiler</h3>
+    <p>For elbiler med listepris under en viss grense reduseres den beregnede fordelen. Regjeringen har justert elbil-fordelen gradvis. I 2026 benyttes:</p>
+    <ul>
+      <li>Redusert fordel basert på listeprisen minus et fastsatt nedslagsbeløp (se Skatteetatens aktuelle regler)</li>
+      <li>Fordelsbeskatningen er ikke lenger 0 % slik den var tidligere, men er fremdeles gunstigere enn fossile biler</li>
+    </ul>
+
+    <div class="info-box">
+      <strong>⚡ Sjekk aktuell elbil-sats:</strong> Regjeringen endrer el-bil-reglene hyppig. For den eksakte nedslagsbeløpet og satsene som gjelder per 1. januar 2026, sjekk skatteetaten.no eller bruk kalkulatoren over og velg «Elbil».
+    </div>
+
+    <h3>Andre fordeler med el-firmabil</h3>
+    <ul>
+      <li>Lavere engangsavgift for arbeidsgiver ved anskaffelse</li>
+      <li>Lavere driftsutgifter (strøm vs. drivstoff)</li>
+      <li>Noen kommuner gir elbiler gratis eller redusert parkering og bompenger</li>
+      <li>Ladning hjemme dekket av arbeidsgiver er i utgangspunktet skattefritt opp til visse grenser</li>
+    </ul>
+  </div>
+
+  <!-- FIRMABIL VS GODTGJØRELSE -->
+  <div class="section">
+    <h2>Firmabil vs. bilgodtgjørelse – hva lønner seg?</h2>
+    <p>Det store spørsmålet for de fleste: er firmabel bedre enn å bruke privatbil og få kilometerstatning?</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Faktor</th>
+            <th>Firmabil</th>
+            <th>Privat bil + godtgjørelse</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Skattlegging</td>
+            <td>Fordelsbeskatning av listepris</td>
+            <td>Skattefri km-godtgjørelse opp til 4,20 kr/km</td>
+          </tr>
+          <tr>
+            <td>Bilkostnad</td>
+            <td>Arbeidsgiver betaler alt</td>
+            <td>Du betaler kjøp, forsikring, service</td>
+          </tr>
+          <tr>
+            <td>Reisefradrag</td>
+            <td class="neg">Nei – ikke tilgjengelig</td>
+            <td class="pos">Ja – opp til 97 000 kr/år</td>
+          </tr>
+          <tr>
+            <td>Høy privat kjøring</td>
+            <td class="pos">Gunstig – betaler fast skatt</td>
+            <td class="neg">Dyrere – godtgjørelse kun for jobb-kjøring</td>
+          </tr>
+          <tr>
+            <td>Lav privat kjøring</td>
+            <td class="neg">Betaler full skatt uansett</td>
+            <td class="pos">Gunstig – liten kostnad</td>
+          </tr>
+          <tr>
+            <td>Dyr bil (over 500k)</td>
+            <td class="pos">Effektivt subsidiert</td>
+            <td class="neg">Stor privatøkonomisk kostnad</td>
+          </tr>
+          <tr>
+            <td>Enkel økonomi</td>
+            <td class="pos">Enkelt – én fast kostnad</td>
+            <td class="neg">Mer administrasjon – kjørebok</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="info-box">
+      <strong>💡 Tommelfingerregel:</strong> Firmabil er ofte gunstig hvis du kjører mye privat (15 000+ km/år), ønsker en dyrere bil du ellers ikke hadde råd til, eller ikke vil bruke reisefradrag. Bilgodtgjørelse er bedre med lav privat kjøring og moderat bil.
+    </div>
+  </div>
+
+  <!-- PRAKTISK GUIDE -->
+  <div class="section">
+    <h2>Praktisk guide – firmabil i skattemeldingen</h2>
+
+    <h3>Rapportering via lønnsseddel</h3>
+    <p>Fordelen av firmabil rapporteres av arbeidsgiver i a-meldingen og legges automatisk til i din inntekt i skattemeldingen. Du trenger normalt ikke gjøre noe selv – det trekkes forskuddsskatt av fordelen løpende gjennom lønnen.</p>
+
+    <h3>Kjørebok – nødvendig?</h3>
+    <p>Kjørebok er ikke påbudt, men anbefales sterkt. Hvis du kun bruker bilen til jobbkjøring (ingen privat bruk), trenger du kjørebok som dokumentasjon for å slippe fordelsbeskatning. Uten kjørebok regnes bilen automatisk som å ha privat bruk.</p>
+
+    <h3>Yrkeskjøring med firmabil</h3>
+    <p>Kjøring mellom fast arbeidssted og hjem regnes som privat kjøring. Kjøring direkte mellom kunder, møter og arbeidsoppdrag regnes som yrkeskjøring. Bare yrkeskjøring kan brukes som argument mot fordelsbeskatning.</p>
+
+    <h3>Skal du si opp firmabilen?</h3>
+    <p>Hvis du leverer tilbake firmabilen midt i et år, avsluttes fordelsbeskatningen den datoen du leverer bilen. Arbeidsgiver korrigerer a-meldingen tilsvarende.</p>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq">
+    <h2>Ofte stilte spørsmål om firmabil</h2>
+
+    <details>
+      <summary>Hva er fordelsbeskatning av firmabil?</summary>
+      <div class="faq-body">
+        <p>Fordelsbeskatning betyr at du betaler inntektsskatt på en beregnet fordel av å bruke arbeidsgivers bil privat. Fordelen fastsettes som 30 % av bilens listepris opp til 338 800 kr og 20 % av verdien over det. Beregnet fordel legges til lønnen og beskattes med din marginale skattesats.</p>
+        <p>For en bil med listepris 400 000 kr vil fordelen være 113 880 kr per år, og med 33,78 % marginalskatt betaler du ca. 38 500 kr ekstra i skatt.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva er listeprisen og hvorfor gjelder den for alltid?</summary>
+      <div class="faq-body">
+        <p>Listeprisen er bilens offisielle norske pris som ny. Det er prisen fra prislisten den dagen bilen ble registrert, inkludert engangsavgift og mva – men ikke ekstrautstyr utenfor standardpakken. Selv om bilen er 10 år gammel og verdt lite, brukes listeprisen som ny som grunnlag for fordelsbeskatning. Dette betyr at en eldre firmabil med høy listepris fremdeles har høy fordelsbeskatning.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva er satsen for fordelsbeskatning av firmabil i 2026?</summary>
+      <div class="faq-body">
+        <p>Satsen er 30 % for de første 338 800 kr av listeprisen og 20 % for det overskytende. Eksempel: listepris 500 000 kr → fordel = (338 800 × 30 %) + (161 200 × 20 %) = 101 640 + 32 240 = 133 880 kr. Denne fordelen beskattes som vanlig lønn med din marginale skattesats.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Er elbil-firmabil gunstigere skattemessig?</summary>
+      <div class="faq-body">
+        <p>Ja, elbiler har en redusert beregnet fordel sammenlignet med fossile biler. Regjeringen fastsetter et nedslagsbeløp som trekkes fra listeprisen før fordelen beregnes. Fordelen er blitt gradvis redusert de siste årene, men elbil er fremdeles billigere i fordelsbeskatning enn en tilsvarende fossil bil med samme listepris. Se skatteetaten.no for gjeldende nedslagsbeløp for 2026.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Kan jeg trekke fra kjøring mellom hjem og jobb med firmabil?</summary>
+      <div class="faq-body">
+        <p>Nei. Reisefradraget (pendlerfradraget) gjelder kun for kjøring med privatbil. Bruker du firmabil til og fra jobb, får du ikke reisefradrag for den strekningen. Firmabel dekker jo den skattemessige behandlingen av den private fordelen, inkludert kjøring mellom hjem og jobb, gjennom fordelsbeskatningen.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva lønner seg – firmabil eller privat bil med godtgjørelse?</summary>
+      <div class="faq-body">
+        <p>Det avhenger av tre faktorer: (1) Kjøremengde privat – høy kjøring favoriserer firmabil. (2) Bilens verdi – dyr bil gjør firmabel relativt sett billigere. (3) Reisefradrag – bruker du mye på pendling, mister du fradraget med firmabil. Som en grov tommelfingerregel: over 15 000 km privat kjøring per år og dyr bil → firmabil. Under 10 000 km privat og rimeligere bil → privat bil med godtgjørelse.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- RELATERT -->
+  <div class="relatert">
+    <h2>Relaterte kalkulatorer og artikler</h2>
+    <div class="rl">
+      <a href="/skattekalkulator">Skattekalkulator 2026</a>
+      <a href="/nettolønn-kalkulator">Nettolønn-kalkulator</a>
+      <a href="/artikler/reisefradrag">Reisefradrag 2026</a>
+      <a href="/artikler/kilometergodtgjorelse">Kilometergodtgjørelse 2026</a>
+      <a href="/kjøregodtgjørelse-kalkulator">Kjøregodtgjørelse-kalkulator</a>
+      <a href="/artikler/arbeidsgiveravgift">Arbeidsgiveravgift 2026</a>
+      <a href="/artikler/skatteoppgjor-2026">Skatteoppgjøret 2026</a>
+      <a href="/artikler/skattekort-guide">Skattekort-guide</a>
+    </div>
+  </div>
+
+</div><!-- /content -->
+</div><!-- /container -->
+
+<footer>
+  <p>© 2026 Inflasjonskalkulator.no · <a href="/personvern">Personvern</a></p>
+  <p style="margin-top:.4rem;font-size:.8rem;opacity:.7">Informasjonen er kun veiledende. Konsulter Skatteetaten eller en skatteekspert for bindende svar.</p>
+</footer>
+
+<script>
+  function fmt(n) {
+    return Math.round(n).toLocaleString('nb-NO') + ' kr';
+  }
+
+  function beregnFirmabil() {
+    var listepris = parseFloat(document.getElementById('listepris').value) || 0;
+    var biltype = document.getElementById('biltype').value;
+    var skattesats = parseFloat(document.getElementById('skattesats').value);
+
+    if (listepris <= 0) {
+      alert('Vennligst fyll inn bilens listepris.');
+      return;
+    }
+
+    var GRENSE = 338800;
+    var EL_NEDSLAG = 50000; // Approx nedslagsbeløp for elbil 2026 (veiledende)
+
+    var beregningspris = listepris;
+    var elNote = '';
+
+    if (biltype === 'el') {
+      beregningspris = Math.max(0, listepris - EL_NEDSLAG);
+      elNote = ' (elbil: listeprisen er redusert med ca. ' + fmt(EL_NEDSLAG) + ' nedslagsbeløp)';
+    }
+
+    var fordel;
+    if (beregningspris <= GRENSE) {
+      fordel = beregningspris * 0.30;
+    } else {
+      fordel = GRENSE * 0.30 + (beregningspris - GRENSE) * 0.20;
+    }
+
+    var skattAar = fordel * skattesats;
+    var skattMnd = skattAar / 12;
+
+    document.getElementById('resFordel').textContent = fmt(fordel);
+    document.getElementById('resSkatt').textContent = fmt(skattAar);
+    document.getElementById('resMnd').textContent = fmt(skattMnd);
+
+    var satsStr = (skattesats * 100).toFixed(2) + ' %';
+    document.getElementById('resNote').innerHTML =
+      '<strong>Beregning:</strong> Listepris ' + fmt(listepris) + elNote +
+      '. Fordel = ' + fmt(fordel) + '. Skatt = ' + fmt(fordel) + ' × ' + satsStr + ' = ' + fmt(skattAar) + '/år.';
+
+    document.getElementById('res').classList.add('vis');
+  }
+</script>
+
+</body>
+</html>
