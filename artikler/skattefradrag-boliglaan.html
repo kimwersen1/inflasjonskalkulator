@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skattefradrag Boliglån 2026 – Rentefradrag Kalkulator | Inflasjonskalkulator.no</title>
+  <meta name="description" content="Komplett guide til skattefradrag på boliglån 2026: beregn rentefradraget ditt, forstå 22%-regelen og se hva du sparer i skatt på boliglånsrentene.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/skattefradrag-boliglaan">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Skattefradrag Boliglån 2026 – Rentefradrag Kalkulator og Guide",
+    "description": "Rentefradraget gir deg 22 % skattefordel på boliglånsrentene. Se hva du sparer, og bruk vår interaktive kalkulator for å beregne ditt skattefradrag i 2026.",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+    "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no", "logo": {"@type": "ImageObject", "url": "https://inflasjonskalkulator.no/favicon.ico"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://inflasjonskalkulator.no/artikler/skattefradrag-boliglaan"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Hva er skattefradrag på boliglån?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Skattefradrag på boliglån (rentefradraget) betyr at du trekker fra rentekostnadene dine i skattemeldingen. Staten dekker 22 % av renteutgiftene dine gjennom redusert skatt. Betaler du 100 000 kr i renter på boliglånet, sparer du 22 000 kr i skatt – rentene koster deg reelt sett bare 78 000 kr."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hvor mye er skattefradraget på boliglån i 2026?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Skattesatsen for kapitalinntekt er 22 % i 2026. Det betyr at rentefradraget gir deg 22 øre tilbake per krone du betaler i renter. Betaler du 150 000 kr i årsrenter, sparer du 33 000 kr i skatt. Fradraget beregnes automatisk i skattemeldingen og kommer tilbake som skatterefusjon eller reduserer skyldig skatt."}
+      },
+      {
+        "@type": "Question",
+        "name": "Gjelder rentefradraget alle lån?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Rentefradraget gjelder alle lån med rentekostnader – boliglån, forbrukslån, studielån, billån og kredittkortgjeld. Det er ingen begrensning på hva slånet er tatt opp til. Men kun faktisk betalte renter gir fradrag – ikke avdrag eller gebyrer. Rentefradraget er en av de mest verdifulle skattefordelene for privatpersoner i Norge."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hvem får skattefradrag på boliglån?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Alle som betaler renter på lån og er skattepliktige til Norge har rett på rentefradrag. Det gjelder uavhengig av om du eier boligen selv eller leier ut. Også samboe og ektefeller som eier bolig sammen fordeler rentefradraget mellom seg etter eierandel (eller annen avtalt fordeling). Rentefradraget er ikke behovsprøvd – alle med lånerenter får det."}
+      },
+      {
+        "@type": "Question",
+        "name": "Skjer fradraget automatisk i skattemeldingen?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Ja, i de fleste tilfeller er rentefradraget allerede forhåndsutfylt i skattemeldingen. Banken rapporterer rentene direkte til Skatteetaten. Du bør likevel kontrollere beløpene og sørge for at alle lån er med – særlig hvis du har lån i flere banker, lån i utlandet, eller privatlån som ikke rapporteres automatisk."}
+      },
+      {
+        "@type": "Question",
+        "name": "Kan ektefeller fordele rentefradraget mellom seg?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Ja, ektefeller kan fritt fordele rentefradraget mellom seg i skattemeldingen, uavhengig av hvem som faktisk har betalt rentene. Dette er nyttig dersom den ene ektefellen har høyere inntekt og dermed mer nytte av fradraget. Samboe kan også dele fradraget, men da må de eie boligen i fellesskap og fordele etter eierandel eller annen skriftlig avtale."}
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --orange:#c2410c;
+      --orange-dark:#7c2d12;
+      --orange-mid:#ea580c;
+      --orange-light:#fff7ed;
+      --orange-border:#fed7aa;
+      --text:#1a1a1a;
+      --text-secondary:#555;
+      --bg:#fff;
+      --card-bg:#f9fafb;
+      --border:#e5e7eb;
+      --radius:12px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--bg);line-height:1.7;font-size:1rem}
+    a{color:var(--orange);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    .nav{background:var(--orange-dark);padding:.85rem 1.5rem;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
+    .nav a{color:#fff;font-size:.93rem;opacity:.85;transition:opacity .2s}
+    .nav a:hover{opacity:1;text-decoration:none}
+    .nav a.brand{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;opacity:1}
+
+    .hero{background:linear-gradient(135deg,var(--orange-dark) 0%,var(--orange-mid) 100%);color:#fff;padding:3rem 1.5rem 2.5rem;text-align:center}
+    .hero .tag{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:20px;font-size:.8rem;font-weight:600;padding:.3rem .9rem;margin-bottom:1rem;letter-spacing:.03em}
+    .hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.2;margin-bottom:.75rem}
+    .hero p{font-size:1.05rem;opacity:.9;max-width:600px;margin:0 auto 1.5rem}
+    .hero .meta{font-size:.85rem;opacity:.7}
+
+    .container{max-width:800px;margin:0 auto;padding:0 1rem}
+    .content{padding:2.5rem 0 3rem}
+
+    .faktaboks{background:var(--orange-light);border:1.5px solid var(--orange-border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin-bottom:2.5rem}
+    .faktaboks h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;color:var(--orange-dark);margin-bottom:1rem}
+    .fakta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.85rem}
+    .fakta-item{background:#fff;border-radius:8px;padding:.85rem 1rem;border:1px solid var(--orange-border)}
+    .fakta-item .label{font-size:.78rem;font-weight:600;color:var(--orange);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+    .fakta-item .value{font-size:1.1rem;font-weight:700;color:var(--orange-dark)}
+    .fakta-item .note{font-size:.78rem;color:var(--text-secondary);margin-top:.15rem}
+
+    .kalkulator{background:var(--card-bg);border:1.5px solid var(--orange-border);border-radius:var(--radius);padding:1.75rem;margin:2rem 0}
+    .kalkulator h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.2rem;color:var(--orange-dark);margin-bottom:.5rem}
+    .kalkulator p{font-size:.9rem;color:var(--text-secondary);margin-bottom:1.25rem}
+    .input-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+    .input-group{display:flex;flex-direction:column;gap:.35rem}
+    .input-group label{font-size:.85rem;font-weight:600;color:var(--text)}
+    .input-group input, .input-group select{border:1.5px solid var(--border);border-radius:8px;padding:.6rem .9rem;font-size:.95rem;font-family:'DM Sans',sans-serif;transition:border-color .2s;width:100%;background:#fff}
+    .input-group input:focus, .input-group select:focus{outline:none;border-color:var(--orange-mid)}
+    .input-hint{font-size:.78rem;color:var(--text-secondary);margin-top:.2rem}
+    .btn-calc{background:var(--orange);color:#fff;border:none;border-radius:8px;padding:.75rem 2rem;font-size:1rem;font-weight:600;font-family:'DM Sans',sans-serif;cursor:pointer;transition:background .2s;width:100%;margin-top:.5rem}
+    .btn-calc:hover{background:var(--orange-dark)}
+    .resultat{background:var(--orange-light);border:1.5px solid var(--orange-border);border-radius:8px;padding:1.25rem;margin-top:1.25rem;display:none}
+    .resultat.vis{display:block}
+    .res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.85rem}
+    .res-card{background:#fff;border-radius:8px;padding:.85rem 1rem;border:1px solid var(--orange-border);text-align:center}
+    .rc-label{font-size:.75rem;font-weight:600;color:var(--orange);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.4rem}
+    .rc-val{font-size:1.3rem;font-weight:800;color:var(--orange-dark)}
+    .rc-sub{font-size:.78rem;color:var(--text-secondary);margin-top:.2rem}
+    .res-note{font-size:.85rem;color:var(--text-secondary);margin-top:.9rem;padding-top:.75rem;border-top:1px solid var(--orange-border)}
+    .res-note strong{color:var(--orange-dark)}
+
+    .section{margin-bottom:2.5rem}
+    .section h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:var(--orange-dark);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:2px solid var(--orange-border)}
+    .section h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1.05rem;color:var(--orange);margin:1.25rem 0 .6rem}
+    .section p{margin-bottom:.9rem;color:var(--text)}
+    .section ul{padding-left:1.4rem;margin-bottom:.9rem}
+    .section li{margin-bottom:.4rem}
+
+    .tbl-wrap{overflow-x:auto;margin:1rem 0}
+    table{width:100%;border-collapse:collapse;font-size:.93rem}
+    thead{background:var(--orange);color:#fff}
+    th{padding:.7rem 1rem;text-align:left;font-weight:600}
+    td{padding:.6rem 1rem;border-bottom:1px solid var(--border)}
+    tr:last-child td{border-bottom:none}
+    tr:nth-child(even) td{background:var(--orange-light)}
+    .hl{background:var(--orange-light)!important;font-weight:700}
+    .pos{color:#059669;font-weight:600}
+    .strong{font-weight:700}
+
+    .info-box{background:var(--orange-light);border-left:4px solid var(--orange-mid);border-radius:0 8px 8px 0;padding:1rem 1.25rem;margin:1.25rem 0;font-size:.93rem}
+    .info-box strong{color:var(--orange-dark)}
+    .warn-box{background:#fefce8;border-left:4px solid #ca8a04;border-radius:0 8px 8px 0;padding:1rem 1.25rem;margin:1.25rem 0;font-size:.93rem}
+    .warn-box strong{color:#78350f}
+
+    .eksempel{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.5rem;margin:1.25rem 0}
+    .eksempel h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--orange-dark);margin-bottom:.75rem}
+    .eks-steg{display:flex;flex-direction:column;gap:.5rem}
+    .eks-rad{display:flex;justify-content:space-between;align-items:center;padding:.4rem .5rem;border-radius:6px;font-size:.93rem}
+    .eks-rad:nth-child(even){background:rgba(0,0,0,.03)}
+    .eks-rad.sum{background:var(--orange-light);font-weight:700;border:1px solid var(--orange-border);margin-top:.4rem}
+    .eks-rad span:first-child{color:var(--text-secondary)}
+    .eks-rad span:last-child{font-weight:600;color:var(--orange-dark)}
+    .eks-rad.sum span{color:var(--orange-dark)}
+
+    .faq{margin-top:2.5rem}
+    .faq h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:var(--orange-dark);margin-bottom:1.25rem;padding-bottom:.5rem;border-bottom:2px solid var(--orange-border)}
+    details{border:1px solid var(--border);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden}
+    summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:.5rem;background:var(--card-bg)}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:'＋';font-size:1.1rem;color:var(--orange);flex-shrink:0}
+    details[open] summary::after{content:'－'}
+    details[open] summary{background:var(--orange-light)}
+    .faq-body{padding:1rem 1.25rem;font-size:.95rem;color:var(--text)}
+    .faq-body p{margin-bottom:.6rem}
+
+    .relatert{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin-top:2.5rem}
+    .relatert h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.06em;margin-bottom:1rem}
+    .rl{display:flex;flex-wrap:wrap;gap:.6rem}
+    .rl a{background:#fff;border:1.5px solid var(--border);border-radius:20px;padding:.4rem 1rem;font-size:.88rem;font-weight:500;color:var(--text);transition:border-color .2s,color .2s}
+    .rl a:hover{border-color:var(--orange-mid);color:var(--orange);text-decoration:none}
+
+    footer{background:var(--orange-dark);color:rgba(255,255,255,.75);text-align:center;padding:1.5rem;font-size:.85rem;margin-top:3rem}
+    footer a{color:rgba(255,255,255,.85)}
+
+    @media(max-width:600px){
+      .input-row{grid-template-columns:1fr}
+      .fakta-grid{grid-template-columns:1fr 1fr}
+      .res-grid{grid-template-columns:1fr 1fr}
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="/" class="brand">💹 Inflasjonskalkulator.no</a>
+  <a href="/kalkulatorer">Alle kalkulatorer</a>
+  <a href="/artikler/">Artikler</a>
+</nav>
+
+<div class="hero">
+  <div class="container">
+    <div class="tag">Boliglån &amp; Skatt</div>
+    <h1>Skattefradrag Boliglån 2026</h1>
+    <p>Rentefradraget gir deg 22 % av rentene tilbake som skattefordel. Beregn hva du sparer – og sjekk om fradraget ditt er riktig.</p>
+    <div class="meta">Oppdatert desember 2026 · Skatteetaten regler 2026</div>
+  </div>
+</div>
+
+<div class="container">
+<div class="content">
+
+  <!-- FAKTABOKS -->
+  <div class="faktaboks">
+    <h2>🏦 Rentefradrag 2026 – nøkkeltall</h2>
+    <div class="fakta-grid">
+      <div class="fakta-item">
+        <div class="label">Skattefradrag-sats</div>
+        <div class="value">22 %</div>
+        <div class="note">Av alle rentekostnader</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Reell rentekostnad</div>
+        <div class="value">78 %</div>
+        <div class="note">Staten dekker de resterende 22 %</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Gjelder</div>
+        <div class="value">Alle lån</div>
+        <div class="note">Boliglån, forbrukslån, billån, studielån</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Fordeles mellom</div>
+        <div class="value">Fritt</div>
+        <div class="note">Ektefeller kan velge fordeling</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KALKULATOR -->
+  <div class="kalkulator">
+    <h2>🧮 Rentefradrag-kalkulator 2026</h2>
+    <p>Beregn skattefordelen du får på boliglånsrentene dine. Oppgi lånebeløp og rente, eller totale rentekostnader direkte.</p>
+
+    <div class="input-row">
+      <div class="input-group">
+        <label for="beregningsMode">Beregningsmetode</label>
+        <select id="beregningsMode" onchange="toggleMode()">
+          <option value="laan">Fra lånebeløp og rente</option>
+          <option value="renter">Fra faktiske rentekostnader</option>
+        </select>
+      </div>
+      <div class="input-group" id="grpRentesats">
+        <label for="rentesats">Rente (% p.a.)</label>
+        <input type="number" id="rentesats" placeholder="f.eks. 5.5" step="0.1" min="0" max="30">
+      </div>
+    </div>
+    <div class="input-row">
+      <div class="input-group" id="grpLaan">
+        <label for="laanebel">Lånebeløp (kr)</label>
+        <input type="number" id="laanebel" placeholder="f.eks. 3500000" min="0">
+      </div>
+      <div class="input-group" id="grpRenter" style="display:none">
+        <label for="aarligRente">Faktiske rentekostnader per år (kr)</label>
+        <input type="number" id="aarligRente" placeholder="f.eks. 192500" min="0">
+      </div>
+      <div class="input-group">
+        <label for="skattesatsInput">Din skattesats (%)</label>
+        <select id="skattesatsInput">
+          <option value="22">22 % (standard kapitalinntekt)</option>
+        </select>
+        <div class="input-hint">Rentefradrag gis alltid med 22 % kapitalskattesats</div>
+      </div>
+    </div>
+
+    <button class="btn-calc" onclick="beregnRentefradrag()">Beregn rentefradrag</button>
+
+    <div class="resultat" id="res">
+      <div class="res-grid">
+        <div class="res-card">
+          <div class="rc-label">Årsrenter</div>
+          <div class="rc-val" id="resRenter">–</div>
+          <div class="rc-sub">Totale rentekostnader per år</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">Skattefordel (22 %)</div>
+          <div class="rc-val" id="resSkattefordel">–</div>
+          <div class="rc-sub">Du sparer dette i skatt</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">Netto rentekostnad</div>
+          <div class="rc-val" id="resNetto">–</div>
+          <div class="rc-sub">Etter skattefordelen</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">Effektiv rente etter skatt</div>
+          <div class="rc-val" id="resEffektiv">–</div>
+          <div class="rc-sub">Reell kostnad av lånet</div>
+        </div>
+      </div>
+      <div class="res-note" id="resNote"></div>
+    </div>
+  </div>
+
+  <!-- FORKLARING -->
+  <div class="section">
+    <h2>Hva er skattefradrag på boliglån?</h2>
+    <p>Rentefradraget (skattefradrag på boliglån) er en av de mest verdifulle skattefordelene for norske boligeiere. Regelen er enkel: <strong>alle rentekostnader på lån er fradragsberettiget i skattemeldingen</strong>, og du får tilbake 22 % av rentene som redusert skatt.</p>
+    <p>Det betyr at staten i praksis dekker 22 % av det du betaler i renter – resten betaler du selv. Effekten er at den reelle rentekostnaden er 22 % lavere enn nominell rente.</p>
+
+    <div class="eksempel">
+      <h3>📌 Enkelt eksempel – 5,5 % rente på 3 millioner</h3>
+      <div class="eks-steg">
+        <div class="eks-rad">
+          <span>Lånebeløp</span>
+          <span>3 000 000 kr</span>
+        </div>
+        <div class="eks-rad">
+          <span>Nominell rente</span>
+          <span>5,5 %</span>
+        </div>
+        <div class="eks-rad">
+          <span>Årsrenter</span>
+          <span>165 000 kr</span>
+        </div>
+        <div class="eks-rad">
+          <span>Skattefordel (22 % × 165 000)</span>
+          <span>36 300 kr</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Netto rentekostnad per år</span>
+          <span>128 700 kr</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Effektiv rente etter skatt</span>
+          <span>4,29 %</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <strong>💡 Regelen i praksis:</strong> Rentefradraget er ikke penger du må søke om – det er automatisk innbakt i skattemeldingen din. Banken rapporterer rentene til Skatteetaten, som trekker dem fra som fradrag i beregningen din. Du trenger bare å kontrollere at tallene stemmer.
+    </div>
+  </div>
+
+  <!-- TABELL ULIKE LÅNEBELØP -->
+  <div class="section">
+    <h2>Rentefradrag-tabell 2026 – ulike lånebeløp og renter</h2>
+    <p>Se hva skattefordelen utgjør for ulike kombinasjoner av lånebeløp og rente:</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Lånebeløp</th>
+            <th>Rente 4,5 %</th>
+            <th>Rente 5,5 %</th>
+            <th>Rente 6,5 %</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="strong">1 000 000 kr</td>
+            <td>9 900 kr/år</td>
+            <td>12 100 kr/år</td>
+            <td>14 300 kr/år</td>
+          </tr>
+          <tr>
+            <td class="strong">2 000 000 kr</td>
+            <td>19 800 kr/år</td>
+            <td>24 200 kr/år</td>
+            <td>28 600 kr/år</td>
+          </tr>
+          <tr>
+            <td class="strong hl">3 000 000 kr</td>
+            <td class="hl">29 700 kr/år</td>
+            <td class="hl">36 300 kr/år</td>
+            <td class="hl">42 900 kr/år</td>
+          </tr>
+          <tr>
+            <td class="strong">4 000 000 kr</td>
+            <td>39 600 kr/år</td>
+            <td>48 400 kr/år</td>
+            <td>57 200 kr/år</td>
+          </tr>
+          <tr>
+            <td class="strong">5 000 000 kr</td>
+            <td>49 500 kr/år</td>
+            <td>60 500 kr/år</td>
+            <td>71 500 kr/år</td>
+          </tr>
+          <tr>
+            <td class="strong">7 000 000 kr</td>
+            <td>69 300 kr/år</td>
+            <td>84 700 kr/år</td>
+            <td>100 100 kr/år</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:.8rem;color:var(--text-secondary)">* Beregnet som 22 % av (lånebeløp × rente). Faktiske renter avhenger av terminstruktur og avdragsprofil. Avdragsfrie lån har høyere rentekostnad enn annuitetslån.</p>
+  </div>
+
+  <!-- HVILKE LÅN GJELDER -->
+  <div class="section">
+    <h2>Hvilke lån gir skattefradrag?</h2>
+    <p>Rentefradraget gjelder <em>alle</em> lån med rentekostnader – ikke bare boliglånet. Her er en oversikt:</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Låntype</th>
+            <th>Gir rentefradrag?</th>
+            <th>Merknad</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Boliglån</td>
+            <td class="pos">✓ Ja</td>
+            <td>Rapporteres automatisk av banken</td>
+          </tr>
+          <tr>
+            <td>Studielån (Lånekassen)</td>
+            <td class="pos">✓ Ja</td>
+            <td>Forhåndsutfylles automatisk</td>
+          </tr>
+          <tr>
+            <td>Billån / Båtlån</td>
+            <td class="pos">✓ Ja</td>
+            <td>Rapporteres av banken</td>
+          </tr>
+          <tr>
+            <td>Forbrukslån</td>
+            <td class="pos">✓ Ja</td>
+            <td>Høy rente → stor skattefordel</td>
+          </tr>
+          <tr>
+            <td>Kredittkortgjeld (renter)</td>
+            <td class="pos">✓ Ja</td>
+            <td>Kun rentedelen, ikke gebyrer</td>
+          </tr>
+          <tr>
+            <td>Privatlån fra familie</td>
+            <td class="pos">✓ Ja</td>
+            <td>Må føres manuelt i skattemeldingen</td>
+          </tr>
+          <tr>
+            <td>Avdrag (nedbetaling)</td>
+            <td style="color:#dc2626;font-weight:600">✗ Nei</td>
+            <td>Kun renter gir fradrag, ikke avdrag</td>
+          </tr>
+          <tr>
+            <td>Etableringsgebyr / termingebyr</td>
+            <td style="color:#dc2626;font-weight:600">✗ Nei</td>
+            <td>Gebyrer er ikke renter</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="warn-box">
+      <strong>⚠️ Privatlån og utenlandske lån:</strong> Renter på privatlån (fra foreldre, søsken o.l.) og lån i utenlandske banker rapporteres sjelden automatisk. Du må selv legge inn rentebeløpet i skattemeldingen for å få fradraget. Glem ikke dette!
+    </div>
+  </div>
+
+  <!-- TIPS FOR Å MAKSIMERE -->
+  <div class="section">
+    <h2>Tips for å maksimere rentefradraget</h2>
+
+    <h3>1. Fordel fradraget strategisk mellom ektefeller</h3>
+    <p>Ektefeller kan fritt fordele rentefradraget seg imellom, uavhengig av hvem som faktisk har betalt rentene. Overfør hele fradraget til den ektefellen med <em>høyest inntekt</em> – de har større nytte av et fradrag i kapitalinntekt/formue-beregningen. Vær oppmerksom på at dette gjelder kapitalfradrag, og at toppskattegrunnlaget ikke påvirkes direkte.</p>
+
+    <h3>2. Sjekk at alle lån er med</h3>
+    <p>Mange har lån i flere banker, eller privatlån som ikke rapporteres automatisk. Gå gjennom skattemeldingen og kontroller at rentene fra alle lån er inkludert.</p>
+
+    <h3>3. Vurder å betale renter fremfor avdrag strategisk</h3>
+    <p>Rentefradraget betyr at skattefordelen er høyere når rentene er høyere. I perioder med høy rente er den reelle kostnaden av lånet lavere enn nominell rente skulle tilsi. Avdragsfrihet kan være lønnsomt for investeringsformål dersom avkastningen overstiger effektiv rente etter skatt.</p>
+
+    <h3>4. Kombiner med boligsparing for unge (BSU)</h3>
+    <p>BSU-innskudd gir 10 % skattefradrag (opp til 27 500 kr i fradrag per år). Kombinert med rentefradraget er boligeiere med BSU godt skattesubsidiert. Bruk BSU aktivt så lenge du oppfyller vilkårene.</p>
+
+    <div class="info-box">
+      <strong>🔎 Kontroller skattemeldingen:</strong> Skatteetaten sender ut skattemeldingen i april. Sjekk post 3.3.1 (Renter av gjeld) for å se om fradraget er riktig. Tallene bør stemme overens med bankens årsoppgave, som du mottar i januar/februar hvert år.
+    </div>
+  </div>
+
+  <!-- EFFEKTIV RENTE ETTER SKATT -->
+  <div class="section">
+    <h2>Effektiv rente etter skatt – hva betaler du egentlig?</h2>
+    <p>Effektiv rente etter skatt beregnes som:</p>
+    <p style="font-family:monospace;background:#f3f4f6;padding:.6rem 1rem;border-radius:6px;font-size:.95rem;margin:1rem 0">Effektiv rente etter skatt = Nominell rente × (1 − 0,22)</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Nominell rente</th>
+            <th>Effektiv rente etter skatt</th>
+            <th>Skattefordel (per million, per år)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>4,0 %</td>
+            <td class="pos">3,12 %</td>
+            <td>8 800 kr</td>
+          </tr>
+          <tr>
+            <td>4,5 %</td>
+            <td class="pos">3,51 %</td>
+            <td>9 900 kr</td>
+          </tr>
+          <tr>
+            <td>5,0 %</td>
+            <td class="pos">3,90 %</td>
+            <td>11 000 kr</td>
+          </tr>
+          <tr class="hl">
+            <td>5,5 %</td>
+            <td class="pos">4,29 %</td>
+            <td>12 100 kr</td>
+          </tr>
+          <tr>
+            <td>6,0 %</td>
+            <td class="pos">4,68 %</td>
+            <td>13 200 kr</td>
+          </tr>
+          <tr>
+            <td>6,5 %</td>
+            <td class="pos">5,07 %</td>
+            <td>14 300 kr</td>
+          </tr>
+          <tr>
+            <td>7,0 %</td>
+            <td class="pos">5,46 %</td>
+            <td>15 400 kr</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Tabellen viser at selv en 7 % rente reelt sett koster 5,46 % etter rentefradraget. Dette er grunnen til at boliglån er billigere enn de fleste andre investeringsalternativer med tilsvarende risiko.</p>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq">
+    <h2>Ofte stilte spørsmål om skattefradrag boliglån</h2>
+
+    <details>
+      <summary>Hva er skattefradrag på boliglån?</summary>
+      <div class="faq-body">
+        <p>Skattefradrag på boliglån (rentefradraget) betyr at du trekker fra rentekostnadene dine i skattemeldingen. Staten dekker 22 % av renteutgiftene dine gjennom redusert skatt. Betaler du 100 000 kr i renter på boliglånet, sparer du 22 000 kr i skatt – rentene koster deg reelt sett bare 78 000 kr.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hvor mye er skattefradraget på boliglån i 2026?</summary>
+      <div class="faq-body">
+        <p>Skattesatsen for kapitalinntekt er 22 % i 2026. Det betyr at rentefradraget gir deg 22 øre tilbake per krone du betaler i renter. Betaler du 150 000 kr i årsrenter, sparer du 33 000 kr i skatt. Fradraget beregnes automatisk i skattemeldingen og kommer tilbake som skatterefusjon eller reduserer skyldig skatt.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Gjelder rentefradraget alle lån?</summary>
+      <div class="faq-body">
+        <p>Rentefradraget gjelder alle lån med rentekostnader – boliglån, forbrukslån, studielån, billån og kredittkortgjeld. Det er ingen begrensning på hva lånet er tatt opp til. Men kun faktisk betalte renter gir fradrag – ikke avdrag eller gebyrer. Rentefradraget er en av de mest verdifulle skattefordelene for privatpersoner i Norge.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hvem får skattefradrag på boliglån?</summary>
+      <div class="faq-body">
+        <p>Alle som betaler renter på lån og er skattepliktige til Norge har rett på rentefradrag. Det gjelder uavhengig av om du eier boligen selv eller leier ut. Også samboere og ektefeller som eier bolig sammen fordeler rentefradraget mellom seg etter eierandel (eller annen avtalt fordeling). Rentefradraget er ikke behovsprøvd – alle med lånerenter får det.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Skjer fradraget automatisk i skattemeldingen?</summary>
+      <div class="faq-body">
+        <p>Ja, i de fleste tilfeller er rentefradraget allerede forhåndsutfylt i skattemeldingen. Banken rapporterer rentene direkte til Skatteetaten. Du bør likevel kontrollere beløpene og sørge for at alle lån er med – særlig hvis du har lån i flere banker, lån i utlandet, eller privatlån som ikke rapporteres automatisk.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Kan ektefeller fordele rentefradraget mellom seg?</summary>
+      <div class="faq-body">
+        <p>Ja, ektefeller kan fritt fordele rentefradraget mellom seg i skattemeldingen, uavhengig av hvem som faktisk har betalt rentene. Dette er nyttig dersom den ene ektefellen har høyere inntekt og dermed mer nytte av fradraget. Samboere kan også dele fradraget, men da må de eie boligen i fellesskap og fordele etter eierandel eller annen skriftlig avtale.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- RELATERT -->
+  <div class="relatert">
+    <h2>Relaterte kalkulatorer og artikler</h2>
+    <div class="rl">
+      <a href="/skattekalkulator">Skattekalkulator 2026</a>
+      <a href="/artikler/boliglansrenter-2026">Boliglånsrenter 2026</a>
+      <a href="/artikler/skatteoppgjor-2026">Skatteoppgjøret 2026</a>
+      <a href="/artikler/formuesskatt">Formuesskatt 2026</a>
+      <a href="/artikler/bsu-2026">BSU 2026 – guide og regler</a>
+      <a href="/artikler/skatt-pa-arv">Skatt på arv</a>
+      <a href="/nettolønn-kalkulator">Nettolønn-kalkulator</a>
+    </div>
+  </div>
+
+</div><!-- /content -->
+</div><!-- /container -->
+
+<footer>
+  <p>© 2026 Inflasjonskalkulator.no · <a href="/personvern">Personvern</a></p>
+  <p style="margin-top:.4rem;font-size:.8rem;opacity:.7">Informasjonen er kun veiledende og oppdatert per desember 2026. Reglene kan endre seg – sjekk alltid med Skatteetaten for bindende informasjon.</p>
+</footer>
+
+<script>
+  function fmt(n) {
+    return Math.round(n).toLocaleString('nb-NO') + ' kr';
+  }
+
+  function toggleMode() {
+    var mode = document.getElementById('beregningsMode').value;
+    document.getElementById('grpLaan').style.display = mode === 'laan' ? '' : 'none';
+    document.getElementById('grpRentesats').style.display = mode === 'laan' ? '' : 'none';
+    document.getElementById('grpRenter').style.display = mode === 'renter' ? '' : 'none';
+  }
+
+  function beregnRentefradrag() {
+    var mode = document.getElementById('beregningsMode').value;
+    var aarligRente = 0;
+    var rente = 0;
+
+    if (mode === 'laan') {
+      var laan = parseFloat(document.getElementById('laanebel').value) || 0;
+      rente = parseFloat(document.getElementById('rentesats').value) || 0;
+      if (laan <= 0 || rente <= 0) {
+        alert('Vennligst fyll inn lånebeløp og rente.');
+        return;
+      }
+      aarligRente = laan * (rente / 100);
+    } else {
+      aarligRente = parseFloat(document.getElementById('aarligRente').value) || 0;
+      if (aarligRente <= 0) {
+        alert('Vennligst fyll inn faktiske rentekostnader.');
+        return;
+      }
+    }
+
+    var sats = 0.22;
+    var skattefordel = aarligRente * sats;
+    var nettoRente = aarligRente - skattefordel;
+
+    var laan2 = (mode === 'laan') ? (parseFloat(document.getElementById('laanebel').value) || 0) : 0;
+    var effRente = (rente > 0 && laan2 > 0) ? (nettoRente / laan2 * 100) : (rente * (1 - sats));
+
+    document.getElementById('resRenter').textContent = fmt(aarligRente);
+    document.getElementById('resSkattefordel').textContent = fmt(skattefordel);
+    document.getElementById('resNetto').textContent = fmt(nettoRente);
+    document.getElementById('resEffektiv').textContent = effRente > 0 ? effRente.toFixed(2) + ' %' : '–';
+
+    var mndSkattefordel = skattefordel / 12;
+    document.getElementById('resNote').innerHTML =
+      '<strong>Månedlig skattefordel:</strong> ca. ' + fmt(mndSkattefordel) +
+      ' — Du sparer tilsvarende ' + fmt(skattefordel) + ' i skatt per år på lånerentene dine. ' +
+      'Fradraget er allerede innbakt i skattemeldingen fra banken, men kontroller post 3.3.1 i april.';
+
+    document.getElementById('res').classList.add('vis');
+  }
+</script>
+
+</body>
+</html>
