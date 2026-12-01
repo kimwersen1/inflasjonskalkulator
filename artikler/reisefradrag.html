@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reisefradrag 2026 – Kalkulator for Arbeidsreiser | Inflasjonskalkulator.no</title>
+  <meta name="description" content="Beregn reisefradraget ditt for 2026. Interaktiv kalkulator for pendlere – oppgi avstand og arbeidsdager og se nøyaktig hva du kan trekke fra på skatten.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/reisefradrag">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Reisefradrag 2026 – Kalkulator for Arbeidsreiser og Pendlere",
+    "description": "Komplett guide til reisefradrag i 2026: beregn fradrag for arbeidsreiser, lær om regler, bunnfradrag og satsene Skatteetaten bruker.",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+    "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no", "logo": {"@type": "ImageObject", "url": "https://inflasjonskalkulator.no/favicon.ico"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://inflasjonskalkulator.no/artikler/reisefradrag"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Hva er reisefradrag?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Reisefradrag er et skattefradrag du kan kreve for reise mellom hjem og fast arbeidssted. Du beregner kostnadene basert på faktisk reiseavstand (uansett transportmiddel), og kan trekke fra beløp over bunnfradraget på 14 400 kr (2026). Fradraget reduserer din skattbare inntekt og dermed skatten du betaler."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er bunnfradraget for reisefradrag i 2026?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Bunnfradraget for reisefradrag er 14 400 kroner i 2026. Det betyr at kun reisekostnader som overstiger 14 400 kr per år gir faktisk fradrag. Hvis de beregnede reisekostnadene er 25 000 kr, blir fradraget 25 000 – 14 400 = 10 600 kr."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er satsen for beregning av reisefradrag i 2026?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Satsen for beregning av reisefradrag er 1,76 kr per kilometer i 2026. Denne satsen gjelder uavhengig av hvilket transportmiddel du bruker. Reisekostnadene beregnes som: antall arbeidsdager × tur-retur-avstand × 1,76 kr per km."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hvem kan kreve reisefradrag?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Du kan kreve reisefradrag hvis du har mer enn 14 400 kr i beregnede reisekostnader mellom hjem og fast arbeidssted per år. Du bruker beregnet avstand uavhengig av faktisk transportmiddel. Feriedager, sykefravær og dager du jobber hjemmefra trekkes fra arbeidsdagene."}
+      },
+      {
+        "@type": "Question",
+        "name": "Kan jeg kreve reisefradrag hvis arbeidsgiver dekker reisekostnadene?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Nei. Hvis arbeidsgiver dekker reisekostnadene dine (for eksempel med månedskort eller billetter), kan du ikke kreve reisefradrag for de kostnadene som er dekket. Du kan bare kreve fradrag for kostnader du selv betaler. Hvis arbeidsgiver betaler deler av kostnadene, kan du kreve fradrag for resten."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er minstefradraget og reisefradraget – er det det samme?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Nei, dette er to ulike fradrag. Minstefradraget er et standardfradrag som gis automatisk til alle lønnsmottakere (46 % av lønn, maksimalt 104 450 kr i 2026). Reisefradrag er et tilleggsfradrag for pendlere som kan kreves i tillegg til minstefradraget, men bare dersom reisekostnadene overstiger bunnfradraget på 14 400 kr."}
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --amber:#b45309;
+      --amber-dark:#78350f;
+      --amber-mid:#d97706;
+      --amber-light:#fffbeb;
+      --amber-border:#fde68a;
+      --text:#1a1a1a;
+      --text-secondary:#555;
+      --bg:#fff;
+      --card-bg:#f9fafb;
+      --border:#e5e7eb;
+      --radius:12px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--bg);line-height:1.7;font-size:1rem}
+    a{color:var(--amber);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    .nav{background:var(--amber-dark);padding:.85rem 1.5rem;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
+    .nav a{color:#fff;font-size:.93rem;opacity:.85;transition:opacity .2s}
+    .nav a:hover{opacity:1;text-decoration:none}
+    .nav a.brand{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;opacity:1}
+
+    .hero{background:linear-gradient(135deg,var(--amber-dark) 0%,var(--amber) 100%);color:#fff;padding:3rem 1.5rem 2.5rem;text-align:center}
+    .hero .tag{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:20px;font-size:.8rem;font-weight:600;padding:.3rem .9rem;margin-bottom:1rem;letter-spacing:.03em}
+    .hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.2;margin-bottom:.75rem}
+    .hero p{font-size:1.05rem;opacity:.9;max-width:600px;margin:0 auto 1.5rem}
+    .hero .meta{font-size:.85rem;opacity:.7}
+
+    .container{max-width:800px;margin:0 auto;padding:0 1rem}
+    .content{padding:2.5rem 0 3rem}
+
+    .faktaboks{background:var(--amber-light);border:1.5px solid var(--amber-border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin-bottom:2.5rem}
+    .faktaboks h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;color:var(--amber-dark);margin-bottom:1rem}
+    .fakta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.85rem}
+    .fakta-item{background:#fff;border-radius:8px;padding:.85rem 1rem;border:1px solid var(--amber-border)}
+    .fakta-item .label{font-size:.78rem;font-weight:600;color:var(--amber);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+    .fakta-item .value{font-size:1.1rem;font-weight:700;color:var(--amber-dark)}
+    .fakta-item .note{font-size:.78rem;color:var(--text-secondary);margin-top:.15rem}
+
+    /* Kalkulator */
+    .kalkulator{background:var(--card-bg);border:1.5px solid var(--amber-border);border-radius:var(--radius);padding:1.75rem;margin:2rem 0}
+    .kalkulator h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.2rem;color:var(--amber-dark);margin-bottom:.5rem}
+    .kalkulator p{font-size:.9rem;color:var(--text-secondary);margin-bottom:1.25rem}
+    .input-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+    .input-row-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;margin-bottom:1rem}
+    .input-group{display:flex;flex-direction:column;gap:.35rem}
+    .input-group label{font-size:.85rem;font-weight:600;color:var(--text)}
+    .input-group input, .input-group select{border:1.5px solid var(--border);border-radius:8px;padding:.6rem .9rem;font-size:.95rem;font-family:'DM Sans',sans-serif;transition:border-color .2s;width:100%;background:#fff}
+    .input-group input:focus, .input-group select:focus{outline:none;border-color:var(--amber-mid)}
+    .input-hint{font-size:.78rem;color:var(--text-secondary);margin-top:.2rem}
+    .btn-calc{background:var(--amber);color:#fff;border:none;border-radius:8px;padding:.75rem 2rem;font-size:1rem;font-weight:600;font-family:'DM Sans',sans-serif;cursor:pointer;transition:background .2s;width:100%;margin-top:.5rem}
+    .btn-calc:hover{background:var(--amber-dark)}
+    .resultat{background:var(--amber-light);border:1.5px solid var(--amber-border);border-radius:8px;padding:1.25rem;margin-top:1.25rem;display:none}
+    .resultat.vis{display:block}
+    .res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.85rem}
+    .res-card{background:#fff;border-radius:8px;padding:.85rem 1rem;border:1px solid var(--amber-border);text-align:center}
+    .rc-label{font-size:.75rem;font-weight:600;color:var(--amber);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.4rem}
+    .rc-val{font-size:1.3rem;font-weight:800;color:var(--amber-dark)}
+    .rc-sub{font-size:.78rem;color:var(--text-secondary);margin-top:.2rem}
+    .res-note{font-size:.85rem;color:var(--text-secondary);margin-top:.9rem;padding-top:.75rem;border-top:1px solid var(--amber-border)}
+    .res-note strong{color:var(--amber-dark)}
+
+    .section{margin-bottom:2.5rem}
+    .section h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:var(--amber-dark);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:2px solid var(--amber-border)}
+    .section h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1.05rem;color:var(--amber);margin:1.25rem 0 .6rem}
+    .section p{margin-bottom:.9rem;color:var(--text)}
+    .section ul{padding-left:1.4rem;margin-bottom:.9rem}
+    .section li{margin-bottom:.4rem}
+
+    .tbl-wrap{overflow-x:auto;margin:1rem 0}
+    table{width:100%;border-collapse:collapse;font-size:.93rem}
+    thead{background:var(--amber);color:#fff}
+    th{padding:.7rem 1rem;text-align:left;font-weight:600}
+    td{padding:.6rem 1rem;border-bottom:1px solid var(--border)}
+    tr:last-child td{border-bottom:none}
+    tr:nth-child(even) td{background:var(--amber-light)}
+    .hl{background:var(--amber-light)!important;font-weight:600}
+    .pos{color:#059669;font-weight:600}
+
+    .info-box{background:var(--amber-light);border-left:4px solid var(--amber-mid);border-radius:0 8px 8px 0;padding:1rem 1.25rem;margin:1.25rem 0;font-size:.93rem}
+    .info-box strong{color:var(--amber-dark)}
+
+    .eksempel{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.5rem;margin:1.25rem 0}
+    .eksempel h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--amber-dark);margin-bottom:.75rem}
+    .eks-steg{display:flex;flex-direction:column;gap:.5rem}
+    .eks-rad{display:flex;justify-content:space-between;align-items:center;padding:.4rem .5rem;border-radius:6px;font-size:.93rem}
+    .eks-rad:nth-child(even){background:rgba(0,0,0,.03)}
+    .eks-rad.sum{background:var(--amber-light);font-weight:700;border:1px solid var(--amber-border);margin-top:.4rem}
+    .eks-rad span:first-child{color:var(--text-secondary)}
+    .eks-rad span:last-child{font-weight:600;color:var(--amber-dark)}
+    .eks-rad.sum span{color:var(--amber-dark)}
+
+    .faq{margin-top:2.5rem}
+    .faq h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:var(--amber-dark);margin-bottom:1.25rem;padding-bottom:.5rem;border-bottom:2px solid var(--amber-border)}
+    details{border:1px solid var(--border);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden}
+    summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:.5rem;background:var(--card-bg)}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:'＋';font-size:1.1rem;color:var(--amber);flex-shrink:0}
+    details[open] summary::after{content:'－'}
+    details[open] summary{background:var(--amber-light)}
+    .faq-body{padding:1rem 1.25rem;font-size:.95rem;color:var(--text)}
+    .faq-body p{margin-bottom:.6rem}
+
+    .relatert{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin-top:2.5rem}
+    .relatert h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.06em;margin-bottom:1rem}
+    .rl{display:flex;flex-wrap:wrap;gap:.6rem}
+    .rl a{background:#fff;border:1.5px solid var(--border);border-radius:20px;padding:.4rem 1rem;font-size:.88rem;font-weight:500;color:var(--text);transition:border-color .2s,color .2s}
+    .rl a:hover{border-color:var(--amber-mid);color:var(--amber);text-decoration:none}
+
+    footer{background:var(--amber-dark);color:rgba(255,255,255,.75);text-align:center;padding:1.5rem;font-size:.85rem;margin-top:3rem}
+    footer a{color:rgba(255,255,255,.85)}
+
+    @media(max-width:600px){
+      .input-row{grid-template-columns:1fr}
+      .input-row-3{grid-template-columns:1fr 1fr}
+      .fakta-grid{grid-template-columns:1fr 1fr}
+      .res-grid{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:400px){
+      .input-row-3{grid-template-columns:1fr}
+      .res-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="/" class="brand">💹 Inflasjonskalkulator.no</a>
+  <a href="/kalkulatorer">Alle kalkulatorer</a>
+  <a href="/artikler/">Artikler</a>
+</nav>
+
+<div class="hero">
+  <div class="container">
+    <div class="tag">Skatt &amp; Fradrag</div>
+    <h1>Reisefradrag 2026</h1>
+    <p>Beregn reisefradraget ditt for arbeidsreiser mellom hjem og jobb. Kalkulator, satser og regler for pendlere.</p>
+    <div class="meta">Oppdatert desember 2026 · Skatteetaten regler 2026</div>
+  </div>
+</div>
+
+<div class="container">
+<div class="content">
+
+  <!-- FAKTABOKS -->
+  <div class="faktaboks">
+    <h2>🚗 Reisefradrag 2026 – nøkkeltall</h2>
+    <div class="fakta-grid">
+      <div class="fakta-item">
+        <div class="label">Kilometersats</div>
+        <div class="value">1,76 kr/km</div>
+        <div class="note">Skatteetatens standardsats 2026</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Bunnfradrag</div>
+        <div class="value">14 400 kr</div>
+        <div class="note">Kun beløp over dette gir fradrag</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Maksimalt fradrag</div>
+        <div class="value">97 000 kr</div>
+        <div class="note">Øvre grense for reisefradraget</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Skatteverdi ~</div>
+        <div class="value">ca. 22 %</div>
+        <div class="note">Reell skattebesparelse av fradraget</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KALKULATOR -->
+  <div class="kalkulator">
+    <h2>🧮 Reisefradrag-kalkulator 2026</h2>
+    <p>Fyll inn reiseavstand og antall arbeidsdager for å beregne ditt mulige fradrag.</p>
+
+    <div class="input-row">
+      <div class="input-group">
+        <label for="avstand">Avstand én vei (km)</label>
+        <input type="number" id="avstand" placeholder="f.eks. 25" min="1" max="1000">
+        <div class="input-hint">Korteste vei til arbeidssted (bil, sykkel, gange)</div>
+      </div>
+      <div class="input-group">
+        <label for="dager">Arbeidsdager i året</label>
+        <input type="number" id="dager" placeholder="f.eks. 230" min="1" max="260">
+        <div class="input-hint">Typisk: 230 dager (minus ferie og fravær)</div>
+      </div>
+    </div>
+    <div class="input-row">
+      <div class="input-group">
+        <label for="dekning">Arbeidsgiver dekker reise?</label>
+        <select id="dekning">
+          <option value="0">Nei, jeg betaler selv</option>
+          <option value="1">Ja, delvis dekning</option>
+          <option value="2">Ja, full dekning</option>
+        </select>
+      </div>
+      <div class="input-group" id="dekningBelopGrp" style="display:none">
+        <label for="dekningBelop">Beløp arbeidsgiver dekker (kr/år)</label>
+        <input type="number" id="dekningBelop" placeholder="f.eks. 10000" min="0">
+      </div>
+    </div>
+
+    <button class="btn-calc" onclick="beregnReise()">Beregn reisefradrag</button>
+
+    <div class="resultat" id="res">
+      <div class="res-grid">
+        <div class="res-card">
+          <div class="rc-label">Totale reisekostnader</div>
+          <div class="rc-val" id="resTotal">–</div>
+          <div class="rc-sub">Avstand × dager × 1,76 kr × 2</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">Fradraget ditt</div>
+          <div class="rc-val" id="resFradrag">–</div>
+          <div class="rc-sub">Over bunnfradraget 14 400 kr</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">Skattebesparelse</div>
+          <div class="rc-val" id="resSkattebesparelse">–</div>
+          <div class="rc-sub">Ca. 22 % av fradraget</div>
+        </div>
+      </div>
+      <div class="res-note" id="resNote"></div>
+    </div>
+  </div>
+
+  <!-- BEREGNINGSEKSEMPEL -->
+  <div class="section">
+    <h2>Slik beregner du reisefradraget</h2>
+    <p>Reisefradraget beregnes etter en enkel formel: antall arbeidsdager multiplisert med tur-retur-avstand og en fast sats på 1,76 kr per kilometer. Beløp over bunnfradraget på 14 400 kr kan du trekke fra på skatten.</p>
+
+    <p><strong>Formel:</strong> (Arbeidsdager × Avstand tur-retur km × 1,76 kr) – 14 400 kr = Reisefradrag</p>
+
+    <div class="eksempel">
+      <h3>📌 Eksempel: Pendler på 30 km fra Oslo</h3>
+      <div class="eks-steg">
+        <div class="eks-rad">
+          <span>Avstand én vei</span>
+          <span>30 km</span>
+        </div>
+        <div class="eks-rad">
+          <span>Tur-retur avstand per dag</span>
+          <span>60 km</span>
+        </div>
+        <div class="eks-rad">
+          <span>Arbeidsdager i året</span>
+          <span>230 dager</span>
+        </div>
+        <div class="eks-rad">
+          <span>Total reiseavstand</span>
+          <span>13 800 km</span>
+        </div>
+        <div class="eks-rad">
+          <span>Beregnet reisekostnad (13 800 × 1,76 kr)</span>
+          <span>24 288 kr</span>
+        </div>
+        <div class="eks-rad">
+          <span>Minus bunnfradrag</span>
+          <span>– 14 400 kr</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Reisefradrag</span>
+          <span>9 888 kr</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Skattebesparelse (ca. 22 %)</span>
+          <span>ca. 2 175 kr</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="eksempel">
+      <h3>📌 Eksempel: Pendler på 60 km fra Bergen</h3>
+      <div class="eks-steg">
+        <div class="eks-rad">
+          <span>Avstand én vei</span>
+          <span>60 km</span>
+        </div>
+        <div class="eks-rad">
+          <span>Tur-retur avstand per dag</span>
+          <span>120 km</span>
+        </div>
+        <div class="eks-rad">
+          <span>Arbeidsdager i året</span>
+          <span>220 dager</span>
+        </div>
+        <div class="eks-rad">
+          <span>Total reiseavstand</span>
+          <span>26 400 km</span>
+        </div>
+        <div class="eks-rad">
+          <span>Beregnet reisekostnad (26 400 × 1,76 kr)</span>
+          <span>46 464 kr</span>
+        </div>
+        <div class="eks-rad">
+          <span>Minus bunnfradrag</span>
+          <span>– 14 400 kr</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Reisefradrag</span>
+          <span>32 064 kr</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Skattebesparelse (ca. 22 %)</span>
+          <span>ca. 7 054 kr</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- REGLER -->
+  <div class="section">
+    <h2>Regler for reisefradrag 2026</h2>
+
+    <h3>Hvem kan kreve reisefradrag?</h3>
+    <p>Du kan kreve reisefradrag dersom de beregnede reisekostnadene mellom hjem og fast arbeidssted overstiger bunnfradraget på 14 400 kr per år. Fradraget gjelder for reise til og fra arbeidsstedet, ikke for reiser i jobben.</p>
+
+    <h3>Hvilke dager teller med?</h3>
+    <p>Du teller arbeidsdager du faktisk reiste til jobb. Disse dagene inkluderer <strong>ikke</strong>:</p>
+    <ul>
+      <li>Feriedager og helligdager</li>
+      <li>Sykefravær der du ikke reiste til jobb</li>
+      <li>Dager du jobbet hjemmefra (hjemmekontor)</li>
+      <li>Dager med avspasering</li>
+    </ul>
+    <p>En typisk fulltidsansatt har ca. 230 arbeidsdager etter at ferie og fridager er trukket fra. Jobber du deltid, teller du tilsvarende færre dager.</p>
+
+    <h3>Avstand og transportmiddel</h3>
+    <p>Du bruker den korteste kjørbare veien mellom hjem og arbeidssted — uansett om du faktisk kjører bil, tar buss, tog, sykler eller går. Det er den beregnet avstand (ikke faktisk billettpris) som bestemmer fradraget.</p>
+
+    <div class="info-box">
+      <strong>💡 Viktig:</strong> Reisefradraget beregnes alltid med den faste satsen på 1,76 kr/km, uavhengig av om du har bil, busskort eller el-sykkel. Du trenger ikke dokumentere faktiske kostnader.
+    </div>
+
+    <h3>Når arbeidsgiver dekker reisekostnader</h3>
+    <p>Hvis arbeidsgiver dekker reisekostnadene dine – for eksempel ved å betale månedskort eller gi et tilskudd – kan du bare kreve fradrag for den delen du betaler selv. Dekker arbeidsgiver alt, bortfaller fradraget.</p>
+
+    <h3>Maksimalt fradrag</h3>
+    <p>Det er en øvre grense på 97 000 kr for reisefradraget. Dette gjelder for de aller lengste pendlingstrekningene og er sjelden aktuelt for de fleste.</p>
+  </div>
+
+  <!-- MINSTEFRADRAG OG REISEFRADRAG -->
+  <div class="section">
+    <h2>Minstefradrag og reisefradrag – kombinasjon</h2>
+    <p>Mange er usikre på forholdet mellom minstefradraget og reisefradraget. Her er det viktigste du trenger å vite:</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Fradragstype</th>
+            <th>Sats/beløp 2026</th>
+            <th>Hvem får det?</th>
+            <th>Kombineres?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Minstefradrag</strong></td>
+            <td>46 % av lønn<br>maks 104 450 kr</td>
+            <td>Alle lønnsmottakere automatisk</td>
+            <td>Ja – alltid med</td>
+          </tr>
+          <tr>
+            <td><strong>Reisefradrag</strong></td>
+            <td>1,76 kr/km<br>over 14 400 kr</td>
+            <td>Pendlere med lang reisevei</td>
+            <td>Ja – i tillegg til minstefradrag</td>
+          </tr>
+          <tr class="hl">
+            <td><strong>Personfradrag</strong></td>
+            <td>108 550 kr</td>
+            <td>Alle skattytere</td>
+            <td>Ja – alltid med</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Reisefradraget er et <strong>tilleggsfradrag</strong> som kommer i tillegg til minstefradraget. Det betyr at du alltid får minstefradraget (automatisk), og pendlere med tilstrekkelig lang reisevei kan i tillegg kreve reisefradrag.</p>
+
+    <h3>Minstefradrag 2026</h3>
+    <p>Minstefradraget er 46 % av lønnsinntekten, med en nedre grense på 31 800 kr og en øvre grense på 104 450 kr for 2026. Dette fradraget får alle lønnsmottakere automatisk – du trenger ikke gjøre noe for å få det.</p>
+
+    <h3>Personfradrag 2026</h3>
+    <p>Personfradraget er 108 550 kr i 2026 og gis til alle som betaler skatt i Norge. Det reduserer direkte den alminnelige inntekten din. Heller ikke her trenger du å gjøre noe – det trekkes fra automatisk.</p>
+  </div>
+
+  <!-- TABELL: AV STAND vs FRADRAG -->
+  <div class="section">
+    <h2>Reisefradrag etter avstand – tabelloversikt</h2>
+    <p>Tabellen viser estimert reisefradrag for ulike pendlingsavstander, basert på 230 arbeidsdager og at du betaler alle reisekostnader selv.</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Avstand én vei</th>
+            <th>Tur-retur/dag</th>
+            <th>Total km/år</th>
+            <th>Beregnet kost.</th>
+            <th>Reisefradrag</th>
+            <th>Skattebespar.</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>10 km</td>
+            <td>20 km</td>
+            <td>4 600 km</td>
+            <td>8 096 kr</td>
+            <td class="neg">0 kr (under bunnfradrag)</td>
+            <td>0 kr</td>
+          </tr>
+          <tr>
+            <td>15 km</td>
+            <td>30 km</td>
+            <td>6 900 km</td>
+            <td>12 144 kr</td>
+            <td class="neg">0 kr (under bunnfradrag)</td>
+            <td>0 kr</td>
+          </tr>
+          <tr class="hl">
+            <td><strong>18 km</strong></td>
+            <td>36 km</td>
+            <td>8 280 km</td>
+            <td>14 573 kr</td>
+            <td class="pos">173 kr</td>
+            <td>ca. 38 kr</td>
+          </tr>
+          <tr>
+            <td>20 km</td>
+            <td>40 km</td>
+            <td>9 200 km</td>
+            <td>16 192 kr</td>
+            <td class="pos">1 792 kr</td>
+            <td>ca. 394 kr</td>
+          </tr>
+          <tr>
+            <td>25 km</td>
+            <td>50 km</td>
+            <td>11 500 km</td>
+            <td>20 240 kr</td>
+            <td class="pos">5 840 kr</td>
+            <td>ca. 1 285 kr</td>
+          </tr>
+          <tr>
+            <td>30 km</td>
+            <td>60 km</td>
+            <td>13 800 km</td>
+            <td>24 288 kr</td>
+            <td class="pos">9 888 kr</td>
+            <td>ca. 2 175 kr</td>
+          </tr>
+          <tr>
+            <td>40 km</td>
+            <td>80 km</td>
+            <td>18 400 km</td>
+            <td>32 384 kr</td>
+            <td class="pos">17 984 kr</td>
+            <td>ca. 3 957 kr</td>
+          </tr>
+          <tr>
+            <td>50 km</td>
+            <td>100 km</td>
+            <td>23 000 km</td>
+            <td>40 480 kr</td>
+            <td class="pos">26 080 kr</td>
+            <td>ca. 5 738 kr</td>
+          </tr>
+          <tr>
+            <td>75 km</td>
+            <td>150 km</td>
+            <td>34 500 km</td>
+            <td>60 720 kr</td>
+            <td class="pos">46 320 kr</td>
+            <td>ca. 10 190 kr</td>
+          </tr>
+          <tr>
+            <td>100 km</td>
+            <td>200 km</td>
+            <td>46 000 km</td>
+            <td>80 960 kr</td>
+            <td class="pos">66 560 kr</td>
+            <td>ca. 14 643 kr</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:.85rem;color:var(--text-secondary);margin-top:.5rem">*230 arbeidsdager, ingen arbeidsgiversubsidier. Skattebesparelse beregnet til 22 % skattesats.</p>
+  </div>
+
+  <!-- PRAKTISK GUIDE -->
+  <div class="section">
+    <h2>Slik krever du reisefradraget</h2>
+
+    <h3>1. Sjekk om du har krav på fradrag</h3>
+    <p>Bruk kalkulatoren over til å se om dine reisekostnader overstiger bunnfradraget på 14 400 kr. Med avstand under ca. 18 km én vei og 230 dager vil du normalt ikke ha krav på fradrag.</p>
+
+    <h3>2. Fyll inn i skattemeldingen</h3>
+    <p>Reisefradraget er ikke forhåndsutfylt i skattemeldingen. Du må selv gå inn i Altinn og fylle inn opplysningene under posten "Reisefradrag" (post 3.2.9). Oppgi:</p>
+    <ul>
+      <li>Avstand mellom hjem og arbeidssted (én vei)</li>
+      <li>Antall arbeidsdager du reiste til jobb</li>
+      <li>Eventuelle beløp arbeidsgiver har dekket</li>
+    </ul>
+
+    <h3>3. Dokumentasjon</h3>
+    <p>Du trenger normalt ikke sende inn dokumentasjon, men bør ha det tilgjengelig dersom Skatteetaten spør. Aktuelle dokumenter: kontrakt/arbeidsavtale som viser arbeidssted, utskrift av reiseapp eller Google Maps-anvisning for avstand, oversikt over hjemmekontordager.</p>
+
+    <div class="info-box">
+      <strong>⏰ Frist:</strong> Skattemeldingen for inntektsåret 2026 leveres normalt innen 30. april 2027. Endringer kan gjøres frem til fristen – eller i etteroppgjøret.
+    </div>
+
+    <h3>4. Bruk Skatteetatens reisekalkulator</h3>
+    <p>Skatteetaten har sin egen reisekalkulator på skatteetaten.no der du kan beregne nøyaktig reiseavstand og fradrag. Vår kalkulator bruker de samme satsene og gir deg et godt estimat for planlegging.</p>
+  </div>
+
+  <!-- ENDRINGER HISTORISK -->
+  <div class="section">
+    <h2>Reisefradrag – historiske satser og endringer</h2>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>År</th>
+            <th>Kilometersats</th>
+            <th>Bunnfradrag</th>
+            <th>Maks fradrag</th>
+            <th>Endringer</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2026</td>
+            <td>1,76 kr/km</td>
+            <td>14 400 kr</td>
+            <td>97 000 kr</td>
+            <td>Uendret fra 2025</td>
+          </tr>
+          <tr>
+            <td>2025</td>
+            <td>1,76 kr/km</td>
+            <td>14 400 kr</td>
+            <td>97 000 kr</td>
+            <td>–</td>
+          </tr>
+          <tr>
+            <td>2024</td>
+            <td>1,76 kr/km</td>
+            <td>14 400 kr</td>
+            <td>97 000 kr</td>
+            <td>Sats økt fra 1,65</td>
+          </tr>
+          <tr>
+            <td>2023</td>
+            <td>1,65 kr/km</td>
+            <td>14 400 kr</td>
+            <td>97 000 kr</td>
+            <td>Sats økt fra 1,56</td>
+          </tr>
+          <tr>
+            <td>2022</td>
+            <td>1,56 kr/km</td>
+            <td>14 400 kr</td>
+            <td>97 000 kr</td>
+            <td>–</td>
+          </tr>
+          <tr>
+            <td>2021</td>
+            <td>1,56 kr/km</td>
+            <td>23 900 kr</td>
+            <td>–</td>
+            <td>Høyere bunnfradrag enn nå</td>
+          </tr>
+          <tr>
+            <td>2019</td>
+            <td>1,56 kr/km</td>
+            <td>22 700 kr</td>
+            <td>–</td>
+            <td>Fradraget kraftig redusert</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Reisefradraget ble kraftig strammet inn i 2019 da bunnfradraget ble hevet og den øvre grensen innført, med mål om å redusere de samlede fradragsutgiftene. Siden 2024 har satsen holdt seg stabil på 1,76 kr/km.</p>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq">
+    <h2>Ofte stilte spørsmål om reisefradrag</h2>
+
+    <details>
+      <summary>Hva er reisefradrag?</summary>
+      <div class="faq-body">
+        <p>Reisefradrag er et skattefradrag du kan kreve for daglige reiser mellom hjem og fast arbeidssted. Du beregner kostnadene basert på faktisk reiseavstand med en fast sats på 1,76 kr per kilometer (2026), og kan trekke fra beløp over bunnfradraget på 14 400 kr. Fradraget reduserer din skattbare inntekt og dermed skatten du betaler.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva er bunnfradraget for reisefradrag i 2026?</summary>
+      <div class="faq-body">
+        <p>Bunnfradraget er 14 400 kr i 2026. Det betyr at kun reisekostnader som overstiger 14 400 kr per år gir faktisk fradrag. Hvis de beregnede reisekostnadene er 25 000 kr, blir fradraget ditt 25 000 – 14 400 = 10 600 kr.</p>
+        <p>Med en sats på 1,76 kr/km og 230 arbeidsdager trenger du ca. 18 km én vei (35,5 km tur-retur) for at kostnadene nettopp passerer bunnfradraget.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Kan jeg kreve fradrag for hjemmekontor-dager?</summary>
+      <div class="faq-body">
+        <p>Nei. Du kan bare telle dager der du faktisk reiste til og fra arbeidsstedet. Dager med hjemmekontor, sykefravær, ferie og avspasering skal ikke telles med. Er du usikker, bør du ha oversikt over faktiske oppmøtedager.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva er minstefradraget og er det det samme som reisefradraget?</summary>
+      <div class="faq-body">
+        <p>Nei, dette er to helt ulike fradrag. Minstefradraget er et standardfradrag på 46 % av lønn (maks 104 450 kr) som alle lønnsmottakere får automatisk. Du trenger ikke gjøre noe for å få minstefradraget.</p>
+        <p>Reisefradraget er et tilleggsfradrag som pendlere kan kreve på toppen av minstefradraget. Det krever at reisekostnadene overstiger bunnfradraget på 14 400 kr, og det er ikke forhåndsutfylt – du må fylle det inn selv i skattemeldingen.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Kan jeg kreve reisefradrag hvis arbeidsgiver betaler billetter?</summary>
+      <div class="faq-body">
+        <p>Nei. Hvis arbeidsgiver dekker reisekostnadene dine (månedskort, buss, tog), kan du ikke kreve fradrag for de kostnadene. Du kan bare kreve fradrag for den delen du betaler selv. Dekker arbeidsgiver 10 000 kr og de totale beregnede kostnadene er 30 000 kr, kan du bare ta med 20 000 kr i beregningen (og dermed 20 000 – 14 400 = 5 600 kr i fradrag).</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva hvis jeg har to jobber?</summary>
+      <div class="faq-body">
+        <p>Har du to arbeidsgivere og reiser til to ulike arbeidssteder, kan du beregne reisefradrag for alle reisene. Du legger sammen alle arbeidsdager og alle reisekostnader, trekker fra ett bunnfradrag på 14 400 kr, og får ett samlet reisefradrag. Du kan ikke kreve bunnfradraget to ganger.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- RELATERT -->
+  <div class="relatert">
+    <h2>Relaterte kalkulatorer og artikler</h2>
+    <div class="rl">
+      <a href="/skattekalkulator">Skattekalkulator 2026</a>
+      <a href="/artikler/formuesskatt">Formuesskatt 2026</a>
+      <a href="/artikler/skatt-pa-aksjegevinst">Skatt på aksjegevinst</a>
+      <a href="/artikler/skatteoppgjor-2026">Skatteoppgjøret 2026</a>
+      <a href="/artikler/skattekort-guide">Skattekort-guide</a>
+      <a href="/artikler/kilometergodtgjorelse">Kilometergodtgjørelse</a>
+      <a href="/artikler/frikortgrense-2026">Frikortgrense 2026</a>
+      <a href="/tabelltrekk-kalkulator">Tabelltrekk-kalkulator</a>
+    </div>
+  </div>
+
+</div><!-- /content -->
+</div><!-- /container -->
+
+<footer>
+  <p>© 2026 Inflasjonskalkulator.no · <a href="/personvern">Personvern</a></p>
+  <p style="margin-top:.4rem;font-size:.8rem;opacity:.7">Informasjonen er kun veiledende. Konsulter Skatteetaten eller en skatteekspert for bindende svar.</p>
+</footer>
+
+<script>
+  document.getElementById('dekning').addEventListener('change', function() {
+    var grp = document.getElementById('dekningBelopGrp');
+    grp.style.display = this.value === '1' ? 'flex' : 'none';
+  });
+
+  function fmt(n) {
+    return Math.round(n).toLocaleString('nb-NO') + ' kr';
+  }
+
+  function beregnReise() {
+    var avstand = parseFloat(document.getElementById('avstand').value) || 0;
+    var dager = parseFloat(document.getElementById('dager').value) || 0;
+    var dekning = parseInt(document.getElementById('dekning').value);
+    var dekningBelop = parseFloat(document.getElementById('dekningBelop').value) || 0;
+
+    if (avstand <= 0 || dager <= 0) {
+      alert('Vennligst fyll inn avstand og antall arbeidsdager.');
+      return;
+    }
+
+    var SATS = 1.76;
+    var BUNNFRADRAG = 14400;
+    var MAKS = 97000;
+
+    // Totale reisekostnader
+    var totalKm = avstand * 2 * dager;
+    var totalKost = totalKm * SATS;
+
+    // Trekk fra arbeidsgiverdekning
+    if (dekning === 2) {
+      // Full dekning – ingen fradrag
+      var netto = 0;
+    } else if (dekning === 1) {
+      var netto = Math.max(0, totalKost - dekningBelop);
+    } else {
+      var netto = totalKost;
+    }
+
+    // Reisefradrag
+    var fradrag = Math.max(0, Math.min(netto - BUNNFRADRAG, MAKS));
+    var skattebesparelse = fradrag * 0.22;
+
+    document.getElementById('resTotal').textContent = fmt(totalKost);
+    document.getElementById('resFradrag').textContent = fmt(fradrag);
+    document.getElementById('resSkattebesparelse').textContent = fmt(skattebesparelse);
+
+    var note = '';
+    if (dekning === 2) {
+      note = '<strong>OBS:</strong> Du oppgir at arbeidsgiver dekker full reise – fradraget er derfor 0 kr.';
+    } else if (fradrag === 0) {
+      var mangler = BUNNFRADRAG - netto;
+      note = '<strong>Under bunnfradraget:</strong> Reisekostnadene dine er ' + fmt(netto) + ', som er under bunnfradraget på 14 400 kr. Du mangler ' + fmt(mangler) + ' for å nå bunnfradraget. Ingen skatteeffekt av reisefradraget.';
+    } else if (fradrag === MAKS) {
+      note = '<strong>Maks fradrag nådd:</strong> Reisefradraget er begrenset til 97 000 kr. Skattebesparelse beregnet til 22 %.';
+    } else {
+      note = '<strong>Beregning:</strong> ' + fmt(totalKost) + ' totalt – 14 400 kr bunnfradrag = ' + fmt(fradrag) + ' i reisefradrag. Skattebesparelse på ' + fmt(skattebesparelse) + ' (22 %).';
+    }
+
+    document.getElementById('resNote').innerHTML = note;
+    var res = document.getElementById('res');
+    res.classList.add('vis');
+  }
+</script>
+
+</body>
+</html>
