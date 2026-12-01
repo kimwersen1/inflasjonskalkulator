@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KMI Kalkulator 2026 – Beregn kroppsmasseindeks (KMI/BMI)</title>
+<meta name="description" content="Beregn din KMI (kroppsmasseindeks) raskt og enkelt. KMI er det norske navnet på BMI. Finn ut om du er undervektig, normalvektig, overvektig eller fedme – gratis KMI-kalkulator 2026.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/kmi-kalkulator">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KMI Kalkulator 2026 – Beregn kroppsmasseindeks">
+<meta property="og:description" content="KMI-kalkulator for menn og kvinner. Finn din kroppsmasseindeks basert på høyde og vekt, og se hva resultatet betyr.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/kmi-kalkulator">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"KMI Kalkulator","url":"https://inflasjonskalkulator.no/kmi-kalkulator","description":"Beregn din KMI (kroppsmasseindeks) basert på høyde og vekt. KMI er det norske navnet på BMI.","applicationCategory":"HealthApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"},"datePublished":"2026-12-01"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er KMI?","acceptedAnswer":{"@type":"Answer","text":"KMI (kroppsmasseindeks) er det norske navnet på det internasjonalt kjente begrepet BMI (Body Mass Index). KMI beregnes ved å dele vekt i kilo på høyde i meter kvadrert: KMI = vekt (kg) / høyde (m)². En KMI mellom 18,5 og 24,9 regnes som normalvektig for voksne."}},{"@type":"Question","name":"Hva er forskjellen mellom KMI og BMI?","acceptedAnswer":{"@type":"Answer","text":"KMI og BMI er nøyaktig det samme — KMI er bare det norske navnet (kroppsmasseindeks), mens BMI er den internasjonale forkortelsen (Body Mass Index). Begge bruker nøyaktig samme formel: vekt (kg) delt på høyde (m)². Du kan bruke begrepene om hverandre."}},{"@type":"Question","name":"Hva er normal KMI for voksne?","acceptedAnswer":{"@type":"Answer","text":"Verdens helseorganisasjon (WHO) definerer KMI-kategoriene slik: Under 18,5 = undervektig. 18,5–24,9 = normalvektig. 25,0–29,9 = overvektig. 30,0 og over = fedme. Disse grensene gjelder for voksne over 18 år, og kan variere noe basert på alder og etnisitet."}},{"@type":"Question","name":"Er KMI et godt mål på helse?","acceptedAnswer":{"@type":"Answer","text":"KMI er et enkelt og nyttig verktøy for å gi en grov indikasjon på vektstatus, men har begrensninger. Den tar ikke hensyn til muskelmasse, fettfordeling, alder eller kjønn. En muskuløs person kan ha høy KMI uten å ha for mye kroppsfett. Kombiner gjerne KMI med andre målinger som midjemål."}},{"@type":"Question","name":"Hva bør jeg gjøre hvis KMI-en min er for høy eller lav?","acceptedAnswer":{"@type":"Answer","text":"Snakk med fastlegen din. KMI er kun ett av mange verktøy for å vurdere helse. Legen din kan vurdere din totale helseprofil og gi personlige råd om kosthold, trening og eventuell behandling."}}]}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#1a7a4a;--green-light:#e8f5ee;--green-mid:#2a9d60;--green-dark:#114d2e;
+  --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
+  --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
+nav.topnav{background:var(--green-dark);padding:0.75rem 1.5rem;display:flex;align-items:center;gap:1.5rem}
+nav.topnav a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.9rem;font-weight:500}
+nav.topnav a:hover{color:#fff}
+nav.topnav .logo{font-family:var(--fh);font-weight:800;color:#fff;font-size:1.05rem;margin-right:auto}
+@media(max-width:600px){nav.topnav .hide-sm{display:none}}
+.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(46,160,90,0.25) 0%,transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
+.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,4.5vw,2.6rem);color:#fff;letter-spacing:-0.03em;line-height:1.15;margin-bottom:0.75rem}
+.hero p{color:rgba(255,255,255,0.65);font-size:1rem;max-width:520px;margin:0 auto}
+.wrap{max-width:800px;margin:0 auto;padding:0 1.5rem}
+.kalk-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);padding:2rem;margin:2rem 0;box-shadow:0 2px 8px rgba(0,0,0,0.05)}
+.kalk-card h2{font-family:var(--fh);font-weight:700;font-size:1.2rem;color:var(--green-dark);margin-bottom:1.5rem}
+.kalk-label{font-size:0.85rem;font-weight:600;color:var(--text-muted);margin-bottom:0.3rem;display:block}
+.kalk-input,.kalk-select{width:100%;padding:0.65rem 0.9rem;border:1.5px solid var(--border);border-radius:var(--rs);font-size:1rem;font-family:var(--fb);background:#fafaf8;color:var(--text);margin-bottom:1rem}
+.kalk-input:focus,.kalk-select:focus{outline:none;border-color:var(--green)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:500px){.grid2{grid-template-columns:1fr}}
+.btn{background:var(--green);color:#fff;border:none;border-radius:var(--rs);padding:0.75rem 1.5rem;font-size:1rem;font-family:var(--fh);font-weight:700;cursor:pointer;width:100%;margin-top:0.5rem;transition:background .15s}
+.btn:hover{background:var(--green-mid)}
+/* KMI METER */
+.kmi-meter{margin:1.5rem 0 0.5rem;position:relative}
+.kmi-bar-bg{height:18px;border-radius:99px;background:linear-gradient(to right,#3b82f6 0%,#22c55e 25%,#eab308 55%,#ef4444 100%);position:relative;overflow:visible}
+.kmi-pointer{position:absolute;top:-8px;width:4px;height:34px;background:#1a1a1a;border-radius:2px;transform:translateX(-50%);transition:left .4s;box-shadow:0 0 4px rgba(0,0,0,0.3)}
+.kmi-labels{display:flex;justify-content:space-between;font-size:0.72rem;color:var(--text-muted);margin-top:6px}
+.resultat{background:var(--green-dark);color:#fff;border-radius:var(--r);padding:1.75rem;text-align:center;margin:1.5rem 0}
+.resultat .val{font-family:var(--fh);font-size:2.5rem;font-weight:800;color:#6ee09e;line-height:1}
+.resultat .lbl{color:rgba(255,255,255,0.65);font-size:0.9rem;margin-top:0.4rem}
+.resultat .kategori{font-family:var(--fh);font-size:1.1rem;font-weight:700;margin-top:0.75rem;padding:6px 20px;border-radius:99px;display:inline-block}
+.kat-under{background:rgba(59,130,246,0.25);color:#93c5fd}
+.kat-normal{background:rgba(34,197,94,0.25);color:#86efac}
+.kat-over{background:rgba(234,179,8,0.25);color:#fde047}
+.kat-fedme{background:rgba(239,68,68,0.25);color:#fca5a5}
+/* TABELL */
+.kmi-tabell{width:100%;border-collapse:collapse;font-size:0.85rem;background:var(--white);border-radius:var(--r);overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,0.05);margin:1rem 0}
+.kmi-tabell th{background:var(--green-dark);color:#fff;font-family:var(--fh);font-weight:700;padding:0.6rem 0.8rem;text-align:left;font-size:0.78rem}
+.kmi-tabell td{padding:0.5rem 0.8rem;border-bottom:1px solid var(--border);font-size:0.83rem}
+.kmi-tabell tr:last-child td{border-bottom:none}
+.kmi-tabell tr:nth-child(even) td{background:#f7f8f5}
+.content{padding:1rem 0 2rem}
+.content h2{font-family:var(--fh);font-weight:700;font-size:1.3rem;color:var(--green-dark);margin:2rem 0 0.6rem;letter-spacing:-0.02em}
+.content p{margin-bottom:1rem;font-size:0.97rem}
+.content ul{margin:0.5rem 0 1rem 1.75rem}
+.content li{margin-bottom:0.4rem;font-size:0.97rem}
+.disclaimer{background:#fffbf0;border:1.5px solid #f0d060;border-radius:var(--rs);padding:0.9rem 1.1rem;font-size:0.85rem;color:#7a6000;margin:1rem 0}
+.faq-list{margin:1rem 0}
+details{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);margin-bottom:0.6rem;overflow:hidden}
+details summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:0.95rem;color:var(--green-dark)}
+details summary::after{content:'▼';font-size:0.7rem;color:var(--text-muted);transition:transform .2s}
+details[open] summary::after{transform:rotate(180deg)}
+details .faq-body{padding:0 1.25rem 1rem;font-size:0.93rem;color:var(--text)}
+.rl{display:flex;flex-wrap:wrap;gap:0.5rem;margin:1rem 0}
+.rl a{background:var(--green-light);color:var(--green-dark);text-decoration:none;font-size:0.85rem;font-weight:600;padding:6px 14px;border-radius:99px;border:1px solid var(--border);transition:background .15s}
+.rl a:hover{background:#d0ead9}
+footer{background:var(--green-dark);color:rgba(255,255,255,0.55);text-align:center;padding:2rem 1.5rem;font-size:0.85rem;margin-top:3rem}
+footer a{color:rgba(255,255,255,0.7);text-decoration:none}
+footer a:hover{color:#fff}
+</style>
+</head>
+<body>
+<nav class="topnav">
+  <span class="logo">📊 inflasjonskalkulator.no</span>
+  <a href="/" class="hide-sm">Hjem</a>
+  <a href="/kalkulatorer" class="hide-sm">Kalkulatorer</a>
+  <a href="/bmi-kalkulator" class="hide-sm">BMI-kalkulator</a>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-tag">KMI / BMI kalkulator</div>
+    <h1>KMI Kalkulator</h1>
+    <p>Beregn din kroppsmasseindeks (KMI) basert på høyde og vekt. KMI er det norske navnet på BMI.</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="kalk-card">
+    <h2>🏃 Beregn din KMI</h2>
+    <div class="grid2">
+      <div>
+        <label class="kalk-label">Vekt (kg)</label>
+        <input class="kalk-input" type="number" id="vekt" placeholder="f.eks. 75" min="20" max="300" oninput="beregn()">
+      </div>
+      <div>
+        <label class="kalk-label">Høyde (cm)</label>
+        <input class="kalk-input" type="number" id="hoyde" placeholder="f.eks. 175" min="100" max="250" oninput="beregn()">
+      </div>
+    </div>
+    <div class="grid2">
+      <div>
+        <label class="kalk-label">Kjønn</label>
+        <select class="kalk-select" id="kjonn" onchange="beregn()">
+          <option value="alle">Velg kjønn (valgfritt)</option>
+          <option value="mann">Mann</option>
+          <option value="kvinne">Kvinne</option>
+        </select>
+      </div>
+      <div>
+        <label class="kalk-label">Alder</label>
+        <input class="kalk-input" type="number" id="alder" placeholder="f.eks. 35" min="18" max="100" oninput="beregn()">
+      </div>
+    </div>
+
+    <div id="resultatSeksjon" style="display:none">
+      <div class="kmi-meter">
+        <div class="kmi-bar-bg"><div class="kmi-pointer" id="kmiPointer"></div></div>
+        <div class="kmi-labels"><span>Undervekt (&lt;18,5)</span><span>Normal (18,5–25)</span><span>Overvekt (25–30)</span><span>Fedme (&gt;30)</span></div>
+      </div>
+      <div class="resultat">
+        <div class="val" id="kmiVerdi">–</div>
+        <div class="lbl">Din KMI (kroppsmasseindeks)</div>
+        <div class="kategori" id="kmiKat"></div>
+      </div>
+      <p id="kmiForklaring" style="font-size:0.93rem;color:var(--text-muted);text-align:center;margin-top:-0.5rem"></p>
+    </div>
+  </div>
+
+  <h2 style="font-family:var(--fh);font-weight:700;font-size:1.1rem;color:var(--green-dark);margin:1.5rem 0 0.5rem">KMI-tabell for voksne (WHO)</h2>
+  <table class="kmi-tabell">
+    <thead><tr><th>KMI-verdi</th><th>Kategori</th><th>Helsemessig vurdering</th></tr></thead>
+    <tbody>
+      <tr><td>&lt; 16,0</td><td>Alvorlig undervekt</td><td>Medisinsk oppfølging anbefales</td></tr>
+      <tr><td>16,0 – 18,4</td><td>Undervektig</td><td>Under anbefalt vektintervall</td></tr>
+      <tr><td>18,5 – 24,9</td><td>Normalvektig ✓</td><td>Ønsket vektintervall for de fleste</td></tr>
+      <tr><td>25,0 – 29,9</td><td>Overvektig</td><td>Noe forhøyet risiko for livsstilssykdommer</td></tr>
+      <tr><td>30,0 – 34,9</td><td>Fedme grad 1</td><td>Forhøyet helserisiko</td></tr>
+      <tr><td>35,0 – 39,9</td><td>Fedme grad 2</td><td>Høy helserisiko</td></tr>
+      <tr><td>≥ 40,0</td><td>Fedme grad 3</td><td>Svært høy helserisiko – søk lege</td></tr>
+    </tbody>
+  </table>
+
+  <div class="content">
+    <h2>Hva er KMI (kroppsmasseindeks)?</h2>
+    <p>KMI — forkortelse for <strong>kroppsmasseindeks</strong> — er det norske navnet på det internasjonalt kjente begrepet BMI (Body Mass Index). Begrepene betyr nøyaktig det samme og brukes om hverandre i Norge.</p>
+    <p>KMI beregnes med formelen:</p>
+    <p style="background:var(--green-light);border-radius:var(--rs);padding:0.75rem 1rem;font-family:monospace;font-size:1rem;text-align:center"><strong>KMI = vekt (kg) ÷ høyde (m)²</strong></p>
+    <p>Eksempel: En person som veier 75 kg og er 175 cm høy (1,75 m) får en KMI på: 75 ÷ (1,75 × 1,75) = 75 ÷ 3,0625 ≈ <strong>24,5</strong> (normalvektig).</p>
+
+    <h2>KMI for menn og kvinner – er det forskjell?</h2>
+    <p>Verdens helseorganisasjon (WHO) bruker de samme KMI-grensene for menn og kvinner over 18 år. Det betyr at normalvektig er 18,5–24,9 for begge kjønn. Men kropper er ulike — kvinner har naturlig høyere fettprosent enn menn ved samme KMI, og menn kan ha mer muskelmasse.</p>
+    <p>Derfor kan KMI gi litt ulike tolkninger for menn og kvinner, og bør alltid ses i sammenheng med andre faktorer.</p>
+
+    <h2>Begrensninger ved KMI</h2>
+    <p>KMI er et nyttig verktøy, men har viktige svakheter:</p>
+    <ul>
+      <li><strong>Tar ikke hensyn til muskelmasse:</strong> En meget muskuløs person kan ha høy KMI uten overflødig fett.</li>
+      <li><strong>Fettfordeling:</strong> KMI skiller ikke mellom bukfett (farlig) og underhudsfett.</li>
+      <li><strong>Alder:</strong> Eldre personer beholder muskelmassen bedre ved litt høyere KMI.</li>
+      <li><strong>Etnisitet:</strong> Asiatiske befolkningsgrupper har økt helserisiko ved lavere KMI-verdier enn vestlige grenser tilsier.</li>
+    </ul>
+    <p>For en fullstendig helsevurdering, kombiner KMI med midjemål og snakk med fastlegen din.</p>
+
+    <div class="disclaimer">⚠️ KMI-kalkulatoren gir et estimat og er ikke medisinsk rådgivning. Kontakt lege ved bekymring for vekt eller helse.</div>
+  </div>
+
+  <section>
+    <h2 style="font-family:var(--fh);font-weight:700;font-size:1.3rem;color:var(--green-dark);margin:1.5rem 0 0.75rem">Vanlige spørsmål om KMI</h2>
+    <div class="faq-list">
+      <details><summary>Hva er KMI?</summary><div class="faq-body">KMI (kroppsmasseindeks) er det norske navnet på det internasjonalt kjente begrepet BMI (Body Mass Index). KMI beregnes ved å dele vekt i kilo på høyde i meter kvadrert: KMI = vekt (kg) / høyde (m)². En KMI mellom 18,5 og 24,9 regnes som normalvektig for voksne.</div></details>
+      <details><summary>Hva er forskjellen mellom KMI og BMI?</summary><div class="faq-body">KMI og BMI er nøyaktig det samme — KMI er bare det norske navnet (kroppsmasseindeks), mens BMI er den internasjonale forkortelsen (Body Mass Index). Begge bruker nøyaktig samme formel: vekt (kg) delt på høyde (m)². Du kan bruke begrepene om hverandre.</div></details>
+      <details><summary>Hva er normal KMI for voksne?</summary><div class="faq-body">Verdens helseorganisasjon (WHO) definerer KMI-kategoriene slik: Under 18,5 = undervektig. 18,5–24,9 = normalvektig. 25,0–29,9 = overvektig. 30,0 og over = fedme. Disse grensene gjelder for voksne over 18 år, og kan variere noe basert på alder og etnisitet.</div></details>
+      <details><summary>Er KMI et godt mål på helse?</summary><div class="faq-body">KMI er et enkelt og nyttig verktøy for å gi en grov indikasjon på vektstatus, men har begrensninger. Den tar ikke hensyn til muskelmasse, fettfordeling, alder eller kjønn. En muskuløs person kan ha høy KMI uten å ha for mye kroppsfett. Kombiner gjerne KMI med andre målinger som midjemål.</div></details>
+      <details><summary>Hva bør jeg gjøre hvis KMI-en min er for høy eller lav?</summary><div class="faq-body">Snakk med fastlegen din. KMI er kun ett av mange verktøy for å vurdere helse. Legen din kan vurdere din totale helseprofil og gi personlige råd om kosthold, trening og eventuell behandling.</div></details>
+    </div>
+  </section>
+
+  <section>
+    <h2 style="font-family:var(--fh);font-weight:700;font-size:1.1rem;color:var(--green-dark);margin:2rem 0 0.5rem">Relaterte kalkulatorer</h2>
+    <div class="rl">
+      <a href="/bmi-kalkulator">📊 BMI-kalkulator</a>
+      <a href="/kalori-kalkulator">🥗 Kalori kalkulator</a>
+      <a href="/fond-kalkulator">📈 Fond kalkulator</a>
+      <a href="/kalkulatorer">📋 Alle kalkulatorer</a>
+      <a href="/">📉 Inflasjonskalkulatoren</a>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <p>inflasjonskalkulator.no &nbsp;·&nbsp; <a href="/personvern">Personvern</a> &nbsp;·&nbsp; Kun til informasjon – ikke medisinsk rådgivning</p>
+</footer>
+
+<script>
+function beregn(){
+  const vekt = parseFloat(document.getElementById('vekt').value);
+  const hoyde = parseFloat(document.getElementById('hoyde').value);
+  if(!vekt || !hoyde || hoyde < 100) {
+    document.getElementById('resultatSeksjon').style.display = 'none';
+    return;
+  }
+  const hoydeM = hoyde / 100;
+  const kmi = vekt / (hoydeM * hoydeM);
+  const kmiRund = Math.round(kmi * 10) / 10;
+
+  // Peker-plassering (KMI 15-40 mapped til 0-100%)
+  const pct = Math.min(100, Math.max(0, (kmi - 15) / 25 * 100));
+  document.getElementById('kmiPointer').style.left = pct + '%';
+
+  document.getElementById('kmiVerdi').textContent = kmiRund.toString().replace('.', ',');
+
+  let kat = '', katClass = '', forklaring = '';
+  if(kmi < 16){
+    kat = '⚠️ Alvorlig undervektig'; katClass='kat-under';
+    forklaring = 'En KMI under 16 er alvorlig undervekt. Kontakt legen din.';
+  } else if(kmi < 18.5){
+    kat = '🔵 Undervektig'; katClass='kat-under';
+    forklaring = 'Du er under anbefalt vektintervall. Vurder å snakke med en lege eller ernæringsfysiolog.';
+  } else if(kmi < 25){
+    kat = '✅ Normalvektig'; katClass='kat-normal';
+    forklaring = 'Din KMI er innenfor det anbefalte normalområdet (18,5–24,9).';
+  } else if(kmi < 30){
+    kat = '🟡 Overvektig'; katClass='kat-over';
+    forklaring = 'Din KMI indikerer overvekt. Regelmessig mosjon og sunt kosthold anbefales.';
+  } else if(kmi < 35){
+    kat = '🔴 Fedme grad 1'; katClass='kat-fedme';
+    forklaring = 'Din KMI indikerer fedme grad 1 (KMI 30–34,9). Rådfør deg med lege.';
+  } else if(kmi < 40){
+    kat = '🔴 Fedme grad 2'; katClass='kat-fedme';
+    forklaring = 'Din KMI indikerer fedme grad 2 (KMI 35–39,9). Medisinsk oppfølging anbefales.';
+  } else {
+    kat = '🔴 Fedme grad 3'; katClass='kat-fedme';
+    forklaring = 'Din KMI indikerer alvorlig fedme (KMI ≥ 40). Søk medisinsk hjelp.';
+  }
+
+  const katEl = document.getElementById('kmiKat');
+  katEl.textContent = kat;
+  katEl.className = 'kategori ' + katClass;
+  document.getElementById('kmiForklaring').textContent = forklaring;
+  document.getElementById('resultatSeksjon').style.display = 'block';
+}
+</script>
+</body>
+</html>

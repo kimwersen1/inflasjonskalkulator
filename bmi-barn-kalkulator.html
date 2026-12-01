@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMI Barn Kalkulator 2026 – Beregn barnets KMI/BMI</title>
+<meta name="description" content="Beregn barnets BMI (KMI) basert på alder, kjønn, høyde og vekt. Kalkulatoren bruker WHO-percentiler for barn 2–18 år. Gratis BMI-kalkulator for barn 2026.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/bmi-barn-kalkulator">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BMI Barn Kalkulator 2026 – Beregn barnets KMI/BMI">
+<meta property="og:description" content="Beregn barnets BMI (KMI) med WHO-percentiler. Tilpasset barn og ungdom 2–18 år, med egne referanseverdier for alder og kjønn.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/bmi-barn-kalkulator">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"BMI Barn Kalkulator","url":"https://inflasjonskalkulator.no/bmi-barn-kalkulator","description":"Beregn barnets BMI (KMI) med WHO-percentiler for barn og ungdom 2–18 år. Tilpasset alder og kjønn.","applicationCategory":"HealthApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"},"datePublished":"2026-12-01"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kan man bruke vanlig BMI-kalkulator for barn?","acceptedAnswer":{"@type":"Answer","text":"Nei, man skal ikke bruke samme BMI-grenser for barn som for voksne. For barn og ungdom (2–18 år) vurderes BMI i forhold til alder og kjønn ved hjelp av WHO-percentiler (vekstkurver). Det som er normalvektig for et 5-årig barn er annerledes enn for en 15-åring."}},{"@type":"Question","name":"Hva er BMI-percentil for barn?","acceptedAnswer":{"@type":"Answer","text":"BMI-percentil viser hvor barnets BMI plasserer seg i forhold til andre barn på samme alder og av samme kjønn. En percentil på 50 betyr at barnet har gjennomsnittlig BMI for sin aldersgruppe. Helsedirektoratet og WHO bruker percentilgrenser: Under 5. percentil = undervektig. 5.–85. = normalvektig. 85.–95. = risiko for overvekt. Over 95. percentil = overvektig."}},{"@type":"Question","name":"Hva bør jeg gjøre hvis barnets BMI er for høy?","acceptedAnswer":{"@type":"Answer","text":"Kontakt barnets fastlege eller helsesykepleier. Legen kan vurdere barnets vektutvikling over tid og gi råd tilpasset barnets alder og situasjon. Ikke sett barnet på streng diett uten medisinsk oppfølging."}},{"@type":"Question","name":"Fra hvilken alder kan man beregne BMI for barn?","acceptedAnswer":{"@type":"Answer","text":"WHO-percentiler for BMI gjelder for barn fra 2 år. For barn under 2 år brukes vekt-for-lengde-kurver i stedet. Kalkulatoren beregner BMI-percentil for barn og ungdom i alderen 2–18 år."}},{"@type":"Question","name":"Er det forskjell på BMI-grenser for gutter og jenter?","acceptedAnswer":{"@type":"Answer","text":"Ja, WHO bruker separate vekstkurver for gutter og jenter. Det er fordi kroppens sammensetning utvikler seg ulikt gjennom oppveksten for de to kjønnene. Kalkulatoren tar hensyn til kjønn når den beregner BMI-percentilen."}}]}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#1a7a4a;--green-light:#e8f5ee;--green-mid:#2a9d60;--green-dark:#114d2e;
+  --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
+  --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
+nav.topnav{background:var(--green-dark);padding:0.75rem 1.5rem;display:flex;align-items:center;gap:1.5rem}
+nav.topnav a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.9rem;font-weight:500}
+nav.topnav a:hover{color:#fff}
+nav.topnav .logo{font-family:var(--fh);font-weight:800;color:#fff;font-size:1.05rem;margin-right:auto}
+@media(max-width:600px){nav.topnav .hide-sm{display:none}}
+.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(46,160,90,0.25) 0%,transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
+.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,4.5vw,2.6rem);color:#fff;letter-spacing:-0.03em;line-height:1.15;margin-bottom:0.75rem}
+.hero p{color:rgba(255,255,255,0.65);font-size:1rem;max-width:520px;margin:0 auto}
+.wrap{max-width:800px;margin:0 auto;padding:0 1.5rem}
+.kalk-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);padding:2rem;margin:2rem 0;box-shadow:0 2px 8px rgba(0,0,0,0.05)}
+.kalk-card h2{font-family:var(--fh);font-weight:700;font-size:1.2rem;color:var(--green-dark);margin-bottom:1.5rem}
+.kalk-label{font-size:0.85rem;font-weight:600;color:var(--text-muted);margin-bottom:0.3rem;display:block}
+.kalk-input,.kalk-select{width:100%;padding:0.65rem 0.9rem;border:1.5px solid var(--border);border-radius:var(--rs);font-size:1rem;font-family:var(--fb);background:#fafaf8;color:var(--text);margin-bottom:1rem}
+.kalk-input:focus,.kalk-select:focus{outline:none;border-color:var(--green)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:500px){.grid2{grid-template-columns:1fr}}
+.resultat{background:var(--green-dark);color:#fff;border-radius:var(--r);padding:1.75rem;text-align:center;margin:1.5rem 0}
+.resultat .val{font-family:var(--fh);font-size:2.5rem;font-weight:800;color:#6ee09e;line-height:1}
+.resultat .lbl{color:rgba(255,255,255,0.65);font-size:0.9rem;margin-top:0.4rem}
+.res-row{display:flex;justify-content:center;gap:2rem;margin-top:1.25rem;flex-wrap:wrap}
+.res-mini{text-align:center}
+.res-mini .v{font-family:var(--fh);font-size:1.1rem;font-weight:700;color:#a7f3d0}
+.res-mini .l{font-size:0.75rem;color:rgba(255,255,255,0.5)}
+.kategori{font-family:var(--fh);font-size:1.05rem;font-weight:700;margin-top:0.75rem;padding:6px 20px;border-radius:99px;display:inline-block}
+.kat-under{background:rgba(59,130,246,0.25);color:#93c5fd}
+.kat-normal{background:rgba(34,197,94,0.25);color:#86efac}
+.kat-risiko{background:rgba(234,179,8,0.25);color:#fde047}
+.kat-over{background:rgba(239,68,68,0.25);color:#fca5a5}
+.info-boks{background:var(--green-light);border:1.5px solid var(--border);border-radius:var(--rs);padding:0.9rem 1.1rem;font-size:0.88rem;color:var(--green-dark);margin:1rem 0}
+.pct-bar-bg{height:14px;border-radius:99px;background:linear-gradient(to right,#3b82f6 0%,#22c55e 15%,#eab308 70%,#ef4444 100%);position:relative;overflow:visible;margin:1rem 0 0.25rem}
+.pct-pointer{position:absolute;top:-7px;width:4px;height:28px;background:#1a1a1a;border-radius:2px;transform:translateX(-50%);transition:left .4s}
+.pct-labels{display:flex;justify-content:space-between;font-size:0.7rem;color:var(--text-muted);margin-bottom:1rem}
+.tabell{width:100%;border-collapse:collapse;font-size:0.85rem;background:var(--white);border-radius:var(--r);overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,0.05);margin:1rem 0}
+.tabell th{background:var(--green-dark);color:#fff;font-family:var(--fh);font-weight:700;padding:0.6rem 0.8rem;text-align:left;font-size:0.78rem}
+.tabell td{padding:0.5rem 0.8rem;border-bottom:1px solid var(--border);font-size:0.83rem}
+.tabell tr:last-child td{border-bottom:none}
+.tabell tr:nth-child(even) td{background:#f7f8f5}
+.content{padding:1rem 0 2rem}
+.content h2{font-family:var(--fh);font-weight:700;font-size:1.3rem;color:var(--green-dark);margin:2rem 0 0.6rem;letter-spacing:-0.02em}
+.content p{margin-bottom:1rem;font-size:0.97rem}
+.content ul{margin:0.5rem 0 1rem 1.75rem}
+.content li{margin-bottom:0.4rem;font-size:0.97rem}
+.disclaimer{background:#fffbf0;border:1.5px solid #f0d060;border-radius:var(--rs);padding:0.9rem 1.1rem;font-size:0.85rem;color:#7a6000;margin:1rem 0}
+.faq-list{margin:1rem 0}
+details{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);margin-bottom:0.6rem;overflow:hidden}
+details summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:0.95rem;color:var(--green-dark)}
+details summary::after{content:'▼';font-size:0.7rem;color:var(--text-muted);transition:transform .2s}
+details[open] summary::after{transform:rotate(180deg)}
+details .faq-body{padding:0 1.25rem 1rem;font-size:0.93rem;color:var(--text)}
+.rl{display:flex;flex-wrap:wrap;gap:0.5rem;margin:1rem 0}
+.rl a{background:var(--green-light);color:var(--green-dark);text-decoration:none;font-size:0.85rem;font-weight:600;padding:6px 14px;border-radius:99px;border:1px solid var(--border);transition:background .15s}
+.rl a:hover{background:#d0ead9}
+footer{background:var(--green-dark);color:rgba(255,255,255,0.55);text-align:center;padding:2rem 1.5rem;font-size:0.85rem;margin-top:3rem}
+footer a{color:rgba(255,255,255,0.7);text-decoration:none}
+footer a:hover{color:#fff}
+</style>
+</head>
+<body>
+<nav class="topnav">
+  <span class="logo">📊 inflasjonskalkulator.no</span>
+  <a href="/" class="hide-sm">Hjem</a>
+  <a href="/kalkulatorer" class="hide-sm">Kalkulatorer</a>
+  <a href="/bmi-kalkulator" class="hide-sm">BMI voksne</a>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-tag">Helsekalkulator</div>
+    <h1>BMI Barn Kalkulator</h1>
+    <p>Beregn barnets BMI (KMI) med alders- og kjønnsjusterte percentiler fra WHO. For barn og ungdom 2–18 år.</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="kalk-card">
+    <h2>👶 Beregn barnets BMI</h2>
+    <div class="grid2">
+      <div>
+        <label class="kalk-label">Barnets kjønn</label>
+        <select class="kalk-select" id="kjonn" onchange="beregn()">
+          <option value="">Velg kjønn</option>
+          <option value="gutt">Gutt</option>
+          <option value="jente">Jente</option>
+        </select>
+      </div>
+      <div>
+        <label class="kalk-label">Alder (år)</label>
+        <input class="kalk-input" type="number" id="alder" placeholder="f.eks. 8" min="2" max="18" oninput="beregn()">
+      </div>
+    </div>
+    <div class="grid2">
+      <div>
+        <label class="kalk-label">Vekt (kg)</label>
+        <input class="kalk-input" type="number" id="vekt" placeholder="f.eks. 28" min="5" max="200" oninput="beregn()">
+      </div>
+      <div>
+        <label class="kalk-label">Høyde (cm)</label>
+        <input class="kalk-input" type="number" id="hoyde" placeholder="f.eks. 128" min="50" max="220" oninput="beregn()">
+      </div>
+    </div>
+
+    <div id="resultatSeksjon" style="display:none">
+      <div class="pct-bar-bg"><div class="pct-pointer" id="pctPointer"></div></div>
+      <div class="pct-labels"><span>Undervekt (&lt;5. pct.)</span><span>Normal (5.–85.)</span><span>Risiko (85.–95.)</span><span>Overvekt (&gt;95.)</span></div>
+      <div class="resultat">
+        <div class="val" id="bmiVerdi">–</div>
+        <div class="lbl">Barnets BMI (KMI)</div>
+        <div class="kategori" id="bmiKat"></div>
+        <div class="res-row">
+          <div class="res-mini"><div class="v" id="pctVerdi">–</div><div class="l">Estimert percentil</div></div>
+          <div class="res-mini"><div class="v" id="aldersGruppe">–</div><div class="l">Vurderingsgrunnlag</div></div>
+        </div>
+      </div>
+      <p id="bmiForklaring" style="font-size:0.9rem;color:var(--text-muted);text-align:center;margin-top:-0.5rem"></p>
+    </div>
+
+    <div class="info-boks">
+      ℹ️ For barn brukes BMI-percentiler, ikke faste grenser. Kalkulatoren estimerer percentil basert på WHO-data. Kontakt helsesykepleier eller lege for nøyaktig vurdering.
+    </div>
+  </div>
+
+  <h2 style="font-family:var(--fh);font-weight:700;font-size:1.1rem;color:var(--green-dark);margin:1.5rem 0 0.5rem">Vektklasser for barn (WHO-percentiler)</h2>
+  <table class="tabell">
+    <thead><tr><th>Percentil</th><th>Kategori</th><th>Hva betyr det?</th></tr></thead>
+    <tbody>
+      <tr><td>&lt; 5. percentil</td><td>🔵 Undervektig</td><td>Under anbefalt vektintervall for alderen</td></tr>
+      <tr><td>5. – 84. percentil</td><td>✅ Normalvektig</td><td>Sunn vekt for barnets alder og kjønn</td></tr>
+      <tr><td>85. – 94. percentil</td><td>🟡 Risiko for overvekt</td><td>Høyere enn normalt – overvåkes av lege</td></tr>
+      <tr><td>≥ 95. percentil</td><td>🔴 Overvektig</td><td>Klinisk overvekt – lege bør konsulteres</td></tr>
+    </tbody>
+  </table>
+
+  <div class="content">
+    <h2>Hvorfor brukes egne BMI-grenser for barn?</h2>
+    <p>BMI-grensene for voksne (18,5–24,9 for normalvekt) gjelder ikke for barn. Det er fordi kroppen til barn endrer seg enormt gjennom oppveksten — fettmasse, muskelmasse og beinmasse forandres med alderen, og jenter og gutter utvikler seg ulikt.</p>
+    <p>Verdens helseorganisasjon (WHO) har utviklet separate <strong>vekstkurver</strong> for jenter og gutter fra 2 til 18 år. Barnets BMI sammenlignes med andre barn på samme alder og av samme kjønn, og uttrykkes som en <strong>percentil</strong>.</p>
+
+    <h2>Hva er en percentil?</h2>
+    <p>En percentil forteller deg hvor barnet ditt plasserer seg i forhold til andre barn på samme alder og kjønn. Er BMI-percentilen 60, betyr det at barnet ditt har høyere BMI enn 60% av jevnaldrende og lavere enn 40%.</p>
+    <ul>
+      <li><strong>Under 5. percentil:</strong> Mulig undervekt — snakk med legen.</li>
+      <li><strong>5.–84. percentil:</strong> Sunn vekt — innenfor normalområdet.</li>
+      <li><strong>85.–94. percentil:</strong> Noe forhøyet — kan overvåkes.</li>
+      <li><strong>95. percentil og over:</strong> Klinisk overvekt — lege bør konsulteres.</li>
+    </ul>
+
+    <h2>Hva gjør jeg hvis barnets BMI er høy?</h2>
+    <p>Kontakt barnets fastlege, helsestasjon eller helsesykepleier. Legen vil se på barnets vektutvikling over tid — ikke bare ett enkelt målepunkt. Mange barn er i normale utviklingssprang og vil jevne seg ut.</p>
+    <p>Det er viktig å <strong>ikke sette barnet på streng slankekur</strong> uten medisinsk oppfølging. For barn handler det om sunne vaner over tid, ikke raske resultater.</p>
+
+    <div class="disclaimer">⚠️ Kalkulatoren gir et estimat og er ikke medisinsk rådgivning. Nøyaktig BMI-percentil krever referansekurver fra Helsedirektoratet eller WHO. Kontakt alltid lege eller helsesykepleier ved bekymring for barnets vekt.</div>
+  </div>
+
+  <section>
+    <h2 style="font-family:var(--fh);font-weight:700;font-size:1.3rem;color:var(--green-dark);margin:1.5rem 0 0.75rem">Vanlige spørsmål</h2>
+    <div class="faq-list">
+      <details><summary>Kan man bruke vanlig BMI-kalkulator for barn?</summary><div class="faq-body">Nei, man skal ikke bruke samme BMI-grenser for barn som for voksne. For barn og ungdom (2–18 år) vurderes BMI i forhold til alder og kjønn ved hjelp av WHO-percentiler (vekstkurver). Det som er normalvektig for et 5-årig barn er annerledes enn for en 15-åring.</div></details>
+      <details><summary>Hva er BMI-percentil for barn?</summary><div class="faq-body">BMI-percentil viser hvor barnets BMI plasserer seg i forhold til andre barn på samme alder og av samme kjønn. En percentil på 50 betyr at barnet har gjennomsnittlig BMI for sin aldersgruppe. Helsedirektoratet og WHO bruker percentilgrenser: Under 5. percentil = undervektig. 5.–85. = normalvektig. 85.–95. = risiko for overvekt. Over 95. percentil = overvektig.</div></details>
+      <details><summary>Hva bør jeg gjøre hvis barnets BMI er for høy?</summary><div class="faq-body">Kontakt barnets fastlege eller helsesykepleier. Legen kan vurdere barnets vektutvikling over tid og gi råd tilpasset barnets alder og situasjon. Ikke sett barnet på streng diett uten medisinsk oppfølging.</div></details>
+      <details><summary>Fra hvilken alder kan man beregne BMI for barn?</summary><div class="faq-body">WHO-percentiler for BMI gjelder for barn fra 2 år. For barn under 2 år brukes vekt-for-lengde-kurver i stedet. Kalkulatoren beregner BMI-percentil for barn og ungdom i alderen 2–18 år.</div></details>
+      <details><summary>Er det forskjell på BMI-grenser for gutter og jenter?</summary><div class="faq-body">Ja, WHO bruker separate vekstkurver for gutter og jenter. Det er fordi kroppens sammensetning utvikler seg ulikt gjennom oppveksten for de to kjønnene. Kalkulatoren tar hensyn til kjønn når den beregner BMI-percentilen.</div></details>
+    </div>
+  </section>
+
+  <section>
+    <h2 style="font-family:var(--fh);font-weight:700;font-size:1.1rem;color:var(--green-dark);margin:2rem 0 0.5rem">Relaterte kalkulatorer</h2>
+    <div class="rl">
+      <a href="/bmi-kalkulator">📊 BMI-kalkulator (voksne)</a>
+      <a href="/kmi-kalkulator">📏 KMI-kalkulator</a>
+      <a href="/kalori-kalkulator">🥗 Kalori kalkulator</a>
+      <a href="/kalkulatorer">📋 Alle kalkulatorer</a>
+      <a href="/">📉 Inflasjonskalkulatoren</a>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <p>inflasjonskalkulator.no &nbsp;·&nbsp; <a href="/personvern">Personvern</a> &nbsp;·&nbsp; Kun til informasjon – ikke medisinsk rådgivning</p>
+</footer>
+
+<script>
+// Enkle WHO-percentil-estimater for barn
+// Basert på globale median BMI-verdier fra WHO Child Growth Standards
+// Kilde: WHO, 2007 reference data
+const WHO = {
+  gutt: {
+    // [alder]: [P5, P15, P50, P85, P95]
+    2:  [14.5, 15.0, 16.0, 17.1, 17.8],
+    3:  [14.0, 14.4, 15.4, 16.5, 17.2],
+    4:  [13.6, 14.0, 14.9, 16.1, 16.8],
+    5:  [13.4, 13.7, 14.6, 16.0, 16.8],
+    6:  [13.2, 13.5, 14.5, 16.2, 17.1],
+    7:  [13.1, 13.5, 14.5, 16.4, 17.5],
+    8:  [13.1, 13.5, 14.6, 16.9, 18.1],
+    9:  [13.2, 13.7, 14.9, 17.3, 18.9],
+    10: [13.4, 14.0, 15.3, 17.9, 19.6],
+    11: [13.7, 14.4, 15.8, 18.6, 20.4],
+    12: [14.1, 14.8, 16.4, 19.3, 21.2],
+    13: [14.5, 15.3, 17.0, 20.0, 22.0],
+    14: [15.0, 15.9, 17.7, 20.7, 22.8],
+    15: [15.5, 16.4, 18.4, 21.3, 23.5],
+    16: [15.9, 16.9, 18.9, 21.9, 24.0],
+    17: [16.3, 17.3, 19.4, 22.4, 24.5],
+    18: [16.7, 17.7, 19.9, 22.9, 25.0]
+  },
+  jente: {
+    2:  [14.4, 14.9, 15.9, 17.1, 17.9],
+    3:  [13.9, 14.3, 15.3, 16.6, 17.4],
+    4:  [13.5, 13.9, 14.9, 16.4, 17.3],
+    5:  [13.2, 13.6, 14.7, 16.4, 17.5],
+    6:  [13.0, 13.5, 14.6, 16.6, 17.9],
+    7:  [13.0, 13.4, 14.7, 17.0, 18.6],
+    8:  [13.0, 13.5, 14.9, 17.5, 19.3],
+    9:  [13.2, 13.8, 15.3, 18.2, 20.2],
+    10: [13.5, 14.2, 15.9, 19.0, 21.2],
+    11: [13.9, 14.7, 16.5, 19.9, 22.2],
+    12: [14.4, 15.3, 17.2, 20.7, 23.1],
+    13: [14.9, 15.8, 17.9, 21.5, 24.0],
+    14: [15.4, 16.3, 18.5, 22.2, 24.8],
+    15: [15.8, 16.8, 19.1, 22.9, 25.5],
+    16: [16.2, 17.2, 19.6, 23.4, 26.1],
+    17: [16.5, 17.5, 20.0, 23.9, 26.6],
+    18: [16.7, 17.8, 20.4, 24.3, 27.0]
+  }
+};
+
+function estimerPercentil(kjonn, alder, bmi) {
+  const ald = Math.max(2, Math.min(18, Math.round(alder)));
+  const ref = WHO[kjonn]?.[ald];
+  if(!ref) return null;
+  const [p5, p15, p50, p85, p95] = ref;
+  if(bmi <= p5)  return Math.round(5 * (bmi - (p5 - 2)) / 2);
+  if(bmi <= p15) return Math.round(5 + 10 * (bmi - p5)  / (p15 - p5));
+  if(bmi <= p50) return Math.round(15 + 35 * (bmi - p15) / (p50 - p15));
+  if(bmi <= p85) return Math.round(50 + 35 * (bmi - p50) / (p85 - p50));
+  if(bmi <= p95) return Math.round(85 + 10 * (bmi - p85) / (p95 - p85));
+  return Math.min(99, Math.round(95 + 4 * (bmi - p95) / 2));
+}
+
+function beregn(){
+  const kjonn = document.getElementById('kjonn').value;
+  const alder = parseFloat(document.getElementById('alder').value);
+  const vekt  = parseFloat(document.getElementById('vekt').value);
+  const hoyde = parseFloat(document.getElementById('hoyde').value);
+
+  if(!kjonn || !alder || !vekt || !hoyde || hoyde < 50) {
+    document.getElementById('resultatSeksjon').style.display = 'none';
+    return;
+  }
+  if(alder < 2 || alder > 18) {
+    document.getElementById('resultatSeksjon').style.display = 'none';
+    return;
+  }
+
+  const hM = hoyde / 100;
+  const bmi = vekt / (hM * hM);
+  const bmiRund = Math.round(bmi * 10) / 10;
+  const pct = estimerPercentil(kjonn, alder, bmi);
+
+  // Peker 0–100 pct mapped til full bredde
+  const pctPos = Math.min(100, Math.max(0, pct || 50));
+  document.getElementById('pctPointer').style.left = pctPos + '%';
+
+  document.getElementById('bmiVerdi').textContent = bmiRund.toString().replace('.', ',');
+
+  let kat = '', katClass = '', forklaring = '';
+  if(!pct || pct < 5){
+    kat = '🔵 Undervektig'; katClass='kat-under';
+    forklaring = 'Barnets BMI er under 5. percentil for alderen. Ta kontakt med lege eller helsesykepleier.';
+  } else if(pct < 85){
+    kat = '✅ Normalvektig'; katClass='kat-normal';
+    forklaring = 'Barnets BMI er innenfor normalområdet (5.–85. percentil) for alder og kjønn.';
+  } else if(pct < 95){
+    kat = '🟡 Risiko for overvekt'; katClass='kat-risiko';
+    forklaring = 'Barnets BMI er over 85. percentil. Det anbefales å følge med og snakke med helsesykepleier.';
+  } else {
+    kat = '🔴 Overvektig'; katClass='kat-over';
+    forklaring = 'Barnets BMI er over 95. percentil. Rådfør deg med fastlege for oppfølging.';
+  }
+
+  const katEl = document.getElementById('bmiKat');
+  katEl.textContent = kat;
+  katEl.className = 'kategori ' + katClass;
+  document.getElementById('pctVerdi').textContent = (pct ? 'ca. ' + pct + '.' : '< 5.') + ' percentil';
+  document.getElementById('aldersGruppe').textContent = kjonn === 'gutt' ? 'Gutt ' + Math.round(alder) + ' år' : 'Jente ' + Math.round(alder) + ' år';
+  document.getElementById('bmiForklaring').textContent = forklaring;
+  document.getElementById('resultatSeksjon').style.display = 'block';
+}
+</script>
+</body>
+</html>
