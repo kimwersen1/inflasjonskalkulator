@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formuesskatt 2026 – Satser, Grense og Beregning | Inflasjonskalkulator.no</title>
+  <meta name="description" content="Komplett guide til formuesskatt 2026: bunnfradrag 1 900 000 kr, satser 0,85–1,0 %, formuesskatt på aksjer og bolig. Beregn din formuesskatt enkelt.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/formuesskatt">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Formuesskatt 2026 – Satser, Grense og Beregning",
+    "description": "Komplett guide til formuesskatt 2026: bunnfradrag 1 900 000 kr, satser 0,85–1,0 %, formuesskatt på aksjer og bolig.",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+    "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no", "logo": {"@type": "ImageObject", "url": "https://inflasjonskalkulator.no/favicon.ico"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://inflasjonskalkulator.no/artikler/formuesskatt"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Hva er bunnfradraget for formuesskatt i 2026?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Bunnfradraget for formuesskatt er 1 900 000 kr per person i 2026. For ektepar som lignes under ett gjelder et samlet bunnfradrag på 3 800 000 kr."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er formuesskatten for 2026?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Formuesskattesatsen til kommunen er 0,7 % på formue over bunnfradraget. Staten krever i tillegg 0,15 % for formue mellom 1 900 000 og 20 000 000 kr, og 0,30 % for formue over 20 000 000 kr. Totalt blir det 0,85 % opp til 20 mill og 1,0 % over dette."}
+      },
+      {
+        "@type": "Question",
+        "name": "Betaler man formuesskatt på aksjer?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Ja, aksjer inngår i formuesgrunnlaget. Børsnoterte aksjer verdsettes til 80 % av markedsverdi (verdsettelsesrabatt 20 %). Aksjer i ikke-børsnoterte selskaper verdsettes til 80 % av selskapets skattemessige formuesverdi."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er formuesskatten på bolig?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Primærbolig verdsettes til 25 % av beregnet markedsverdi (verdsettelsesrabatt 75 %). Sekundærbolig verdsettes til 100 % av beregnet markedsverdi. Fritidsbolig verdsettes til en fastsatt takst, typisk lavere enn markedsverdi."}
+      },
+      {
+        "@type": "Question",
+        "name": "Kan man unngå formuesskatt?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Det er lovlige måter å redusere formuesskattegrunnlaget: investere i primærbolig fremfor sekundærbolig, bruke IPS (individuell pensjonssparing) som ikke inngår i formuesskatten, ha gjeld som trekkes fra bruttoformuen, eller investere i ikke-børsnoterte selskaper med lav skattemessig formuesverdi."}
+      },
+      {
+        "@type": "Question",
+        "name": "Når betales formuesskatt?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Formuesskatt beregnes og innkreves som del av den ordinære skatteoppgjøret. Skatten beregnes på grunnlag av din nettoformue per 31. desember i inntektsåret. Innbetaling skjer via skatteoppgjøret som normalt sendes ut i juni–oktober."}
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --emerald:#065f46;
+      --emerald-dark:#022c22;
+      --emerald-mid:#059669;
+      --emerald-light:#ecfdf5;
+      --emerald-border:#a7f3d0;
+      --text:#1a1a1a;
+      --text-secondary:#555;
+      --bg:#fff;
+      --card-bg:#f9fafb;
+      --border:#e5e7eb;
+      --radius:12px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--bg);line-height:1.7;font-size:1rem}
+    a{color:var(--emerald);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    /* Nav */
+    .nav{background:var(--emerald-dark);padding:.85rem 1.5rem;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
+    .nav a{color:#fff;font-size:.93rem;opacity:.85;transition:opacity .2s}
+    .nav a:hover{opacity:1;text-decoration:none}
+    .nav a.brand{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;opacity:1}
+
+    /* Hero */
+    .hero{background:linear-gradient(135deg,var(--emerald-dark) 0%,var(--emerald) 100%);color:#fff;padding:3rem 1.5rem 2.5rem;text-align:center}
+    .hero .tag{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:20px;font-size:.8rem;font-weight:600;padding:.3rem .9rem;margin-bottom:1rem;letter-spacing:.03em}
+    .hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.2;margin-bottom:.75rem}
+    .hero p{font-size:1.05rem;opacity:.9;max-width:600px;margin:0 auto 1.5rem}
+    .hero .meta{font-size:.85rem;opacity:.7}
+
+    /* Layout */
+    .container{max-width:800px;margin:0 auto;padding:0 1rem}
+    .content{padding:2.5rem 0 3rem}
+
+    /* Faktaboks */
+    .faktaboks{background:var(--emerald-light);border:1.5px solid var(--emerald-border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin-bottom:2.5rem}
+    .faktaboks h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;color:var(--emerald-dark);margin-bottom:1rem}
+    .fakta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.85rem}
+    .fakta-item{background:#fff;border-radius:8px;padding:.85rem 1rem;border:1px solid var(--emerald-border)}
+    .fakta-item .label{font-size:.78rem;font-weight:600;color:var(--emerald);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+    .fakta-item .value{font-size:1.1rem;font-weight:700;color:var(--emerald-dark)}
+    .fakta-item .note{font-size:.78rem;color:var(--text-secondary);margin-top:.15rem}
+
+    /* Kalkulator */
+    .kalkulator{background:var(--card-bg);border:1.5px solid var(--emerald-border);border-radius:var(--radius);padding:1.75rem;margin:2rem 0}
+    .kalkulator h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.2rem;color:var(--emerald-dark);margin-bottom:1.25rem}
+    .input-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+    .input-group{display:flex;flex-direction:column;gap:.35rem}
+    .input-group label{font-size:.85rem;font-weight:600;color:var(--text)}
+    .input-group input,.input-group select{border:1.5px solid var(--border);border-radius:8px;padding:.6rem .9rem;font-size:.95rem;font-family:'DM Sans',sans-serif;transition:border-color .2s;width:100%}
+    .input-group input:focus,.input-group select:focus{outline:none;border-color:var(--emerald-mid)}
+    .btn-calc{background:var(--emerald);color:#fff;border:none;border-radius:8px;padding:.75rem 2rem;font-size:1rem;font-weight:600;font-family:'DM Sans',sans-serif;cursor:pointer;transition:background .2s;width:100%;margin-top:.5rem}
+    .btn-calc:hover{background:var(--emerald-dark)}
+    .resultat{background:#fff;border:1.5px solid var(--emerald-border);border-radius:8px;padding:1.25rem;margin-top:1.25rem;display:none}
+    .resultat.vis{display:block}
+    .res-row{display:flex;justify-content:space-between;padding:.5rem 0;border-bottom:1px solid var(--border);font-size:.95rem}
+    .res-row:last-child{border-bottom:none;font-weight:700;font-size:1.05rem;color:var(--emerald-dark)}
+
+    /* Sections */
+    .section{margin-bottom:2.5rem}
+    .section h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:var(--emerald-dark);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:2px solid var(--emerald-border)}
+    .section h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1.05rem;color:var(--emerald);margin:1.25rem 0 .6rem}
+    .section p{margin-bottom:.9rem;color:var(--text)}
+    .section ul,.section ol{padding-left:1.4rem;margin-bottom:.9rem}
+    .section li{margin-bottom:.4rem}
+
+    /* Tabeller */
+    .tbl-wrap{overflow-x:auto;margin:1rem 0}
+    table{width:100%;border-collapse:collapse;font-size:.93rem}
+    thead{background:var(--emerald);color:#fff}
+    th{padding:.7rem 1rem;text-align:left;font-weight:600}
+    td{padding:.6rem 1rem;border-bottom:1px solid var(--border)}
+    tr:last-child td{border-bottom:none}
+    tr:nth-child(even) td{background:var(--emerald-light)}
+    .hl{background:var(--emerald-light)!important;font-weight:600}
+
+    /* Info-box */
+    .info-box{background:var(--emerald-light);border-left:4px solid var(--emerald-mid);border-radius:0 8px 8px 0;padding:1rem 1.25rem;margin:1.25rem 0;font-size:.93rem}
+    .info-box strong{color:var(--emerald-dark)}
+
+    /* FAQ */
+    .faq{margin-top:2.5rem}
+    .faq h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:var(--emerald-dark);margin-bottom:1.25rem;padding-bottom:.5rem;border-bottom:2px solid var(--emerald-border)}
+    details{border:1px solid var(--border);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden}
+    summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:.5rem;background:var(--card-bg)}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:'＋';font-size:1.1rem;color:var(--emerald);flex-shrink:0}
+    details[open] summary::after{content:'－'}
+    details[open] summary{background:var(--emerald-light)}
+    .faq-body{padding:1rem 1.25rem;font-size:.95rem;color:var(--text)}
+    .faq-body p{margin-bottom:.6rem}
+    .faq-body p:last-child{margin-bottom:0}
+
+    /* Relatert */
+    .relatert{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin-top:2.5rem}
+    .relatert h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.06em;margin-bottom:1rem}
+    .rl{display:flex;flex-wrap:wrap;gap:.6rem}
+    .rl a{background:#fff;border:1.5px solid var(--border);border-radius:20px;padding:.4rem 1rem;font-size:.88rem;font-weight:500;color:var(--text);transition:border-color .2s,color .2s}
+    .rl a:hover{border-color:var(--emerald-mid);color:var(--emerald);text-decoration:none}
+
+    /* Footer */
+    footer{background:var(--emerald-dark);color:rgba(255,255,255,.75);text-align:center;padding:1.5rem;font-size:.85rem;margin-top:3rem}
+    footer a{color:rgba(255,255,255,.85)}
+
+    @media(max-width:600px){
+      .input-row{grid-template-columns:1fr}
+      .fakta-grid{grid-template-columns:1fr 1fr}
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="/" class="brand">💹 Inflasjonskalkulator.no</a>
+  <a href="/kalkulatorer">Alle kalkulatorer</a>
+  <a href="/artikler/">Artikler</a>
+</nav>
+
+<div class="hero">
+  <div class="container">
+    <div class="tag">Skatt</div>
+    <h1>Formuesskatt 2026</h1>
+    <p>Satser, bunnfradrag, beregning — og hvordan formuesskatt fungerer på bolig, aksjer og bankinnskudd.</p>
+    <div class="meta">Oppdatert desember 2026 · 7 min lesetid</div>
+  </div>
+</div>
+
+<div class="container content">
+
+  <!-- Faktaboks -->
+  <div class="faktaboks">
+    <h2>🏦 Formuesskatt 2026 – nøkkeltall</h2>
+    <div class="fakta-grid">
+      <div class="fakta-item">
+        <div class="label">Bunnfradrag</div>
+        <div class="value">1 900 000 kr</div>
+        <div class="note">Per person (3 800 000 kr for ektepar)</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Kommunal sats</div>
+        <div class="value">0,70 %</div>
+        <div class="note">På formue over bunnfradraget</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Statlig sats</div>
+        <div class="value">0,15 % / 0,30 %</div>
+        <div class="note">0,15 % opp til 20 mill, 0,30 % over</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Total sats</div>
+        <div class="value">0,85 % / 1,0 %</div>
+        <div class="note">0,85 % opp til 20 mill kr i formue</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Primærbolig</div>
+        <div class="value">25 % av markedsverdi</div>
+        <div class="note">75 % verdsettelsesrabatt</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Aksjer (børsnotert)</div>
+        <div class="value">80 % av kurs</div>
+        <div class="note">20 % verdsettelsesrabatt</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kalkulator -->
+  <div class="kalkulator">
+    <h2>🧮 Beregn din formuesskatt</h2>
+    <div class="input-row">
+      <div class="input-group">
+        <label for="bankinnskudd">Bankinnskudd og kontanter (kr)</label>
+        <input type="number" id="bankinnskudd" placeholder="f.eks. 500000" min="0">
+      </div>
+      <div class="input-group">
+        <label for="primærbolig">Primærbolig – markedsverdi (kr)</label>
+        <input type="number" id="primærbolig" placeholder="f.eks. 4000000" min="0">
+      </div>
+    </div>
+    <div class="input-row">
+      <div class="input-group">
+        <label for="sekundærbolig">Sekundærbolig – markedsverdi (kr)</label>
+        <input type="number" id="sekundærbolig" placeholder="f.eks. 0" min="0">
+      </div>
+      <div class="input-group">
+        <label for="aksjer">Aksjer – markedsverdi (kr)</label>
+        <input type="number" id="aksjer" placeholder="f.eks. 200000" min="0">
+      </div>
+    </div>
+    <div class="input-row">
+      <div class="input-group">
+        <label for="gjeld">Gjeld – boliglån og annet (kr)</label>
+        <input type="number" id="gjeld" placeholder="f.eks. 2500000" min="0">
+      </div>
+      <div class="input-group">
+        <label for="sivilstatus">Sivilstatus</label>
+        <select id="sivilstatus">
+          <option value="1">Enslig (bunnfradrag 1 900 000 kr)</option>
+          <option value="2">Gift/samboer (bunnfradrag 3 800 000 kr)</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn-calc" onclick="beregnFormuesskatt()">Beregn formuesskatt</button>
+
+    <div class="resultat" id="res">
+      <div class="res-row"><span>Bankinnskudd</span><span id="r-bank">—</span></div>
+      <div class="res-row"><span>Primærbolig (25 % av markedsverdi)</span><span id="r-prim">—</span></div>
+      <div class="res-row"><span>Sekundærbolig (100 % av markedsverdi)</span><span id="r-sek">—</span></div>
+      <div class="res-row"><span>Aksjer (80 % av kurs)</span><span id="r-aksjer">—</span></div>
+      <div class="res-row"><span>= Bruttoformue</span><span id="r-brutto">—</span></div>
+      <div class="res-row"><span>− Gjeld</span><span id="r-gjeld">—</span></div>
+      <div class="res-row"><span>= Nettoformue</span><span id="r-netto">—</span></div>
+      <div class="res-row"><span>− Bunnfradrag</span><span id="r-bunn">—</span></div>
+      <div class="res-row"><span>= Skattepliktig formue</span><span id="r-skattbar">—</span></div>
+      <div class="res-row"><span>Formuesskatt (0,85 %)</span><span id="r-skatt">—</span></div>
+    </div>
+  </div>
+
+  <!-- Hva er formuesskatt -->
+  <div class="section">
+    <h2>Hva er formuesskatt?</h2>
+    <p>Formuesskatt er en norsk skatt på nettoformue — altså totale eiendeler minus gjeld. Norge er et av svært få land i verden som fortsatt har formuesskatt. Skatten betales av privatpersoner og selskaper som har nettoformue over et bestemt bunnfradrag.</p>
+    <p>Hensikten med formuesskatt er todelt: å skaffe inntekter til stat og kommune, og å bidra til omfordeling av kapital i samfunnet. Formuesskatt har vært et politisk stridstema i mange år, og det diskuteres jevnlig om satser og regler.</p>
+
+    <h3>Hvem betaler formuesskatt?</h3>
+    <p>Du betaler formuesskatt hvis din <strong>nettoformue overstiger 1 900 000 kr</strong> (2026-regler). Nettoformue er summen av alle dine skattepliktige eiendeler minus all gjeld. For ektepar og registrerte partnere som lignes under ett gjelder bunnfradraget per person — altså totalt 3 800 000 kr.</p>
+
+    <div class="info-box">
+      <strong>Eksempel:</strong> Har du en bolig verdsatt til 2 500 000 kr, 500 000 kr i bankinnskudd og 1 800 000 kr i gjeld, blir nettoformuen din: (2 500 000 × 25 %) + 500 000 − 1 800 000 = 325 000 kr. Dette er under bunnfradraget, og du betaler ikke formuesskatt.
+    </div>
+  </div>
+
+  <!-- Satser -->
+  <div class="section">
+    <h2>Formuesskattesatser 2026</h2>
+    <p>Formuesskatt deles mellom kommune og stat. Kommunene fastsetter sin sats, men loven setter makssatsen til 0,7 %. Staten har i tillegg en progressiv sats avhengig av formue.</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Formue (nettoformue)</th><th>Kommunal sats</th><th>Statlig sats</th><th>Total sats</th></tr></thead>
+        <tbody>
+          <tr><td>Under bunnfradraget (1 900 000 kr)</td><td>0 %</td><td>0 %</td><td class="hl">0 %</td></tr>
+          <tr><td>1 900 001 – 20 000 000 kr</td><td>0,70 %</td><td>0,15 %</td><td class="hl">0,85 %</td></tr>
+          <tr><td>Over 20 000 000 kr</td><td>0,70 %</td><td>0,30 %</td><td class="hl">1,00 %</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:.85rem;color:var(--text-secondary);margin-top:.5rem">Noen kommuner kan ha lavere sats enn makssatsen på 0,7 %. Tabellen over viser maksimalsatsene.</p>
+
+    <div class="info-box">
+      <strong>Progressiv statlig sats:</strong> Fra 2022 innførte regjeringen en ekstra skattesats for de med størst formue. De med over 20 millioner kroner i nettoformue betaler 1,0 % totalt istedenfor 0,85 %.
+    </div>
+  </div>
+
+  <!-- Hva inngår -->
+  <div class="section">
+    <h2>Hva inngår i formuesgrunnlaget?</h2>
+    <p>Skattepliktig formue er bruttoformuen din minus gjeld. Her er de viktigste postene:</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Eiendel</th><th>Verdsettingsprosent</th><th>Eksempel</th></tr></thead>
+        <tbody>
+          <tr><td>Bankinnskudd og kontanter</td><td>100 %</td><td>500 000 kr → 500 000 kr</td></tr>
+          <tr><td>Primærbolig (selveid)</td><td>25 % av markedsverdi</td><td>4 000 000 kr → 1 000 000 kr</td></tr>
+          <tr><td>Sekundærbolig</td><td>100 % av markedsverdi</td><td>3 000 000 kr → 3 000 000 kr</td></tr>
+          <tr><td>Fritidsbolig</td><td>Fastsatt takst (lavere enn markedsverdi)</td><td>Varierer per eiendom</td></tr>
+          <tr><td>Børsnoterte aksjer</td><td>80 % av kursverdi</td><td>500 000 kr → 400 000 kr</td></tr>
+          <tr><td>Aksjer ikke-børsnotert</td><td>80 % av skattemessig formuesverdi</td><td>Varierer per selskap</td></tr>
+          <tr><td>Obligasjoner og fond</td><td>100 % av markedsverdi</td><td>200 000 kr → 200 000 kr</td></tr>
+          <tr><td>Bil og kjøretøy</td><td>Fastsatt formuesverdi (standardisert)</td><td>Avhenger av modell/årsmodell</td></tr>
+          <tr><td>Gjeld (boliglån, forbrukslån)</td><td>Trekkes fra 100 %</td><td>−2 000 000 kr fra formuen</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Primærbolig vs. sekundærbolig</h3>
+    <p>En av de viktigste forskjellene i formuesskatt er mellom primærbolig og sekundærbolig:</p>
+    <ul>
+      <li><strong>Primærbolig</strong> (der du bor selv) verdsettes til kun 25 % av beregnet markedsverdi. En bolig verdt 5 millioner teller altså bare 1 250 000 kr i formuesgrunnlaget.</li>
+      <li><strong>Sekundærbolig</strong> (utleiebolig, pendlerbolig, bolig du eier men ikke bor i) verdsettes til 100 % av beregnet markedsverdi. Dette er mye mer.</li>
+    </ul>
+
+    <h3>Formuesskatt på aksjer</h3>
+    <p>Aksjer inngår i formuesgrunnlaget med 80 % av markedsverdi. Det betyr at en aksjeportefølje på 1 million kroner gir et formuegrunnlag på 800 000 kr.</p>
+    <p>Aksjer i ikke-børsnoterte selskaper verdsettes til 80 % av selskapets skattemessige formuesverdi per aksje — ikke markedsverdien. For mange gründer- og familieselskaper kan dette gi lavere formuesgrunnlag enn markedsverdien tilsier.</p>
+  </div>
+
+  <!-- Eksempel -->
+  <div class="section">
+    <h2>Beregningseksempel – enslig nordmann</h2>
+    <p>La oss se på et konkret eksempel for en enslig person i 2026:</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Post</th><th>Markedsverdi</th><th>Formuesverdi</th></tr></thead>
+        <tbody>
+          <tr><td>Bankinnskudd</td><td>800 000 kr</td><td>800 000 kr (100 %)</td></tr>
+          <tr><td>Primærbolig</td><td>4 500 000 kr</td><td>1 125 000 kr (25 %)</td></tr>
+          <tr><td>Børsnoterte aksjer</td><td>600 000 kr</td><td>480 000 kr (80 %)</td></tr>
+          <tr class="hl"><td><strong>Bruttoformue</strong></td><td></td><td><strong>2 405 000 kr</strong></td></tr>
+          <tr><td>Boliglån</td><td>−2 500 000 kr</td><td>−2 500 000 kr (100 %)</td></tr>
+          <tr class="hl"><td><strong>Nettoformue</strong></td><td></td><td><strong>−95 000 kr</strong></td></tr>
+          <tr><td><strong>Formuesskatt</strong></td><td></td><td><strong>0 kr</strong> (under bunnfradraget)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>I dette tilfellet betaler personen ingen formuesskatt fordi nettoformuen er negativ (gjelden er høyere enn formuesverdiene).</p>
+
+    <h3>Eksempel med skattepliktig formue</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Post</th><th>Formuesverdi</th></tr></thead>
+        <tbody>
+          <tr><td>Bankinnskudd</td><td>1 500 000 kr</td></tr>
+          <tr><td>Primærbolig (mkveri: 5 mill)</td><td>1 250 000 kr</td></tr>
+          <tr><td>Sekundærbolig</td><td>3 000 000 kr</td></tr>
+          <tr><td>Aksjer (kurs 800 000 kr)</td><td>640 000 kr</td></tr>
+          <tr class="hl"><td><strong>Bruttoformue</strong></td><td><strong>6 390 000 kr</strong></td></tr>
+          <tr><td>Gjeld</td><td>−1 000 000 kr</td></tr>
+          <tr class="hl"><td><strong>Nettoformue</strong></td><td><strong>5 390 000 kr</strong></td></tr>
+          <tr><td>Bunnfradrag</td><td>−1 900 000 kr</td></tr>
+          <tr class="hl"><td><strong>Skattepliktig formue</strong></td><td><strong>3 490 000 kr</strong></td></tr>
+          <tr><td><strong>Formuesskatt (0,85 %)</strong></td><td><strong>29 665 kr</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Redusere formuesskatt -->
+  <div class="section">
+    <h2>Slik kan du lovlig redusere formuesskatten</h2>
+    <p>Det finnes flere strategier for å redusere formuesskattegrunnlaget lovlig:</p>
+
+    <h3>1. Velg primærbolig fremfor sekundærbolig</h3>
+    <p>Primærbolig verdsettes til 25 % mens sekundærbolig verdsettes til 100 %. Å bo i boligen du eier reduserer formuesgrunnlaget dramatisk.</p>
+
+    <h3>2. Bruk individuell pensjonssparing (IPS)</h3>
+    <p>Penger du sparer i IPS inngår ikke i formuesgrunnlaget for formuesskatt (IPS-midlene er bundet frem til pensjon og behandles separat). Du kan spare opptil 15 000 kr per år i IPS.</p>
+
+    <h3>3. Bruk gjeld strategisk</h3>
+    <p>Gjeld trekkes fra bruttoformuen krone for krone. Boliglån, studielån og annen gjeld reduserer nettoformuen din. Å beholde eksisterende lån fremfor å nedbetale for raskt kan i noen tilfeller redusere formuesskatten.</p>
+
+    <h3>4. Invester i ikke-børsnoterte selskaper</h3>
+    <p>Aksjer i egne selskaper kan verdsettes lavere enn markedsverdien fordi de verdsettes etter skattemessig formuesverdi. For mange gründere og investorer kan dette gi betydelig lavere formuesgrunnlag.</p>
+
+    <div class="info-box">
+      <strong>OBS:</strong> Skattereglene kan endres. Det anbefales å rådføre seg med en regnskapsfører eller skatteadvokat for personlig tilpassede råd om formuesoptimalisering.
+    </div>
+  </div>
+
+  <!-- Historikk -->
+  <div class="section">
+    <h2>Formuesskattens historikk i Norge</h2>
+    <p>Formuesskatt har en lang tradisjon i Norge. Her er noen viktige milepæler:</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>År</th><th>Endring</th></tr></thead>
+        <tbody>
+          <tr><td>2010</td><td>Bunnfradrag 700 000 kr, sats 1,1 %</td></tr>
+          <tr><td>2014</td><td>Bunnfradrag hevet til 1 000 000 kr</td></tr>
+          <tr><td>2017</td><td>Bunnfradrag hevet til 1 480 000 kr</td></tr>
+          <tr><td>2019</td><td>Bunnfradrag 1 500 000 kr, primærbolig redusert til 25 %</td></tr>
+          <tr><td>2022</td><td>Statlig progressiv sats innført (0,25 % over 20 mill)</td></tr>
+          <tr><td>2023</td><td>Bunnfradrag 1 700 000 kr, verdsettelsesrabatt aksjer/sekundærbolig endret</td></tr>
+          <tr><td>2025</td><td>Bunnfradrag hevet til 1 900 000 kr</td></tr>
+          <tr><td>2026</td><td>Bunnfradrag 1 900 000 kr, kommunal maks 0,7 %, statlig 0,15/0,30 %</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq">
+    <h2>Ofte stilte spørsmål om formuesskatt</h2>
+
+    <details>
+      <summary>Hva er bunnfradraget for formuesskatt i 2026?</summary>
+      <div class="faq-body">
+        <p>Bunnfradraget for formuesskatt er <strong>1 900 000 kr per person</strong> i 2026. Du betaler altså ikke formuesskatt hvis din nettoformue er under 1,9 millioner kroner.</p>
+        <p>For ektepar og registrerte partnere gjelder bunnfradraget per person — det vil si totalt 3 800 000 kr for paret. Merk at hvert par lignes individuelt, og man kan ikke "overføre" ubrukt bunnfradrag mellom ektefeller.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva er formuesskatten for 2026?</summary>
+      <div class="faq-body">
+        <p>I 2026 er formuesskattesatsene slik:</p>
+        <ul>
+          <li>Kommunal sats: 0,70 % (makssats)</li>
+          <li>Statlig sats: 0,15 % for formue mellom bunnfradraget og 20 000 000 kr</li>
+          <li>Statlig sats: 0,30 % for formue over 20 000 000 kr</li>
+        </ul>
+        <p>Totalt betaler du 0,85 % for formue opp til 20 millioner, og 1,0 % for formue over 20 millioner.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Betaler man formuesskatt på aksjer?</summary>
+      <div class="faq-body">
+        <p>Ja, aksjer inngår i formuesgrunnlaget. Børsnoterte aksjer verdsettes til <strong>80 % av markedsverdi</strong> (det gis altså 20 % verdsettelsesrabatt). Aksjer i ikke-børsnoterte selskaper verdsettes til 80 % av selskapets skattemessige formuesverdi per aksje.</p>
+        <p>Aksjefond behandles likt som de underliggende aksjene — fond med børsnoterte aksjer verdsettes til 80 % av markedsverdi.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva er formuesskatten på bolig?</summary>
+      <div class="faq-body">
+        <p><strong>Primærbolig</strong> (der du faktisk bor) verdsettes til 25 % av den beregnede markedsverdien som Skatteetaten fastsetter. En bolig Skatteetaten setter til 4 000 000 kr vil altså telle 1 000 000 kr i formuesgrunnlaget.</p>
+        <p><strong>Sekundærbolig</strong> (utleiebolig, pendlerbolig, hytte brukt som utleie) verdsettes til 100 % av beregnet markedsverdi. Dette gjør sekundærboliger mye mer formuesskattepliktige enn primærboliger.</p>
+        <p><strong>Fritidsbolig</strong> (hytte til eget bruk) verdsettes etter en fastsatt takst som typisk er lavere enn markedsverdien.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Kan man unngå formuesskatt?</summary>
+      <div class="faq-body">
+        <p>Det finnes lovlige strategier for å redusere formuesskattegrunnlaget:</p>
+        <ul>
+          <li>Bo i boligen du eier (primærbolig gir 75 % rabatt vs. sekundærbolig)</li>
+          <li>Spare i IPS (inntil 15 000 kr/år som holdes utenfor formuesgrunnlaget)</li>
+          <li>Ha gjeld — gjeld trekkes fra brutto, og for mange med boliglån er nettoformuen lavere enn man tror</li>
+          <li>Investere i egne ikke-børsnoterte selskaper (kan gi lavere skattemessig formuesverdi)</li>
+        </ul>
+        <p>Ikke-lovlige tilpasninger (som å skjule formue) er skattesvik og kan medføre strenge sanksjoner.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Når betales formuesskatt?</summary>
+      <div class="faq-body">
+        <p>Formuesskatt beregnes automatisk som del av den ordinære skatteoppgjøret. Skatteåret løper fra 1. januar til 31. desember, og formuesskatten beregnes på grunnlag av din nettoformue <strong>per 31. desember</strong> i inntektsåret.</p>
+        <p>Skatteoppgjøret sendes normalt ut i juni–oktober året etter inntektsåret. Eventuell restskatt (inkludert formuesskatt) forfaller til betaling innen fristen angitt i skatteoppgjøret, som vanligvis er i august–september.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- Relatert -->
+  <div class="relatert">
+    <h2>Relaterte kalkulatorer og artikler</h2>
+    <div class="rl">
+      <a href="/artikler/skatteoppgjor-2026">Skatteoppgjør 2026</a>
+      <a href="/artikler/skatt-pa-aksjegevinst">Skatt på aksjegevinst</a>
+      <a href="/artikler/skatt-pa-utbytte">Skatt på utbytte</a>
+      <a href="/artikler/arslonn-kalkulator">Årslønn kalkulator</a>
+      <a href="/artikler/tabelltrekk-kalkulator">Tabelltrekk kalkulator</a>
+      <a href="/artikler/skatt-pa-pensjon">Skatt på pensjon</a>
+      <a href="/artikler/grunnbelop-2026">Grunnbeløp 2026</a>
+      <a href="/kalkulatorer">Alle kalkulatorer</a>
+    </div>
+  </div>
+
+</div><!-- /container -->
+
+<footer>
+  <p>© 2026 Inflasjonskalkulator.no · <a href="/personvern">Personvern</a> · Innholdet er kun til informasjon. Konsulter en regnskapsfører for personlige skatteråd.</p>
+</footer>
+
+<script>
+function fmt(n) {
+  return Math.round(n).toLocaleString('no-NO') + ' kr';
+}
+function beregnFormuesskatt() {
+  const bank = parseFloat(document.getElementById('bankinnskudd').value) || 0;
+  const prim = parseFloat(document.getElementById('primærbolig').value) || 0;
+  const sek = parseFloat(document.getElementById('sekundærbolig').value) || 0;
+  const aksjer = parseFloat(document.getElementById('aksjer').value) || 0;
+  const gjeld = parseFloat(document.getElementById('gjeld').value) || 0;
+  const sivilstatus = parseInt(document.getElementById('sivilstatus').value);
+
+  const fBankinnskudd = bank;
+  const fPrim = prim * 0.25;
+  const fSek = sek;
+  const fAksjer = aksjer * 0.80;
+
+  const brutto = fBankinnskudd + fPrim + fSek + fAksjer;
+  const netto = Math.max(0, brutto - gjeld);
+  const bunnfradrag = sivilstatus === 2 ? 3800000 : 1900000;
+  const skattbar = Math.max(0, netto - bunnfradrag);
+
+  let skatt = 0;
+  if (skattbar > 0) {
+    const del1 = Math.min(skattbar, 20000000 - bunnfradrag);
+    const del2 = Math.max(0, skattbar - (20000000 - bunnfradrag));
+    skatt = del1 * 0.0085 + del2 * 0.01;
+  }
+
+  document.getElementById('r-bank').textContent = fmt(fBankinnskudd);
+  document.getElementById('r-prim').textContent = fmt(fPrim);
+  document.getElementById('r-sek').textContent = fmt(fSek);
+  document.getElementById('r-aksjer').textContent = fmt(fAksjer);
+  document.getElementById('r-brutto').textContent = fmt(brutto);
+  document.getElementById('r-gjeld').textContent = fmt(gjeld);
+  document.getElementById('r-netto').textContent = fmt(netto);
+  document.getElementById('r-bunn').textContent = fmt(bunnfradrag);
+  document.getElementById('r-skattbar').textContent = fmt(skattbar);
+  document.getElementById('r-skatt').textContent = fmt(skatt);
+
+  const resEl = document.getElementById('res');
+  resEl.classList.add('vis');
+}
+</script>
+
+</body>
+</html>
