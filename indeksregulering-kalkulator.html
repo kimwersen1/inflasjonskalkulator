@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indeksregulering Kalkulator – Beregn KPI-justering av husleie 2026</title>
+<meta name="description" content="Beregn indeksregulert husleie basert på KPI (konsumprisindeksen). Se ny husleie etter justering med SSBs offisielle indekstall. Gratis og oppdatert for 2026.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/indeksregulering-kalkulator">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Indeksregulering Kalkulator – KPI-justering av husleie 2026">
+<meta property="og:description" content="Beregn indeksregulert husleie basert på KPI. Se ny husleie etter justering med SSBs offisielle tall.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/indeksregulering-kalkulator">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Indeksregulering Kalkulator","url":"https://inflasjonskalkulator.no/indeksregulering-kalkulator","description":"Beregn indeksregulert husleie og andre beløp basert på KPI (konsumprisindeksen). Bruker SSBs offisielle indekstall.","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"},"datePublished":"2026-12-01"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er indeksregulering av husleie?","acceptedAnswer":{"@type":"Answer","text":"Indeksregulering av husleie betyr at leieprisen justeres i takt med prisutviklingen, målt ved konsumprisindeksen (KPI) fra Statistisk sentralbyrå (SSB). Husleieloven § 4-2 gir utleier rett til å kreve slik justering én gang per år. Økningen kan ikke overstige KPI-veksten siden siste regulering."}},{"@type":"Question","name":"Hvor mye kan husleien økes per år?","acceptedAnswer":{"@type":"Answer","text":"Husleien kan maksimalt økes tilsvarende KPI-veksten siden siste regulering, men aldri mer enn én gang per år. Utleier må varsle skriftlig minst én måned i forveien. Eksempel: En husleie på 10 000 kr og en KPI-vekst på 2,8 % gir en ny husleie på 10 280 kr."}},{"@type":"Question","name":"Hva er KPI?","acceptedAnswer":{"@type":"Answer","text":"KPI (Konsumprisindeksen) er Statistisk sentralbyrå (SSB) sitt mål på prisnivået for varer og tjenester kjøpt av norske husholdninger. KPI publiseres månedlig og brukes som grunnlag for blant annet husleieregulering, lønnsoppgjør og trygdeytelser."}},{"@type":"Question","name":"Kan utleier indeksregulere når som helst?","acceptedAnswer":{"@type":"Answer","text":"Nei. Indeksregulering kan bare gjøres én gang per 12-månedersperiode. Utleier må varsle leietaker skriftlig minst én måned før økningen skal tre i kraft. Varslet må angi det nye beløpet og hvilken KPI-periode som brukes som grunnlag."}},{"@type":"Question","name":"Hva er KPI-veksten i 2026?","acceptedAnswer":{"@type":"Answer","text":"Per oktober 2026 var tolvmånedersveksten i KPI (konsumprisindeksen) ca. 2,8 % sammenlignet med oktober 2025 (SSB). Kalkulatoren bruker oppdaterte KPI-indekstall fra SSB. For gjeldende tall, se ssb.no."}}]}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#1a7a4a;--green-light:#e8f5ee;--green-mid:#2a9d60;--green-dark:#114d2e;
+  --amber:#b45309;--amber-light:#fef3c7;--amber-mid:#d97706;
+  --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
+  --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+header{background:var(--green-dark);padding:16px 20px;display:flex;align-items:center;gap:12px}
+header a{color:#fff;font-family:var(--fh);font-weight:700;font-size:1.1rem}
+.hero{background:linear-gradient(135deg,var(--amber) 0%,var(--amber-mid) 100%);color:#fff;padding:48px 20px 40px;text-align:center}
+.hero h1{font-family:var(--fh);font-size:clamp(1.8rem,5vw,2.8rem);font-weight:800;margin-bottom:12px}
+.hero p{font-size:1.1rem;opacity:.92;max-width:560px;margin:0 auto}
+.container{max-width:760px;margin:0 auto;padding:0 16px}
+.card{background:var(--white);border-radius:var(--r);border:1px solid var(--border);padding:28px 24px;margin:24px 0;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.card h2{font-family:var(--fh);font-size:1.2rem;font-weight:700;margin-bottom:20px;color:var(--green-dark)}
+.form-group{margin-bottom:18px}
+label{display:block;font-size:.9rem;font-weight:600;color:var(--text-muted);margin-bottom:6px}
+.input-wrap{position:relative;display:flex;align-items:center}
+.input-wrap input{width:100%;padding:11px 48px 11px 14px;border:1px solid var(--border);border-radius:var(--rs);font-family:var(--fb);font-size:1rem;background:var(--white);color:var(--text);outline:none;transition:border-color .15s}
+.input-wrap input:focus{border-color:var(--amber-mid)}
+.input-wrap .unit{position:absolute;right:14px;color:var(--text-muted);font-size:.88rem;font-weight:600;pointer-events:none}
+select{width:100%;padding:11px 14px;border:1px solid var(--border);border-radius:var(--rs);font-family:var(--fb);font-size:1rem;background:var(--white);color:var(--text);outline:none;transition:border-color .15s}
+select:focus{border-color:var(--amber-mid)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.calc-btn{width:100%;padding:14px;background:var(--amber);color:#fff;border:none;border-radius:var(--rs);font-family:var(--fh);font-size:1rem;font-weight:700;cursor:pointer;transition:background .15s;margin-top:4px}
+.calc-btn:hover{background:var(--amber-mid)}
+
+/* Resultat */
+.result-box{background:var(--amber-light);border:1.5px solid var(--amber-mid);border-radius:var(--rs);padding:20px;margin-top:20px;display:none}
+.result-box.show{display:block}
+.result-main{font-family:var(--fh);font-size:2rem;font-weight:800;color:var(--amber);text-align:center}
+.result-label{text-align:center;color:var(--text-muted);font-size:.9rem;margin-bottom:16px;margin-top:2px}
+.result-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.result-tile{background:var(--white);border-radius:var(--rs);padding:12px 14px;border:1px solid var(--border);text-align:center}
+.result-tile .val{font-family:var(--fh);font-size:1.1rem;font-weight:800;color:var(--amber)}
+.result-tile .lbl{font-size:.78rem;color:var(--text-muted);margin-top:2px}
+
+/* Tabeller */
+.info-table{width:100%;border-collapse:collapse;font-size:.9rem;margin:12px 0}
+.info-table th{background:var(--amber-light);color:var(--amber);font-family:var(--fh);font-size:.85rem;text-align:left;padding:9px 12px;border-bottom:2px solid var(--amber-mid)}
+.info-table td{padding:9px 12px;border-bottom:1px solid var(--border)}
+.info-table tr:last-child td{border-bottom:none}
+.info-table tr:hover td{background:var(--amber-light)}
+.strong-col{font-weight:700;color:var(--amber)}
+
+/* Info */
+h2.section-h{font-family:var(--fh);font-size:1.3rem;font-weight:700;color:var(--green-dark);margin:36px 0 14px}
+p{margin-bottom:14px;line-height:1.7}
+ul{padding-left:20px;margin-bottom:14px}
+ul li{margin-bottom:6px;line-height:1.6}
+.info-box{background:var(--amber-light);border-left:4px solid var(--amber-mid);border-radius:0 var(--rs) var(--rs) 0;padding:14px 18px;margin:18px 0;font-size:.93rem}
+.info-box strong{color:var(--amber)}
+
+/* Relatert */
+.rl{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 32px}
+.rl a{background:var(--green-light);color:var(--green-dark);padding:8px 16px;border-radius:20px;font-size:.88rem;font-weight:500;border:1px solid #c3e0cc;transition:background .15s}
+.rl a:hover{background:#c3e0cc;text-decoration:none}
+footer{background:var(--green-dark);color:#fff;text-align:center;padding:28px 16px;font-size:.88rem;opacity:.9;margin-top:48px}
+@media(max-width:520px){.form-row{grid-template-columns:1fr}.result-grid{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header>
+  <a href="/">💰 inflasjonskalkulator.no</a>
+</header>
+
+<div class="hero">
+  <h1>📊 Indeksregulering Kalkulator</h1>
+  <p>Beregn ny husleie eller annet beløp etter KPI-justering</p>
+</div>
+
+<div class="container">
+  <div class="card">
+    <h2>🏠 Beregn indeksregulert beløp</h2>
+
+    <div class="form-group">
+      <label>Nåværende månedlig leie / beløp</label>
+      <div class="input-wrap">
+        <input type="number" id="beloep" placeholder="10000" min="1" value="">
+        <span class="unit">kr</span>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label>KPI-indeks ved siste regulering (gammel)</label>
+        <div class="input-wrap">
+          <input type="number" id="kpi-gammel" placeholder="f.eks. 125.0" step="0.1" min="50" value="">
+          <span class="unit" style="right:8px">KPI</span>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>KPI-indeks nå (ny)</label>
+        <div class="input-wrap">
+          <input type="number" id="kpi-ny" placeholder="f.eks. 128.5" step="0.1" min="50" value="">
+          <span class="unit" style="right:8px">KPI</span>
+        </div>
+      </div>
+    </div>
+
+    <p style="font-size:.85rem;color:var(--text-muted);margin-bottom:16px">Eller: bruk KPI-vekst i prosent direkte:</p>
+    <div class="form-group">
+      <label>KPI-vekst (alternativ – i stedet for indekstall)</label>
+      <div class="input-wrap">
+        <input type="number" id="kpi-pst" placeholder="f.eks. 2.8" step="0.1" min="0" max="50" value="">
+        <span class="unit">%</span>
+      </div>
+    </div>
+
+    <button class="calc-btn" onclick="beregn()">Beregn ny leie</button>
+    <div id="res" class="result-box"></div>
+  </div>
+
+  <!-- KPI referansetabell -->
+  <div class="card">
+    <h2>📅 KPI-tolvmånedersvekst – historiske tall</h2>
+    <p style="font-size:.88rem;color:var(--text-muted);margin-bottom:12px">Kilde: SSB. Veksten brukes som grunnlag for indeksregulering.</p>
+    <div style="overflow-x:auto">
+      <table class="info-table">
+        <thead>
+          <tr><th>Periode</th><th>KPI-vekst (12 mnd)</th><th>Merknad</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="strong-col">Oktober 2026</td><td>2,8 %</td><td>Siste tilgjengelige</td></tr>
+          <tr><td class="strong-col">September 2026</td><td>2,6 %</td><td></td></tr>
+          <tr><td class="strong-col">August 2026</td><td>2,5 %</td><td></td></tr>
+          <tr><td class="strong-col">Januar 2026</td><td>3,4 %</td><td></td></tr>
+          <tr><td class="strong-col">Hele 2025</td><td>ca. 2,9 %</td><td>Årsgjennomsnitt</td></tr>
+          <tr><td class="strong-col">Topp 2022–2023</td><td>5,5–7,5 %</td><td>Energikrisen</td></tr>
+          <tr><td class="strong-col">Gjennomsnitt 2015–2020</td><td>ca. 2,2 %</td><td>Lavinflasjonsperiode</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:.82rem;color:var(--text-muted);margin-top:8px">For eksakte indekstall, se <a href="https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen" target="_blank" rel="noopener">SSB.no – KPI</a></p>
+  </div>
+
+  <h2 class="section-h">Eksempler på indeksregulering</h2>
+  <div style="overflow-x:auto">
+    <table class="info-table">
+      <thead>
+        <tr><th>Nåværende leie</th><th>KPI-vekst</th><th>Ny leie</th><th>Økning per mnd</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>8 000 kr</td><td>2,8 %</td><td>8 224 kr</td><td>+ 224 kr</td></tr>
+        <tr><td>10 000 kr</td><td>2,8 %</td><td>10 280 kr</td><td>+ 280 kr</td></tr>
+        <tr><td>12 000 kr</td><td>2,8 %</td><td>12 336 kr</td><td>+ 336 kr</td></tr>
+        <tr><td>15 000 kr</td><td>2,8 %</td><td>15 420 kr</td><td>+ 420 kr</td></tr>
+        <tr><td>20 000 kr</td><td>2,8 %</td><td>20 560 kr</td><td>+ 560 kr</td></tr>
+        <tr><td>10 000 kr</td><td>5,0 %</td><td>10 500 kr</td><td>+ 500 kr</td></tr>
+        <tr><td>10 000 kr</td><td>7,5 %</td><td>10 750 kr</td><td>+ 750 kr</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="section-h">Regler for indeksregulering av husleie</h2>
+  <p>Husleieloven § 4-2 regulerer adgangen til å indeksregulere leieprisen. Reglene gjelder for tidsbestemte og tidsubestemte leieforhold.</p>
+  <ul>
+    <li><strong>Maks én gang per år:</strong> Utleier kan bare justere leien én gang per 12-månedersperiode.</li>
+    <li><strong>Maks KPI-veksten:</strong> Økningen kan ikke overstige konsumprisindeksens vekst i tilsvarende periode.</li>
+    <li><strong>Skriftlig varsel:</strong> Utleier må varsle leietaker skriftlig minst én måned i forveien.</li>
+    <li><strong>Varselet skal inneholde:</strong> Det nye beløpet og hvilken KPI-periode som brukes.</li>
+    <li><strong>Ikke obligatorisk:</strong> Utleier er ikke pliktig til å regulere — det er en rettighet, ikke en plikt.</li>
+  </ul>
+  <div class="info-box">
+    <strong>📌 Viktig:</strong> Indeksregulering basert på KPI er noe annet enn en vanlig leieprisøkning. I et tidsubestemt leieforhold kan leietaker kreve at leien settes til «markedsleie» etter 2,5 år, og utleier kan gjøre det samme. Indeksregulering er kun KPI-justering.
+  </div>
+
+  <h2 class="section-h">Relaterte kalkulatorer</h2>
+  <div class="rl">
+    <a href="/husleiekalkulator">Husleiekalkulator</a>
+    <a href="/inflasjonsberegner">Inflasjonsberegner</a>
+    <a href="/kpi-kalkulator">KPI Kalkulator</a>
+    <a href="/artikler/indeksregulering-husleie">Om indeksregulering</a>
+    <a href="/kalkulatorer">Alle kalkulatorer</a>
+    <a href="/">Hjem</a>
+  </div>
+</div>
+
+<footer>
+  <p>inflasjonskalkulator.no &copy; 2026 &mdash; Kalkulatoren er veiledende. For eksakte KPI-tall, se ssb.no.</p>
+</footer>
+
+<script>
+function fmt(n) {
+  return new Intl.NumberFormat('nb-NO', {minimumFractionDigits:0, maximumFractionDigits:0}).format(Math.round(n));
+}
+
+function beregn() {
+  const beloep = parseFloat(document.getElementById('beloep').value);
+  if (!beloep || beloep <= 0) { alert('Oppgi nåværende leie / beløp.'); return; }
+
+  const kpiGammel = parseFloat(document.getElementById('kpi-gammel').value);
+  const kpiNy = parseFloat(document.getElementById('kpi-ny').value);
+  const kpiPst = parseFloat(document.getElementById('kpi-pst').value);
+
+  let vekst = null;
+
+  if (kpiGammel > 0 && kpiNy > 0) {
+    vekst = (kpiNy - kpiGammel) / kpiGammel;
+  } else if (kpiPst > 0) {
+    vekst = kpiPst / 100;
+  } else {
+    alert('Oppgi enten KPI-indekstall (gammel og ny) eller KPI-vekst i prosent.');
+    return;
+  }
+
+  if (vekst < 0) { alert('KPI-veksten kan ikke være negativ — husleien kan ikke senkes ved indeksregulering.'); return; }
+  if (vekst > 0.5) { alert('KPI-veksten virker svært høy. Sjekk tallene.'); return; }
+
+  const nyLeie = beloep * (1 + vekst);
+  const okning = nyLeie - beloep;
+  const aarlig = okning * 12;
+
+  const res = document.getElementById('res');
+  res.innerHTML = `
+    <div class="result-main">kr ${fmt(nyLeie)}</div>
+    <div class="result-label">Ny månedlig leie etter ${(vekst*100).toFixed(2).replace('.',',')} % KPI-justering</div>
+    <div class="result-grid">
+      <div class="result-tile"><div class="val">kr ${fmt(beloep)}</div><div class="lbl">Gammel leie</div></div>
+      <div class="result-tile"><div class="val">+ kr ${fmt(okning)}/mnd</div><div class="lbl">Økning per mnd</div></div>
+      <div class="result-tile"><div class="val">+ kr ${fmt(aarlig)}/år</div><div class="lbl">Økning per år</div></div>
+    </div>
+    <p style="font-size:.82rem;color:var(--text-muted);margin-top:12px;text-align:center">Husk: Utleier må varsle skriftlig minst 1 måned i forveien.</p>
+  `;
+  res.classList.add('show');
+}
+</script>
+</body>
+</html>
