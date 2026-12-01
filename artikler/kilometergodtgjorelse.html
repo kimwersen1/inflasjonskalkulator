@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kilometergodtgjørelse 2026 – Satser, Reisefradrag og Kalkulator</title>
+  <meta name="description" content="Kilometergodtgjørelse 2026: sats 4,20 kr/km for privatbil. Reisefradrag kalkulator og regler for kjøring i jobb. Oppdaterte satser fra Skatteetaten.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/kilometergodtgjorelse">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --orange: #c2410c;
+      --orange-dark: #7c2d12;
+      --orange-mid: #ea580c;
+      --orange-light: #fff7ed;
+      --orange-border: #fed7aa;
+      --text: #1c1917;
+      --muted: #6b7280;
+      --bg: #fffaf7;
+      --white: #ffffff;
+      --radius: 12px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    a { color: var(--orange-mid); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    nav { background: var(--white); border-bottom: 1px solid var(--orange-border); padding: 0 16px; position: sticky; top: 0; z-index: 100; }
+    .nav-inner { max-width: 860px; margin: 0 auto; display: flex; align-items: center; gap: 16px; height: 56px; }
+    .nav-logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.1rem; color: var(--orange-dark); text-decoration: none; }
+    .nav-logo span { color: var(--orange-mid); }
+    .nav-links { display: flex; gap: 20px; margin-left: auto; }
+    .nav-links a { font-size: 0.9rem; color: var(--muted); font-weight: 500; }
+
+    .hero { background: linear-gradient(135deg, var(--orange-dark) 0%, var(--orange) 100%); color: white; padding: 56px 16px 48px; text-align: center; }
+    .hero-badge { display: inline-block; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); border-radius: 999px; padding: 4px 14px; font-size: 0.8rem; font-weight: 600; letter-spacing: .5px; text-transform: uppercase; margin-bottom: 18px; }
+    .hero h1 { font-family: 'Syne', sans-serif; font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 800; line-height: 1.15; margin-bottom: 16px; }
+    .hero p { font-size: 1.1rem; opacity: .9; max-width: 580px; margin: 0 auto 28px; }
+    .hero-boxes { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+    .hero-box { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); border-radius: var(--radius); padding: 18px 24px; text-align: center; }
+    .hero-box .amount { font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800; }
+    .hero-box .label { font-size: 0.85rem; opacity: .8; margin-top: 2px; }
+
+    .container { max-width: 860px; margin: 0 auto; padding: 0 16px; }
+
+    .info-card { background: var(--white); border: 1px solid var(--orange-border); border-radius: var(--radius); padding: 24px 28px; margin: 32px 0; }
+    .info-card h2 { font-family: 'Syne', sans-serif; font-size: 1.3rem; font-weight: 800; color: var(--orange-dark); margin-bottom: 16px; }
+    .info-card p { margin-bottom: 12px; }
+    .info-card p:last-child { margin-bottom: 0; }
+
+    section { margin: 36px 0; }
+    section h2 { font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--orange-dark); margin-bottom: 16px; }
+    section h3 { font-family: 'Syne', sans-serif; font-size: 1.15rem; font-weight: 700; color: var(--orange); margin: 24px 0 10px; }
+    section p { margin-bottom: 14px; }
+    section ul, section ol { padding-left: 22px; margin-bottom: 14px; }
+    section li { margin-bottom: 8px; }
+
+    .highlight { background: var(--orange-light); border-left: 4px solid var(--orange-mid); border-radius: 0 var(--radius) var(--radius) 0; padding: 16px 20px; margin: 20px 0; }
+    .highlight strong { color: var(--orange-dark); }
+
+    .table-wrap { overflow-x: auto; margin: 20px 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+    th { background: var(--orange-dark); color: white; padding: 12px 16px; text-align: left; font-family: 'Syne', sans-serif; font-weight: 700; }
+    td { padding: 11px 16px; border-bottom: 1px solid var(--orange-border); }
+    tr:nth-child(even) td { background: var(--orange-light); }
+    tr:last-child td { border-bottom: none; }
+
+    /* KALKULATOR */
+    .kalkulator { background: var(--white); border: 2px solid var(--orange-mid); border-radius: var(--radius); padding: 28px; margin: 28px 0; }
+    .kalkulator h2 { font-family: 'Syne', sans-serif; font-size: 1.3rem; font-weight: 800; color: var(--orange-dark); margin-bottom: 20px; }
+    .kalk-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; }
+    @media (max-width: 540px) { .kalk-grid { grid-template-columns: 1fr; } }
+    .kalk-field label { display: block; font-size: 0.88rem; font-weight: 600; color: var(--orange-dark); margin-bottom: 6px; }
+    .kalk-field input, .kalk-field select { width: 100%; padding: 10px 14px; border: 1.5px solid var(--orange-border); border-radius: 8px; font-size: 1rem; font-family: 'DM Sans', sans-serif; background: var(--orange-light); color: var(--text); }
+    .kalk-field input:focus, .kalk-field select:focus { outline: none; border-color: var(--orange-mid); }
+    .kalk-btn { background: var(--orange); color: white; border: none; border-radius: 8px; padding: 12px 28px; font-size: 1rem; font-weight: 600; cursor: pointer; font-family: 'DM Sans', sans-serif; }
+    .kalk-btn:hover { background: var(--orange-dark); }
+    .kalk-result { background: var(--orange-light); border: 1px solid var(--orange-border); border-radius: var(--radius); padding: 20px; margin-top: 16px; display: none; }
+    .kalk-result.show { display: block; }
+    .kalk-result .res-label { font-size: 0.9rem; color: var(--muted); margin-bottom: 6px; }
+    .kalk-result .res-amount { font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800; color: var(--orange-dark); }
+    .kalk-result .res-details { font-size: 0.88rem; color: var(--muted); margin-top: 10px; }
+
+    .steps { counter-reset: step; display: flex; flex-direction: column; gap: 16px; margin: 20px 0; }
+    .step { background: var(--white); border: 1px solid var(--orange-border); border-radius: var(--radius); padding: 18px 20px; display: flex; gap: 16px; align-items: flex-start; }
+    .step-num { counter-increment: step; background: var(--orange); color: white; font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1rem; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .step-num::before { content: counter(step); }
+    .step-text strong { display: block; font-size: 1rem; margin-bottom: 4px; color: var(--orange-dark); }
+    .step-text p { font-size: 0.93rem; margin: 0; color: var(--muted); }
+
+    .faq { margin: 36px 0; }
+    .faq h2 { font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--orange-dark); margin-bottom: 20px; }
+    details { background: var(--white); border: 1px solid var(--orange-border); border-radius: var(--radius); margin-bottom: 10px; overflow: hidden; }
+    summary { padding: 16px 20px; font-weight: 600; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; color: var(--orange-dark); }
+    summary::after { content: '+'; font-size: 1.3rem; color: var(--orange-mid); flex-shrink: 0; }
+    details[open] summary::after { content: '−'; }
+    details[open] summary { border-bottom: 1px solid var(--orange-border); }
+    .faq-body { padding: 16px 20px; font-size: 0.95rem; }
+    .faq-body p { margin-bottom: 10px; }
+    .faq-body p:last-child { margin-bottom: 0; }
+
+    .relatert { background: var(--white); border: 1px solid var(--orange-border); border-radius: var(--radius); padding: 24px 28px; margin: 36px 0; }
+    .relatert h2 { font-family: 'Syne', sans-serif; font-size: 1.1rem; font-weight: 800; margin-bottom: 14px; color: var(--orange-dark); }
+    .rl { display: flex; flex-wrap: wrap; gap: 8px; }
+    .rl a { background: var(--orange-light); border: 1px solid var(--orange-border); color: var(--orange-dark); padding: 6px 14px; border-radius: 999px; font-size: 0.88rem; font-weight: 500; text-decoration: none; }
+    .rl a:hover { background: var(--orange-border); }
+
+    footer { background: var(--orange-dark); color: rgba(255,255,255,0.7); text-align: center; padding: 28px 16px; font-size: 0.85rem; margin-top: 48px; }
+    footer a { color: rgba(255,255,255,0.9); }
+
+    @media (max-width: 600px) {
+      .hero { padding: 40px 16px 36px; }
+      .hero-boxes { gap: 10px; }
+      .info-card, .relatert, .kalkulator { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="/">Inflasjons<span>kalkulator</span></a>
+    <div class="nav-links">
+      <a href="/">Kalkulator</a>
+      <a href="/kalkulatorer">Verktøy</a>
+      <a href="/artikler/">Artikler</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="container">
+    <span class="hero-badge">🚗 Reise &amp; Kjøring</span>
+    <h1>Kilometergodtgjørelse 2026</h1>
+    <p>Kjører du bil i jobben? Her er de gjeldende satsene for kilometergodtgjørelse, skattefritt beløp og reisefradrag for 2025 og 2026.</p>
+    <div class="hero-boxes">
+      <div class="hero-box">
+        <div class="amount">4,20 kr</div>
+        <div class="label">Per km — privatbil i jobb (2025)</div>
+      </div>
+      <div class="hero-box">
+        <div class="amount">1,56 kr</div>
+        <div class="label">Per km — reisefradrag hjem/jobb</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="info-card">
+    <h2>Hva er kilometergodtgjørelse?</h2>
+    <p>Kilometergodtgjørelse (også kalt kjøregodtgjørelse eller diett for bil) er et beløp arbeidsgiver betaler deg per kilometer du kjører privat bil i jobbsammenheng. Staten fastsetter en sats, og godtgjørelse opp til denne satsen er <strong>skattefri</strong>.</p>
+    <p>Godtgjørelse over statens satser vil være skattepliktig inntekt. Kjøringen du dekker til og fra jobben hjemsted (arbeidsreiser) er ikke inkludert her — det er reisefradraget som gjelder for slike reiser.</p>
+  </div>
+
+  <section>
+    <h2>Gjeldende satser 2025 og 2026</h2>
+
+    <h3>Kjøregodtgjørelse for bruk av privatbil i jobben</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Kjøretøy</th>
+            <th>Sats per km (2025)</th>
+            <th>Sats per km (2026)*</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Privatbil (inntil 10 000 km/år)</td>
+            <td>4,20 kr</td>
+            <td>Avventer fastsettelse</td>
+          </tr>
+          <tr>
+            <td>Privatbil (over 10 000 km/år)</td>
+            <td>3,80 kr</td>
+            <td>Avventer fastsettelse</td>
+          </tr>
+          <tr>
+            <td>Elbil (privatbil)</td>
+            <td>4,20 kr</td>
+            <td>Avventer fastsettelse</td>
+          </tr>
+          <tr>
+            <td>Motorsykkel</td>
+            <td>2,95 kr</td>
+            <td>Avventer fastsettelse</td>
+          </tr>
+          <tr>
+            <td>Moped</td>
+            <td>2,00 kr</td>
+            <td>Avventer fastsettelse</td>
+          </tr>
+          <tr>
+            <td>Sykkel (jobbkjøring)</td>
+            <td>0,65 kr</td>
+            <td>Avventer fastsettelse</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:0.87rem; color:var(--muted)">* Satsene for 2026 fastsettes av Skatteetaten og kommunenes interesse- og arbeidsgiverorganisasjon (KS). Sjekk skatteetaten.no for oppdaterte satser.</p>
+
+    <h3>Tilleggssatser for spesielle forhold</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Tillegg</th>
+            <th>Sats (2025)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Passasjer i bilen (per person)</td><td>1,00 kr/km</td></tr>
+          <tr><td>Tilhenger/campingvogn</td><td>1,00 kr/km</td></tr>
+          <tr><td>Båt som erstatning for bil</td><td>7,50 kr/km</td></tr>
+          <tr><td>Snøscooter</td><td>12,00 kr/km</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="kalkulator">
+    <h2>🧮 Kjøregodtgjørelse-kalkulator</h2>
+    <div class="kalk-grid">
+      <div class="kalk-field">
+        <label for="km">Antall kilometer kjørt</label>
+        <input type="number" id="km" placeholder="f.eks. 500" min="0">
+      </div>
+      <div class="kalk-field">
+        <label for="kjoretoy">Kjøretøy</label>
+        <select id="kjoretoy">
+          <option value="4.20">Privatbil (inntil 10 000 km/år)</option>
+          <option value="3.80">Privatbil (over 10 000 km/år)</option>
+          <option value="4.20">Elbil</option>
+          <option value="2.95">Motorsykkel</option>
+          <option value="2.00">Moped</option>
+        </select>
+      </div>
+      <div class="kalk-field">
+        <label for="passasjerer">Antall passasjerer i bilen</label>
+        <input type="number" id="passasjerer" placeholder="0" min="0" max="10" value="0">
+      </div>
+      <div class="kalk-field">
+        <label for="tilhenger">Tilhenger/campingvogn?</label>
+        <select id="tilhenger">
+          <option value="0">Nei</option>
+          <option value="1.00">Ja</option>
+        </select>
+      </div>
+    </div>
+    <button class="kalk-btn" onclick="beregnGodtgjorelse()">Beregn godtgjørelse</button>
+    <div class="kalk-result" id="kalk-result">
+      <div class="res-label">Skattefri godtgjørelse:</div>
+      <div class="res-amount" id="res-amount">0 kr</div>
+      <div class="res-details" id="res-details"></div>
+    </div>
+  </div>
+
+  <section>
+    <h2>Reisefradrag — kjøring hjem/jobb</h2>
+    <p>Reisefradraget gjelder for reiser mellom hjem og fast arbeidssted. Dette er ikke det samme som kjøregodtgjørelse fra arbeidsgiver — det er et skattefradrag du selv kan kreve i skattemeldingen.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Parameter</th>
+            <th>2025</th>
+            <th>2026*</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Kilometersats (alle transportmidler)</td><td>1,56 kr/km</td><td>Avventer</td></tr>
+          <tr><td>Bunnfradrag (du får ikke fradrag for disse)</td><td>14 400 kr/år</td><td>Avventer</td></tr>
+          <tr><td>Maks reisefradrag per år</td><td>97 000 kr</td><td>Avventer</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Slik beregner du reisefradraget ditt</h3>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-text">
+          <strong>Finn daglig kjøreavstand tur/retur</strong>
+          <p>Mål avstanden fra bosted til fast arbeidssted (én vei). Ganger med 2 for tur/retur.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-text">
+          <strong>Beregn årskilometer</strong>
+          <p>Daglig km × antall arbeidsdager i året (vanligvis ca. 230 dager). F.eks. 60 km × 230 = 13 800 km/år.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-text">
+          <strong>Beregn reisefradragsbeløpet</strong>
+          <p>Årskilometer × 1,56 kr/km. F.eks. 13 800 × 1,56 = 21 528 kr.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-text">
+          <strong>Trekk fra bunnfradraget</strong>
+          <p>Trekk bunnfradraget på 14 400 kr fra totalbeløpet. F.eks. 21 528 − 14 400 = 7 128 kr i reisefradrag.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="highlight">
+      <strong>Eksempel:</strong> Du bor 15 km fra jobben, jobber 5 dager i uken, 48 uker i året = 240 arbeidsdager. Daglig tur/retur = 30 km. Total årskilometer = 7 200 km. Reisekostnad = 7 200 × 1,56 = 11 232 kr. Minus bunnfradrag 14 400 kr = <strong>0 kr i fradrag</strong> (under bunnfradraget). Du trenger minst ~92 km per dag (tur/retur) for å nå over bunnfradraget.
+    </div>
+  </section>
+
+  <section>
+    <h2>Kjøregodtgjørelse vs. reisefradrag — forskjellen</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Kategori</th>
+            <th>Kjøregodtgjørelse</th>
+            <th>Reisefradrag</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Hvem betaler?</td><td>Arbeidsgiver</td><td>Skatteetaten (via fradrag)</td></tr>
+          <tr><td>Hvilke reiser?</td><td>Tjenestereiser i jobb</td><td>Hjem ↔ arbeidssted</td></tr>
+          <tr><td>Sats per km</td><td>4,20 kr (2025)</td><td>1,56 kr (2025)</td></tr>
+          <tr><td>Bunnfradrag?</td><td>Nei</td><td>Ja — 14 400 kr</td></tr>
+          <tr><td>Rapporteres i skattemelding?</td><td>Kun over statens satser</td><td>Ja, kreves aktivt</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Regler og krav</h2>
+    <p>For at godtgjørelsen skal være skattefri, stiller Skatteetaten krav til dokumentasjon:</p>
+    <ul>
+      <li><strong>Kjørebok:</strong> Du bør føre en kjørebok med dato, start-/sluttsted, formål og antall km. Dette kreves spesielt ved eventuell kontroll.</li>
+      <li><strong>Tjenestekjøring:</strong> Kjøringen må være i forbindelse med jobb — besøk hos kunder, møter, konferanser, oppdrag.</li>
+      <li><strong>Privatbil:</strong> Satsen gjelder kun for kjøring med privat bil. For firmabil gjelder andre regler (fordelsbeskatning).</li>
+      <li><strong>Over satsen er skattepliktig:</strong> Betaler arbeidsgiver mer enn statens sats per km, er differansen skattepliktig lønnsinntekt.</li>
+    </ul>
+    <div class="highlight">
+      <strong>OBS:</strong> Kjøring mellom hjem og fast arbeidssted er aldri en tjenestereise — dette er en arbeidsreise og dekkes av reisefradraget, ikke kjøregodtgjørelse.
+    </div>
+  </section>
+
+  <div class="faq">
+    <h2>Ofte stilte spørsmål</h2>
+
+    <details>
+      <summary>Hva er kilometergodtgjørelse for privatbil i 2025?</summary>
+      <div class="faq-body">
+        <p>Statens sats for kilometergodtgjørelse med privatbil er <strong>4,20 kr per km</strong> for de første 10 000 km i 2025, og 3,80 kr per km over 10 000 km. Godtgjørelse opp til disse satsene er skattefri. Satsene fastsettes av Skatteetaten og KS.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva er satsen for reisefradrag hjem/jobb?</summary>
+      <div class="faq-body">
+        <p>Reisefradraget beregnes med <strong>1,56 kr per km</strong> (2025). Men du må ha reisekostnader som overstiger bunnfradraget på 14 400 kr for å få noe fradrag. Det betyr at du trenger over ca. 9 230 km i arbeidsreiser per år for å nå over bunnfradraget.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Kan jeg kreve både kjøregodtgjørelse og reisefradrag?</summary>
+      <div class="faq-body">
+        <p>Ja, men for <em>ulike</em> kjøringer. Kjøregodtgjørelse fra arbeidsgiver gjelder tjenestereiser i jobben. Reisefradraget i skattemeldingen gjelder reiser mellom hjem og arbeidssted. Du kan ha begge, men de dekker forskjellige reiser.</p>
+        <p>Merk at dersom arbeidsgiver betaler for hjemreiser, må dette trekkes fra i reisefradragberegningen.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Gjelder samme sats for elbil?</summary>
+      <div class="faq-body">
+        <p>Ja — fra og med 2023 er satsen for elbil som brukes til jobbkjøring den samme som for bensin-/dieselbil (4,20 kr/km i 2025). Tidligere hadde elbil lavere sats fordi drivstoffkostnadene er lavere, men regelverket ble endret.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva hvis jobben betaler for hjemreiser?</summary>
+      <div class="faq-body">
+        <p>Hvis arbeidsgiver dekker kostnadene til arbeidsreiser (hjem–jobb), skal dette i utgangspunktet behandles som skattepliktig fordel. Det finnes unntak for pendlere med lange reiseavstander eller overnatting borte fra hjemsted. Kontakt Skatteetaten for din situasjon.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Trenger jeg kvittering eller kjørebok?</summary>
+      <div class="faq-body">
+        <p>Det er ikke lovpålagt å føre kjørebok for all jobbkjøring, men det anbefales sterkt. Ved skattemessig kontroll fra Skatteetaten er det din plikt å dokumentere at kjøringen var tjenstlig. En kjørebok med dato, formål, start/slutt og km-stand er den beste dokumentasjonen.</p>
+        <p>Mange bruker apps som automatisk loggfører kjøringen (f.eks. via GPS), noe som gjør dokumentasjonen enklere.</p>
+      </div>
+    </details>
+  </div>
+
+  <div class="relatert">
+    <h2>Relatert informasjon</h2>
+    <div class="rl">
+      <a href="/artikler/skatteoppgjor-2026">Skatteoppgjøret 2026</a>
+      <a href="/artikler/skattekort-guide">Skattekort guide</a>
+      <a href="/artikler/arslonn-kalkulator">Årslønn kalkulator</a>
+      <a href="/artikler/tabelltrekk-kalkulator">Tabelltrekk kalkulator</a>
+      <a href="/artikler/overtid-regler">Overtid regler og satser</a>
+      <a href="/artikler/oppsigelsestid-regler">Oppsigelsestid regler</a>
+      <a href="/artikler/grunnbelop-2026">Grunnbeløpet (G) 2026</a>
+      <a href="/artikler/skattelistene">Skattelistene 2026</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="container">
+    <p>© 2026 inflasjonskalkulator.no &mdash; <a href="/personvern">Personvern</a></p>
+    <p style="margin-top:6px; font-size:0.8rem; opacity:.7">Satsene er basert på Skatteetaten og KS sine retningslinjer. Sjekk alltid oppdaterte satser på skatteetaten.no.</p>
+  </div>
+</footer>
+
+<script>
+function beregnGodtgjorelse() {
+  const km = parseFloat(document.getElementById('km').value) || 0;
+  const sats = parseFloat(document.getElementById('kjoretoy').value) || 4.20;
+  const passasjerer = parseInt(document.getElementById('passasjerer').value) || 0;
+  const tilhenger = parseFloat(document.getElementById('tilhenger').value) || 0;
+
+  if (km <= 0) {
+    alert('Vennligst fyll inn antall kilometer.');
+    return;
+  }
+
+  const baseSats = sats;
+  const passasjerTillegg = passasjerer * 1.00;
+  const tilhengerTillegg = tilhenger;
+  const totalSats = baseSats + passasjerTillegg + tilhengerTillegg;
+  const totalGodtgjorelse = km * totalSats;
+
+  const result = document.getElementById('kalk-result');
+  document.getElementById('res-amount').textContent = totalGodtgjorelse.toLocaleString('nb-NO', {maximumFractionDigits: 0}) + ' kr';
+
+  let details = `${km.toLocaleString('nb-NO')} km × ${totalSats.toFixed(2)} kr/km`;
+  if (passasjerer > 0) details += ` (inkl. ${passasjerer} passasjer-tillegg à 1,00 kr)`;
+  if (tilhenger > 0) details += ` (inkl. tilhenger-tillegg 1,00 kr)`;
+  document.getElementById('res-details').textContent = details;
+
+  result.classList.add('show');
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Kilometergodtgjørelse 2026 – Satser, Reisefradrag og Kalkulator",
+  "description": "Kilometergodtgjørelse 2026: sats 4,20 kr/km for privatbil. Komplett guide til reisefradrag, kjørebok og skattefrie satser.",
+  "url": "https://inflasjonskalkulator.no/artikler/kilometergodtgjorelse",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Inflasjonskalkulator.no",
+    "url": "https://inflasjonskalkulator.no"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hva er kilometergodtgjørelse for privatbil i 2025?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Statens sats for kilometergodtgjørelse med privatbil er 4,20 kr per km for de første 10 000 km i 2025, og 3,80 kr per km over 10 000 km."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva er satsen for reisefradrag hjem/jobb?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Reisefradraget beregnes med 1,56 kr per km (2025). Du må ha reisekostnader som overstiger bunnfradraget på 14 400 kr for å få noe fradrag."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan jeg kreve både kjøregodtgjørelse og reisefradrag?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja, men for ulike kjøringer. Kjøregodtgjørelse fra arbeidsgiver gjelder tjenestereiser i jobben. Reisefradraget gjelder reiser mellom hjem og arbeidssted."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Gjelder samme sats for elbil?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja – fra og med 2023 er satsen for elbil brukt til jobbkjøring den samme som for bensin-/dieselbil (4,20 kr/km i 2025)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Trenger jeg kvittering eller kjørebok?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Det er ikke lovpålagt å føre kjørebok, men anbefales sterkt. Ved skattemessig kontroll er det din plikt å dokumentere at kjøringen var tjenstlig."
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frikortgrense 2026 – Alt om Helfo Frikort og Egenandeler</title>
+  <meta name="description" content="Frikortgrensen 2026 er 3 165 kr. Finn ut hvordan du oppnår frikort, hvilke egenandeler som teller, og hvordan du søker Helfo frikort.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/frikortgrense-2026">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --violet: #5b21b6;
+      --violet-dark: #3b0764;
+      --violet-mid: #7c3aed;
+      --violet-light: #f5f3ff;
+      --violet-border: #ddd6fe;
+      --text: #1e1b4b;
+      --muted: #6b7280;
+      --bg: #f8f7ff;
+      --white: #ffffff;
+      --radius: 12px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    a { color: var(--violet-mid); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* NAV */
+    nav { background: var(--white); border-bottom: 1px solid var(--violet-border); padding: 0 16px; position: sticky; top: 0; z-index: 100; }
+    .nav-inner { max-width: 860px; margin: 0 auto; display: flex; align-items: center; gap: 16px; height: 56px; }
+    .nav-logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.1rem; color: var(--violet-dark); text-decoration: none; }
+    .nav-logo span { color: var(--violet-mid); }
+    .nav-links { display: flex; gap: 20px; margin-left: auto; }
+    .nav-links a { font-size: 0.9rem; color: var(--muted); font-weight: 500; }
+
+    /* HERO */
+    .hero { background: linear-gradient(135deg, var(--violet-dark) 0%, var(--violet) 100%); color: white; padding: 56px 16px 48px; text-align: center; }
+    .hero-badge { display: inline-block; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); border-radius: 999px; padding: 4px 14px; font-size: 0.8rem; font-weight: 600; letter-spacing: .5px; text-transform: uppercase; margin-bottom: 18px; }
+    .hero h1 { font-family: 'Syne', sans-serif; font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 800; line-height: 1.15; margin-bottom: 16px; }
+    .hero p { font-size: 1.1rem; opacity: .9; max-width: 580px; margin: 0 auto 28px; }
+    .hero-box { display: inline-block; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); border-radius: var(--radius); padding: 20px 32px; }
+    .hero-box .amount { font-family: 'Syne', sans-serif; font-size: 2.4rem; font-weight: 800; }
+    .hero-box .label { font-size: 0.9rem; opacity: .8; margin-top: 2px; }
+
+    /* MAIN */
+    .container { max-width: 860px; margin: 0 auto; padding: 0 16px; }
+
+    /* INFO CARD */
+    .info-card { background: var(--white); border: 1px solid var(--violet-border); border-radius: var(--radius); padding: 24px 28px; margin: 32px 0; }
+    .info-card h2 { font-family: 'Syne', sans-serif; font-size: 1.3rem; font-weight: 800; color: var(--violet-dark); margin-bottom: 16px; }
+    .info-card p { margin-bottom: 12px; }
+    .info-card p:last-child { margin-bottom: 0; }
+
+    /* SECTION */
+    section { margin: 36px 0; }
+    section h2 { font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--violet-dark); margin-bottom: 16px; }
+    section h3 { font-family: 'Syne', sans-serif; font-size: 1.15rem; font-weight: 700; color: var(--violet); margin: 24px 0 10px; }
+    section p { margin-bottom: 14px; }
+    section ul, section ol { padding-left: 22px; margin-bottom: 14px; }
+    section li { margin-bottom: 8px; }
+
+    /* HIGHLIGHT BOX */
+    .highlight { background: var(--violet-light); border-left: 4px solid var(--violet-mid); border-radius: 0 var(--radius) var(--radius) 0; padding: 16px 20px; margin: 20px 0; }
+    .highlight strong { color: var(--violet-dark); }
+
+    /* TABLE */
+    .table-wrap { overflow-x: auto; margin: 20px 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+    th { background: var(--violet-dark); color: white; padding: 12px 16px; text-align: left; font-family: 'Syne', sans-serif; font-weight: 700; }
+    td { padding: 11px 16px; border-bottom: 1px solid var(--violet-border); }
+    tr:nth-child(even) td { background: var(--violet-light); }
+    tr:last-child td { border-bottom: none; }
+    .tag-ja { background: #dcfce7; color: #166534; padding: 2px 10px; border-radius: 999px; font-size: 0.82rem; font-weight: 600; }
+    .tag-nei { background: #fee2e2; color: #991b1b; padding: 2px 10px; border-radius: 999px; font-size: 0.82rem; font-weight: 600; }
+
+    /* STEPS */
+    .steps { counter-reset: step; display: flex; flex-direction: column; gap: 16px; margin: 20px 0; }
+    .step { background: var(--white); border: 1px solid var(--violet-border); border-radius: var(--radius); padding: 18px 20px; display: flex; gap: 16px; align-items: flex-start; }
+    .step-num { counter-increment: step; background: var(--violet); color: white; font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1rem; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .step-num::before { content: counter(step); }
+    .step-text strong { display: block; font-size: 1rem; margin-bottom: 4px; color: var(--violet-dark); }
+    .step-text p { font-size: 0.93rem; margin: 0; color: var(--muted); }
+
+    /* GRID */
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 20px 0; }
+    .grid-card { background: var(--white); border: 1px solid var(--violet-border); border-radius: var(--radius); padding: 20px; }
+    .grid-card h3 { font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 800; color: var(--violet-dark); margin-bottom: 8px; margin-top: 0; }
+    .grid-card p { font-size: 0.9rem; margin: 0; color: var(--muted); }
+    .grid-card .amount { font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--violet); margin-bottom: 4px; }
+
+    /* FAQ */
+    .faq { margin: 36px 0; }
+    .faq h2 { font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--violet-dark); margin-bottom: 20px; }
+    details { background: var(--white); border: 1px solid var(--violet-border); border-radius: var(--radius); margin-bottom: 10px; overflow: hidden; }
+    summary { padding: 16px 20px; font-weight: 600; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; color: var(--violet-dark); }
+    summary::after { content: '+'; font-size: 1.3rem; color: var(--violet-mid); flex-shrink: 0; }
+    details[open] summary::after { content: '−'; }
+    details[open] summary { border-bottom: 1px solid var(--violet-border); }
+    .faq-body { padding: 16px 20px; font-size: 0.95rem; }
+    .faq-body p { margin-bottom: 10px; }
+    .faq-body p:last-child { margin-bottom: 0; }
+
+    /* RELATERT */
+    .relatert { background: var(--white); border: 1px solid var(--violet-border); border-radius: var(--radius); padding: 24px 28px; margin: 36px 0; }
+    .relatert h2 { font-family: 'Syne', sans-serif; font-size: 1.1rem; font-weight: 800; margin-bottom: 14px; color: var(--violet-dark); }
+    .rl { display: flex; flex-wrap: wrap; gap: 8px; }
+    .rl a { background: var(--violet-light); border: 1px solid var(--violet-border); color: var(--violet-dark); padding: 6px 14px; border-radius: 999px; font-size: 0.88rem; font-weight: 500; text-decoration: none; }
+    .rl a:hover { background: var(--violet-border); }
+
+    /* FOOTER */
+    footer { background: var(--violet-dark); color: rgba(255,255,255,0.7); text-align: center; padding: 28px 16px; font-size: 0.85rem; margin-top: 48px; }
+    footer a { color: rgba(255,255,255,0.9); }
+
+    @media (max-width: 600px) {
+      .hero { padding: 40px 16px 36px; }
+      .info-card, .relatert { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="/">Inflasjons<span>kalkulator</span></a>
+    <div class="nav-links">
+      <a href="/">Kalkulator</a>
+      <a href="/kalkulatorer">Verktøy</a>
+      <a href="/artikler/">Artikler</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="container">
+    <span class="hero-badge">🏥 Helse &amp; Frikort</span>
+    <h1>Frikortgrense 2026</h1>
+    <p>Når egenandelene dine når grensen, betaler du ingenting mer resten av året. Her er alt du trenger å vite om Helfo frikort.</p>
+    <div class="hero-box">
+      <div class="amount">3 165 kr</div>
+      <div class="label">Frikortgrense 2026 (Helfo kortkasse 1)</div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="info-card">
+    <h2>Hva er frikortgrense?</h2>
+    <p>Frikortgrensen er maksbeløpet du betaler i egenandeler for helsetjenester i løpet av ett kalenderår. Når du har betalt opp til dette beløpet, utstedes det automatisk et frikort fra Helfo — og resten av året slipper du å betale egenandeler for tjenester som er inkludert i kortets dekningsomfang.</p>
+    <p>Norge har to frikort-ordninger med ulike grenser og ulike tjenester som teller med:</p>
+    <ul>
+      <li><strong>Helfo kortkasse 1 (egenandelstak 1):</strong> Frikortgrense på <strong>3 165 kr</strong> i 2026</li>
+      <li><strong>Helfo kortkasse 2 (egenandelstak 2):</strong> Frikortgrense på <strong>3 945 kr</strong> i 2026</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2>Frikortgrensene for 2025 og 2026</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Ordning</th>
+            <th>Grense 2025</th>
+            <th>Grense 2026</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Kortkasse 1 (egenandelstak 1)</strong></td>
+            <td>3 085 kr</td>
+            <td><strong>3 165 kr</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Kortkasse 2 (egenandelstak 2)</strong></td>
+            <td>3 495 kr</td>
+            <td><strong>3 945 kr</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Grensene justeres normalt hvert år av Stortinget i forbindelse med statsbudsjettet.</p>
+  </section>
+
+  <section>
+    <h2>Hvilke egenandeler teller med?</h2>
+    <p>Ikke alle egenandeler teller med mot frikortgrensen. Her er en oversikt:</p>
+
+    <h3>Kortkasse 1 — disse teller med:</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Tjeneste</th>
+            <th>Teller med?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Fastlege (konsultasjon)</td><td><span class="tag-ja">Ja</span></td></tr>
+          <tr><td>Legevakt</td><td><span class="tag-ja">Ja</span></td></tr>
+          <tr><td>Spesialist (poliklinikk)</td><td><span class="tag-ja">Ja</span></td></tr>
+          <tr><td>Psykolog (avtalespesialist)</td><td><span class="tag-ja">Ja</span></td></tr>
+          <tr><td>Laboratorie- og røntgentjenester</td><td><span class="tag-ja">Ja</span></td></tr>
+          <tr><td>Reiser til/fra behandling</td><td><span class="tag-ja">Ja</span></td></tr>
+          <tr><td>Reseptbelagte legemidler (Blå resept)</td><td><span class="tag-ja">Ja</span></td></tr>
+          <tr><td>Fysioterapi</td><td><span class="tag-nei">Nei (kortkasse 2)</span></td></tr>
+          <tr><td>Tannlege (voksne)</td><td><span class="tag-nei">Nei</span></td></tr>
+          <tr><td>Alternativ behandling</td><td><span class="tag-nei">Nei</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Kortkasse 2 — disse teller med:</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Tjeneste</th>
+            <th>Teller med?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Fysioterapi (godkjente behandlere)</td><td><span class="tag-ja">Ja</span></td></tr>
+          <tr><td>Opphold på opptreningsinstitusjon</td><td><span class="tag-ja">Ja</span></td></tr>
+          <tr><td>Behandlingsreiser til utlandet</td><td><span class="tag-ja">Ja</span></td></tr>
+          <tr><td>Logopedbehandling</td><td><span class="tag-ja">Ja</span></td></tr>
+          <tr><td>Kisonterapeutbehandling</td><td><span class="tag-ja">Ja</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Slik fungerer frikortsystemet</h2>
+    <p>Helfo-frikort er i praksis automatisk. Du trenger ikke søke — systemet registrerer egenandelene dine fortløpende:</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-text">
+          <strong>Betaler egenandeler hos lege, apotek og andre</strong>
+          <p>Hvert gang du betaler en egenandel for en tjeneste som teller med, rapporterer behandleren dette til Helfo automatisk.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-text">
+          <strong>Helfo summerer løpende</strong>
+          <p>Du kan logge inn på helsenorge.no og se din akkumulerte egenandel i sanntid. Du kan også legge inn manuelle registreringer hvis behandler ikke rapporterer.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-text">
+          <strong>Automatisk frikort når grensen nås</strong>
+          <p>Når du har nådd frikortgrensen, utsteder Helfo automatisk et frikort. Du kan se det digitalt i Helsenorge-appen eller på helsenorge.no.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-text">
+          <strong>Vis frikortet til behandler</strong>
+          <p>Vis frem frikortkortet digitalt eller be om utskrift. Da slipper du å betale egenandeler for resten av kalenderåret.</p>
+        </div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>Tips:</strong> Du kan også sende inn kvitteringer manuelt på helsenorge.no dersom en behandler ikke har rapportert egenandelen din til Helfo. Husk å ta vare på kvitteringer!
+    </div>
+  </section>
+
+  <section>
+    <h2>Hvor mye kan du spare?</h2>
+    <div class="grid-2">
+      <div class="grid-card">
+        <h3>Kortkasse 1</h3>
+        <div class="amount">3 165 kr</div>
+        <p>Maks du betaler i 2026 for fastlege, spesialist, legemidler og sykehusreiser.</p>
+      </div>
+      <div class="grid-card">
+        <h3>Kortkasse 2</h3>
+        <div class="amount">3 945 kr</div>
+        <p>Maks du betaler i 2026 for fysioterapi og opptreningsinstitusjoner.</p>
+      </div>
+    </div>
+    <p>Mange nordmenn med kroniske sykdommer, hyppig legebesøk eller regelmessig medisinbruk når frikortgrensen i løpet av første halvår. Frikortet gjelder resten av kalenderåret.</p>
+  </section>
+
+  <section>
+    <h2>Barn og frikort</h2>
+    <p>Barn under 16 år betaler ikke egenandeler for de fleste helsetjenester — de er fritatt fra egenandelssystemet. Det gjelder blant annet:</p>
+    <ul>
+      <li>Lege- og sykehuskonsultasjoner</li>
+      <li>Psykolog og psykiatrisk behandling</li>
+      <li>Legemidler på blå resept</li>
+      <li>Nødvendig tannbehandling (opp til 18 år via offentlig tannhelse)</li>
+    </ul>
+    <p>Det betyr at barn under 16 år ikke opparbeider seg en saldo mot frikortgrensen, og trenger heller ikke frikort.</p>
+  </section>
+
+  <section>
+    <h2>Hvem får frikortet raskt?</h2>
+    <p>Noen grupper bruker mye helsetjenester og når frikortgrensen tidlig på året:</p>
+    <ul>
+      <li>Personer med kroniske sykdommer (diabetes, hjerte/kar, revmatisme osv.)</li>
+      <li>De som bruker faste legemidler på blå resept</li>
+      <li>Pasienter med regelmessige polikliniske kontroller</li>
+      <li>De som trenger hyppige psykologkonsultasjoner</li>
+      <li>De som pendler langt til behandling (sykereisene teller)</li>
+    </ul>
+    <div class="highlight">
+      <strong>Eksempel:</strong> Hvis du har diabetes og bruker blåreseptmedisiner på 450 kr per måned + fastlegetime 3 ganger (160 kr × 3) + 2 spesialistkonsultasjoner (370 kr × 2), er du allerede på 1 930 kr etter bare ett kvartal. Resten av frikortgrensen nås fort med et par legebesøk til.
+    </div>
+  </section>
+
+  <div class="faq">
+    <h2>Ofte stilte spørsmål om frikort</h2>
+
+    <details>
+      <summary>Hva er frikortgrensen i 2026?</summary>
+      <div class="faq-body">
+        <p>Frikortgrensen for Helfo kortkasse 1 (egenandelstak 1) er <strong>3 165 kr</strong> i 2026. For kortkasse 2 (egenandelstak 2) er grensen <strong>3 945 kr</strong> i 2026. Når du har betalt egenandeler for dette beløpet, slipper du å betale mer resten av kalenderåret.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Søker jeg frikort selv, eller er det automatisk?</summary>
+      <div class="faq-body">
+        <p>Frikortet tildeles automatisk av Helfo når du har nådd frikortgrensen. Du trenger ikke søke. Frikortet er digitalt og tilgjengelig på helsenorge.no og i Helsenorge-appen. Du kan vise det frem på mobilen til behandler.</p>
+        <p>Merk at du kan legge inn manuelle registreringer av egenandeler på helsenorge.no dersom behandleren ikke har rapportert dem til Helfo.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Teller legemidler fra apoteket med mot frikortgrensen?</summary>
+      <div class="faq-body">
+        <p>Ja — egenandeler på reseptpliktige legemidler på <strong>blå resept</strong> teller med mot kortkasse 1. Hvit resept teller derimot ikke med. Apoteket rapporterer egenandelene automatisk til Helfo.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva skjer med frikortet hvis jeg bytter lege midt i året?</summary>
+      <div class="faq-body">
+        <p>Ingenting skjer med frikort-saldoen din. Egenandelene registreres på deg som person, ikke på behandlingsstedet. Du kan bytte fastlege, og alle tidligere registrerte egenandeler teller fortsatt med mot frikortgrensen.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Gjelder frikortet også ved sykehusinnleggelse?</summary>
+      <div class="faq-body">
+        <p>Ja og nei. Det er en fast egenandel per dag ved sykehusopphold (dagpasientopphold). Disse egenandelene teller med mot frikortgrensen i kortkasse 1. Derimot er selve sykehusbehandlingen gratis — det er kun dagpasient-egenandelen som registreres.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Kan jeg bruke frikort i andre nordiske land?</summary>
+      <div class="faq-body">
+        <p>Det norske frikortet gjelder kun for behandling i Norge. Hvis du er på besøk i et annet nordisk land (Danmark, Sverige, Finland, Island), kan du ha rett til behandling gjennom en gjensidig helsetrygdeavtale, men da brukes ikke det norske frikortet. Kontakt Helfo for mer informasjon om rettigheter ved behandling i utlandet.</p>
+      </div>
+    </details>
+  </div>
+
+  <div class="relatert">
+    <h2>Relatert informasjon</h2>
+    <div class="rl">
+      <a href="/artikler/dagpenger-satser">Dagpenger-satser 2026</a>
+      <a href="/artikler/uforetrygd-satser">Uføretrygd satser 2026</a>
+      <a href="/artikler/barnetrygd-satser">Barnetrygd 2026</a>
+      <a href="/artikler/nav-utbetalingsdatoer">NAV utbetalingsdatoer</a>
+      <a href="/artikler/arbeidsavklaringspenger">AAP 2026</a>
+      <a href="/artikler/grunnbelop-2026">Grunnbeløpet (G) 2026</a>
+      <a href="/artikler/skatteoppgjor-2026">Skatteoppgjøret 2026</a>
+      <a href="/artikler/skattekort-guide">Skattekort guide</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 inflasjonskalkulator.no &mdash; <a href="/personvern">Personvern</a></p>
+  <p style="margin-top:6px; font-size:0.8rem; opacity:.7">Informasjonen er basert på offentlige satser fra Helfo og Helse- og omsorgsdepartementet. Sjekk alltid oppdaterte satser på helfo.no.</p>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Frikortgrense 2026 – Alt om Helfo Frikort og Egenandeler",
+  "description": "Frikortgrensen 2026 er 3 165 kr for kortkasse 1. Finn ut hvilke egenandeler som teller, og hvordan frikortsystemet fungerer.",
+  "url": "https://inflasjonskalkulator.no/artikler/frikortgrense-2026",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Inflasjonskalkulator.no",
+    "url": "https://inflasjonskalkulator.no"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hva er frikortgrensen i 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Frikortgrensen for Helfo kortkasse 1 (egenandelstak 1) er 3 165 kr i 2026. For kortkasse 2 (egenandelstak 2) er grensen 3 945 kr i 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Søker jeg frikort selv, eller er det automatisk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Frikortet tildeles automatisk av Helfo når du har nådd frikortgrensen. Du trenger ikke søke. Frikortet er digitalt og tilgjengelig på helsenorge.no og i Helsenorge-appen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Teller legemidler fra apoteket med mot frikortgrensen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja – egenandeler på reseptpliktige legemidler på blå resept teller med mot kortkasse 1. Hvit resept teller derimot ikke med."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva skjer med frikortet hvis jeg bytter lege midt i året?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ingenting skjer med frikort-saldoen din. Egenandelene registreres på deg som person, ikke på behandlingsstedet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Gjelder frikortet også ved sykehusinnleggelse?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja – egenandelen per dag ved dagpasientopphold teller med mot frikortgrensen i kortkasse 1. Selve sykehusbehandlingen er gratis."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan jeg bruke frikort i andre nordiske land?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Det norske frikortet gjelder kun for behandling i Norge. I andre nordiske land kan du ha rett til behandling gjennom gjensidige helsetrygdeavtaler, men da brukes ikke det norske frikortet."
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
