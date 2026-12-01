@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMI Kalkulator Menn 2026 – Beregn BMI for menn</title>
+<meta name="description" content="BMI kalkulator for menn. Beregn din kroppsmasseindeks (KMI) og se hva resultatet betyr for menn spesifikt. Gratis og oppdatert for 2026.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/bmi-kalkulator-menn">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BMI Kalkulator Menn 2026 – Beregn BMI for menn">
+<meta property="og:description" content="BMI kalkulator spesielt for menn. Beregn BMI og se normalvekt, idealvekt og fettprosent-grenser for menn.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/bmi-kalkulator-menn">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"BMI Kalkulator Menn","description":"Beregn BMI (kroppsmasseindeks/KMI) for menn. Se normalvekt og idealvekt basert på høyde.","url":"https://inflasjonskalkulator.no/bmi-kalkulator-menn","applicationCategory":"HealthApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"},"datePublished":"2026-12-01"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er normal BMI for menn?","acceptedAnswer":{"@type":"Answer","text":"Normal BMI for menn er mellom 18,5 og 24,9, akkurat som for kvinner. WHOs grenser er kjønnsnøytrale. Men menn har naturlig lavere fettprosent enn kvinner ved lik BMI – en mann med BMI 24 kan ha ca. 18 % kroppsfett, mens en kvinne med samme BMI kan ha ca. 25 %."}},{"@type":"Question","name":"Hva er idealvekt for en mann på 180 cm?","acceptedAnswer":{"@type":"Answer","text":"For en mann på 180 cm gir BMI 22 (midt i normalvektintervallet) en idealvekt på ca. 71 kg. Sunn normalvekt for 180 cm er 60–81 kg (BMI 18,5–24,9). Robinson-formelen gir idealvekt på ca. 77 kg for 180 cm høy mann."}},{"@type":"Question","name":"Er menn og kvinner like for BMI?","acceptedAnswer":{"@type":"Answer","text":"WHOs BMI-grenser er de samme for begge kjønn (normalvekt 18,5–24,9). Men biologiske forskjeller eksisterer: menn har normalt mer muskelmasse og lavere fettprosent enn kvinner. En muskuløs mann kan ha BMI over 25 uten å ha helsefarlig overvekt. For menn anbefales det å også måle midjeomkretsen – under 94 cm regnes som lav risiko."}},{"@type":"Question","name":"Hva bør en mann veie for sin høyde?","acceptedAnswer":{"@type":"Answer","text":"For normalvekt (BMI 18,5–24,9): 160 cm → 47–64 kg, 170 cm → 53–72 kg, 175 cm → 57–76 kg, 180 cm → 60–81 kg, 185 cm → 63–85 kg, 190 cm → 67–90 kg. Se tabellen på denne siden for flere verdier."}},{"@type":"Question","name":"Hva er god fettprosent for menn?","acceptedAnswer":{"@type":"Answer","text":"God fettprosent for menn varierer med alder: 20–39 år: 8–19 % (normal), 40–59 år: 11–21 %, 60+ år: 13–24 %. Idrettsutøvere ligger ofte på 6–13 %. Over 25 % fettprosent for menn regnes normalt som overvekt."}}]}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --blue:#1a4f8a;--blue-light:#e8f0fb;--blue-mid:#2563b0;--blue-dark:#0f2f5a;
+  --green:#1a7a4a;--green-light:#e8f5ee;
+  --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
+  --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
+  --bmi-under:#3b82f6;--bmi-normal:#1a7a4a;--bmi-over:#f6b93b;--bmi-fedme:#e55039;--bmi-fedme2:#c0392b;
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+header{background:var(--blue-dark);padding:16px 20px;display:flex;align-items:center;gap:12px}
+header a{color:#fff;font-family:var(--fh);font-weight:700;font-size:1.1rem}
+.hero{background:linear-gradient(135deg,var(--blue-dark) 0%,var(--blue) 100%);color:#fff;padding:48px 20px 40px;text-align:center}
+.hero-tag{display:inline-block;background:rgba(100,160,255,0.2);border:1px solid rgba(100,160,255,0.35);color:#90b8ff;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
+.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,5vw,2.8rem);margin-bottom:12px;letter-spacing:-0.02em}
+.hero p{font-size:1.05rem;opacity:.88;max-width:520px;margin:0 auto}
+.container{max-width:760px;margin:0 auto;padding:0 16px}
+.card{background:var(--white);border-radius:var(--r);border:1px solid var(--border);padding:28px 24px;margin:24px 0;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.card h2{font-family:var(--fh);font-size:1.2rem;font-weight:700;margin-bottom:20px;color:var(--blue-dark)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.form-group{display:flex;flex-direction:column;gap:6px}
+label{font-size:.88rem;font-weight:600;color:var(--text-muted)}
+input,select{border:1.5px solid var(--border);border-radius:var(--rs);padding:11px 14px;font-family:var(--fb);font-size:1rem;color:var(--text);background:var(--white);outline:none;transition:border-color .15s;width:100%}
+input:focus,select:focus{border-color:var(--blue-mid)}
+.btn{background:var(--blue);color:#fff;border:none;border-radius:var(--rs);padding:14px;font-family:var(--fh);font-weight:700;font-size:1rem;cursor:pointer;width:100%;margin-top:4px;transition:background .15s}
+.btn:hover{background:var(--blue-mid)}
+
+/* Resultat */
+.resultat{margin-top:20px;display:none}
+.resultat.vis{display:block}
+.bmi-tall{font-family:var(--fh);font-weight:800;font-size:3rem;text-align:center;line-height:1.1}
+.bmi-kat{text-align:center;font-family:var(--fh);font-weight:700;font-size:1.1rem;margin:4px 0 20px}
+.bmi-scale{margin:0 0 16px}
+.bmi-bar{display:flex;border-radius:99px;overflow:hidden;height:16px;margin-bottom:6px}
+.seg-a{background:var(--bmi-under);flex:185}
+.seg-b{background:var(--bmi-normal);flex:65}
+.seg-c{background:var(--bmi-over);flex:50}
+.seg-d{background:var(--bmi-fedme);flex:50}
+.seg-e{background:var(--bmi-fedme2);flex:50}
+.ptr-wrap{position:relative;height:20px}
+.ptr{position:absolute;width:2px;background:var(--text);transform:translateX(-50%);height:100%}
+.ptr::after{content:'▲';position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);font-size:.9rem;color:var(--text)}
+.bmi-labels{display:flex;justify-content:space-between;font-size:.75rem;color:var(--text-muted);margin-top:20px}
+.res-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:16px 0}
+.res-tile{background:var(--bg);border:1px solid var(--border);border-radius:var(--rs);padding:12px;text-align:center}
+.res-tile .val{font-family:var(--fh);font-weight:700;font-size:1.15rem;color:var(--blue)}
+.res-tile .lbl{font-size:.75rem;color:var(--text-muted);margin-top:2px}
+
+/* Tabeller */
+.info-table{width:100%;border-collapse:collapse;font-size:.9rem;margin:12px 0}
+.info-table th{background:var(--blue-light);color:var(--blue-dark);font-family:var(--fh);font-size:.85rem;text-align:left;padding:9px 12px;border-bottom:2px solid var(--blue-mid)}
+.info-table td{padding:9px 12px;border-bottom:1px solid var(--border)}
+.info-table tr:last-child td{border-bottom:none}
+.info-table tr:hover td{background:var(--blue-light)}
+.hl{font-weight:700;color:var(--blue)}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:middle}
+
+h2.section-h{font-family:var(--fh);font-size:1.3rem;font-weight:700;color:var(--blue-dark);margin:36px 0 14px}
+p{margin-bottom:14px;line-height:1.7}
+ul{padding-left:20px;margin-bottom:14px}
+ul li{margin-bottom:6px;line-height:1.6}
+.info-box{background:var(--blue-light);border-left:4px solid var(--blue-mid);border-radius:0 var(--rs) var(--rs) 0;padding:14px 18px;margin:18px 0;font-size:.93rem}
+.warn-box{background:#fff8e1;border-left:4px solid #f39c12;border-radius:0 var(--rs) var(--rs) 0;padding:12px 16px;margin:18px 0;font-size:.88rem;color:#7a5a00}
+
+.rl{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 32px}
+.rl a{background:var(--blue-light);color:var(--blue-dark);padding:8px 16px;border-radius:20px;font-size:.88rem;font-weight:500;border:1px solid #c3d4f0;transition:background .15s}
+.rl a:hover{background:#c3d4f0;text-decoration:none}
+footer{background:var(--blue-dark);color:#fff;text-align:center;padding:28px 16px;font-size:.88rem;opacity:.9;margin-top:48px}
+@media(max-width:520px){.form-row{grid-template-columns:1fr}.res-grid{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header>
+  <a href="/">💰 inflasjonskalkulator.no</a>
+</header>
+
+<div class="hero">
+  <div class="hero-tag">Kalkulator · Helse · Menn</div>
+  <h1>⚖️ BMI Kalkulator Menn</h1>
+  <p>Beregn din kroppsmasseindeks og se hva resultatet betyr for deg som mann</p>
+</div>
+
+<div class="container">
+  <div class="card">
+    <h2>Beregn BMI for menn</h2>
+    <div class="form-row">
+      <div class="form-group">
+        <label for="hoyde">Høyde (cm)</label>
+        <input type="number" id="hoyde" placeholder="180" min="100" max="250" value="180">
+      </div>
+      <div class="form-group">
+        <label for="vekt">Vekt (kg)</label>
+        <input type="number" id="vekt" placeholder="80" min="30" max="400" step="0.1" value="80">
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label for="alder">Alder (år)</label>
+        <input type="number" id="alder" placeholder="35" min="15" max="120" value="35">
+      </div>
+      <div class="form-group" style="justify-content:flex-end">
+        <label>&nbsp;</label>
+        <div style="background:var(--blue-light);border-radius:var(--rs);padding:11px 14px;font-size:.9rem;color:var(--blue-dark);border:1.5px solid var(--border)">👨 Kjønn: Mann</div>
+      </div>
+    </div>
+    <button class="btn" onclick="beregn()">Beregn BMI</button>
+
+    <div class="resultat" id="resultat">
+      <div class="bmi-tall" id="bmi-tall"></div>
+      <div class="bmi-kat" id="bmi-kat"></div>
+      <div class="bmi-scale">
+        <div class="bmi-bar"><div class="seg-a"></div><div class="seg-b"></div><div class="seg-c"></div><div class="seg-d"></div><div class="seg-e"></div></div>
+        <div class="ptr-wrap"><div class="ptr" id="ptr"></div></div>
+        <div class="bmi-labels"><span>Under 16</span><span>18,5</span><span>25</span><span>30</span><span>35+</span></div>
+      </div>
+      <div class="res-grid">
+        <div class="res-tile"><div class="val" id="res-ideal">—</div><div class="lbl">Idealvekt (BMI 22)</div></div>
+        <div class="res-tile"><div class="val" id="res-fra">—</div><div class="lbl">Normalvekt fra</div></div>
+        <div class="res-tile"><div class="val" id="res-til">—</div><div class="lbl">Normalvekt til</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vekttabell menn -->
+  <div class="card">
+    <h2>📏 Normal vekt for menn etter høyde</h2>
+    <div style="overflow-x:auto">
+      <table class="info-table">
+        <thead>
+          <tr><th>Høyde</th><th>Undervekt (&lt;18,5)</th><th>Normalvekt (18,5–24,9)</th><th>Idealvekt (BMI 22)</th><th>Overvekt (25–29,9)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="hl">160 cm</td><td>&lt; 47 kg</td><td>47 – 64 kg</td><td>56 kg</td><td>64 – 76 kg</td></tr>
+          <tr><td class="hl">165 cm</td><td>&lt; 50 kg</td><td>50 – 68 kg</td><td>60 kg</td><td>68 – 81 kg</td></tr>
+          <tr><td class="hl">170 cm</td><td>&lt; 53 kg</td><td>53 – 72 kg</td><td>64 kg</td><td>72 – 86 kg</td></tr>
+          <tr><td class="hl">175 cm</td><td>&lt; 57 kg</td><td>57 – 76 kg</td><td>67 kg</td><td>76 – 91 kg</td></tr>
+          <tr><td class="hl">180 cm</td><td>&lt; 60 kg</td><td>60 – 81 kg</td><td>71 kg</td><td>81 – 97 kg</td></tr>
+          <tr><td class="hl">185 cm</td><td>&lt; 63 kg</td><td>63 – 85 kg</td><td>75 kg</td><td>85 – 102 kg</td></tr>
+          <tr><td class="hl">190 cm</td><td>&lt; 67 kg</td><td>67 – 90 kg</td><td>79 kg</td><td>90 – 108 kg</td></tr>
+          <tr><td class="hl">195 cm</td><td>&lt; 70 kg</td><td>70 – 95 kg</td><td>84 kg</td><td>95 – 113 kg</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- BMI kategorier -->
+  <h2 class="section-h">BMI-kategorier for menn</h2>
+  <div style="overflow-x:auto">
+    <table class="info-table">
+      <thead>
+        <tr><th>Kategori</th><th>BMI</th><th>Fettprosent (menn)</th><th>Merknad</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><span class="dot" style="background:#3b82f6"></span>Undervekt</td><td>&lt; 18,5</td><td>&lt; 8 %</td><td>Ernæringsmessig risiko</td></tr>
+        <tr><td><span class="dot" style="background:#1a7a4a"></span>Normalvekt</td><td>18,5 – 24,9</td><td>8 – 20 %</td><td>Anbefalt intervall (WHO)</td></tr>
+        <tr><td><span class="dot" style="background:#2563b0"></span>Atletisk</td><td>22 – 26</td><td>6 – 13 %</td><td>Mye muskelmasse</td></tr>
+        <tr><td><span class="dot" style="background:#f6b93b"></span>Overvekt</td><td>25,0 – 29,9</td><td>20 – 25 %</td><td>Noe over anbefalt</td></tr>
+        <tr><td><span class="dot" style="background:#e55039"></span>Fedme grad I</td><td>30,0 – 34,9</td><td>25 – 30 %</td><td>Økt helserisiko</td></tr>
+        <tr><td><span class="dot" style="background:#c0392b"></span>Fedme grad II–III</td><td>35,0+</td><td>&gt; 30 %</td><td>Betydelig økt risiko</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="warn-box">⚠️ <strong>BMI er kun veiledende.</strong> Menn med mye muskelmasse kan ha BMI over 25 uten å ha helsefarlig fedme. Snakk med lege ved helsebekymringer.</div>
+
+  <h2 class="section-h">BMI og menn – hva du bør vite</h2>
+  <p>BMI-grensene er de samme for menn og kvinner (normalvekt 18,5–24,9), men biologi og muskelmasse spiller en stor rolle for menn:</p>
+  <ul>
+    <li><strong>Menn har mer muskelmasse:</strong> En muskuløs mann kan ha BMI 26–28 uten å ha helsefarlig fedme. Fettprosenten er et bedre mål i slike tilfeller.</li>
+    <li><strong>Midjeomkrets:</strong> For menn regnes midjeomkrets under 94 cm som lav risiko, 94–102 cm som moderat risiko, og over 102 cm som høy risiko.</li>
+    <li><strong>Fettprosent for menn:</strong> Normal fettprosent for menn er 8–20 % (avhengig av alder). Idrettsutøvere ligger ofte på 6–13 %.</li>
+    <li><strong>Risiko over 40:</strong> BMI over 27 øker risikoen for type 2-diabetes, hjerte-kar-sykdom og høyt blodtrykk hos menn.</li>
+  </ul>
+  <div class="info-box">
+    <strong>💡 Tips:</strong> Robinson-formelen for idealvekt for menn: <strong>52 + 1,9 × (høyde i cm − 152,4) / 2,54</strong>. For en mann på 180 cm gir dette ca. 76 kg.
+  </div>
+
+  <h2 class="section-h">Relaterte kalkulatorer og sider</h2>
+  <div class="rl">
+    <a href="/bmi-kalkulator">BMI Kalkulator (generell)</a>
+    <a href="/bmi-kalkulator-dame">BMI Kalkulator Kvinner</a>
+    <a href="/vekt-kalkulator">Idealvekt Kalkulator</a>
+    <a href="/kalori-kalkulator">Kalori Kalkulator</a>
+    <a href="/bmi-barn-kalkulator">BMI Barn</a>
+    <a href="/kmi-kalkulator">KMI Kalkulator</a>
+    <a href="/kalkulatorer">Alle kalkulatorer</a>
+  </div>
+</div>
+
+<footer>
+  <p>inflasjonskalkulator.no &copy; 2026 &mdash; Kun veiledende. Ikke medisinsk rådgivning. Snakk med lege ved helsebekymringer.</p>
+</footer>
+
+<script>
+function bmiPst(bmi){return Math.min(100,Math.max(0,(bmi-10)/(40-10)*100));}
+
+function beregn(){
+  const h = parseFloat(document.getElementById('hoyde').value)/100;
+  const v = parseFloat(document.getElementById('vekt').value);
+  if(!h||!v||h<0.5||h>2.5){return;}
+  const bmi = v/(h*h);
+  const rnd = Math.round(bmi*10)/10;
+
+  let kat='',farge='';
+  if(bmi<16){kat='Alvorlig undervekt';farge='#1d4ed8';}
+  else if(bmi<18.5){kat='Undervekt';farge='#3b82f6';}
+  else if(bmi<25){kat='Normalvekt ✓';farge='#1a7a4a';}
+  else if(bmi<30){kat='Overvekt';farge='#d97706';}
+  else if(bmi<35){kat='Fedme – grad I';farge='#e55039';}
+  else{kat='Fedme – grad II/III';farge='#c0392b';}
+
+  document.getElementById('bmi-tall').textContent=rnd.toFixed(1).replace('.',',');
+  document.getElementById('bmi-tall').style.color=farge;
+  document.getElementById('bmi-kat').textContent=kat;
+  document.getElementById('bmi-kat').style.color=farge;
+  document.getElementById('ptr').style.left=bmiPst(bmi)+'%';
+
+  const h2=h*h;
+  document.getElementById('res-ideal').textContent=Math.round(22*h2)+' kg';
+  document.getElementById('res-fra').textContent=Math.round(18.5*h2)+' kg';
+  document.getElementById('res-til').textContent=Math.round(24.9*h2)+' kg';
+  document.getElementById('resultat').classList.add('vis');
+}
+window.addEventListener('DOMContentLoaded',()=>beregn());
+</script>
+</body>
+</html>
