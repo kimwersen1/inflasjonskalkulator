@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fond Kalkulator 2026 – Beregn avkastning og fremtidig verdi</title>
+<meta name="description" content="Beregn fremtidig verdi av fondsinvesteringen din med rentes rente. Legg inn startbeløp, månedlig sparing, avkastning og se resultatet – gratis fondskalkulator 2026.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/fond-kalkulator">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fond Kalkulator 2026 – Beregn avkastning og fremtidig verdi">
+<meta property="og:description" content="Se hva fondssparingen din er verdt om 10, 20 eller 30 år med rentes rente-effekten. Gratis og enkel fondskalkulator.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/fond-kalkulator">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Fond Kalkulator","url":"https://inflasjonskalkulator.no/fond-kalkulator","description":"Beregn fremtidig verdi av fondsinvesteringen din med rentes rente, månedlig sparing og valgfri avkastning.","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"},"datePublished":"2026-12-01"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er rentes rente?","acceptedAnswer":{"@type":"Answer","text":"Rentes rente betyr at avkastningen du tjener også gir avkastning neste år. Et eksempel: 100 000 kr med 7% avkastning blir 107 000 kr etter ett år. Neste år tjener du 7% av 107 000 kr – ikke bare av de opprinnelige 100 000 kr. Over tid gir dette en eksponentiell veksteffekt som er fondssparingens største fordel."}},{"@type":"Question","name":"Hva er typisk avkastning i aksjefond?","acceptedAnswer":{"@type":"Answer","text":"Historisk har globale aksjefond levert rundt 7–10% gjennomsnittlig årlig avkastning over lange perioder. Et bredt indeksfond som følger verdensindeksen (MSCI World) har levert ca. 8–10% per år de siste tiårene. Obligasjonsfond gir gjerne lavere avkastning, typisk 2–4%. Fremtidig avkastning er aldri garantert."}},{"@type":"Question","name":"Hva er forskjellen på aksjefond, indeksfond og kombinasjonsfond?","acceptedAnswer":{"@type":"Answer","text":"Aksjefond investerer primært i aksjer og har høyere risiko og potensial for god avkastning. Indeksfond følger en indeks (f.eks. Oslo Børs eller MSCI World) med lave kostnader. Kombinasjonsfond blander aksjer og obligasjoner for lavere risiko. Pensjonsfond er tilpasset langsiktig sparing til pensjon og justerer risikoen automatisk."}},{"@type":"Question","name":"Hva er forvaltningshonorar?","acceptedAnswer":{"@type":"Answer","text":"Forvaltningshonorar er den årlige prosenten du betaler til fondsforvalteren. Aktive fond tar gjerne 0,5–2% per år, mens indeksfond kan koste 0,05–0,3%. Selv en liten forskjell i honorar utgjør store summer over tid på grunn av rentes rente-effekten."}},{"@type":"Question","name":"Bør jeg spare i fond eller BSU?","acceptedAnswer":{"@type":"Answer","text":"BSU (Boligsparing for Ungdom) er gunstig for unge under 34 år som sparer til bolig, da du får 10% skattefradrag på innskudd (maks 5 000 kr i fradrag per år). Fond passer bedre for langsiktig sparing uten spesifikt formål, særlig over 10+ år. Mange kombinerer begge: fyller opp BSU-kvoten og sparer resten i fond."}}]}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#1a7a4a;--green-light:#e8f5ee;--green-mid:#2a9d60;--green-dark:#114d2e;
+  --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
+  --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
+nav.topnav{background:var(--green-dark);padding:0.75rem 1.5rem;display:flex;align-items:center;gap:1.5rem}
+nav.topnav a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.9rem;font-weight:500}
+nav.topnav a:hover{color:#fff}
+nav.topnav .logo{font-family:var(--fh);font-weight:800;color:#fff;font-size:1.05rem;margin-right:auto}
+@media(max-width:600px){nav.topnav .hide-sm{display:none}}
+.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(46,160,90,0.25) 0%,transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
+.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,4.5vw,2.6rem);color:#fff;letter-spacing:-0.03em;line-height:1.15;margin-bottom:0.75rem}
+.hero p{color:rgba(255,255,255,0.65);font-size:1rem;max-width:520px;margin:0 auto}
+.wrap{max-width:800px;margin:0 auto;padding:0 1.5rem}
+/* KALKULATOR */
+.kalk-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);padding:2rem;margin:2rem 0;box-shadow:0 2px 8px rgba(0,0,0,0.05)}
+.kalk-card h2{font-family:var(--fh);font-weight:700;font-size:1.2rem;color:var(--green-dark);margin-bottom:1.5rem}
+.kalk-label{font-size:0.85rem;font-weight:600;color:var(--text-muted);margin-bottom:0.3rem;display:block}
+.kalk-input,.kalk-select{width:100%;padding:0.65rem 0.9rem;border:1.5px solid var(--border);border-radius:var(--rs);font-size:1rem;font-family:var(--fb);background:#fafaf8;color:var(--text);margin-bottom:1rem}
+.kalk-input:focus,.kalk-select:focus{outline:none;border-color:var(--green)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem}
+@media(max-width:600px){.grid2,.grid3{grid-template-columns:1fr}}
+/* RESULTAT */
+.resultat{background:var(--green-dark);color:#fff;border-radius:var(--r);padding:1.75rem;text-align:center;margin:1.5rem 0}
+.resultat .val{font-family:var(--fh);font-size:2.5rem;font-weight:800;color:#6ee09e;line-height:1}
+.resultat .lbl{color:rgba(255,255,255,0.65);font-size:0.9rem;margin-top:0.4rem}
+.res-row{display:flex;justify-content:center;gap:2rem;margin-top:1.25rem;flex-wrap:wrap}
+.res-mini{text-align:center}
+.res-mini .v{font-family:var(--fh);font-size:1rem;font-weight:700;color:#a7f3d0}
+.res-mini .l{font-size:0.75rem;color:rgba(255,255,255,0.5)}
+/* VEKST-TABELL */
+.vekst-tabell{width:100%;border-collapse:collapse;font-size:0.85rem;background:var(--white);border-radius:var(--r);overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,0.05);margin:1rem 0}
+.vekst-tabell th{background:var(--green-dark);color:#fff;font-family:var(--fh);font-weight:700;padding:0.6rem 0.8rem;text-align:left;font-size:0.78rem}
+.vekst-tabell td{padding:0.5rem 0.8rem;border-bottom:1px solid var(--border);font-size:0.83rem}
+.vekst-tabell tr:last-child td{border-bottom:none}
+.vekst-tabell tr:nth-child(even) td{background:#f7f8f5}
+.vekst-tabell td.avkastning{color:var(--green);font-weight:700}
+/* INNHOLD */
+.content{padding:1rem 0 2rem}
+.content h2{font-family:var(--fh);font-weight:700;font-size:1.3rem;color:var(--green-dark);margin:2rem 0 0.6rem;letter-spacing:-0.02em}
+.content p{margin-bottom:1rem;font-size:0.97rem}
+.content ul{margin:0.5rem 0 1rem 1.75rem}
+.content li{margin-bottom:0.4rem;font-size:0.97rem}
+.disclaimer{background:#fffbf0;border:1.5px solid #f0d060;border-radius:var(--rs);padding:0.9rem 1.1rem;font-size:0.85rem;color:#7a6000;margin:1rem 0}
+/* FAQ */
+.faq-list{margin:1rem 0}
+details{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);margin-bottom:0.6rem;overflow:hidden}
+details summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:0.95rem;color:var(--green-dark)}
+details summary::after{content:'▼';font-size:0.7rem;color:var(--text-muted);transition:transform .2s}
+details[open] summary::after{transform:rotate(180deg)}
+details .faq-body{padding:0 1.25rem 1rem;font-size:0.93rem;color:var(--text)}
+.rl{display:flex;flex-wrap:wrap;gap:0.5rem;margin:1rem 0}
+.rl a{background:var(--green-light);color:var(--green-dark);text-decoration:none;font-size:0.85rem;font-weight:600;padding:6px 14px;border-radius:99px;border:1px solid var(--border);transition:background .15s}
+.rl a:hover{background:#d0ead9}
+footer{background:var(--green-dark);color:rgba(255,255,255,0.55);text-align:center;padding:2rem 1.5rem;font-size:0.85rem;margin-top:3rem}
+footer a{color:rgba(255,255,255,0.7);text-decoration:none}
+footer a:hover{color:#fff}
+/* SLIDER */
+.slider-wrap{margin-bottom:1rem}
+.slider-row{display:flex;align-items:center;gap:0.75rem}
+.slider-row input[type=range]{flex:1;accent-color:var(--green)}
+.slider-val{font-family:var(--fh);font-weight:700;font-size:1rem;color:var(--green-dark);min-width:60px;text-align:right}
+/* HURTIGVALG */
+.hurtig{display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:0.5rem}
+.hurtig button{background:var(--green-light);border:1.5px solid var(--border);border-radius:99px;padding:4px 12px;font-size:0.82rem;font-weight:600;color:var(--green-dark);cursor:pointer;transition:background .15s}
+.hurtig button:hover,.hurtig button.active{background:var(--green);color:#fff;border-color:var(--green)}
+</style>
+</head>
+<body>
+<nav class="topnav">
+  <span class="logo">📈 inflasjonskalkulator.no</span>
+  <a href="/" class="hide-sm">Hjem</a>
+  <a href="/kalkulatorer" class="hide-sm">Kalkulatorer</a>
+  <a href="/kalkulator-pa-nett" class="hide-sm">Verktøy</a>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-tag">Fondskalkulator</div>
+    <h1>Fond Kalkulator</h1>
+    <p>Beregn fremtidig verdi av fondssparingen med rentes rente, månedlig sparing og valgfri avkastning.</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="kalk-card">
+    <h2>🏦 Beregn fondsverdien din</h2>
+
+    <div class="grid2">
+      <div>
+        <label class="kalk-label">Startbeløp (kr)</label>
+        <input class="kalk-input" type="number" id="startbelop" value="50000" min="0" oninput="beregn()">
+      </div>
+      <div>
+        <label class="kalk-label">Månedlig sparing (kr)</label>
+        <input class="kalk-input" type="number" id="maanedlig" value="2000" min="0" oninput="beregn()">
+      </div>
+    </div>
+
+    <div class="slider-wrap">
+      <label class="kalk-label">Forventet årlig avkastning: <span id="avkLbl">7</span>%</label>
+      <div class="hurtig" id="avkHurtig">
+        <button onclick="settAvk(3)" data-v="3">3% (obligasjon)</button>
+        <button onclick="settAvk(5)" data-v="5">5% (blandet)</button>
+        <button class="active" onclick="settAvk(7)" data-v="7">7% (aksjefond)</button>
+        <button onclick="settAvk(10)" data-v="10">10% (vekst)</button>
+      </div>
+      <div class="slider-row">
+        <input type="range" id="avkSlider" min="1" max="20" step="0.5" value="7" oninput="sliderAvk(this.value)">
+        <span class="slider-val"><span id="avkSliderVal">7</span>%</span>
+      </div>
+    </div>
+
+    <div class="slider-wrap">
+      <label class="kalk-label">Spareperiode: <span id="aarLbl">20</span> år</label>
+      <div class="hurtig" id="aarHurtig">
+        <button onclick="settAar(5)" data-v="5">5 år</button>
+        <button onclick="settAar(10)" data-v="10">10 år</button>
+        <button onclick="settAar(20)" data-v="20" class="active">20 år</button>
+        <button onclick="settAar(30)" data-v="30">30 år</button>
+      </div>
+      <div class="slider-row">
+        <input type="range" id="aarSlider" min="1" max="40" step="1" value="20" oninput="sliderAar(this.value)">
+        <span class="slider-val"><span id="aarSliderVal">20</span> år</span>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div>
+        <label class="kalk-label">Forvaltningshonorar (%/år)</label>
+        <input class="kalk-input" type="number" id="honorar" value="0.3" min="0" max="5" step="0.05" oninput="beregn()">
+      </div>
+      <div>
+        <label class="kalk-label">Inflasjonskorrigert?</label>
+        <select class="kalk-select" id="inflasjon" onchange="beregn()">
+          <option value="0">Nei – nominell verdi</option>
+          <option value="2.5">Ja – juster for 2,5% inflasjon</option>
+          <option value="3">Ja – juster for 3,0% inflasjon</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="resultat" id="resultat">
+      <div class="val" id="res-total">–</div>
+      <div class="lbl">Estimert fondsverdi</div>
+      <div class="res-row">
+        <div class="res-mini"><div class="v" id="res-innskutt">–</div><div class="l">Totalt innskutt</div></div>
+        <div class="res-mini"><div class="v" id="res-avkastning">–</div><div class="l">Avkastning (rentes rente)</div></div>
+        <div class="res-mini"><div class="v" id="res-gang">–</div><div class="l">Pengene mangedoblet</div></div>
+      </div>
+    </div>
+
+    <div class="disclaimer" id="inf-note" style="display:none">
+      ℹ️ Beløpene er justert for inflasjon og viser realverdi i dagens kjøpekraft.
+    </div>
+
+    <h2 style="font-family:var(--fh);font-weight:700;font-size:1rem;color:var(--green-dark);margin:1.5rem 0 0.5rem">Verdi år for år</h2>
+    <div style="overflow-x:auto">
+      <table class="vekst-tabell" id="vekstTabell">
+        <thead><tr><th>År</th><th>Innskutt (kr)</th><th>Fondsverdi (kr)</th><th>Avkastning (kr)</th></tr></thead>
+        <tbody id="vekstBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="content">
+    <h2>Hva er fondssparing og rentes rente?</h2>
+    <p>Fondssparing betyr at du plasserer penger i verdipapirfond som aksjefond, indeksfond eller kombinasjonsfond. Over tid gir dette tilgang til rentes rente-effekten — der avkastningen din selv gir avkastning.</p>
+    <p>Et eksempel: Sparer du 100 000 kr med 7% avkastning, har du 107 000 kr etter ett år. Neste år tjener du 7% av 107 000 — ikke bare av de opprinnelige 100 000. Etter 20 år er 100 000 kr blitt til nær 387 000 kr — uten at du har spart en krone til.</p>
+
+    <h2>Velg riktig avkastningsrate</h2>
+    <p>Avkastningen du velger i kalkulatoren bør reflektere hvilken type fond du sparer i:</p>
+    <ul>
+      <li><strong>Pengemarkedsfond:</strong> Ca. 2–4% per år. Trygt, men lav vekst.</li>
+      <li><strong>Obligasjonsfond:</strong> Ca. 2–5% per år. Passer for kortere spareperioder.</li>
+      <li><strong>Kombinasjonsfond:</strong> Ca. 4–7% per år. Blanding av aksjer og obligasjoner.</li>
+      <li><strong>Aksjefond / indeksfond:</strong> Historisk 7–10% per år. Passer best for 10+ år.</li>
+    </ul>
+    <p>Husk at historisk avkastning ikke garanterer fremtidig avkastning. Aksjefond svinger, og det er viktig å ha en lang nok sparehorisont til å ri av stormene.</p>
+
+    <h2>Forvaltningshonorar betyr mer enn du tror</h2>
+    <p>Et forvaltningshonorar på 1% per år høres lite ut, men over 30 år spiser det en betydelig del av avkastningen din. Et indeksfond med 0,1–0,3% i honorar beholder langt mer av avkastningen enn et aktivt fond med 1–2%. Kalkulatoren trekker honoraret fra avkastningen automatisk.</p>
+
+    <h2>Månedlig sparing vs. engangsbeløp</h2>
+    <p>Mange kombinerer et startbeløp med månedlig sparing. Fordelen med månedlig sparing er at du automatisk kjøper fond til både høye og lave priser over tid — dette kalles gjennomsnittskostnadsmetoden (dollar-cost averaging). Det reduserer risikoen for å investere alt på "feil" tidspunkt.</p>
+
+    <h2>Inflasjonsjustering</h2>
+    <p>Velger du inflasjonsjustering i kalkulatoren, vises realverdien av fondssparingen — altså hva pengene faktisk er verdt i fremtidig kjøpekraft. Med 7% avkastning og 2,5% inflasjon er realavkastningen ca. 4,4% (ikke eksakt 4,5%, siden vi dividerer: 1,07/1,025 − 1).</p>
+
+    <div class="disclaimer">⚠️ Kalkulatoren er kun for illustrasjon. Faktisk avkastning varierer og er ikke garantert. Dette er ikke finansiell rådgivning. Vurder alltid din egen risikoprofil og investeringshorisont — gjerne i samråd med en finansrådgiver.</div>
+  </div>
+
+  <section>
+    <h2 style="font-family:var(--fh);font-weight:700;font-size:1.3rem;color:var(--green-dark);margin:1.5rem 0 0.75rem">Vanlige spørsmål om fondssparing</h2>
+    <div class="faq-list">
+      <details><summary>Hva er rentes rente?</summary><div class="faq-body">Rentes rente betyr at avkastningen du tjener også gir avkastning neste år. Et eksempel: 100 000 kr med 7% avkastning blir 107 000 kr etter ett år. Neste år tjener du 7% av 107 000 kr – ikke bare av de opprinnelige 100 000 kr. Over tid gir dette en eksponentiell veksteffekt som er fondssparingens største fordel.</div></details>
+      <details><summary>Hva er typisk avkastning i aksjefond?</summary><div class="faq-body">Historisk har globale aksjefond levert rundt 7–10% gjennomsnittlig årlig avkastning over lange perioder. Et bredt indeksfond som følger verdensindeksen (MSCI World) har levert ca. 8–10% per år de siste tiårene. Obligasjonsfond gir gjerne lavere avkastning, typisk 2–4%. Fremtidig avkastning er aldri garantert.</div></details>
+      <details><summary>Hva er forskjellen på aksjefond, indeksfond og kombinasjonsfond?</summary><div class="faq-body">Aksjefond investerer primært i aksjer og har høyere risiko og potensial for god avkastning. Indeksfond følger en indeks (f.eks. Oslo Børs eller MSCI World) med lave kostnader. Kombinasjonsfond blander aksjer og obligasjoner for lavere risiko. Pensjonsfond er tilpasset langsiktig sparing til pensjon og justerer risikoen automatisk.</div></details>
+      <details><summary>Hva er forvaltningshonorar?</summary><div class="faq-body">Forvaltningshonorar er den årlige prosenten du betaler til fondsforvalteren. Aktive fond tar gjerne 0,5–2% per år, mens indeksfond kan koste 0,05–0,3%. Selv en liten forskjell i honorar utgjør store summer over tid på grunn av rentes rente-effekten.</div></details>
+      <details><summary>Bør jeg spare i fond eller BSU?</summary><div class="faq-body">BSU (Boligsparing for Ungdom) er gunstig for unge under 34 år som sparer til bolig, da du får 10% skattefradrag på innskudd (maks 5 000 kr i fradrag per år). Fond passer bedre for langsiktig sparing uten spesifikt formål, særlig over 10+ år. Mange kombinerer begge: fyller opp BSU-kvoten og sparer resten i fond.</div></details>
+    </div>
+  </section>
+
+  <section>
+    <h2 style="font-family:var(--fh);font-weight:700;font-size:1.1rem;color:var(--green-dark);margin:2rem 0 0.5rem">Relaterte kalkulatorer</h2>
+    <div class="rl">
+      <a href="/boligverdi-kalkulator">🏠 Boligverdi kalkulator</a>
+      <a href="/valuta-kalkulator">💱 Valuta kalkulator</a>
+      <a href="/kalkulator-pa-nett">🧮 Alle kalkulatorer</a>
+      <a href="/kalkulatorer">📋 Kalkulator-oversikt</a>
+      <a href="/">📉 Inflasjonskalkulatoren</a>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <p>inflasjonskalkulator.no &nbsp;·&nbsp; <a href="/personvern">Personvern</a> &nbsp;·&nbsp; Kun til informasjon – ikke finansiell rådgivning</p>
+</footer>
+
+<script>
+function fmt(n){return new Intl.NumberFormat('no-NO',{maximumFractionDigits:0}).format(Math.round(n));}
+
+function getAvk(){return parseFloat(document.getElementById('avkSlider').value)||7;}
+function getAar(){return parseInt(document.getElementById('aarSlider').value)||20;}
+
+function sliderAvk(v){
+  document.getElementById('avkLbl').textContent=v;
+  document.getElementById('avkSliderVal').textContent=v;
+  document.querySelectorAll('#avkHurtig button').forEach(b=>{
+    b.classList.toggle('active', parseFloat(b.dataset.v)===parseFloat(v));
+  });
+  beregn();
+}
+function settAvk(v){
+  document.getElementById('avkSlider').value=v;
+  sliderAvk(v);
+}
+function sliderAar(v){
+  document.getElementById('aarLbl').textContent=v;
+  document.getElementById('aarSliderVal').textContent=v;
+  document.querySelectorAll('#aarHurtig button').forEach(b=>{
+    b.classList.toggle('active', parseInt(b.dataset.v)===parseInt(v));
+  });
+  beregn();
+}
+function settAar(v){
+  document.getElementById('aarSlider').value=v;
+  sliderAar(v);
+}
+
+function beregn(){
+  const start = parseFloat(document.getElementById('startbelop').value)||0;
+  const maanedlig = parseFloat(document.getElementById('maanedlig').value)||0;
+  const avkRaa = getAvk();
+  const aar = getAar();
+  const honorar = parseFloat(document.getElementById('honorar').value)||0;
+  const inflPct = parseFloat(document.getElementById('inflasjon').value)||0;
+
+  const nettoAvk = (avkRaa - honorar) / 100; // netto nominell
+  const rMaaned = nettoAvk / 12;
+
+  const maaneder = aar * 12;
+  let verdi = start;
+  let totalInnskutt = start;
+
+  // Bygg år-for-år tabell
+  const tbody = document.getElementById('vekstBody');
+  tbody.innerHTML = '';
+
+  let inflFaktor = 1;
+  for(let y = 1; y <= aar; y++){
+    for(let m = 0; m < 12; m++){
+      verdi = verdi * (1 + rMaaned) + maanedlig;
+      totalInnskutt += maanedlig;
+    }
+    inflFaktor *= (1 + inflPct/100);
+    const realVerdi = verdi / inflFaktor;
+    const realInnskutt = totalInnskutt / inflFaktor;
+    const realAvk = realVerdi - realInnskutt;
+
+    // Vis hvert 5. år + siste år, eller alle hvis <=10 år
+    if(aar <= 10 || y % 5 === 0 || y === aar){
+      const tr = document.createElement('tr');
+      tr.innerHTML = `<td>${y}</td><td>${fmt(realInnskutt)} kr</td><td><strong>${fmt(realVerdi)} kr</strong></td><td class="avkastning">+${fmt(realAvk)} kr</td>`;
+      tbody.appendChild(tr);
+    }
+  }
+
+  const finalInflFaktor = inflFaktor;
+  const finalVerdi = verdi / finalInflFaktor;
+  const finalInnskutt = totalInnskutt / finalInflFaktor;
+  const finalAvk = finalVerdi - finalInnskutt;
+  const gang = finalVerdi / (finalInnskutt || 1);
+
+  document.getElementById('res-total').textContent = fmt(finalVerdi) + ' kr';
+  document.getElementById('res-innskutt').textContent = fmt(finalInnskutt) + ' kr';
+  document.getElementById('res-avkastning').textContent = '+' + fmt(finalAvk) + ' kr';
+  document.getElementById('res-gang').textContent = gang.toFixed(1) + '×';
+
+  document.getElementById('inf-note').style.display = inflPct > 0 ? 'block' : 'none';
+}
+
+beregn();
+</script>
+</body>
+</html>
