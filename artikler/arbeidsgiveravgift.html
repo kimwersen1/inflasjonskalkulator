@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arbeidsgiveravgift 2026 – Satser, Soner og Kalkulator | Inflasjonskalkulator.no</title>
+  <meta name="description" content="Komplett guide til arbeidsgiveravgift 2026: satser fra 0–14,1 %, sone-inndeling, interaktiv kalkulator og regler. Hva betaler arbeidsgiver i avgift?">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/arbeidsgiveravgift">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Arbeidsgiveravgift 2026 – Satser, Soner og Kalkulator",
+    "description": "Alt om arbeidsgiveravgift i Norge 2026: satser per sone (0–14,1 %), interaktiv kalkulator, fritak og regler for hvem som betaler.",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+    "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no", "logo": {"@type": "ImageObject", "url": "https://inflasjonskalkulator.no/favicon.ico"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://inflasjonskalkulator.no/artikler/arbeidsgiveravgift"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Hva er arbeidsgiveravgift?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Arbeidsgiveravgift er en avgift arbeidsgivere betaler til staten basert på lønn og andre ytelser de utbetaler til ansatte. Avgiften er en del av finansieringen av Norges trygdesystem og beregnes som en prosent av bruttolønnen. Satsen varierer fra 0 % i Nord-Norge (sone V) til 14,1 % i de sentrale strøkene (sone I)."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er satsen for arbeidsgiveravgift i 2026?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Satsen for arbeidsgiveravgift varierer etter geografisk sone i 2026: Sone I (sentrale strøk): 14,1 %, Sone Ia: 10,6 % (over fribeløpet) og 14,1 % (under fribeløpet), Sone II: 10,6 %, Sone III: 6,4 %, Sone IV: 5,1 %, Sone IVa: 7,9 %, Sone V: 0 %. Hvilken sone bedriften tilhører avhenger av kommunen der virksomheten er registrert."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hvem betaler arbeidsgiveravgift?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Alle arbeidsgivere – både private bedrifter, offentlige virksomheter og enkeltpersonforetak med ansatte – er pliktige til å betale arbeidsgiveravgift. Avgiften betales av arbeidsgiver i tillegg til lønn og arbeidstaker betaler ikke avgiften selv. Visse organisasjoner og aktiviteter har fritak fra plikten."}
+      },
+      {
+        "@type": "Question",
+        "name": "Er arbeidsgiveravgiften inkludert i bruttolønn?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Nei. Arbeidsgiveravgiften er en kostnad for arbeidsgiver i tillegg til bruttolønn. Arbeidsgiver betaler altså både lønn til den ansatte og arbeidsgiveravgift til staten. For arbeidsgiver er den totale lønnskostnaden: Bruttolønn + Arbeidsgiveravgift (+ eventuelt andre personalutgifter)."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er fribeløpet for sone Ia?",
+        "acceptedAnswer": {"@type": "Answer", "text": "For sone Ia gjelder en særregel: virksomheter betaler 14,1 % for lønnskostnader inntil 850 000 kr per arbeidstaker per år (fribeløpet), og 10,6 % for lønnskostnader som overstiger fribeløpet. Hensikten er å gi et ekstra insentiv for sysselsetting i disse regionene."}
+      },
+      {
+        "@type": "Question",
+        "name": "Når betales arbeidsgiveravgift?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Arbeidsgiveravgift betales og rapporteres gjennom a-meldingen som leveres månedlig. Betaling skjer seks ganger i året (annenhver måned), med forfall 15. mars, 15. mai, 15. juli, 15. september, 15. november og 15. januar. A-meldingen leveres den 5. i måneden etter lønn er utbetalt."}
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --violet:#5b21b6;
+      --violet-dark:#3b0764;
+      --violet-mid:#7c3aed;
+      --violet-light:#f5f3ff;
+      --violet-border:#ddd6fe;
+      --text:#1a1a1a;
+      --text-secondary:#555;
+      --bg:#fff;
+      --card-bg:#f9fafb;
+      --border:#e5e7eb;
+      --radius:12px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--bg);line-height:1.7;font-size:1rem}
+    a{color:var(--violet);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    .nav{background:var(--violet-dark);padding:.85rem 1.5rem;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
+    .nav a{color:#fff;font-size:.93rem;opacity:.85;transition:opacity .2s}
+    .nav a:hover{opacity:1;text-decoration:none}
+    .nav a.brand{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;opacity:1}
+
+    .hero{background:linear-gradient(135deg,var(--violet-dark) 0%,var(--violet) 100%);color:#fff;padding:3rem 1.5rem 2.5rem;text-align:center}
+    .hero .tag{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:20px;font-size:.8rem;font-weight:600;padding:.3rem .9rem;margin-bottom:1rem;letter-spacing:.03em}
+    .hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.2;margin-bottom:.75rem}
+    .hero p{font-size:1.05rem;opacity:.9;max-width:600px;margin:0 auto 1.5rem}
+    .hero .meta{font-size:.85rem;opacity:.7}
+
+    .container{max-width:800px;margin:0 auto;padding:0 1rem}
+    .content{padding:2.5rem 0 3rem}
+
+    .faktaboks{background:var(--violet-light);border:1.5px solid var(--violet-border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin-bottom:2.5rem}
+    .faktaboks h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;color:var(--violet-dark);margin-bottom:1rem}
+    .fakta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.85rem}
+    .fakta-item{background:#fff;border-radius:8px;padding:.85rem 1rem;border:1px solid var(--violet-border)}
+    .fakta-item .label{font-size:.78rem;font-weight:600;color:var(--violet);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+    .fakta-item .value{font-size:1.1rem;font-weight:700;color:var(--violet-dark)}
+    .fakta-item .note{font-size:.78rem;color:var(--text-secondary);margin-top:.15rem}
+
+    /* Kalkulator */
+    .kalkulator{background:var(--card-bg);border:1.5px solid var(--violet-border);border-radius:var(--radius);padding:1.75rem;margin:2rem 0}
+    .kalkulator h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.2rem;color:var(--violet-dark);margin-bottom:.5rem}
+    .kalkulator p{font-size:.9rem;color:var(--text-secondary);margin-bottom:1.25rem}
+    .input-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+    .input-group{display:flex;flex-direction:column;gap:.35rem}
+    .input-group label{font-size:.85rem;font-weight:600;color:var(--text)}
+    .input-group input, .input-group select{border:1.5px solid var(--border);border-radius:8px;padding:.6rem .9rem;font-size:.95rem;font-family:'DM Sans',sans-serif;transition:border-color .2s;width:100%;background:#fff}
+    .input-group input:focus, .input-group select:focus{outline:none;border-color:var(--violet-mid)}
+    .input-hint{font-size:.78rem;color:var(--text-secondary);margin-top:.2rem}
+    .btn-calc{background:var(--violet);color:#fff;border:none;border-radius:8px;padding:.75rem 2rem;font-size:1rem;font-weight:600;font-family:'DM Sans',sans-serif;cursor:pointer;transition:background .2s;width:100%;margin-top:.5rem}
+    .btn-calc:hover{background:var(--violet-dark)}
+    .resultat{background:var(--violet-light);border:1.5px solid var(--violet-border);border-radius:8px;padding:1.25rem;margin-top:1.25rem;display:none}
+    .resultat.vis{display:block}
+    .res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.85rem}
+    .res-card{background:#fff;border-radius:8px;padding:.85rem 1rem;border:1px solid var(--violet-border);text-align:center}
+    .rc-label{font-size:.75rem;font-weight:600;color:var(--violet);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.4rem}
+    .rc-val{font-size:1.3rem;font-weight:800;color:var(--violet-dark)}
+    .rc-sub{font-size:.78rem;color:var(--text-secondary);margin-top:.2rem}
+    .res-note{font-size:.85rem;color:var(--text-secondary);margin-top:.9rem;padding-top:.75rem;border-top:1px solid var(--violet-border)}
+    .res-note strong{color:var(--violet-dark)}
+
+    .section{margin-bottom:2.5rem}
+    .section h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:var(--violet-dark);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:2px solid var(--violet-border)}
+    .section h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1.05rem;color:var(--violet);margin:1.25rem 0 .6rem}
+    .section p{margin-bottom:.9rem;color:var(--text)}
+    .section ul{padding-left:1.4rem;margin-bottom:.9rem}
+    .section li{margin-bottom:.4rem}
+
+    .tbl-wrap{overflow-x:auto;margin:1rem 0}
+    table{width:100%;border-collapse:collapse;font-size:.93rem}
+    thead{background:var(--violet);color:#fff}
+    th{padding:.7rem 1rem;text-align:left;font-weight:600}
+    td{padding:.6rem 1rem;border-bottom:1px solid var(--border)}
+    tr:last-child td{border-bottom:none}
+    tr:nth-child(even) td{background:var(--violet-light)}
+    .hl{background:var(--violet-light)!important;font-weight:700}
+    .pos{color:#059669;font-weight:600}
+    .strong{font-weight:700}
+
+    .info-box{background:var(--violet-light);border-left:4px solid var(--violet-mid);border-radius:0 8px 8px 0;padding:1rem 1.25rem;margin:1.25rem 0;font-size:.93rem}
+    .info-box strong{color:var(--violet-dark)}
+
+    .eksempel{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.5rem;margin:1.25rem 0}
+    .eksempel h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--violet-dark);margin-bottom:.75rem}
+    .eks-steg{display:flex;flex-direction:column;gap:.5rem}
+    .eks-rad{display:flex;justify-content:space-between;align-items:center;padding:.4rem .5rem;border-radius:6px;font-size:.93rem}
+    .eks-rad:nth-child(even){background:rgba(0,0,0,.03)}
+    .eks-rad.sum{background:var(--violet-light);font-weight:700;border:1px solid var(--violet-border);margin-top:.4rem}
+    .eks-rad span:first-child{color:var(--text-secondary)}
+    .eks-rad span:last-child{font-weight:600;color:var(--violet-dark)}
+    .eks-rad.sum span{color:var(--violet-dark)}
+
+    /* Sone-badges */
+    .sone-badge{display:inline-block;padding:.2rem .6rem;border-radius:4px;font-size:.8rem;font-weight:700;margin-right:.3rem}
+    .sone-I{background:#5b21b6;color:#fff}
+    .sone-Ia{background:#7c3aed;color:#fff}
+    .sone-II{background:#2563eb;color:#fff}
+    .sone-III{background:#0891b2;color:#fff}
+    .sone-IV{background:#059669;color:#fff}
+    .sone-IVa{background:#65a30d;color:#fff}
+    .sone-V{background:#6b7280;color:#fff}
+
+    .faq{margin-top:2.5rem}
+    .faq h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:var(--violet-dark);margin-bottom:1.25rem;padding-bottom:.5rem;border-bottom:2px solid var(--violet-border)}
+    details{border:1px solid var(--border);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden}
+    summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:.5rem;background:var(--card-bg)}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:'＋';font-size:1.1rem;color:var(--violet);flex-shrink:0}
+    details[open] summary::after{content:'－'}
+    details[open] summary{background:var(--violet-light)}
+    .faq-body{padding:1rem 1.25rem;font-size:.95rem;color:var(--text)}
+    .faq-body p{margin-bottom:.6rem}
+
+    .relatert{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin-top:2.5rem}
+    .relatert h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.06em;margin-bottom:1rem}
+    .rl{display:flex;flex-wrap:wrap;gap:.6rem}
+    .rl a{background:#fff;border:1.5px solid var(--border);border-radius:20px;padding:.4rem 1rem;font-size:.88rem;font-weight:500;color:var(--text);transition:border-color .2s,color .2s}
+    .rl a:hover{border-color:var(--violet-mid);color:var(--violet);text-decoration:none}
+
+    footer{background:var(--violet-dark);color:rgba(255,255,255,.75);text-align:center;padding:1.5rem;font-size:.85rem;margin-top:3rem}
+    footer a{color:rgba(255,255,255,.85)}
+
+    @media(max-width:600px){
+      .input-row{grid-template-columns:1fr}
+      .fakta-grid{grid-template-columns:1fr 1fr}
+      .res-grid{grid-template-columns:1fr 1fr}
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="/" class="brand">💹 Inflasjonskalkulator.no</a>
+  <a href="/kalkulatorer">Alle kalkulatorer</a>
+  <a href="/artikler/">Artikler</a>
+</nav>
+
+<div class="hero">
+  <div class="container">
+    <div class="tag">Skatt &amp; Lønn</div>
+    <h1>Arbeidsgiveravgift 2026</h1>
+    <p>Hva er arbeidsgiveravgiften, hva betaler bedriften din, og hvilken sone tilhører din kommune? Interaktiv kalkulator og full oversikt over satser.</p>
+    <div class="meta">Oppdatert desember 2026 · Skatteetaten regler 2026</div>
+  </div>
+</div>
+
+<div class="container">
+<div class="content">
+
+  <!-- FAKTABOKS -->
+  <div class="faktaboks">
+    <h2>🏢 Arbeidsgiveravgift 2026 – nøkkeltall</h2>
+    <div class="fakta-grid">
+      <div class="fakta-item">
+        <div class="label">Sone I (sentrale strøk)</div>
+        <div class="value">14,1 %</div>
+        <div class="note">Høyeste sats – Oslo, Stavanger m.fl.</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Sone V (Nord-Norge)</div>
+        <div class="value">0 %</div>
+        <div class="note">Fritak for å stimulere sysselsetting</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Beregningsgrunnlag</div>
+        <div class="value">Bruttolønnen</div>
+        <div class="note">Pluss de fleste naturalytelser</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Betaling</div>
+        <div class="value">6 ganger/år</div>
+        <div class="note">Via a-meldingen annenhver måned</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KALKULATOR -->
+  <div class="kalkulator">
+    <h2>🧮 Arbeidsgiveravgift-kalkulator 2026</h2>
+    <p>Beregn hva bedriften betaler i arbeidsgiveravgift for én eller flere ansatte.</p>
+
+    <div class="input-row">
+      <div class="input-group">
+        <label for="lonn">Årslønn per ansatt (kr)</label>
+        <input type="number" id="lonn" placeholder="f.eks. 650000" min="0">
+        <div class="input-hint">Bruttolønn inkl. feriepenger</div>
+      </div>
+      <div class="input-group">
+        <label for="antallAnsatte">Antall ansatte</label>
+        <input type="number" id="antallAnsatte" placeholder="f.eks. 1" min="1" value="1">
+      </div>
+    </div>
+    <div class="input-row">
+      <div class="input-group">
+        <label for="sone">Geografisk sone</label>
+        <select id="sone">
+          <option value="14.1">Sone I – 14,1 % (Oslo, Stavanger, Bergen m.fl.)</option>
+          <option value="10.6_ia">Sone Ia – 14,1 % / 10,6 % (særregel)</option>
+          <option value="10.6">Sone II – 10,6 %</option>
+          <option value="6.4">Sone III – 6,4 %</option>
+          <option value="5.1">Sone IV – 5,1 %</option>
+          <option value="7.9">Sone IVa – 7,9 %</option>
+          <option value="0">Sone V – 0 % (fritak)</option>
+        </select>
+      </div>
+    </div>
+
+    <button class="btn-calc" onclick="beregnAvgift()">Beregn arbeidsgiveravgift</button>
+
+    <div class="resultat" id="res">
+      <div class="res-grid">
+        <div class="res-card">
+          <div class="rc-label">Arbeidsgiveravgift</div>
+          <div class="rc-val" id="resAvgift">–</div>
+          <div class="rc-sub">Per år, alle ansatte</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">Total lønnskostnad</div>
+          <div class="rc-val" id="resTotal">–</div>
+          <div class="rc-sub">Lønn + avgift per år</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">Avgift per måned</div>
+          <div class="rc-val" id="resMnd">–</div>
+          <div class="rc-sub">Gjennomsnitt per måned</div>
+        </div>
+      </div>
+      <div class="res-note" id="resNote"></div>
+    </div>
+  </div>
+
+  <!-- SATSOVERSIKT -->
+  <div class="section">
+    <h2>Satser per sone 2026</h2>
+    <p>Norge er delt inn i 7 soner for arbeidsgiveravgift. Hvilken sone en bedrift tilhører, avhenger av kommunen der virksomheten driver næring (der lønn utbetales). Hensikten med differensierte satser er å stimulere sysselsetting i distriktene.</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Sone</th>
+            <th>Sats 2026</th>
+            <th>Eksempel-kommuner</th>
+            <th>Merknad</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="hl">
+            <td><span class="sone-badge sone-I">I</span> Sone I</td>
+            <td class="strong">14,1 %</td>
+            <td>Oslo, Stavanger, Bergen, Trondheim, Drammen</td>
+            <td>Høyeste sats – de fleste større byer</td>
+          </tr>
+          <tr>
+            <td><span class="sone-badge sone-Ia">Ia</span> Sone Ia</td>
+            <td>14,1 % / 10,6 %*</td>
+            <td>Deler av Viken og Innlandet</td>
+            <td>*10,6 % over fribeløpet 850 000 kr</td>
+          </tr>
+          <tr>
+            <td><span class="sone-badge sone-II">II</span> Sone II</td>
+            <td>10,6 %</td>
+            <td>Deler av Agder, Telemark, Møre og Romsdal</td>
+            <td>–</td>
+          </tr>
+          <tr>
+            <td><span class="sone-badge sone-III">III</span> Sone III</td>
+            <td>6,4 %</td>
+            <td>Deler av Nordland og Troms</td>
+            <td>–</td>
+          </tr>
+          <tr>
+            <td><span class="sone-badge sone-IV">IV</span> Sone IV</td>
+            <td>5,1 %</td>
+            <td>Deler av Nordland og Troms</td>
+            <td>–</td>
+          </tr>
+          <tr>
+            <td><span class="sone-badge sone-IVa">IVa</span> Sone IVa</td>
+            <td>7,9 %</td>
+            <td>Deler av Troms og Finnmark</td>
+            <td>–</td>
+          </tr>
+          <tr>
+            <td><span class="sone-badge sone-V">V</span> Sone V</td>
+            <td class="pos">0 %</td>
+            <td>Finnmark, Nord-Troms (mange kommuner)</td>
+            <td>Fullt fritak</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:.85rem;color:var(--text-secondary)">For fullstendig sone-inndeling per kommune, se Skatteetatens offisielle oversikt på skatteetaten.no.</p>
+  </div>
+
+  <!-- BEREGNING -->
+  <div class="section">
+    <h2>Slik beregnes arbeidsgiveravgiften</h2>
+    <p>Arbeidsgiveravgiften beregnes som en prosent av lønnsgrunnlaget. Lønnsgrunnlaget inkluderer bruttolønnen og de fleste andre ytelser arbeidsgiver gir de ansatte.</p>
+
+    <p><strong>Formel:</strong> Lønnsgrunnlag × Sats (%) = Arbeidsgiveravgift</p>
+
+    <div class="eksempel">
+      <h3>📌 Eksempel: Sone I – Oslo, 650 000 kr årslønn</h3>
+      <div class="eks-steg">
+        <div class="eks-rad">
+          <span>Årslønn (brutto)</span>
+          <span>650 000 kr</span>
+        </div>
+        <div class="eks-rad">
+          <span>Sats sone I</span>
+          <span>14,1 %</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Arbeidsgiveravgift per år</span>
+          <span>91 650 kr</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Total lønnskostnad for bedriften</span>
+          <span>741 650 kr</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="eksempel">
+      <h3>📌 Eksempel: Sone V – Finnmark, 550 000 kr årslønn</h3>
+      <div class="eks-steg">
+        <div class="eks-rad">
+          <span>Årslønn (brutto)</span>
+          <span>550 000 kr</span>
+        </div>
+        <div class="eks-rad">
+          <span>Sats sone V</span>
+          <span>0 %</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Arbeidsgiveravgift per år</span>
+          <span>0 kr</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Total lønnskostnad for bedriften</span>
+          <span>550 000 kr</span>
+        </div>
+      </div>
+    </div>
+
+    <h3>Hva inngår i lønnsgrunnlaget?</h3>
+    <p>Arbeidsgiveravgiften beregnes av de fleste ytelser arbeidsgiver betaler. I lønnsgrunnlaget inngår:</p>
+    <ul>
+      <li>Kontantlønn og fastlønn</li>
+      <li>Bonus og provisjon</li>
+      <li>Feriepenger (beregnes av hele feriepengebeløpet)</li>
+      <li>Naturalytelser (fri bil, elektronisk kommunikasjon, etc.) – med visse unntak</li>
+      <li>Pensjonskostnader som er skattepliktige for arbeidstaker</li>
+    </ul>
+    <p>Det er <strong>ikke</strong> arbeidsgiveravgift på: utgiftsgodtgjørelser innen gjeldende satser (kilometergodtgjørelse, diett), skattefrie forsikringer, visse lovpålagte pensjonskostnader.</p>
+  </div>
+
+  <!-- FERIEPENGER OG AVGIFT -->
+  <div class="section">
+    <h2>Arbeidsgiveravgift og feriepenger</h2>
+    <p>Mange er usikre på om det betales arbeidsgiveravgift av feriepenger. Svaret er ja – feriepenger er en del av lønnsgrunnlaget og det beregnes arbeidsgiveravgift av det fulle feriepengebeløpet.</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Lønnspost</th>
+            <th>Arbeidsgiveravgift?</th>
+            <th>Merknad</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Fastlønn</td>
+            <td class="pos">Ja</td>
+            <td>Alltid avgiftsberegnet</td>
+          </tr>
+          <tr>
+            <td>Bonus og overtidstillegg</td>
+            <td class="pos">Ja</td>
+            <td>Som vanlig lønn</td>
+          </tr>
+          <tr>
+            <td>Feriepenger</td>
+            <td class="pos">Ja</td>
+            <td>Betales det året feriepengene utbetales</td>
+          </tr>
+          <tr>
+            <td>Kilometergodtgjørelse (innen sats)</td>
+            <td class="neg">Nei</td>
+            <td>Trekkfri og avgiftsfri opp til statens satser</td>
+          </tr>
+          <tr>
+            <td>Diettgodtgjørelse (innen sats)</td>
+            <td class="neg">Nei</td>
+            <td>Avgiftsfri opp til Skatteetatens satser</td>
+          </tr>
+          <tr>
+            <td>Forsikringspremier (visse)</td>
+            <td class="neg">Nei</td>
+            <td>Avhengig av type forsikring</td>
+          </tr>
+          <tr>
+            <td>Tjenestepensjonsinnskudd (OTP)</td>
+            <td class="neg">Nei</td>
+            <td>Ikke avgiftsberegnet ved innskuddspensjon</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- A-MELDINGEN -->
+  <div class="section">
+    <h2>Rapportering og betaling – a-meldingen</h2>
+    <p>Arbeidsgiveravgiften rapporteres og betales gjennom a-meldingen som leveres månedlig via Altinn eller lønns-/HR-system.</p>
+
+    <h3>Leveringsfrister for a-meldingen</h3>
+    <p>A-meldingen leveres den <strong>5. i måneden</strong> etter at lønn er utbetalt. Betalingsfrister for arbeidsgiveravgiften:</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Termin</th>
+            <th>Dekker lønn for</th>
+            <th>Betalingsfrist</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1. termin</td><td>Januar–februar</td><td>15. mars</td></tr>
+          <tr><td>2. termin</td><td>Mars–april</td><td>15. mai</td></tr>
+          <tr><td>3. termin</td><td>Mai–juni</td><td>15. juli</td></tr>
+          <tr><td>4. termin</td><td>Juli–august</td><td>15. september</td></tr>
+          <tr><td>5. termin</td><td>September–oktober</td><td>15. november</td></tr>
+          <tr><td>6. termin</td><td>November–desember</td><td>15. januar</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="info-box">
+      <strong>⚠️ Forsinkelse:</strong> Betales arbeidsgiveravgiften for sent, kan Skatteetaten ilegge forsinkelsesrenter og i ytterste konsekvens tvangstrekk. Sørg for god likviditetsstyring rundt terminene.
+    </div>
+  </div>
+
+  <!-- KOSTNAD FOR BEDRIFTEN -->
+  <div class="section">
+    <h2>Hva koster en ansatt totalt for bedriften?</h2>
+    <p>Arbeidsgiveravgiften er en av de største kostnadene en arbeidsgiver har i tillegg til selve lønnen. For å forstå den totale lønnskostnaden må du ta med både lønn, arbeidsgiveravgift og pensjon:</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Lønnspost</th>
+            <th>400 000 kr</th>
+            <th>600 000 kr</th>
+            <th>800 000 kr</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Bruttolønn</td>
+            <td>400 000 kr</td>
+            <td>600 000 kr</td>
+            <td>800 000 kr</td>
+          </tr>
+          <tr>
+            <td>Feriepenger (12 %)</td>
+            <td>48 000 kr</td>
+            <td>72 000 kr</td>
+            <td>96 000 kr</td>
+          </tr>
+          <tr>
+            <td>Arbeidsgiveravgift sone I (14,1 %)</td>
+            <td>63 408 kr</td>
+            <td>95 112 kr</td>
+            <td>126 816 kr</td>
+          </tr>
+          <tr>
+            <td>Pensjonskostnad (min. 2 %)</td>
+            <td>8 000 kr</td>
+            <td>12 000 kr</td>
+            <td>16 000 kr</td>
+          </tr>
+          <tr class="hl">
+            <td><strong>Total kostnad for bedriften</strong></td>
+            <td><strong>519 408 kr</strong></td>
+            <td><strong>779 112 kr</strong></td>
+            <td><strong>1 038 816 kr</strong></td>
+          </tr>
+          <tr>
+            <td class="pos">Kostnad over bruttolønn</td>
+            <td class="pos">+30 %</td>
+            <td class="pos">+30 %</td>
+            <td class="pos">+30 %</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:.85rem;color:var(--text-secondary)">Merk: Tabellen er beregnet med sone I (14,1 %), standard feriepenger 12 % og minimum OTP 2 %. Faktiske kostnader vil variere.</p>
+
+    <div class="info-box">
+      <strong>💡 Tommelfingerregel:</strong> En ansatt koster arbeidsgiver typisk <strong>ca. 25–35 % mer</strong> enn bruttolønn alene, avhengig av sone, pensjonsordning og feriepengeprosent.
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq">
+    <h2>Ofte stilte spørsmål om arbeidsgiveravgift</h2>
+
+    <details>
+      <summary>Hva er arbeidsgiveravgift?</summary>
+      <div class="faq-body">
+        <p>Arbeidsgiveravgift er en avgift som arbeidsgivere betaler til staten basert på lønn og andre ytelser de utbetaler til sine ansatte. Avgiften er en del av finansieringen av Norges trygdesystem (NAV) og er ikke synlig på lønnsslippen til den ansatte. Satsen varierer fra 0 % i de nordligste kommunene til 14,1 % i de sentrale bystrøkene.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva er satsen for arbeidsgiveravgift i 2026?</summary>
+      <div class="faq-body">
+        <p>Det finnes 7 satser avhengig av geografisk sone (2026):</p>
+        <ul style="margin:.4rem 0 .4rem 1.4rem">
+          <li>Sone I: 14,1 % (Oslo, Bergen, Stavanger m.fl.)</li>
+          <li>Sone Ia: 14,1 % (under 850 000 kr) / 10,6 % (over 850 000 kr)</li>
+          <li>Sone II: 10,6 %</li>
+          <li>Sone III: 6,4 %</li>
+          <li>Sone IV: 5,1 %</li>
+          <li>Sone IVa: 7,9 %</li>
+          <li>Sone V: 0 % (fritak – Finnmark og deler av Nord-Troms)</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary>Er arbeidsgiveravgiften inkludert i bruttolønn?</summary>
+      <div class="faq-body">
+        <p>Nei. Arbeidsgiveravgiften er en kostnad som arbeidsgiver betaler på toppen av bruttolønn. Den ansatte ser ikke avgiften på lønnsslippen sin. For arbeidsgiver er den totale lønnskostnaden: Bruttolønn + Arbeidsgiveravgift + Feriepenger + Pensjon = Total kostnad.</p>
+        <p>Det er vanlig å regne med at en ansatt koster ca. 25–35 % mer enn bruttolønn alene.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Betales det arbeidsgiveravgift av feriepenger?</summary>
+      <div class="faq-body">
+        <p>Ja. Feriepenger inngår i lønnsgrunnlaget og det beregnes arbeidsgiveravgift av det fulle feriepengebeløpet. Avgiften betales det året feriepengene faktisk utbetales, ikke det året de opptjenes. For en ansatt med 12 % feriepenger og 650 000 kr i lønn utgjør feriepengene 78 000 kr, hvorav arbeidsgiveravgiften i sone I er 78 000 × 14,1 % = 11 000 kr.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Når betales arbeidsgiveravgift?</summary>
+      <div class="faq-body">
+        <p>Arbeidsgiveravgiften betales 6 ganger i året (annenhver måned) med forfall 15. mars, 15. mai, 15. juli, 15. september, 15. november og 15. januar. A-meldingen der avgiften rapporteres leveres månedlig, den 5. i måneden etter lønn utbetalt. Betalingen samles altså opp i to-månedlige terminer.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva skjer hvis arbeidsgiveravgift ikke betales?</summary>
+      <div class="faq-body">
+        <p>Hvis arbeidsgiveravgiften ikke betales innen fristen, kan Skatteetaten ilegge forsinkelsesrenter fra forfallsdagen. Ved gjentatte brudd eller stor gjeld kan det komme krav om tvangstrekk eller utlegg, og i ytterste konsekvens åpning av konkurs. Det er viktig å ha god kontroll på likviditetssyklusen rundt terminene.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- RELATERT -->
+  <div class="relatert">
+    <h2>Relaterte kalkulatorer og artikler</h2>
+    <div class="rl">
+      <a href="/skattekalkulator">Skattekalkulator 2026</a>
+      <a href="/nettolønn-kalkulator">Nettolønn-kalkulator</a>
+      <a href="/artikler/reisefradrag">Reisefradrag 2026</a>
+      <a href="/artikler/formuesskatt">Formuesskatt 2026</a>
+      <a href="/artikler/lonnstrinn">Lønnstrinn 2026</a>
+      <a href="/artikler/skatteoppgjor-2026">Skatteoppgjøret 2026</a>
+      <a href="/artikler/frikortgrense-2026">Frikortgrense 2026</a>
+      <a href="/tabelltrekk-kalkulator">Tabelltrekk-kalkulator</a>
+    </div>
+  </div>
+
+</div><!-- /content -->
+</div><!-- /container -->
+
+<footer>
+  <p>© 2026 Inflasjonskalkulator.no · <a href="/personvern">Personvern</a></p>
+  <p style="margin-top:.4rem;font-size:.8rem;opacity:.7">Informasjonen er kun veiledende. Konsulter Skatteetaten eller en regnskapsfører for bindende svar.</p>
+</footer>
+
+<script>
+  function fmt(n) {
+    return Math.round(n).toLocaleString('nb-NO') + ' kr';
+  }
+
+  function beregnAvgift() {
+    var lonn = parseFloat(document.getElementById('lonn').value) || 0;
+    var antall = parseFloat(document.getElementById('antallAnsatte').value) || 1;
+    var soneVal = document.getElementById('sone').value;
+
+    if (lonn <= 0) {
+      alert('Vennligst fyll inn årslønn.');
+      return;
+    }
+
+    var sats;
+    var soneNavn;
+    var FRIBELOP_IA = 850000;
+
+    if (soneVal === '10.6_ia') {
+      // Sone Ia: 14,1 % opp til 850 000, 10,6 % over
+      if (lonn <= FRIBELOP_IA) {
+        sats = 0.141;
+        soneNavn = 'Sone Ia – 14,1 %';
+      } else {
+        // Beregn vektet sats
+        var avgiftUnder = FRIBELOP_IA * 0.141;
+        var avgiftOver = (lonn - FRIBELOP_IA) * 0.106;
+        var totalAvg = (avgiftUnder + avgiftOver) * antall;
+        var totalLonn = lonn * antall;
+        var totalKost = totalLonn + totalAvg;
+        var mnd = totalAvg / 12;
+
+        document.getElementById('resAvgift').textContent = fmt(totalAvg);
+        document.getElementById('resTotal').textContent = fmt(totalKost);
+        document.getElementById('resMnd').textContent = fmt(mnd);
+        document.getElementById('resNote').innerHTML = '<strong>Sone Ia særregel:</strong> 14,1 % opp til 850 000 kr + 10,6 % for beløp over 850 000 kr per ansatt. Total avgift per ansatt: ' + fmt(avgiftUnder + avgiftOver) + '.';
+        document.getElementById('res').classList.add('vis');
+        return;
+      }
+    } else {
+      sats = parseFloat(soneVal) / 100;
+      var sonerNavn = {
+        '14.1': 'Sone I – 14,1 %',
+        '10.6': 'Sone II – 10,6 %',
+        '6.4': 'Sone III – 6,4 %',
+        '5.1': 'Sone IV – 5,1 %',
+        '7.9': 'Sone IVa – 7,9 %',
+        '0': 'Sone V – 0 %'
+      };
+      soneNavn = sonerNavn[soneVal] || '';
+    }
+
+    var avgiftPerAnsatt = lonn * sats;
+    var totalAvg = avgiftPerAnsatt * antall;
+    var totalLonn = lonn * antall;
+    var totalKost = totalLonn + totalAvg;
+    var mnd = totalAvg / 12;
+
+    document.getElementById('resAvgift').textContent = fmt(totalAvg);
+    document.getElementById('resTotal').textContent = fmt(totalKost);
+    document.getElementById('resMnd').textContent = fmt(mnd);
+
+    var note = '';
+    if (sats === 0) {
+      note = '<strong>Sone V:</strong> Fullt fritak for arbeidsgiveravgift. Total kostnad = bare lønn.';
+    } else {
+      note = '<strong>' + soneNavn + ':</strong> ' + fmt(lonn) + ' × ' + (sats * 100).toFixed(1) + ' % × ' + antall + ' ansatt(e) = ' + fmt(totalAvg) + ' i arbeidsgiveravgift per år.';
+    }
+
+    document.getElementById('resNote').innerHTML = note;
+    document.getElementById('res').classList.add('vis');
+  }
+</script>
+
+</body>
+</html>
