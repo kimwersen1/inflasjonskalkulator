@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arbeidsmiljøloven 2026 – Regler for Overtid, Oppsigelse og Arbeidstid</title>
+  <meta name="description" content="Hva er arbeidsmiljøloven? Se regler for overtid, oppsigelsestid (§ 15-3), arbeidstid og dine rettigheter som arbeidstaker i 2026. Komplett guide.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/arbeidsmiljoloven">
+  <meta property="og:title" content="Arbeidsmiljøloven 2026 – Dine Rettigheter som Arbeidstaker">
+  <meta property="og:description" content="Komplett guide til arbeidsmiljøloven: overtidsregler, oppsigelsestid (§ 15-3), arbeidstid og rettigheter i 2026.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://inflasjonskalkulator.no/artikler/arbeidsmiljoloven">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --forest: #14532d;
+      --forest-dark: #052e16;
+      --forest-mid: #16a34a;
+      --forest-light: #f0fdf4;
+      --forest-border: #bbf7d0;
+      --text: #1a1a2e;
+      --muted: #4b5563;
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --amber: #d97706;
+      --amber-light: #fffbeb;
+      --red: #dc2626;
+      --red-light: #fef2f2;
+      --blue: #1d4ed8;
+      --blue-light: #eff6ff;
+      --purple: #6d28d9;
+      --purple-light: #f5f3ff;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+      font-size: 1rem;
+    }
+    a { color: var(--forest-mid); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* NAV */
+    .site-nav {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .site-nav .logo {
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--forest-dark);
+      text-decoration: none;
+    }
+    .site-nav .back {
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin-left: auto;
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, var(--forest-dark) 0%, #064e3b 50%, var(--forest) 100%);
+      color: #fff;
+      padding: 3.5rem 1.5rem 2.5rem;
+      text-align: center;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 20px;
+      padding: 0.25rem 1rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.9rem, 5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+      max-width: 760px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      opacity: 0.88;
+      max-width: 600px;
+      margin: 0 auto 2rem;
+    }
+    .stat-row {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+    }
+    .stat-item { text-align: center; }
+    .stat-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 2rem;
+      font-weight: 800;
+      display: block;
+    }
+    .stat-label {
+      font-size: 0.8rem;
+      opacity: 0.75;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    /* MAIN */
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+    .article-meta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+    .meta-tag {
+      background: var(--forest-light);
+      color: var(--forest-dark);
+      border-radius: 20px;
+      padding: 0.2rem 0.75rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--forest-dark);
+      margin: 2.5rem 0 1rem;
+    }
+    h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin: 1.5rem 0 0.5rem;
+    }
+    p { margin-bottom: 1rem; color: var(--text); }
+    ul, ol { padding-left: 1.5rem; margin-bottom: 1rem; }
+    li { margin-bottom: 0.4rem; }
+
+    /* CHAPTER CARDS */
+    .chapter-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .chapter-card {
+      background: var(--forest-light);
+      border: 1px solid var(--forest-border);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+    .chapter-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--forest-mid);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.4rem;
+    }
+    .chapter-title {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--forest-dark);
+      margin-bottom: 0.3rem;
+    }
+    .chapter-desc {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* HIGHLIGHT BOX */
+    .highlight-box {
+      background: var(--forest-light);
+      border-left: 4px solid var(--forest-mid);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+    }
+    .highlight-box strong { color: var(--forest-dark); }
+
+    .info-box {
+      background: var(--blue-light);
+      border-left: 4px solid var(--blue);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+    }
+
+    .amber-box {
+      background: var(--amber-light);
+      border-left: 4px solid var(--amber);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+    }
+
+    .red-box {
+      background: var(--red-light);
+      border-left: 4px solid var(--red);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+    }
+
+    /* BIG NUM */
+    .big-num-box {
+      background: linear-gradient(135deg, var(--forest-dark), #064e3b);
+      color: #fff;
+      border-radius: 12px;
+      padding: 1.75rem 1.5rem;
+      text-align: center;
+      margin: 1.5rem 0;
+    }
+    .big-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 2.75rem;
+      font-weight: 800;
+      display: block;
+      line-height: 1;
+    }
+    .big-num-label {
+      font-size: 0.95rem;
+      opacity: 0.85;
+      margin-top: 0.4rem;
+    }
+
+    /* CTA */
+    .cta-box {
+      background: linear-gradient(135deg, var(--forest-dark), #064e3b);
+      color: #fff;
+      border-radius: 12px;
+      padding: 1.75rem 1.5rem;
+      text-align: center;
+      margin: 2rem 0;
+    }
+    .cta-box h3 { font-family: 'Syne', sans-serif; font-size: 1.25rem; color: #fff; margin: 0 0 0.5rem; }
+    .cta-box p { font-size: 0.95rem; opacity: 0.85; color: #fff; margin: 0 0 1rem; }
+    .cta-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--forest-dark);
+      font-weight: 700;
+      font-family: 'Syne', sans-serif;
+      padding: 0.7rem 1.75rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1rem;
+    }
+
+    /* TABLE */
+    .table-wrap { overflow-x: auto; margin: 1.5rem 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    thead th {
+      background: var(--forest);
+      color: #fff;
+      padding: 0.75rem 1rem;
+      text-align: left;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 0.7rem 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    tbody tr:nth-child(even) td { background: var(--surface); }
+    tbody tr:last-child td { border-bottom: none; }
+    .td-highlight { font-weight: 600; color: var(--forest-dark); }
+
+    /* PARAGRAPH SECTION */
+    .law-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+    }
+    .law-section h3 { margin-top: 0; color: var(--forest-dark); }
+
+    /* FAQ */
+    .faq-list { display: flex; flex-direction: column; gap: 0.5rem; margin: 1.5rem 0; }
+    details { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+    summary {
+      padding: 1rem 1.25rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--surface);
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: '+'; font-size: 1.3rem; color: var(--forest-mid); font-weight: 400; flex-shrink: 0; }
+    details[open] summary::after { content: '−'; }
+    details[open] summary { background: var(--forest-light); }
+    .faq-answer { padding: 1rem 1.25rem; font-size: 0.93rem; color: var(--muted); border-top: 1px solid var(--border); background: #fff; }
+
+    /* RELATERT */
+    .relatert { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+    .relatert h2 { margin-top: 0; }
+    .rl { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .rl a {
+      background: var(--forest-light);
+      color: var(--forest-dark);
+      border: 1px solid var(--forest-border);
+      border-radius: 20px;
+      padding: 0.35rem 0.9rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .rl a:hover { background: var(--forest-border); }
+
+    @media (max-width: 600px) {
+      .hero { padding: 2.5rem 1rem 2rem; }
+      .stat-row { gap: 1.25rem; }
+      .container { padding: 1.5rem 1rem 3rem; }
+      .big-num { font-size: 2.25rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <a href="/" class="logo">Inflasjonskalkulator.no</a>
+  <a href="/artikler" class="back">← Alle artikler</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-tag">Arbeidsrett</div>
+  <h1>Arbeidsmiljøloven 2026 – Regler for Overtid, Oppsigelse og Arbeidstid</h1>
+  <p>Arbeidsmiljøloven (aml.) er din viktigste lov som arbeidstaker. Se regler for overtid, arbeidstid, oppsigelsestid og dine rettigheter.</p>
+  <div class="stat-row">
+    <div class="stat-item">
+      <span class="stat-num">40 %</span>
+      <span class="stat-label">Overtidstillegg minimum</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">1 mnd</span>
+      <span class="stat-label">Oppsigelsestid (standard)</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">40 t/uke</span>
+      <span class="stat-label">Normal arbeidstid</span>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="article-meta">
+    <span class="meta-tag">Arbeidsrett</span>
+    <span>Oppdatert: desember 2026</span>
+    <span>Kilde: Arbeidsmiljøloven (aml.), Lovdata</span>
+  </div>
+
+  <p>Arbeidsmiljøloven (lov om arbeidsmiljø, arbeidstid og stillingsvern mv.) er Norges viktigste lov for arbeidslivet. Den regulerer arbeidsforholdet mellom arbeidstaker og arbeidsgiver, og setter minstestandarder for arbeidstid, overtid, oppsigelse og HMS.</p>
+
+  <div class="highlight-box">
+    <strong>Hva er arbeidsmiljøloven?</strong> Arbeidsmiljøloven (aml.) av 2005 er en vernelov for arbeidstakere i Norge. Den gjelder alle som utfører arbeid i annens tjeneste, og arbeidsgiver kan som hovedregel ikke avtale dårligere vilkår enn lovens minstekrav. Tariffavtaler kan gi bedre rettigheter, men ikke dårligere.
+  </div>
+
+  <h2>Arbeidsmiljølovens viktigste kapitler</h2>
+
+  <div class="chapter-cards">
+    <div class="chapter-card">
+      <div class="chapter-num">Kap. 10</div>
+      <div class="chapter-title">Arbeidstid</div>
+      <div class="chapter-desc">Daglig og ukentlig arbeidstid, overtid og nattarbeid</div>
+    </div>
+    <div class="chapter-card">
+      <div class="chapter-num">Kap. 14</div>
+      <div class="chapter-title">Ansettelse og oppsigelse</div>
+      <div class="chapter-desc">Prøvetid, fast ansettelse og oppsigelsesvern</div>
+    </div>
+    <div class="chapter-card">
+      <div class="chapter-num">§ 15-3</div>
+      <div class="chapter-title">Oppsigelsestid</div>
+      <div class="chapter-desc">Minstekrav til oppsigelsestid basert på alder og ansiennitet</div>
+    </div>
+    <div class="chapter-card">
+      <div class="chapter-num">§ 10-6</div>
+      <div class="chapter-title">Overtid</div>
+      <div class="chapter-desc">Grenser for overtid og krav om 40 % tillegg</div>
+    </div>
+    <div class="chapter-card">
+      <div class="chapter-num">Kap. 3-4</div>
+      <div class="chapter-title">HMS</div>
+      <div class="chapter-desc">Krav til arbeidsmiljø, verneutstyr og systematisk HMS-arbeid</div>
+    </div>
+    <div class="chapter-card">
+      <div class="chapter-num">Kap. 12</div>
+      <div class="chapter-title">Permisjon</div>
+      <div class="chapter-desc">Svangerskaps-, foreldrepermisjon, omsorgspermisjon og andre permisjonstyper</div>
+    </div>
+  </div>
+
+  <h2>Arbeidstid – § 10 (kap. 10)</h2>
+
+  <p>Arbeidsmiljølovens kapittel 10 regulerer arbeidstid. Den setter klare grenser for hvor mye en arbeidstaker kan jobbe:</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Regel</th>
+          <th>Grense (aml.)</th>
+          <th>Merknad</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Normal arbeidstid per uke</td>
+          <td class="td-highlight">40 timer</td>
+          <td>Mange tariffavtaler gir 37,5 timer</td>
+        </tr>
+        <tr>
+          <td>Normal arbeidstid per dag</td>
+          <td class="td-highlight">9 timer</td>
+          <td>Inklusiv pauser over 30 min</td>
+        </tr>
+        <tr>
+          <td>Maks arbeidstid per dag (inkl. overtid)</td>
+          <td class="td-highlight">13 timer</td>
+          <td>Absolutt grense (§ 10-6 nr. 4)</td>
+        </tr>
+        <tr>
+          <td>Maks arbeidstid per uke (inkl. overtid)</td>
+          <td class="td-highlight">48 timer</td>
+          <td>Gjennomsnitt over 8 uker</td>
+        </tr>
+        <tr>
+          <td>Obligatorisk daglig hvile</td>
+          <td class="td-highlight">11 timer</td>
+          <td>Mellom to arbeidsøkter</td>
+        </tr>
+        <tr>
+          <td>Obligatorisk ukentlig friperiode</td>
+          <td class="td-highlight">35 timer</td>
+          <td>Sammenhengende hvile</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Overtid – § 10-6</h2>
+
+  <p>Overtid er arbeid utover den avtalte arbeidstiden (vanligvis 37,5–40 timer per uke). Arbeidsmiljøloven § 10-6 regulerer når og hvor mye du kan pålegges å jobbe overtid.</p>
+
+  <div class="big-num-box">
+    <span class="big-num">40 %</span>
+    <div class="big-num-label">Minimum overtidstillegg — arbeidsmiljøloven § 10-6 nr. 11</div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Overtidsgrense</th>
+          <th>Maks timer (aml.)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Maks overtid per dag</td>
+          <td class="td-highlight">4 timer</td>
+        </tr>
+        <tr>
+          <td>Maks overtid over 7 dager</td>
+          <td class="td-highlight">10 timer</td>
+        </tr>
+        <tr>
+          <td>Maks overtid over 4 uker</td>
+          <td class="td-highlight">25 timer</td>
+        </tr>
+        <tr>
+          <td>Maks overtid over 52 uker (år)</td>
+          <td class="td-highlight">200 timer</td>
+        </tr>
+        <tr>
+          <td>Utvidet overtid ved avtale (år)</td>
+          <td class="td-highlight">300 timer</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="amber-box">
+    <strong>Avspasering i stedet for tillegg:</strong> Arbeidsgiver og arbeidstaker kan skriftlig avtale at overtidstimene avspaseres time for time + 40 % tillegg. Eksempel: 10 timer overtid gir 14 timer avspasering. Tariffen kan gi høyere tillegg.
+  </div>
+
+  <h2>Oppsigelsestid – § 15-3 (Arbeidsmiljøloven 15-3)</h2>
+
+  <p>Arbeidsmiljøloven § 15-3 fastsetter minstekrav til oppsigelsestid. Oppsigelsestiden løper fra den 1. i måneden etter at oppsigelsen ble mottatt.</p>
+
+  <div class="law-section">
+    <h3>§ 15-3 – Oppsigelsesfrister</h3>
+    <p><em>«Arbeidstaker og arbeidsgiver kan si opp arbeidsavtalen med en gjensidig oppsigelsesfrist på minst 1 måned.»</em> (§ 15-3 nr. 1)</p>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Ansettelsestid</th>
+          <th>Minimumsoppsigelse (aml. § 15-3)</th>
+          <th>Gjelder fra</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Under 5 år</td>
+          <td class="td-highlight">1 måned</td>
+          <td>Fra 1. i måneden etter oppsigelse</td>
+        </tr>
+        <tr>
+          <td>5 til 10 år</td>
+          <td class="td-highlight">2 måneder</td>
+          <td>Fra 1. i måneden etter oppsigelse</td>
+        </tr>
+        <tr>
+          <td>Over 10 år</td>
+          <td class="td-highlight">3 måneder</td>
+          <td>Fra 1. i måneden etter oppsigelse</td>
+        </tr>
+        <tr>
+          <td>Over 10 år + 50 år gammel</td>
+          <td class="td-highlight">4 måneder</td>
+          <td>Fra 1. i måneden etter oppsigelse</td>
+        </tr>
+        <tr>
+          <td>Over 10 år + 55 år gammel</td>
+          <td class="td-highlight">5 måneder</td>
+          <td>Fra 1. i måneden etter oppsigelse</td>
+        </tr>
+        <tr>
+          <td>Over 10 år + 60 år gammel</td>
+          <td class="td-highlight">6 måneder</td>
+          <td>Fra 1. i måneden etter oppsigelse</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="info-box">
+    <strong>Prøvetid:</strong> I prøvetid (maks 6 måneder) er den gjensidige oppsigelsestiden 14 dager, med mindre annet er avtalt. Prøvetid må avtales skriftlig.
+  </div>
+
+  <div class="amber-box">
+    <strong>Merk:</strong> Tariffavtaler og individuell arbeidskontrakt kan gi lengre oppsigelsestid enn lovens minstekrav, men aldri kortere. Sjekk alltid arbeidsavtalen din.
+  </div>
+
+  <h2>Stillingsvern – saklig oppsigelse (§ 15-7)</h2>
+
+  <p>En oppsigelse fra arbeidsgiver må alltid være saklig begrunnet, jf. § 15-7. Saklige grunner er:</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Type oppsigelsesgrunn</th>
+          <th>Eksempel</th>
+          <th>Krav</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="td-highlight">Virksomhetens forhold</td>
+          <td>Nedbemanning, omorganisering, driftsinnstilling</td>
+          <td>Saklig behov + vurdering av sosiale hensyn</td>
+        </tr>
+        <tr>
+          <td class="td-highlight">Arbeidstakers forhold</td>
+          <td>Gjentatt mislighold, manglende arbeidsytelse</td>
+          <td>Forutgående advarsel (normalt)</td>
+        </tr>
+        <tr>
+          <td class="td-highlight">Avskjed (§ 15-14)</td>
+          <td>Grovt mislighold, tyveri, vold</td>
+          <td>Øyeblikkelig virkning uten oppsigelsestid</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="red-box">
+    <strong>Usaklig oppsigelse:</strong> Er du sagt opp uten saklig grunn, kan du kreve stillingen tilbake og/eller erstatning. Søksmål må reises innen 8 uker (§ 17-4). Ta kontakt med din fagforening eller juridisk rådgiver umiddelbart.
+  </div>
+
+  <h2>Permisjon etter arbeidsmiljøloven (kap. 12)</h2>
+  <p>Arbeidsmiljøloven kapittel 12 gir rett til en rekke permisjoner:</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Permisjonstype</th>
+          <th>Lengde</th>
+          <th>Lønnet?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Svangerskapspermisjon (§ 12-2)</td>
+          <td class="td-highlight">Inntil 12 uker</td>
+          <td>Foreldrepenger fra NAV</td>
+        </tr>
+        <tr>
+          <td>Omsorgspermisjon far (§ 12-3)</td>
+          <td class="td-highlight">2 uker ved fødsel</td>
+          <td>Ja, fra arbeidsgiver</td>
+        </tr>
+        <tr>
+          <td>Foreldrepermisjon (§ 12-5)</td>
+          <td class="td-highlight">Inntil 1 år per forelder</td>
+          <td>Foreldrepenger fra NAV</td>
+        </tr>
+        <tr>
+          <td>Ammepermisjon (§ 12-8)</td>
+          <td class="td-highlight">Inntil 1 time per dag</td>
+          <td>Ja, betalt av arbeidsgiver</td>
+        </tr>
+        <tr>
+          <td>Omsorg for barn (§ 12-9)</td>
+          <td class="td-highlight">10–20 omsorgsdager per år</td>
+          <td>Omsorgspenger fra NAV/arbeidsgiver</td>
+        </tr>
+        <tr>
+          <td>Utdanningspermisjon (§ 12-11)</td>
+          <td class="td-highlight">Inntil 3 år</td>
+          <td>Nei (ulønnet)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="cta-box">
+    <h3>Beregn lønn og skatt</h3>
+    <p>Se hva du får utbetalt netto etter skatt</p>
+    <a href="/nettolonn-kalkulator" class="cta-btn">Åpne nettolønnskalkulator →</a>
+  </div>
+
+  <h2>Dine viktigste rettigheter etter arbeidsmiljøloven</h2>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Rettighet</th>
+          <th>Paragraf</th>
+          <th>Hva det innebærer</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="td-highlight">Skriftlig arbeidsavtale</td>
+          <td>§ 14-5</td>
+          <td>Alltid krav på skriftlig ansettelsesavtale</td>
+        </tr>
+        <tr>
+          <td class="td-highlight">Pauser</td>
+          <td>§ 10-9</td>
+          <td>Minst 30 min pause ved arbeid over 5,5 timer</td>
+        </tr>
+        <tr>
+          <td class="td-highlight">Nattarbeid</td>
+          <td>§ 10-11</td>
+          <td>Nattarbeid (21:00–06:00) krever særlig hjemmel</td>
+        </tr>
+        <tr>
+          <td class="td-highlight">Vern mot diskriminering</td>
+          <td>§ 13-1</td>
+          <td>Forbud mot diskriminering ved ansettelse og i arbeidsforhold</td>
+        </tr>
+        <tr>
+          <td class="td-highlight">Varslingsvern</td>
+          <td>§ 2A-1</td>
+          <td>Rett til å varsle om kritikkverdige forhold uten gjengjeldelse</td>
+        </tr>
+        <tr>
+          <td class="td-highlight">Fortrinnsrett</td>
+          <td>§ 14-2</td>
+          <td>Rett til ny stilling ved nedbemanning innen 1 år</td>
+        </tr>
+        <tr>
+          <td class="td-highlight">Retten til å stå i stilling</td>
+          <td>§ 15-11</td>
+          <td>Kan stå i stillingen mens oppsigelsessak behandles i retten</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Hvem gjelder arbeidsmiljøloven for?</h2>
+  <p>Arbeidsmiljøloven gjelder for alle som utfører arbeid i annens tjeneste (§ 1-2). Det finnes noen unntak:</p>
+  <ul>
+    <li><strong>Sjøfart, fiske og fangst:</strong> Reguleres av egne lover (sjømannsloven)</li>
+    <li><strong>Militærtjeneste:</strong> Egne regler</li>
+    <li><strong>Selvstendig næringsdrivende:</strong> Faller utenfor loven — kun arbeidstakere er vernet</li>
+    <li><strong>Frivillige organisasjoner:</strong> Loven gjelder dersom det er et reelt arbeidsforhold</li>
+  </ul>
+
+  <div class="info-box">
+    <strong>Enkeltpersonforetak (ENK) og konsulenter:</strong> Er du ansatt via eget ENK eller innleid konsulent, kan du falle utenfor arbeidsmiljølovens vern. Les kontrakten din nøye og vurder om du egentlig er en «skjult arbeidstaker». Domstolene vurderer realiteten i forholdet, ikke bare hva partene kaller det.
+  </div>
+
+  <h2>Ofte stilte spørsmål (FAQ)</h2>
+  <div class="faq-list">
+    <details>
+      <summary>Hva er arbeidsmiljøloven?</summary>
+      <div class="faq-answer">Arbeidsmiljøloven (aml.) er en norsk lov fra 2005 som regulerer arbeidsforholdet mellom arbeidstaker og arbeidsgiver. Den setter minimumsstandarder for arbeidstid, overtid, oppsigelse, permisjoner og HMS. Loven er en vernelov — arbeidsgiver kan ikke gi dårligere vilkår enn lovens minstekrav, men tariffavtaler eller individuell kontrakt kan gi bedre rettigheter.</div>
+    </details>
+    <details>
+      <summary>Hva sier arbeidsmiljøloven om overtid?</summary>
+      <div class="faq-answer">Arbeidsmiljøloven § 10-6 regulerer overtid. Minimum overtidstillegg er 40 % av ordinær lønn. Du kan pålegges maks 10 timer overtid per 7 dager, 25 timer per 4 uker og 200 timer per år. Maks 13 timer arbeid per dag og 48 timer per uke er absolutte grenser. Overtidstimer kan avspaseres time for time pluss 40 % tillegg etter avtale.</div>
+    </details>
+    <details>
+      <summary>Hva er oppsigelsestid etter arbeidsmiljøloven (§ 15-3)?</summary>
+      <div class="faq-answer">Minstekravet etter § 15-3 er 1 måneds gjensidig oppsigelsestid. Etter 5 år øker den til 2 måneder, etter 10 år til 3 måneder. Er du over 50 år med over 10 år ansiennitet øker den til 4–6 måneder. I prøvetid (maks 6 mnd.) er oppsigelsestiden 14 dager. Oppsigelsestiden løper fra 1. i måneden etter at oppsigelsen ble levert.</div>
+    </details>
+    <details>
+      <summary>Kan arbeidsgiver si meg opp uten grunn?</summary>
+      <div class="faq-answer">Nei. Etter arbeidsmiljøloven § 15-7 må en oppsigelse alltid være saklig begrunnet — enten i virksomhetens eller arbeidstakerens forhold. Er du sagt opp uten saklig grunn, kan du kreve stillingen tilbake og/eller erstatning. Søksmål må reises innen 8 uker etter oppsigelse. Kontakt din fagforening eller en arbeidsrettsadvokat umiddelbart.</div>
+    </details>
+    <details>
+      <summary>Hva er maks arbeidstid per dag og uke?</summary>
+      <div class="faq-answer">Normal arbeidstid er 9 timer per dag og 40 timer per uke. Inkludert overtid er maksgrensen 13 timer per dag og 48 timer per uke (gjennomsnitt over 8 uker). Du har krav på minst 11 timers sammenhengende hvile mellom to arbeidsøkter, og 35 timers ukentlig friperiode.</div>
+    </details>
+  </div>
+
+  <div class="relatert">
+    <h2>Relaterte artikler og kalkulatorer</h2>
+    <div class="rl">
+      <a href="/artikler/oppsigelsestid-regler">Oppsigelsestid regler</a>
+      <a href="/artikler/overtid-regler">Overtid regler 2026</a>
+      <a href="/artikler/dagpenger-satser">Dagpenger satser</a>
+      <a href="/artikler/pappaperm">Pappaperm og mammaperm</a>
+      <a href="/artikler/sykemelding-regler">Sykemelding regler</a>
+      <a href="/artikler/arbeidsavklaringspenger">Arbeidsavklaringspenger</a>
+      <a href="/nettolonn-kalkulator">Nettolønnskalkulator</a>
+      <a href="/artikler/gjennomsnittslonn-norge">Gjennomsnittslønn Norge</a>
+      <a href="/skattekalkulator">Skattekalkulator</a>
+    </div>
+  </div>
+</main>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Arbeidsmiljøloven 2026 – Regler for Overtid, Oppsigelse og Arbeidstid",
+  "description": "Hva er arbeidsmiljøloven? Se regler for overtid (§ 10-6), oppsigelsestid (§ 15-3), arbeidstid og dine rettigheter som arbeidstaker i 2026.",
+  "url": "https://inflasjonskalkulator.no/artikler/arbeidsmiljoloven",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "author": {
+    "@type": "Organization",
+    "name": "Inflasjonskalkulator.no"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Inflasjonskalkulator.no",
+    "url": "https://inflasjonskalkulator.no"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hva er arbeidsmiljøloven?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Arbeidsmiljøloven (aml.) er en norsk lov fra 2005 som regulerer arbeidsforholdet mellom arbeidstaker og arbeidsgiver. Den setter minimumsstandarder for arbeidstid, overtid, oppsigelse, permisjoner og HMS. Loven er en vernelov — arbeidsgiver kan ikke gi dårligere vilkår enn lovens minstekrav."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva sier arbeidsmiljøloven om overtid?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Arbeidsmiljøloven § 10-6 regulerer overtid. Minimum overtidstillegg er 40 % av ordinær lønn. Du kan pålegges maks 10 timer overtid per 7 dager, 25 timer per 4 uker og 200 timer per år."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva er oppsigelsestid etter arbeidsmiljøloven (§ 15-3)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Minstekravet etter § 15-3 er 1 måneds gjensidig oppsigelsestid. Etter 5 år øker den til 2 måneder, etter 10 år til 3 måneder. Er du over 50 år med over 10 år ansiennitet øker den til 4–6 måneder. I prøvetid er oppsigelsestiden 14 dager."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan arbeidsgiver si meg opp uten grunn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nei. Etter arbeidsmiljøloven § 15-7 må en oppsigelse alltid være saklig begrunnet. Er du sagt opp uten saklig grunn, kan du kreve stillingen tilbake og/eller erstatning. Søksmål må reises innen 8 uker etter oppsigelse."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva er maks arbeidstid per dag og uke?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Normal arbeidstid er 9 timer per dag og 40 timer per uke. Inkludert overtid er maksgrensen 13 timer per dag og 48 timer per uke (gjennomsnitt over 8 uker). Du har krav på minst 11 timers sammenhengende hvile mellom to arbeidsøkter."
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
