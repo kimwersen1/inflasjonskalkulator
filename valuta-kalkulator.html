@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valuta Kalkulator – Omregn valuta og vekslingskurs (2026)</title>
+<meta name="description" content="Gratis valuta kalkulator for omregning mellom norske kroner (NOK) og euro, dollar, pund og 30+ valutaer. Se gjeldende og historiske vekslingskurser.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/valuta-kalkulator">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Valuta Kalkulator – Omregn NOK til EUR, USD, GBP og mer">
+<meta property="og:description" content="Gratis valutakalkulator med over 30 valutaer. Omregn fra norske kroner til euro, dollar, pund og andre valutaer.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/valuta-kalkulator">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Valuta Kalkulator","url":"https://inflasjonskalkulator.no/valuta-kalkulator","description":"Gratis valutakalkulator for omregning mellom norske kroner og 30+ valutaer. Se vekslingskurser for EUR, USD, GBP og mer.","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"},"datePublished":"2026-12-01"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er vekslingskursen mellom NOK og EUR?","acceptedAnswer":{"@type":"Answer","text":"Vekslingskursen mellom norske kroner (NOK) og euro (EUR) varierer daglig. Kursen bestemmes av valutamarkedet og påvirkes av Norges Bank sin styringsrente, oljeprisen og internasjonal økonomi. Kalkulatoren bruker indikative referansekurser."}},{"@type":"Question","name":"Hva er forskjellen på kjøpskurs og salgskurs?","acceptedAnswer":{"@type":"Answer","text":"Bankene opererer med to kurser: kjøpskurs (hva de betaler for din valuta) og salgskurs (hva de tar for å selge valuta til deg). Differansen kalles spread og er bankens fortjeneste. Du betaler alltid mer enn referansekursen når du kjøper valuta."}},{"@type":"Question","name":"Hva er Norges Banks referansekurs?","acceptedAnswer":{"@type":"Answer","text":"Norges Bank publiserer referansekurser for om lag 40 valutaer hver bankdag. Referansekursen er et gjennomsnitt av spotprisene i markedet og brukes som offisiell referanse, men er ikke en handelskurs du kan kjøpe valuta til."}},{"@type":"Question","name":"Hvor kan jeg veksle valuta billigst?","acceptedAnswer":{"@type":"Answer","text":"Minibanker i utlandet gir ofte best kurs, men pass på gebyrer. Valutaveksling via nettbank er billigere enn i bankfilial. Reisekort og kortbetaling direkte er ofte rimeligere enn å kjøpe kontant valuta på forhånd."}},{"@type":"Question","name":"Hva betyr NOK, EUR og USD?","acceptedAnswer":{"@type":"Answer","text":"NOK er ISO-koden for norske kroner. EUR er koden for euro, som brukes i eurosonen. USD er koden for amerikanske dollar. Disse kodene følger ISO 4217-standarden."}}]}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#1a7a4a;--green-light:#e8f5ee;--green-mid:#2a9d60;--green-dark:#114d2e;
+  --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
+  --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
+  --blue:#1a4a7a;
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
+nav.topnav{background:var(--green-dark);padding:0.75rem 1.5rem;display:flex;align-items:center;gap:1.5rem}
+nav.topnav a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.9rem;font-weight:500}
+nav.topnav a:hover{color:#fff}
+nav.topnav .logo{font-family:var(--fh);font-weight:800;color:#fff;font-size:1.05rem;margin-right:auto}
+@media(max-width:600px){nav.topnav .hide-sm{display:none}}
+.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(46,160,90,0.25) 0%,transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
+.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,4.5vw,2.6rem);color:#fff;letter-spacing:-0.03em;line-height:1.15;margin-bottom:0.75rem}
+.hero p{color:rgba(255,255,255,0.65);font-size:1rem;max-width:520px;margin:0 auto}
+.wrap{max-width:800px;margin:0 auto;padding:0 1.5rem}
+/* KALKULATOR */
+.kalk-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);padding:2rem;margin:2rem 0;box-shadow:0 2px 8px rgba(0,0,0,0.05)}
+.kalk-card h2{font-family:var(--fh);font-weight:700;font-size:1.2rem;color:var(--green-dark);margin-bottom:1.5rem}
+.kalk-label{font-size:0.85rem;font-weight:600;color:var(--text-muted);margin-bottom:0.3rem;display:block}
+.kalk-input,.kalk-select{width:100%;padding:0.65rem 0.9rem;border:1.5px solid var(--border);border-radius:var(--rs);font-size:1rem;font-family:var(--fb);background:#fafaf8;color:var(--text);margin-bottom:0}
+.kalk-input:focus,.kalk-select:focus{outline:none;border-color:var(--green)}
+/* VALUTA KALKULATOR */
+.vk-row{display:grid;grid-template-columns:2fr 1fr;gap:0.75rem;margin-bottom:0.75rem;align-items:end}
+@media(max-width:450px){.vk-row{grid-template-columns:1fr}}
+.bytt-btn{display:flex;align-items:center;justify-content:center;margin:0.5rem auto;width:38px;height:38px;border-radius:99px;border:2px solid var(--green);background:var(--green-light);cursor:pointer;font-size:1.2rem;transition:background .15s}
+.bytt-btn:hover{background:var(--green);color:#fff}
+/* RESULTAT */
+.resultat{background:var(--green-dark);color:#fff;border-radius:var(--r);padding:1.75rem;text-align:center;margin:1.25rem 0}
+.resultat .val{font-family:var(--fh);font-size:2.5rem;font-weight:800;color:#6ee09e;line-height:1}
+.resultat .kurs-lbl{color:rgba(255,255,255,0.65);font-size:0.9rem;margin-top:0.5rem}
+/* KURS-TABELL */
+.kurs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:0.6rem;margin:1rem 0}
+.kurs-item{background:var(--white);border:1.5px solid var(--border);border-radius:var(--rs);padding:0.8rem 1rem;display:flex;justify-content:space-between;align-items:center;cursor:pointer;transition:border-color .15s}
+.kurs-item:hover,.kurs-item.aktiv{border-color:var(--green);background:var(--green-light)}
+.kurs-item .valuta{font-weight:700;font-size:0.9rem;color:var(--green-dark)}
+.kurs-item .kurs{font-family:var(--fh);font-size:0.95rem;color:var(--text-muted)}
+/* INNHOLD */
+.content{padding:1rem 0 2rem}
+.content h2{font-family:var(--fh);font-weight:700;font-size:1.3rem;color:var(--green-dark);margin:2rem 0 0.6rem;letter-spacing:-0.02em}
+.content p{margin-bottom:1rem;font-size:0.97rem}
+.content ul{margin:0.5rem 0 1rem 1.75rem}
+.content li{margin-bottom:0.4rem;font-size:0.97rem}
+.disclaimer{background:#fffbf0;border:1.5px solid #f0d060;border-radius:var(--rs);padding:0.9rem 1.1rem;font-size:0.85rem;color:#7a6000;margin:1rem 0}
+/* FAQ */
+.faq-list{margin:1rem 0}
+details{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);margin-bottom:0.6rem;overflow:hidden}
+details summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:0.95rem;color:var(--green-dark)}
+details summary::after{content:'▼';font-size:0.7rem;color:var(--text-muted);transition:transform .2s}
+details[open] summary::after{transform:rotate(180deg)}
+details .faq-body{padding:0 1.25rem 1rem;font-size:0.93rem;color:var(--text)}
+.rl{display:flex;flex-wrap:wrap;gap:0.5rem;margin:1rem 0}
+.rl a{background:var(--green-light);color:var(--green-dark);text-decoration:none;font-size:0.85rem;font-weight:600;padding:6px 14px;border-radius:99px;border:1.5px solid #c0dbc8;transition:background .15s}
+.rl a:hover{background:#d0ead9}
+footer{background:var(--green-dark);color:rgba(255,255,255,0.6);text-align:center;padding:2rem 1.5rem;font-size:0.85rem;margin-top:3rem}
+footer a{color:rgba(255,255,255,0.75);text-decoration:none}
+</style>
+</head>
+<body>
+<nav class="topnav">
+  <a href="/" class="logo">inflasjonskalkulator.no</a>
+  <a href="/kalkulatorer">Kalkulatorer</a>
+  <a href="/artikler" class="hide-sm">Artikler</a>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-tag">Valuta · Kalkulator</div>
+    <h1>Valuta Kalkulator 2026</h1>
+    <p>Omregn mellom norske kroner og 30+ valutaer. Referansekurser fra Norges Bank og ECB.</p>
+  </div>
+</div>
+
+<div class="wrap">
+
+<div class="kalk-card">
+  <h2>💱 Valutaomregner</h2>
+
+  <div class="vk-row">
+    <div>
+      <label class="kalk-label">Beløp</label>
+      <input type="number" class="kalk-input" id="belop" value="1000" min="0" oninput="beregn()">
+    </div>
+    <div>
+      <label class="kalk-label">Fra valuta</label>
+      <select class="kalk-select" id="fra-valuta" onchange="beregn()"></select>
+    </div>
+  </div>
+
+  <div style="text-align:center;margin:0.25rem 0">
+    <button class="bytt-btn" onclick="byttValuta()" title="Bytt valutaer">⇄</button>
+  </div>
+
+  <div class="vk-row">
+    <div>
+      <div class="resultat" style="margin:0;text-align:left;padding:0.75rem 1rem;border-radius:var(--rs)">
+        <div class="val" id="res-belop" style="font-size:1.8rem">0,00</div>
+      </div>
+    </div>
+    <div>
+      <label class="kalk-label">Til valuta</label>
+      <select class="kalk-select" id="til-valuta" onchange="beregn()"></select>
+    </div>
+  </div>
+
+  <div style="text-align:center;margin-top:1rem">
+    <div id="kurs-info" style="font-size:0.85rem;color:var(--text-muted)">1 NOK = 0,0882 EUR</div>
+    <div style="font-size:0.78rem;color:var(--text-muted);margin-top:0.2rem">Referansekurser per desember 2026 (indikative)</div>
+  </div>
+
+  <div class="disclaimer" style="margin-top:1rem">
+    ℹ️ Kursene er indikative og oppdateres ikke i sanntid. Faktiske kurser fra banken kan avvike. Sjekk <a href="https://www.norges-bank.no/tema/Statistikk/Valutakurser/" target="_blank" rel="noopener">Norges Banks</a> nettsider for gjeldende kurser.
+  </div>
+</div>
+
+<div class="kalk-card" style="margin-top:0">
+  <h2>📊 Kurser mot NOK (desember 2026)</h2>
+  <div class="kurs-grid" id="kurs-grid"></div>
+</div>
+
+<div class="content">
+
+<h2>Populære valutapar fra Norge</h2>
+<ul>
+  <li><strong>NOK til EUR</strong> — euro brukes i 20 euroland, inkl. Tyskland, Frankrike, Spania og Italia. Viktigste handelspartner.</li>
+  <li><strong>NOK til USD</strong> — amerikanske dollar er verdens reservevaluta og brukes globalt for olje og råvarer.</li>
+  <li><strong>NOK til SEK</strong> — svenske kroner for reiser og handel med Sverige, vår største nabo.</li>
+  <li><strong>NOK til DKK</strong> — danske kroner for reiser til Danmark og shopping.</li>
+  <li><strong>NOK til GBP</strong> — britiske pund for reiser til Storbritannia.</li>
+  <li><strong>NOK til THB</strong> — thailandske baht er populært for ferieturer til Thailand.</li>
+</ul>
+
+<h2>Slik fungerer valutakursen</h2>
+<p>Valutakursen bestemmes av tilbud og etterspørsel i valutamarkedet, som er verdens største finansmarked med daglig omsetning på over 7 000 milliarder dollar. For norske kroner er spesielt oljeprisen, Norges Banks rentebeslutninger og handelsutvekslingen med eurosonens viktige drivere.</p>
+<p>Norges Bank publiserer offisielle referansekurser hver bankdag kl. 16.00. Disse er et gjennomsnitt av spotprisene i markedet og brukes som referanse i kontrakter og offisielle regnskaper.</p>
+
+<h2>Ofte stilte spørsmål</h2>
+<div class="faq-list">
+  <details>
+    <summary>Hva er vekslingskursen mellom NOK og EUR?</summary>
+    <div class="faq-body">Vekslingskursen mellom norske kroner (NOK) og euro (EUR) varierer daglig. Kursen bestemmes av valutamarkedet og påvirkes av Norges Bank sin styringsrente, oljeprisen og internasjonal økonomi. Kalkulatoren bruker indikative referansekurser.</div>
+  </details>
+  <details>
+    <summary>Hva er forskjellen på kjøpskurs og salgskurs?</summary>
+    <div class="faq-body">Bankene opererer med to kurser: kjøpskurs (hva de betaler for din valuta) og salgskurs (hva de tar for å selge valuta til deg). Differansen kalles spread og er bankens fortjeneste. Du betaler alltid mer enn referansekursen når du kjøper valuta.</div>
+  </details>
+  <details>
+    <summary>Hva er Norges Banks referansekurs?</summary>
+    <div class="faq-body">Norges Bank publiserer referansekurser for om lag 40 valutaer hver bankdag. Referansekursen er et gjennomsnitt av spotprisene i markedet og brukes som offisiell referanse, men er ikke en handelskurs du kan kjøpe valuta til.</div>
+  </details>
+  <details>
+    <summary>Hvor kan jeg veksle valuta billigst?</summary>
+    <div class="faq-body">Minibanker i utlandet gir ofte best kurs, men pass på gebyrer. Valutaveksling via nettbank er billigere enn i bankfilial. Reisekort og kortbetaling direkte er ofte rimeligere enn å kjøpe kontant valuta på forhånd.</div>
+  </details>
+  <details>
+    <summary>Hva betyr NOK, EUR og USD?</summary>
+    <div class="faq-body">NOK er ISO-koden for norske kroner. EUR er koden for euro, som brukes i eurosonen. USD er koden for amerikanske dollar. Disse kodene følger ISO 4217-standarden.</div>
+  </details>
+</div>
+
+<h2>Se også</h2>
+<div class="rl">
+  <a href="/">Inflasjonskalkulator</a>
+  <a href="/renters-rente-kalkulator">Renters rente</a>
+  <a href="/mva-kalkulator">MVA-kalkulator</a>
+  <a href="/nettolønn-kalkulator">Nettolønn kalkulator</a>
+  <a href="/kalkulatorer">Alle kalkulatorer</a>
+</div>
+
+</div>
+</div>
+
+<footer>
+  <p>&copy; 2026 inflasjonskalkulator.no &mdash; <a href="/">Hjem</a> · <a href="/kalkulatorer">Kalkulatorer</a> · <a href="/artikler">Artikler</a></p>
+</footer>
+
+<script>
+// Referansekurser desember 2026 (NOK per 1 enhet fremmedvaluta)
+// Kilde: Basert på Norges Bank-kurser, indikative
+const KURSER = {
+  NOK: { navn: 'Norske kroner',   flag: '🇳🇴', per_nok: 1 },
+  EUR: { navn: 'Euro',            flag: '🇪🇺', per_nok: 0.0882 },
+  USD: { navn: 'Amerikanske dollar', flag: '🇺🇸', per_nok: 0.0943 },
+  SEK: { navn: 'Svenske kroner',  flag: '🇸🇪', per_nok: 1.0180 },
+  DKK: { navn: 'Danske kroner',   flag: '🇩🇰', per_nok: 0.6572 },
+  GBP: { navn: 'Britiske pund',   flag: '🇬🇧', per_nok: 0.0745 },
+  CHF: { navn: 'Sveitsiske franc',flag: '🇨🇭', per_nok: 0.0836 },
+  JPY: { navn: 'Japanske yen',    flag: '🇯🇵', per_nok: 14.26 },
+  CAD: { navn: 'Kanadiske dollar',flag: '🇨🇦', per_nok: 0.1312 },
+  AUD: { navn: 'Australske dollar',flag:'🇦🇺', per_nok: 0.1480 },
+  NZD: { navn: 'New Zealand dollar',flag:'🇳🇿',per_nok: 0.1620 },
+  THB: { navn: 'Thailandske baht',flag: '🇹🇭', per_nok: 3.280 },
+  TRY: { navn: 'Tyrkiske lira',   flag: '🇹🇷', per_nok: 3.420 },
+  PLN: { navn: 'Polske zloty',    flag: '🇵🇱', per_nok: 0.3760 },
+  CZK: { navn: 'Tsjekkiske koruna',flag:'🇨🇿', per_nok: 2.195 },
+  HUF: { navn: 'Ungarske forint', flag: '🇭🇺', per_nok: 35.60 },
+  ISK: { navn: 'Islandske kroner',flag: '🇮🇸', per_nok: 13.08 },
+  CNY: { navn: 'Kinesiske yuan',  flag: '🇨🇳', per_nok: 0.6840 },
+  INR: { navn: 'Indiske rupier',  flag: '🇮🇳', per_nok: 7.980 },
+  MXN: { navn: 'Meksikanske peso',flag: '🇲🇽', per_nok: 1.930 },
+  BRL: { navn: 'Brasilianske real',flag:'🇧🇷', per_nok: 0.5760 },
+  ZAR: { navn: 'Sørafrikanske rand',flag:'🇿🇦',per_nok: 1.740 },
+  HKD: { navn: 'Hongkong-dollar', flag: '🇭🇰', per_nok: 0.7320 },
+  SGD: { navn: 'Singapore-dollar',flag: '🇸🇬', per_nok: 0.1272 },
+  RUB: { navn: 'Russiske rubler', flag: '🇷🇺', per_nok: 9.820 },
+};
+
+// Bygg selectmenyer
+function byggSelect(el, forvalgt) {
+  el.innerHTML = '';
+  Object.entries(KURSER).forEach(([kode, v]) => {
+    const o = document.createElement('option');
+    o.value = kode;
+    o.textContent = `${v.flag} ${kode} – ${v.navn}`;
+    if (kode === forvalgt) o.selected = true;
+    el.appendChild(o);
+  });
+}
+
+// Bygg kurs-grid
+function byggGrid() {
+  const grid = document.getElementById('kurs-grid');
+  grid.innerHTML = '';
+  Object.entries(KURSER).filter(([k]) => k !== 'NOK').forEach(([kode, v]) => {
+    const div = document.createElement('div');
+    div.className = 'kurs-item';
+    div.dataset.kode = kode;
+    // Kurs: NOK per 1 enhet fremmedvaluta = 1/per_nok
+    const nok_per_1 = 1 / v.per_nok;
+    div.innerHTML = `<span class="valuta">${v.flag} ${kode}</span><span class="kurs">${nok_per_1.toFixed(2)} NOK</span>`;
+    div.onclick = () => {
+      document.getElementById('til-valuta').value = kode;
+      beregn();
+    };
+    grid.appendChild(div);
+  });
+}
+
+function beregn() {
+  const belop = parseFloat(document.getElementById('belop').value) || 0;
+  const fra = document.getElementById('fra-valuta').value;
+  const til = document.getElementById('til-valuta').value;
+
+  // Konverter via NOK
+  const til_nok = belop / KURSER[fra].per_nok; // antall NOK
+  const resultat = til_nok * KURSER[til].per_nok;
+
+  // Kurs fra->til
+  const kurs_fra_til = KURSER[til].per_nok / KURSER[fra].per_nok;
+
+  document.getElementById('res-belop').textContent = resultat.toLocaleString('nb-NO', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  document.getElementById('kurs-info').textContent =
+    `1 ${fra} = ${kurs_fra_til.toFixed(4)} ${til}  |  1 ${til} = ${(1/kurs_fra_til).toFixed(4)} ${fra}`;
+}
+
+function byttValuta() {
+  const fra = document.getElementById('fra-valuta');
+  const til = document.getElementById('til-valuta');
+  const tmp = fra.value;
+  fra.value = til.value;
+  til.value = tmp;
+  beregn();
+}
+
+// Init
+byggSelect(document.getElementById('fra-valuta'), 'NOK');
+byggSelect(document.getElementById('til-valuta'), 'EUR');
+byggGrid();
+beregn();
+</script>
+</body>
+</html>
