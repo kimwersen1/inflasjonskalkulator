@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gravid Kalkulator – Beregn termin, uker og trimester 2026</title>
+<meta name="description" content="Beregn termindato, graviditetsuke og trimester gratis. Finn ut hvor mange uker gravid du er, og hva som skjer i graviditeten uke for uke.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/gravid-kalkulator">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gravid Kalkulator – Beregn termin, uker og trimester">
+<meta property="og:description" content="Beregn termindato, graviditetsuke og trimester gratis. Finn ut hvor mange uker du er, og hva som skjer uke for uke.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/gravid-kalkulator">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Gravid Kalkulator","url":"https://inflasjonskalkulator.no/gravid-kalkulator","description":"Beregn termindato, graviditetsuke og trimester basert på siste menstruasjon eller befruktningsdato. Gratis og oppdatert for 2026.","applicationCategory":"HealthApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"},"datePublished":"2026-12-01"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hvordan beregnes termindato?","acceptedAnswer":{"@type":"Answer","text":"Termindatoen beregnes ved å legge til 280 dager (40 uker) til første dag av siste menstruasjon. Dette er Naegeles regel, som brukes av fastleger og jordmødre i Norge. Hvis du kjenner befruktningsdatoen, legges 266 dager til denne. Kun ca. 5 % av babyer fødes på termindatoen – det er normalt å føde mellom uke 37 og 42."}},{"@type":"Question","name":"Hva er et trimester?","acceptedAnswer":{"@type":"Answer","text":"Svangerskapet deles i tre trimestre: 1. trimester er uke 1–12, 2. trimester er uke 13–26, og 3. trimester er uke 27–40. Hvert trimester har sine typiske utviklingssteg og symptomer. De fleste foreldre velger å dele nyheten etter første trimester når risikoen for spontanabort er redusert."}},{"@type":"Question","name":"Hva er uke 0 i graviditet?","acceptedAnswer":{"@type":"Answer","text":"Graviditetsuke 0 starter på første dag av siste menstruasjon, selv om selve befruktningen skjer rundt uke 2. Derfor teller graviditeten teknisk sett fra før befruktningen. Et fullbårent svangerskap er 40 uker regnet fra siste menstruasjon."}},{"@type":"Question","name":"Hva er tidlig ultralyd og termin-ultralyd?","acceptedAnswer":{"@type":"Answer","text":"Tidlig ultralyd (uke 11–14) gir en mer nøyaktig termindato basert på fosterets størrelse. Hvis ultralyd-termindat og beregnet termindat avviker med mer enn 14 dager, bruker legen ultralyddatoen. De fleste gravide i Norge får tilbud om to ultralyder – en i uke 11–14 og en i uke 17–19."}},{"@type":"Question","name":"Når bør man kontakte lege under graviditeten?","acceptedAnswer":{"@type":"Answer","text":"Kontakt fastlege eller jordmor tidlig i svangerskapet, helst innen uke 8–10. Du bør kontakte lege umiddelbart ved kraftig blødning, sterke magesmerter, feber over 38,5 °C, kraftige hevelser i hender og ansikt, eller hvis du ikke lenger kjenner fosterbevegelser etter uke 24. Ved akutte situasjoner ring 113."}}]}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#1a7a4a;--green-light:#e8f5ee;--green-mid:#2a9d60;--green-dark:#114d2e;
+  --pink:#c0556a;--pink-light:#fdf0f2;--pink-mid:#e06880;
+  --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
+  --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+header{background:var(--green-dark);padding:16px 20px;display:flex;align-items:center;gap:12px}
+header a{color:#fff;font-family:var(--fh);font-weight:700;font-size:1.1rem}
+.hero{background:linear-gradient(135deg,var(--pink) 0%,var(--pink-mid) 100%);color:#fff;padding:48px 20px 40px;text-align:center}
+.hero h1{font-family:var(--fh);font-size:clamp(1.8rem,5vw,2.8rem);font-weight:800;margin-bottom:12px}
+.hero p{font-size:1.1rem;opacity:.92;max-width:560px;margin:0 auto}
+.container{max-width:760px;margin:0 auto;padding:0 16px}
+.card{background:var(--white);border-radius:var(--r);border:1px solid var(--border);padding:28px 24px;margin:24px 0;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.card h2{font-family:var(--fh);font-size:1.2rem;font-weight:700;margin-bottom:20px;color:var(--green-dark)}
+
+/* Tabs */
+.tabs{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.tab-btn{padding:9px 18px;border-radius:var(--rs);border:2px solid var(--border);background:var(--white);font-family:var(--fb);font-size:.9rem;cursor:pointer;font-weight:500;color:var(--text-muted);transition:all .18s}
+.tab-btn.active,.tab-btn:hover{background:var(--pink);border-color:var(--pink);color:#fff}
+.tab-panel{display:none}.tab-panel.active{display:block}
+
+/* Form */
+.form-group{margin-bottom:18px}
+label{display:block;font-size:.9rem;font-weight:600;color:var(--text-muted);margin-bottom:6px}
+input[type="date"],select{width:100%;padding:11px 14px;border:1px solid var(--border);border-radius:var(--rs);font-family:var(--fb);font-size:1rem;background:var(--white);color:var(--text);outline:none;transition:border-color .15s}
+input[type="date"]:focus,select:focus{border-color:var(--pink)}
+.calc-btn{width:100%;padding:14px;background:var(--pink);color:#fff;border:none;border-radius:var(--rs);font-family:var(--fh);font-size:1rem;font-weight:700;cursor:pointer;transition:background .15s;margin-top:4px}
+.calc-btn:hover{background:var(--pink-mid)}
+
+/* Result */
+.result-box{background:var(--pink-light);border:1.5px solid var(--pink);border-radius:var(--rs);padding:20px;margin-top:20px;display:none}
+.result-box.show{display:block}
+.result-termin{font-family:var(--fh);font-size:1.6rem;font-weight:800;color:var(--pink);text-align:center;margin-bottom:4px}
+.result-sub{text-align:center;color:var(--text-muted);font-size:.95rem;margin-bottom:16px}
+.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.result-tile{background:var(--white);border-radius:var(--rs);padding:14px 16px;border:1px solid var(--border);text-align:center}
+.result-tile .val{font-family:var(--fh);font-size:1.3rem;font-weight:800;color:var(--pink)}
+.result-tile .lbl{font-size:.8rem;color:var(--text-muted);margin-top:2px}
+.trim-badge{text-align:center;margin-top:14px}
+.trim-pill{display:inline-block;padding:6px 18px;border-radius:20px;font-weight:700;font-size:.9rem;font-family:var(--fh)}
+.trim1{background:#fde8c8;color:#b05b00}
+.trim2{background:#d4edda;color:#1a7a4a}
+.trim3{background:#cce0ff;color:#0d47a1}
+.hint{font-size:.82rem;color:var(--text-muted);margin-top:12px;text-align:center;font-style:italic}
+
+/* Progress bar */
+.progress-wrap{margin-top:16px}
+.progress-label{font-size:.85rem;color:var(--text-muted);margin-bottom:5px;font-weight:500}
+.progress-bar{height:14px;border-radius:8px;background:#e0e0e0;overflow:hidden}
+.progress-fill{height:100%;border-radius:8px;background:linear-gradient(90deg,var(--pink),var(--pink-mid));transition:width .4s}
+
+/* Timeline table */
+.milestone-table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:12px}
+.milestone-table th{background:var(--pink-light);color:var(--pink);font-family:var(--fh);font-size:.85rem;text-align:left;padding:9px 12px;border-bottom:2px solid var(--pink)}
+.milestone-table td{padding:9px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+.milestone-table tr:last-child td{border-bottom:none}
+.milestone-table tr:hover td{background:var(--pink-light)}
+.uke-col{font-weight:700;color:var(--pink);white-space:nowrap}
+.today-row td{background:#fff3f5;font-weight:600}
+
+/* Info sections */
+h2.section-h{font-family:var(--fh);font-size:1.3rem;font-weight:700;color:var(--green-dark);margin:36px 0 14px}
+p{margin-bottom:14px;line-height:1.7}
+ul{padding-left:20px;margin-bottom:14px}
+ul li{margin-bottom:6px;line-height:1.6}
+.info-box{background:var(--pink-light);border-left:4px solid var(--pink);border-radius:0 var(--rs) var(--rs) 0;padding:14px 18px;margin:18px 0;font-size:.93rem}
+.info-box strong{color:var(--pink)}
+
+/* Relatert */
+.rl{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 32px}
+.rl a{background:var(--green-light);color:var(--green-dark);padding:8px 16px;border-radius:20px;font-size:.88rem;font-weight:500;border:1px solid #c3e0cc;transition:background .15s}
+.rl a:hover{background:#c3e0cc;text-decoration:none}
+footer{background:var(--green-dark);color:#fff;text-align:center;padding:28px 16px;font-size:.88rem;opacity:.9;margin-top:48px}
+@media(max-width:520px){.result-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <a href="/">💰 inflasjonskalkulator.no</a>
+</header>
+
+<div class="hero">
+  <h1>🤰 Gravid Kalkulator</h1>
+  <p>Beregn termindato, graviditetsuke og trimester — gratis og enkelt</p>
+</div>
+
+<div class="container">
+  <div class="card">
+    <div class="tabs">
+      <button class="tab-btn active" onclick="visTab('tab-sm','this')">Fra siste menstruasjon</button>
+      <button class="tab-btn" onclick="visTab('tab-bef','this')">Fra befruktningsdato</button>
+      <button class="tab-btn" onclick="visTab('tab-uke','this')">Fra termindato</button>
+    </div>
+
+    <!-- Tab 1: Siste menstruasjon -->
+    <div id="tab-sm" class="tab-panel active">
+      <h2>🩸 Siste menstruasjonsdag</h2>
+      <div class="form-group">
+        <label>Første dag i siste menstruasjon</label>
+        <input type="date" id="sm-dato" max="">
+      </div>
+      <div class="form-group">
+        <label>Sykluslengde (dager)</label>
+        <select id="sm-syklus">
+          <option value="21">21 dager</option>
+          <option value="22">22 dager</option>
+          <option value="23">23 dager</option>
+          <option value="24">24 dager</option>
+          <option value="25">25 dager</option>
+          <option value="26">26 dager</option>
+          <option value="27">27 dager</option>
+          <option value="28" selected>28 dager (standard)</option>
+          <option value="29">29 dager</option>
+          <option value="30">30 dager</option>
+          <option value="31">31 dager</option>
+          <option value="32">32 dager</option>
+          <option value="33">33 dager</option>
+          <option value="34">34 dager</option>
+          <option value="35">35 dager</option>
+        </select>
+      </div>
+      <button class="calc-btn" onclick="beregnFraSM()">Beregn termindato</button>
+      <div id="res-sm" class="result-box"></div>
+    </div>
+
+    <!-- Tab 2: Befruktningsdato -->
+    <div id="tab-bef" class="tab-panel">
+      <h2>🌱 Befruktningsdato</h2>
+      <div class="form-group">
+        <label>Kjent befruktningsdato (eller egguthenting ved IVF)</label>
+        <input type="date" id="bef-dato" max="">
+      </div>
+      <button class="calc-btn" onclick="beregnFraBef()">Beregn termindato</button>
+      <div id="res-bef" class="result-box"></div>
+    </div>
+
+    <!-- Tab 3: Fra termindato -->
+    <div id="tab-uke" class="tab-panel">
+      <h2>📅 Kjent termindato</h2>
+      <div class="form-group">
+        <label>Termindato (fra ultralyd eller lege)</label>
+        <input type="date" id="uke-dato" min="">
+      </div>
+      <button class="calc-btn" onclick="beregnFraTermin()">Finn graviditetsuke</button>
+      <div id="res-uke" class="result-box"></div>
+    </div>
+  </div>
+
+  <!-- Milepæler-tabell vises kun etter beregning -->
+  <div id="milestone-wrap" class="card" style="display:none">
+    <h2>📋 Graviditetsplan – nøkkelmilepæler</h2>
+    <div style="overflow-x:auto">
+      <table class="milestone-table" id="milestone-table">
+        <thead>
+          <tr>
+            <th>Uke</th>
+            <th>Dato (omtrent)</th>
+            <th>Hva skjer</th>
+          </tr>
+        </thead>
+        <tbody id="milestone-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2 class="section-h">Om graviditetsuker og trimestre</h2>
+  <p>Graviditeten regnes i uker fra første dag av siste menstruasjon (LMP – Last Menstrual Period). Et fullbårent svangerskap er <strong>40 uker</strong>, men det er helt normalt å føde mellom uke 37 og 42.</p>
+
+  <div class="info-box">
+    <strong>🗓️ De tre trimestrene:</strong><br>
+    <strong>1. trimester</strong> (uke 1–12): Fosterets organer dannes. Kvalme og tretthet er vanlig.<br>
+    <strong>2. trimester</strong> (uke 13–26): Magen begynner å synes. Du kan kjenne fosterbevegelser fra ca. uke 18–22.<br>
+    <strong>3. trimester</strong> (uke 27–40): Barnet vokser raskt. Forbered deg til fødsel.
+  </div>
+
+  <h2 class="section-h">Naegeles regel – slik beregnes termindato</h2>
+  <p>Standard formel for å beregne termindato (Naegeles regel): legg til <strong>280 dager</strong> (40 uker) til første dag av siste menstruasjon. Kalkulatoren justerer også for sykluslengde – har du lengre syklus enn 28 dager, skyves termindatoen tilsvarende ut.</p>
+  <p>Hvis du kjenner befruktningsdatoen (f.eks. ved IVF), legges <strong>266 dager</strong> til denne.</p>
+
+  <h2 class="section-h">Ultralyd og terminfastsettelse</h2>
+  <p>I Norge tilbys alle gravide to rutinemessige ultralyduundersøkelser:</p>
+  <ul>
+    <li><strong>Tidlig ultralyd (uke 11–14):</strong> Fastsetter termindato basert på fosterets størrelse (CRL). Avviker mer enn 14 dager fra beregnet termin, brukes ultralyddatoen.</li>
+    <li><strong>Strukturulltralyd (uke 17–19):</strong> Undersøker fosterets organer og vekst.</li>
+  </ul>
+  <div class="info-box">
+    <strong>💡 Tips:</strong> Kun ca. 5 % av babyer fødes på selve termindatoen. Termindatoen er et estimat – ikke en fasit. Fødsel mellom uke 37 og 42 regnes som normalt.
+  </div>
+
+  <h2 class="section-h">Viktige datoer i svangerskapet</h2>
+  <div style="overflow-x:auto">
+    <table class="milestone-table">
+      <thead>
+        <tr>
+          <th>Uke</th>
+          <th>Hva skjer</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="uke-col">Uke 4–5</td><td>Positiv graviditetstest mulig. Hjerteslag starter ca. uke 6.</td></tr>
+        <tr><td class="uke-col">Uke 8–10</td><td>Kontakt fastlege for svangerskapskontroll og jordmorreferral.</td></tr>
+        <tr><td class="uke-col">Uke 11–14</td><td>Tidlig ultralyd. Nakkefoldmåling (KUB) for kromosomavvik.</td></tr>
+        <tr><td class="uke-col">Uke 12</td><td>Slutten av 1. trimester. Risiko for spontanabort reduseres betydelig.</td></tr>
+        <tr><td class="uke-col">Uke 17–19</td><td>Strukturultralyd. Kjønnet kan ofte avleses.</td></tr>
+        <tr><td class="uke-col">Uke 18–22</td><td>Du kan begynne å kjenne fosterbevegelser.</td></tr>
+        <tr><td class="uke-col">Uke 24</td><td>Grensen for levedyktighet utenfor livmoren. Meld fra til lege hvis du ikke kjenner bevegelser.</td></tr>
+        <tr><td class="uke-col">Uke 32–34</td><td>Barnet snur seg normalt til hodefødselsstilling.</td></tr>
+        <tr><td class="uke-col">Uke 36–37</td><td>Barnet er «fullt modent» (earlyterm). Kan fødes trygt.</td></tr>
+        <tr><td class="uke-col">Uke 40</td><td>Termindato. Fødsel kan skje fra uke 37 til 42.</td></tr>
+        <tr><td class="uke-col">Uke 41–42</td><td>Igangsetting vurderes av lege. Over uke 42 anbefales alltid igangsetting.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="section-h">Relaterte kalkulatorer</h2>
+  <div class="rl">
+    <a href="/bmi-kalkulator">BMI-kalkulator</a>
+    <a href="/kalkulator">Kalkulator</a>
+    <a href="/kalkulatorer">Alle kalkulatorer</a>
+    <a href="/">Inflasjonsberegner</a>
+  </div>
+</div>
+
+<footer>
+  <p>inflasjonskalkulator.no &copy; 2026 &mdash; Kalkulatoren er veiledende. Termindato fastsettes endelig av lege eller jordmor.</p>
+</footer>
+
+<script>
+// Tab switching
+function visTab(id, btn) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  if (btn === 'this') return; // called from onclick — use event.currentTarget workaround
+}
+// Re-wire tabs properly
+document.querySelectorAll('.tab-btn').forEach((btn, i) => {
+  const ids = ['tab-sm','tab-bef','tab-uke'];
+  btn.onclick = function() {
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById(ids[i]).classList.add('active');
+    this.classList.add('active');
+  };
+});
+
+// Set max date to today for LMP/bef inputs
+const today = new Date();
+const todayStr = today.toISOString().split('T')[0];
+document.getElementById('sm-dato').max = todayStr;
+document.getElementById('bef-dato').max = todayStr;
+// Set min date for termin input (today - 280 days)
+const minTermin = new Date(today);
+minTermin.setDate(minTermin.getDate() - 280);
+document.getElementById('uke-dato').min = minTermin.toISOString().split('T')[0];
+
+const MAANEDER = ['januar','februar','mars','april','mai','juni','juli','august','september','oktober','november','desember'];
+
+function formatDato(d) {
+  return d.getDate() + '. ' + MAANEDER[d.getMonth()] + ' ' + d.getFullYear();
+}
+
+function getDagNavn(d) {
+  return ['søndag','mandag','tirsdag','onsdag','torsdag','fredag','lørdag'][d.getDay()];
+}
+
+function getTrimester(uker) {
+  if (uker <= 12) return {num:1, label:'1. trimester (uke 1–12)', cls:'trim1'};
+  if (uker <= 26) return {num:2, label:'2. trimester (uke 13–26)', cls:'trim2'};
+  return {num:3, label:'3. trimester (uke 27–40)', cls:'trim3'};
+}
+
+function visResultat(elId, terminDato, lmpDato) {
+  const el = document.getElementById(elId);
+  const now = new Date();
+  now.setHours(0,0,0,0);
+  const totalDager = 280;
+
+  // Dager siden LMP
+  const dagerSidenLMP = Math.round((now - lmpDato) / 86400000);
+  const ukerGravid = Math.floor(dagerSidenLMP / 7);
+  const dagerEkstra = dagerSidenLMP % 7;
+  const dagerIgjen = Math.round((terminDato - now) / 86400000);
+  const pst = Math.min(100, Math.max(0, Math.round((dagerSidenLMP / totalDager) * 100)));
+  const trim = getTrimester(ukerGravid);
+
+  let statusTekst = '';
+  if (dagerIgjen < 0) {
+    statusTekst = `Forventet termin var for ${Math.abs(dagerIgjen)} dager siden`;
+  } else if (dagerIgjen === 0) {
+    statusTekst = 'Termindato er i dag! 🎉';
+  } else {
+    statusTekst = `${dagerIgjen} dager til termin`;
+  }
+
+  el.innerHTML = `
+    <div class="result-termin">${getDagNavn(terminDato).charAt(0).toUpperCase() + getDagNavn(terminDato).slice(1)} ${formatDato(terminDato)}</div>
+    <div class="result-sub">${statusTekst}</div>
+    <div class="result-grid">
+      <div class="result-tile"><div class="val">${ukerGravid}+${dagerEkstra}</div><div class="lbl">Uker gravid</div></div>
+      <div class="result-tile"><div class="val">${pst}%</div><div class="lbl">Fullført</div></div>
+      <div class="result-tile"><div class="val">${Math.max(0,dagerIgjen)}</div><div class="lbl">Dager igjen</div></div>
+      <div class="result-tile"><div class="val">Uke ${ukerGravid}</div><div class="lbl">Nåværende uke</div></div>
+    </div>
+    <div class="trim-badge"><span class="trim-pill ${trim.cls}">${trim.label}</span></div>
+    <div class="progress-wrap">
+      <div class="progress-label">Svangerskapsforløp: ${pst}%</div>
+      <div class="progress-bar"><div class="progress-fill" style="width:${pst}%"></div></div>
+    </div>
+    <p class="hint">Termindato fastsettes endelig av lege ved ultralyd.</p>
+  `;
+  el.classList.add('show');
+  visMilestones(lmpDato, terminDato, now, ukerGravid);
+}
+
+function visMilestones(lmp, termin, now, currentUke) {
+  const milestones = [
+    {uke:5, hva:'Positiv graviditetstest. Hjerteslag kan sees på ultralyd fra uke 6.'},
+    {uke:8, hva:'Kontakt fastlege for svangerskapskontroll og jordmorreferral.'},
+    {uke:12, hva:'Slutten av 1. trimester. Risikoen for spontanabort reduseres.'},
+    {uke:13, hva:'2. trimester starter. Mange opplever at kvalmmen avtar.'},
+    {uke:18, hva:'Strukturultralyd (uke 17–19). Fosterbevegelser kan kjennes.'},
+    {uke:24, hva:'Meld fra til lege hvis du ikke lenger kjenner fosterbevegelser.'},
+    {uke:27, hva:'3. trimester starter. Barnet vokser raskt nå.'},
+    {uke:32, hva:'Barnet begynner å snu seg til hodefødselsstilling.'},
+    {uke:36, hva:'Barnet er «earlyterm» – kan nå fødes trygt.'},
+    {uke:40, hva:'Termindato 🎉 Husk at uke 37–42 alle er normale.'},
+  ];
+
+  const tbody = document.getElementById('milestone-body');
+  tbody.innerHTML = '';
+  milestones.forEach(m => {
+    const dato = new Date(lmp);
+    dato.setDate(dato.getDate() + m.uke * 7);
+    const idag = m.uke === currentUke;
+    tbody.innerHTML += `<tr class="${idag ? 'today-row' : ''}">
+      <td class="uke-col">Uke ${m.uke}${idag ? ' ← nå' : ''}</td>
+      <td>${formatDato(dato)}</td>
+      <td>${m.hva}</td>
+    </tr>`;
+  });
+  document.getElementById('milestone-wrap').style.display = 'block';
+}
+
+function beregnFraSM() {
+  const datoVal = document.getElementById('sm-dato').value;
+  if (!datoVal) { alert('Vennligst velg dato for siste menstruasjon.'); return; }
+  const syklus = parseInt(document.getElementById('sm-syklus').value);
+  const lmp = new Date(datoVal);
+  lmp.setHours(0,0,0,0);
+  // Adjust for cycle: standard is 28 days, adjust proportionally
+  const justering = syklus - 28;
+  const termin = new Date(lmp);
+  termin.setDate(termin.getDate() + 280 + justering);
+  visResultat('res-sm', termin, lmp);
+}
+
+function beregnFraBef() {
+  const datoVal = document.getElementById('bef-dato').value;
+  if (!datoVal) { alert('Vennligst velg befruktningsdato.'); return; }
+  const bef = new Date(datoVal);
+  bef.setHours(0,0,0,0);
+  const termin = new Date(bef);
+  termin.setDate(termin.getDate() + 266);
+  // LMP = befruktning - 14 days (ovulasjon er rundt dag 14)
+  const lmp = new Date(bef);
+  lmp.setDate(lmp.getDate() - 14);
+  visResultat('res-bef', termin, lmp);
+}
+
+function beregnFraTermin() {
+  const datoVal = document.getElementById('uke-dato').value;
+  if (!datoVal) { alert('Vennligst velg termindato.'); return; }
+  const termin = new Date(datoVal);
+  termin.setHours(0,0,0,0);
+  const lmp = new Date(termin);
+  lmp.setDate(lmp.getDate() - 280);
+  visResultat('res-uke', termin, lmp);
+}
+</script>
+</body>
+</html>
