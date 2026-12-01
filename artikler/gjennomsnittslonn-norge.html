@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gjennomsnittslønn Norge 2026 – Hva Tjener En Gjennomsnittlig Nordmann?</title>
+  <meta name="description" content="Hva er gjennomsnittslønn i Norge i 2026? Se gjennomsnittsinntekt per yrke, sektor, kjønn og alder. Basert på SSB-statistikk. Sammenlign din lønn med gjennomsnittet.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/gjennomsnittslonn-norge">
+  <meta property="og:title" content="Gjennomsnittslønn Norge 2026 – SSB-statistikk per yrke og sektor">
+  <meta property="og:description" content="Gjennomsnittslønn i Norge er ca. 672 000 kr i 2026. Se gjennomsnittsinntekt per yrke, sektor, kjønn og aldersgruppe fra SSB.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://inflasjonskalkulator.no/artikler/gjennomsnittslonn-norge">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --slate: #1e3a5f;
+      --slate-dark: #0f1f36;
+      --slate-mid: #2563eb;
+      --slate-light: #eff6ff;
+      --slate-border: #bfdbfe;
+      --text: #1a1a2e;
+      --muted: #4b5563;
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --amber: #d97706;
+      --amber-light: #fffbeb;
+      --green: #059669;
+      --green-light: #ecfdf5;
+      --red: #dc2626;
+      --red-light: #fef2f2;
+      --purple: #5b21b6;
+      --purple-light: #f5f3ff;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+      font-size: 1rem;
+    }
+    a { color: var(--slate-mid); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* NAV */
+    .site-nav {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .site-nav .logo {
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--slate);
+      text-decoration: none;
+    }
+    .site-nav .back {
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin-left: auto;
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, var(--slate-dark) 0%, var(--slate) 60%, #1d4ed8 100%);
+      color: #fff;
+      padding: 3.5rem 1.5rem 2.5rem;
+      text-align: center;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 20px;
+      padding: 0.25rem 1rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.9rem, 5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+      max-width: 760px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      opacity: 0.88;
+      max-width: 600px;
+      margin: 0 auto 2rem;
+    }
+    .stat-row {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+    }
+    .stat-item { text-align: center; }
+    .stat-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 2rem;
+      font-weight: 800;
+      display: block;
+    }
+    .stat-label {
+      font-size: 0.8rem;
+      opacity: 0.75;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    /* MAIN */
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+    .article-meta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+    .meta-tag {
+      background: var(--slate-light);
+      color: var(--slate);
+      border-radius: 20px;
+      padding: 0.2rem 0.75rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--slate-dark);
+      margin: 2.5rem 0 1rem;
+    }
+    h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin: 1.5rem 0 0.5rem;
+    }
+    p { margin-bottom: 1rem; color: var(--text); }
+
+    /* BIG NUMBER */
+    .big-num-box {
+      background: var(--slate-light);
+      border: 2px solid var(--slate-border);
+      border-radius: 12px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      margin: 1.5rem 0;
+    }
+    .big-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 3.5rem;
+      font-weight: 800;
+      color: var(--slate);
+      display: block;
+      line-height: 1;
+    }
+    .big-num-label {
+      font-size: 1rem;
+      color: var(--muted);
+      margin-top: 0.5rem;
+    }
+    .big-num-sub {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 0.25rem;
+    }
+
+    /* HIGHLIGHT BOX */
+    .highlight-box {
+      background: var(--slate-light);
+      border-left: 4px solid var(--slate-mid);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+    }
+    .highlight-box strong { color: var(--slate-dark); }
+
+    .amber-box {
+      background: var(--amber-light);
+      border-left: 4px solid var(--amber);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+    }
+
+    /* CTA */
+    .cta-box {
+      background: linear-gradient(135deg, var(--slate-dark), var(--slate));
+      color: #fff;
+      border-radius: 12px;
+      padding: 1.75rem 1.5rem;
+      text-align: center;
+      margin: 2rem 0;
+    }
+    .cta-box h3 { font-family: 'Syne', sans-serif; font-size: 1.25rem; color: #fff; margin: 0 0 0.5rem; }
+    .cta-box p { font-size: 0.95rem; opacity: 0.85; color: #fff; margin: 0 0 1rem; }
+    .cta-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--slate-dark);
+      font-weight: 700;
+      font-family: 'Syne', sans-serif;
+      padding: 0.7rem 1.75rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1rem;
+    }
+
+    /* TABLE */
+    .table-wrap { overflow-x: auto; margin: 1.5rem 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    thead th {
+      background: var(--slate);
+      color: #fff;
+      padding: 0.75rem 1rem;
+      text-align: left;
+      font-weight: 600;
+    }
+    tbody td {
+      padding: 0.7rem 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    tbody tr:nth-child(even) td { background: var(--surface); }
+    tbody tr:last-child td { border-bottom: none; }
+    .td-highlight { font-weight: 600; color: var(--slate); }
+    .td-bold { font-weight: 700; }
+    .bar-cell { display: flex; align-items: center; gap: 0.5rem; }
+    .bar {
+      height: 10px;
+      background: var(--slate);
+      border-radius: 5px;
+      flex-shrink: 0;
+    }
+
+    /* GRID */
+    .sector-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    @media (max-width: 540px) { .sector-grid { grid-template-columns: 1fr; } }
+    .sector-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+    .sector-card h3 {
+      font-size: 0.9rem;
+      margin: 0 0 0.5rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .sector-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--slate);
+    }
+    .sector-label { font-size: 0.8rem; color: var(--muted); }
+    .sector-card.top { border-top: 3px solid var(--green); }
+    .sector-card.mid { border-top: 3px solid var(--slate-mid); }
+    .sector-card.low { border-top: 3px solid var(--amber); }
+
+    /* FAQ */
+    .faq-list { display: flex; flex-direction: column; gap: 0.5rem; margin: 1.5rem 0; }
+    details { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+    summary {
+      padding: 1rem 1.25rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--surface);
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: '+'; font-size: 1.3rem; color: var(--slate-mid); font-weight: 400; flex-shrink: 0; }
+    details[open] summary::after { content: '−'; }
+    details[open] summary { background: var(--slate-light); }
+    .faq-answer { padding: 1rem 1.25rem; font-size: 0.93rem; color: var(--muted); border-top: 1px solid var(--border); background: #fff; }
+
+    /* RELATERT */
+    .relatert { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+    .relatert h2 { margin-top: 0; }
+    .rl { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .rl a {
+      background: var(--slate-light);
+      color: var(--slate);
+      border: 1px solid var(--slate-border);
+      border-radius: 20px;
+      padding: 0.35rem 0.9rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .rl a:hover { background: var(--slate-border); }
+
+    @media (max-width: 600px) {
+      .hero { padding: 2.5rem 1rem 2rem; }
+      .stat-row { gap: 1.25rem; }
+      .container { padding: 1.5rem 1rem 3rem; }
+      .big-num { font-size: 2.75rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <a href="/" class="logo">Inflasjonskalkulator.no</a>
+  <a href="/artikler" class="back">← Alle artikler</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-tag">Lønn og økonomi</div>
+  <h1>Gjennomsnittslønn Norge 2026 – Hva Tjener En Gjennomsnittlig Nordmann?</h1>
+  <p>Gjennomsnittslønn per yrke, sektor, kjønn og alder i Norge 2026 – basert på SSB-statistikk. Se hvor du ligger i lønnsskalaen.</p>
+  <div class="stat-row">
+    <div class="stat-item">
+      <span class="stat-num">672 000</span>
+      <span class="stat-label">Årslønn gjennomsnitt</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">56 000</span>
+      <span class="stat-label">Månedslønn gjennomsnitt</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">3,7 %</span>
+      <span class="stat-label">Lønnsøkning 2026</span>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="article-meta">
+    <span class="meta-tag">Lønn</span>
+    <span>Oppdatert: desember 2026</span>
+    <span>Kilde: SSB Lønnsstatistikk</span>
+  </div>
+
+  <p>Gjennomsnittslønn i Norge varierer kraftig etter yrke, sektor, erfaring og geografi. SSB (Statistisk sentralbyrå) publiserer offisiell lønnsstatistikk hvert år, og tallene for 2026 viser en gjennomsnittlig månedslønn på ca. 56 000 kr for alle ansatte i Norge.</p>
+
+  <div class="big-num-box">
+    <span class="big-num">672 000 kr</span>
+    <div class="big-num-label">Gjennomsnittlig årslønn Norge 2026</div>
+    <div class="big-num-sub">≈ 56 000 kr per måned | Kilde: SSB Lønnsstatistikk 2026</div>
+  </div>
+
+  <div class="highlight-box">
+    <strong>Gjennomsnitt vs. median:</strong> Gjennomsnittslønn påvirkes av høye lønninger hos toppledere og i finanssektoren. Median årslønn (der halvparten tjener mer og halvparten tjener mindre) er lavere – ca. 580 000–600 000 kr. For en mer representativ oversikt over "hva de fleste tjener" er medianlønnen et bedre mål.
+  </div>
+
+  <div class="cta-box">
+    <h3>Beregn nettolønnen din</h3>
+    <p>Se hva du sitter igjen med etter skatt av din lønn i 2026</p>
+    <a href="/nettolonn-kalkulator" class="cta-btn">Åpne nettolønnskalkulator →</a>
+  </div>
+
+  <h2>Gjennomsnittslønn per sektor 2026</h2>
+  <p>Lønnen varierer kraftig mellom privat og offentlig sektor, og mellom bransjer. Her er de viktigste tallene fra SSB:</p>
+
+  <div class="sector-grid">
+    <div class="sector-card top">
+      <h3>Høyest lønnede sektorer</h3>
+      <div class="sector-num">750–900k</div>
+      <div class="sector-label">Finans, IT, olje og energi</div>
+    </div>
+    <div class="sector-card mid">
+      <h3>Offentlig sektor (gjennomsnitt)</h3>
+      <div class="sector-num">ca. 620k</div>
+      <div class="sector-label">Staten, kommuner og fylker</div>
+    </div>
+    <div class="sector-card mid">
+      <h3>Privat sektor (gjennomsnitt)</h3>
+      <div class="sector-num">ca. 700k</div>
+      <div class="sector-label">Inkl. alle næringer</div>
+    </div>
+    <div class="sector-card low">
+      <h3>Lavest lønnede sektorer</h3>
+      <div class="sector-num">450–540k</div>
+      <div class="sector-label">Handel, overnatting, servering</div>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Næring / bransje</th>
+          <th>Gjennomsnitt årslønn</th>
+          <th>Gjennomsnitt månedslønn</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Finansiering og forsikring</td>
+          <td class="td-highlight">ca. 920 000 kr</td>
+          <td>ca. 76 700 kr</td>
+        </tr>
+        <tr>
+          <td>Informasjon og kommunikasjon (IT)</td>
+          <td class="td-highlight">ca. 850 000 kr</td>
+          <td>ca. 70 800 kr</td>
+        </tr>
+        <tr>
+          <td>Bergverksdrift og utvinning (olje/gass)</td>
+          <td class="td-highlight">ca. 820 000 kr</td>
+          <td>ca. 68 300 kr</td>
+        </tr>
+        <tr>
+          <td>Industri</td>
+          <td class="td-highlight">ca. 680 000 kr</td>
+          <td>ca. 56 700 kr</td>
+        </tr>
+        <tr>
+          <td>Bygg og anlegg</td>
+          <td class="td-highlight">ca. 620 000 kr</td>
+          <td>ca. 51 700 kr</td>
+        </tr>
+        <tr>
+          <td>Helse og sosialtjenester</td>
+          <td class="td-highlight">ca. 600 000 kr</td>
+          <td>ca. 50 000 kr</td>
+        </tr>
+        <tr>
+          <td>Undervisning</td>
+          <td class="td-highlight">ca. 620 000 kr</td>
+          <td>ca. 51 700 kr</td>
+        </tr>
+        <tr>
+          <td>Transport og lagring</td>
+          <td class="td-highlight">ca. 590 000 kr</td>
+          <td>ca. 49 200 kr</td>
+        </tr>
+        <tr>
+          <td>Varehandel</td>
+          <td class="td-highlight">ca. 540 000 kr</td>
+          <td>ca. 45 000 kr</td>
+        </tr>
+        <tr>
+          <td>Overnatting og servering</td>
+          <td class="td-highlight">ca. 460 000 kr</td>
+          <td>ca. 38 300 kr</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Gjennomsnittslønn per yrke 2026</h2>
+  <p>Yrkesvalg er den viktigste faktoren for lønn i Norge. Her er noen eksempler på gjennomsnittslønninger for ulike yrker:</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Yrke</th>
+          <th>Gjennomsnitt årslønn</th>
+          <th>Merknad</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Sivilingeniør / ingeniør (IT, olje)</td>
+          <td class="td-highlight">800 000–1 000 000 kr</td>
+          <td>Varierer med erfaring og sektor</td>
+        </tr>
+        <tr>
+          <td>Lege / spesialist</td>
+          <td class="td-highlight">1 000 000–1 400 000 kr</td>
+          <td>Spesialister betraktelig høyere</td>
+        </tr>
+        <tr>
+          <td>Jurist / advokat</td>
+          <td class="td-highlight">750 000–1 000 000 kr</td>
+          <td>Privatpraktiserende kan tjene mer</td>
+        </tr>
+        <tr>
+          <td>Sykepleier</td>
+          <td class="td-highlight">580 000–650 000 kr</td>
+          <td>Avhengig av videreutdanning og vakter</td>
+        </tr>
+        <tr>
+          <td>Lærer (grunnskole/videregående)</td>
+          <td class="td-highlight">570 000–660 000 kr</td>
+          <td>Trinn og ansiennitet påvirker</td>
+        </tr>
+        <tr>
+          <td>Politi</td>
+          <td class="td-highlight">560 000–700 000 kr</td>
+          <td>Varierer med grad og tillegg</td>
+        </tr>
+        <tr>
+          <td>Elektriker / rørlegger</td>
+          <td class="td-highlight">570 000–650 000 kr</td>
+          <td>Tariffavtale i privat og offentlig</td>
+        </tr>
+        <tr>
+          <td>Butikkmedarbeider</td>
+          <td class="td-highlight">430 000–500 000 kr</td>
+          <td>Deltid påvirker årslønn mye</td>
+        </tr>
+        <tr>
+          <td>Barnehageansatt / assistent</td>
+          <td class="td-highlight">430 000–530 000 kr</td>
+          <td>Utdanning og ansiennitet teller</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Gjennomsnittslønn kjønn – lønnsforskjeller 2026</h2>
+  <p>Lønnsforskjellen mellom menn og kvinner i Norge er redusert de siste tiårene, men eksisterer fortsatt. Menn tjener i gjennomsnitt mer enn kvinner – dette forklares i stor grad av yrkesvalg, sektor og arbeidstid (deltid).</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Kjønn</th>
+          <th>Gjennomsnitt månedslønn (heltid)</th>
+          <th>Gjennomsnitt årslønn</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Menn</td>
+          <td class="td-highlight">ca. 59 500 kr</td>
+          <td>ca. 714 000 kr</td>
+        </tr>
+        <tr>
+          <td>Kvinner</td>
+          <td class="td-highlight">ca. 52 500 kr</td>
+          <td>ca. 630 000 kr</td>
+        </tr>
+        <tr>
+          <td>Totalt (alle ansatte)</td>
+          <td class="td-highlight">ca. 56 000 kr</td>
+          <td>ca. 672 000 kr</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="amber-box">
+    <strong>Lønnsforskjell menn og kvinner:</strong> Av den totale lønnsforskjellen mellom menn og kvinner forklares mye av at menn og kvinner jobber i ulike yrker og sektorer (yrkesvalg), samt at kvinner jobber deltid i langt høyere grad enn menn. Justert for yrke, sektor og arbeidstid er lønnsforskjellen vesentlig lavere.
+  </div>
+
+  <h2>Gjennomsnittslønn etter alder 2026</h2>
+  <p>Lønnen øker typisk med alder og erfaring, og topper seg i 50-årsalderen for mange yrkesgrupper:</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Aldersgruppe</th>
+          <th>Gjennomsnitt månedslønn</th>
+          <th>Årslønn</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>20–24 år</td>
+          <td class="td-highlight">ca. 38 000 kr</td>
+          <td>ca. 456 000 kr</td>
+        </tr>
+        <tr>
+          <td>25–29 år</td>
+          <td class="td-highlight">ca. 46 000 kr</td>
+          <td>ca. 552 000 kr</td>
+        </tr>
+        <tr>
+          <td>30–34 år</td>
+          <td class="td-highlight">ca. 52 000 kr</td>
+          <td>ca. 624 000 kr</td>
+        </tr>
+        <tr>
+          <td>35–44 år</td>
+          <td class="td-highlight">ca. 57 000 kr</td>
+          <td>ca. 684 000 kr</td>
+        </tr>
+        <tr>
+          <td>45–54 år</td>
+          <td class="td-highlight">ca. 60 000 kr</td>
+          <td>ca. 720 000 kr</td>
+        </tr>
+        <tr>
+          <td>55–66 år</td>
+          <td class="td-highlight">ca. 59 000 kr</td>
+          <td>ca. 708 000 kr</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Lønnsutvikling i Norge – historisk oversikt</h2>
+  <p>Gjennomsnittslønnen i Norge har økt jevnt over de siste tiårene, med et snitt på 2–4 % nominell vekst per år. Etter korrigering for inflasjon (reallønn) har veksten vært mer moderat:</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>År</th>
+          <th>Gjennomsnitt årslønn (alle)</th>
+          <th>Lønnsøkning</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>2020</td>
+          <td>ca. 570 000 kr</td>
+          <td>+2,0 %</td>
+        </tr>
+        <tr>
+          <td>2021</td>
+          <td>ca. 580 000 kr</td>
+          <td>+2,0 %</td>
+        </tr>
+        <tr>
+          <td>2022</td>
+          <td>ca. 605 000 kr</td>
+          <td>+4,3 %</td>
+        </tr>
+        <tr>
+          <td>2023</td>
+          <td>ca. 630 000 kr</td>
+          <td>+4,0 %</td>
+        </tr>
+        <tr>
+          <td>2024</td>
+          <td>ca. 648 000 kr</td>
+          <td>+2,8 %</td>
+        </tr>
+        <tr>
+          <td>2025</td>
+          <td>ca. 648 000 kr</td>
+          <td>+3,5 %</td>
+        </tr>
+        <tr>
+          <td class="td-bold">2026 (anslått)</td>
+          <td class="td-highlight">ca. 672 000 kr</td>
+          <td class="td-highlight">+3,7 %</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Hva betyr gjennomsnittslønn for deg?</h2>
+  <p>Lønnen din sammenlignet med gjennomsnittet sier noe om din posisjon i lønnsskalaen, men det er viktig å sammenligne seg med riktig referansegruppe – altså tilsvarende yrke, sektor og erfaring.</p>
+
+  <div class="highlight-box">
+    <strong>Tips:</strong> Bruk lønnsstatistikk fra fagforbundet ditt eller Lønnskompassen.no for å sammenligne deg direkte med andre i samme yrke og med tilsvarende erfaring. Generell gjennomsnittslønn for "alle nordmenn" er et dårlig sammenligningsgrunnlag for de fleste.
+  </div>
+
+  <h2>Ofte stilte spørsmål (FAQ)</h2>
+  <div class="faq-list">
+    <details>
+      <summary>Hva er gjennomsnittslønn i Norge i 2026?</summary>
+      <div class="faq-answer">Gjennomsnittlig årslønn i Norge er ca. 672 000 kr i 2026, tilsvarende ca. 56 000 kr per måned for heltidsansatte. Tallene er basert på SSBs lønnsstatistikk og dekker alle næringer og sektorer. Det er store variasjoner mellom sektorer – finanssektoren topper med snitt over 900 000 kr, mens servering og handel ligger rundt 450–540 000 kr.</div>
+    </details>
+    <details>
+      <summary>Hva er forskjellen mellom gjennomsnittslønn og medianlønn?</summary>
+      <div class="faq-answer">Gjennomsnittslønn er summen av alle lønninger delt på antall ansatte – den trekkes opp av svært høye lønninger. Medianlønn er midtpunktet der halvparten tjener mer og halvparten tjener mindre. I Norge 2026 er medianlønn ca. 580 000–600 000 kr per år, mens gjennomsnittet er ca. 672 000 kr. For de fleste er medianlønnen et bedre bilde av "normallønnen".</div>
+    </details>
+    <details>
+      <summary>Tjener menn mer enn kvinner i Norge?</summary>
+      <div class="faq-answer">Ja, menn tjener i gjennomsnitt mer enn kvinner – ca. 59 500 kr per måned mot ca. 52 500 kr for kvinner. Mye av forskjellen forklares av yrkesvalg og sektorvalg (menn er overrepresentert i høytlønte sektorer), og at kvinner jobber deltid i langt høyere grad. Justert for yrke og arbeidstid er forskjellen betraktelig lavere.</div>
+    </details>
+    <details>
+      <summary>Hvilken sektor gir høyest lønn i Norge?</summary>
+      <div class="faq-answer">Finansiering og forsikring topper lønnsnivået med et snitt på ca. 920 000 kr per år. IT-sektoren (informasjon og kommunikasjon) og olje og energi (bergverksdrift og utvinning) ligger begge over 820 000 kr. Lavest lønn finner vi i overnatting og servering (ca. 460 000 kr) og varehandel (ca. 540 000 kr).</div>
+    </details>
+    <details>
+      <summary>Øker lønnen med alder i Norge?</summary>
+      <div class="faq-answer">Ja, generelt øker lønnen med alder og erfaring. Gjennomsnittslønnen topper seg typisk i aldersgruppen 45–54 år, med ca. 60 000 kr per måned. Yngre arbeidstakere (20–24 år) starter på ca. 38 000 kr per måned. Økningen skyldes ansiennitet, lønnsforhandlinger over tid og avansement til høyere stillinger.</div>
+    </details>
+  </div>
+
+  <div class="relatert">
+    <h2>Relaterte kalkulatorer og artikler</h2>
+    <div class="rl">
+      <a href="/nettolonn-kalkulator">Nettolønnskalkulator</a>
+      <a href="/skattekalkulator">Skattekalkulator 2026</a>
+      <a href="/artikler/median-lonn-norge">Medianlønn Norge</a>
+      <a href="/artikler/lonnsoppgjor-2026">Lønnsoppgjøret 2026</a>
+      <a href="/artikler/minstelonn-norge">Minstelønn 2026</a>
+      <a href="/artikler/laerer-lonn">Lærers lønn</a>
+      <a href="/artikler/skatteoppgjor-2026">Skatteoppgjøret 2026</a>
+      <a href="/artikler/overtid-regler">Overtid regler</a>
+    </div>
+  </div>
+</main>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Gjennomsnittslønn Norge 2026 – Hva Tjener En Gjennomsnittlig Nordmann?",
+  "description": "Gjennomsnittslønn i Norge 2026 per yrke, sektor, kjønn og alder. Basert på SSB-statistikk. Gjennomsnittlig årslønn er ca. 672 000 kr.",
+  "url": "https://inflasjonskalkulator.no/artikler/gjennomsnittslonn-norge",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "author": {
+    "@type": "Organization",
+    "name": "Inflasjonskalkulator.no"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Inflasjonskalkulator.no",
+    "url": "https://inflasjonskalkulator.no"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hva er gjennomsnittslønn i Norge i 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gjennomsnittlig årslønn i Norge er ca. 672 000 kr i 2026, tilsvarende ca. 56 000 kr per måned for heltidsansatte. Finanssektoren topper med over 900 000 kr, mens servering og handel ligger rundt 450–540 000 kr."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva er forskjellen mellom gjennomsnittslønn og medianlønn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gjennomsnittslønn er summen delt på antallet og trekkes opp av svært høye lønninger. Medianlønn er midtpunktet. I Norge 2026 er medianlønn ca. 580 000–600 000 kr per år, mens gjennomsnittet er ca. 672 000 kr."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tjener menn mer enn kvinner i Norge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja, menn tjener i gjennomsnitt mer – ca. 59 500 kr per måned mot ca. 52 500 kr for kvinner. Mye forklares av yrkesvalg, sektorvalg og at kvinner jobber deltid i langt høyere grad."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvilken sektor gir høyest lønn i Norge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Finansiering og forsikring topper med snitt ca. 920 000 kr per år. IT og olje/energi ligger over 820 000 kr. Lavest er overnatting og servering (ca. 460 000 kr) og varehandel (ca. 540 000 kr)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Øker lønnen med alder i Norge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja, lønnen øker generelt med alder og erfaring, og topper seg i aldersgruppen 45–54 år med ca. 60 000 kr per måned. Yngre arbeidstakere (20–24 år) starter på ca. 38 000 kr per måned."
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
