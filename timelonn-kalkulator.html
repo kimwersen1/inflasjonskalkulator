@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Timelønnskalkulator 2026 – beregn timelønn, årslønn og månedslønn">
+<meta property="og:description" content="Konverter mellom timelønn, månedslønn og årslønn. Beregn hva timelønnen gir per år eller hva lønnen gir per time. Gratis timelønnskalkulator.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/timelonn-kalkulator">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<meta property="og:locale" content="nb_NO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Timelønnskalkulator 2026 – konverter mellom timelønn og årslønn">
+<meta name="twitter:description" content="Konverter mellom timelønn, månedslønn og årslønn. Gratis og enkel timelønnskalkulator.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/timelonn-kalkulator">
+<title>Timelønnskalkulator 2026 – beregn timelønn, årslønn og månedslønn</title>
+<meta name="description" content="Konverter mellom timelønn, månedslønn og årslønn. Beregn hva timelønnen gir per år, hva overtid koster, og hva gjennomsnittslønnen tilsvarer per time. Gratis timelønnskalkulator for Norge 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --green: #1a7a4a;
+    --green-light: #e8f5ee;
+    --green-mid: #2a9d60;
+    --green-dark: #114d2e;
+    --red: #c0392b;
+    --red-light: #fdf0ee;
+    --text: #1a1a1a;
+    --text-muted: #5a6472;
+    --bg: #f7f8f5;
+    --white: #ffffff;
+    --border: #dde3d8;
+    --card-shadow: 0 1px 3px rgba(0,0,0,0.07);
+    --font-head: 'Syne', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+  body { font-family: var(--font-body); background: var(--bg); color: var(--text); line-height: 1.6; }
+  a { color: var(--green); }
+  nav { background: var(--white); border-bottom: 1px solid var(--border); }
+  .nav-inner { max-width: 900px; margin: 0 auto; padding: 0 1.25rem; height: 56px; display: flex; align-items: center; gap: 1.5rem; }
+  .nav-logo { font-family: var(--font-head); font-weight: 800; font-size: 1.1rem; color: var(--green-dark); text-decoration: none; }
+  .nav-links { display: flex; gap: 1.25rem; list-style: none; }
+  .nav-links a { font-size: .85rem; font-weight: 500; color: var(--text-muted); text-decoration: none; }
+  .nav-links a:hover { color: var(--green); }
+  main { max-width: 900px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-family: var(--font-head); font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; color: var(--green-dark); margin-bottom: .5rem; }
+  .subtitle { color: var(--text-muted); font-size: 1rem; margin-bottom: 2rem; }
+
+  /* Tabs */
+  .tabs { display: flex; gap: .5rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+  .tab-btn { padding: .6rem 1.2rem; border-radius: 20px; border: 1.5px solid var(--border); background: var(--white); color: var(--text-muted); font-family: var(--font-head); font-weight: 600; font-size: .9rem; cursor: pointer; }
+  .tab-btn.active { background: var(--green); color: white; border-color: var(--green); }
+  .tab-btn:hover:not(.active) { border-color: var(--green); color: var(--green); }
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  /* Calculator card */
+  .calc-card { background: var(--white); border-radius: var(--radius); border: 1px solid var(--border); padding: 1.75rem; box-shadow: var(--card-shadow); margin-bottom: 1.5rem; }
+  .calc-card h2 { font-family: var(--font-head); font-size: 1.1rem; font-weight: 700; margin-bottom: 1.25rem; color: var(--green-dark); }
+
+  /* Form */
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+  @media(max-width: 540px) { .form-row { grid-template-columns: 1fr; } }
+  .form-row-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+  @media(max-width: 600px) { .form-row-3 { grid-template-columns: 1fr 1fr; } }
+  .field { display: flex; flex-direction: column; }
+  .field label { font-size: .85rem; font-weight: 500; color: var(--text-muted); margin-bottom: .35rem; }
+  .field input, .field select {
+    width: 100%; padding: .6rem .9rem;
+    border: 1.5px solid var(--border); border-radius: var(--radius-sm);
+    font-family: var(--font-body); font-size: 1rem;
+    background: var(--white); color: var(--text);
+    transition: border-color .15s;
+  }
+  .field input:focus, .field select:focus { outline: none; border-color: var(--green); }
+  .field .hint { font-size: .78rem; color: var(--text-muted); margin-top: .25rem; }
+
+  /* Result grid */
+  .result-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: .9rem; margin-top: 1.5rem; }
+  @media(max-width: 640px) { .result-grid { grid-template-columns: 1fr 1fr; } }
+  @media(max-width: 380px) { .result-grid { grid-template-columns: 1fr; } }
+  .res-card { background: var(--green-light); border: 1.5px solid var(--green); border-radius: var(--radius-sm); padding: 1rem; }
+  .res-card .r-label { font-size: .78rem; font-weight: 600; color: var(--green-dark); text-transform: uppercase; letter-spacing: .04em; margin-bottom: .2rem; }
+  .res-card .r-val { font-family: var(--font-head); font-size: 1.3rem; font-weight: 800; color: var(--green-dark); }
+  .res-card .r-sub { font-size: .8rem; color: var(--text-muted); margin-top: .15rem; }
+
+  /* Overtime result */
+  .ot-table { width: 100%; border-collapse: collapse; font-size: .9rem; margin-top: 1.25rem; }
+  .ot-table th { background: var(--green-light); color: var(--green-dark); font-family: var(--font-head); font-weight: 700; text-align: left; padding: .6rem .9rem; }
+  .ot-table td { padding: .55rem .9rem; border-bottom: 1px solid var(--border); }
+  .ot-table tr:last-child td { border-bottom: none; }
+  .ot-table tr:nth-child(even) td { background: var(--bg); }
+
+  /* Content sections */
+  .content-section { margin-top: 2.5rem; }
+  .content-section h2 { font-family: var(--font-head); font-size: 1.3rem; font-weight: 700; margin-bottom: 1rem; color: var(--green-dark); }
+  .content-section h3 { font-family: var(--font-head); font-size: 1.05rem; font-weight: 700; margin: 1.25rem 0 .6rem; color: var(--text); }
+  .content-section p { color: var(--text-muted); font-size: .95rem; margin-bottom: .9rem; line-height: 1.7; }
+
+  /* Info table */
+  .info-table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 1rem 0; }
+  .info-table th { background: var(--green-light); color: var(--green-dark); font-family: var(--font-head); font-weight: 700; text-align: left; padding: .6rem .9rem; }
+  .info-table td { padding: .55rem .9rem; border-bottom: 1px solid var(--border); }
+  .info-table tr:last-child td { border-bottom: none; }
+  .info-table tr:nth-child(even) td { background: var(--bg); }
+
+  /* FAQ */
+  .faq { margin-top: 2.5rem; }
+  .faq h2 { font-family: var(--font-head); font-size: 1.3rem; font-weight: 700; margin-bottom: 1.25rem; color: var(--green-dark); }
+  details { border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: .6rem; background: var(--white); }
+  summary { padding: 1rem 1.25rem; cursor: pointer; font-weight: 600; font-size: .95rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: '+'; font-size: 1.2rem; color: var(--green); }
+  details[open] summary::after { content: '−'; }
+  details[open] .faq-body { padding: 0 1.25rem 1rem; color: var(--text-muted); font-size: .92rem; line-height: 1.7; }
+
+  .rl { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+  .rl h3 { font-family: var(--font-head); font-weight: 700; margin-bottom: .75rem; }
+  .rl a { display: inline-block; background: var(--green-light); color: var(--green-dark); padding: .35rem .9rem; border-radius: 20px; font-size: .85rem; font-weight: 500; text-decoration: none; margin: .25rem; }
+  .rl a:hover { background: var(--green); color: white; }
+
+  footer { background: var(--green-dark); color: rgba(255,255,255,.7); text-align: center; padding: 2rem 1rem; font-size: .85rem; margin-top: 4rem; }
+  footer a { color: rgba(255,255,255,.85); }
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">inflasjonskalkulator.no</a>
+    <ul class="nav-links">
+      <li><a href="/">Hjem</a></li>
+      <li><a href="/kalkulatorer">Kalkulatorer</a></li>
+    </ul>
+  </div>
+</nav>
+<main>
+  <h1>Timelønnskalkulator</h1>
+  <p class="subtitle">Konverter mellom timelønn, månedslønn og årslønn – eller beregn hva overtiden egentlig koster.</p>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="visPanel('time-til-aar', this)">Timelønn → Årslønn</button>
+    <button class="tab-btn" onclick="visPanel('aar-til-time', this)">Årslønn → Timelønn</button>
+    <button class="tab-btn" onclick="visPanel('overtid', this)">Overtidskalkulator</button>
+  </div>
+
+  <!-- PANEL 1: Timelønn til årslønn -->
+  <div id="time-til-aar" class="panel active">
+    <div class="calc-card">
+      <h2>Fra timelønn til årslønn</h2>
+      <div class="form-row">
+        <div class="field">
+          <label for="timelonn1">Timelønn (kr/t)</label>
+          <input type="number" id="timelonn1" value="300" step="5" oninput="beregnTimeTilAar()">
+        </div>
+        <div class="field">
+          <label for="timer_uke">Timer per uke</label>
+          <input type="number" id="timer_uke" value="37.5" step="0.5" min="1" max="60" oninput="beregnTimeTilAar()">
+          <span class="hint">Normal arbeidsuke = 37,5 timer</span>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="field">
+          <label for="uker_aar">Arbeidsuker per år</label>
+          <input type="number" id="uker_aar" value="47" step="1" min="1" max="52" oninput="beregnTimeTilAar()">
+          <span class="hint">52 uker − 5 ferie − 0 syk = 47</span>
+        </div>
+        <div class="field">
+          <label for="skatt1">Skattesats (%)</label>
+          <input type="number" id="skatt1" value="25" step="1" min="0" max="60" oninput="beregnTimeTilAar()">
+          <span class="hint">Typisk 20–35 % i Norge</span>
+        </div>
+      </div>
+      <div id="res1"></div>
+    </div>
+  </div>
+
+  <!-- PANEL 2: Årslønn til timelønn -->
+  <div id="aar-til-time" class="panel">
+    <div class="calc-card">
+      <h2>Fra årslønn / månedslønn til timelønn</h2>
+      <div class="form-row">
+        <div class="field">
+          <label for="aarslonn2">Årslønn (kr)</label>
+          <input type="number" id="aarslonn2" value="650000" step="10000" oninput="beregnAarTilTime()">
+        </div>
+        <div class="field">
+          <label for="maanedlonn2">Eller månedslønn (kr)</label>
+          <input type="number" id="maanedlonn2" placeholder="Valgfri" step="1000" oninput="maanedTilAar()">
+          <span class="hint">Fyller inn årslønn automatisk (× 12)</span>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="field">
+          <label for="timer_uke2">Timer per uke</label>
+          <input type="number" id="timer_uke2" value="37.5" step="0.5" min="1" max="60" oninput="beregnAarTilTime()">
+        </div>
+        <div class="field">
+          <label for="uker_aar2">Arbeidsuker per år</label>
+          <input type="number" id="uker_aar2" value="47" step="1" min="1" max="52" oninput="beregnAarTilTime()">
+        </div>
+      </div>
+      <div id="res2"></div>
+    </div>
+  </div>
+
+  <!-- PANEL 3: Overtid -->
+  <div id="overtid" class="panel">
+    <div class="calc-card">
+      <h2>Overtidskalkulator</h2>
+      <div class="form-row">
+        <div class="field">
+          <label for="timelonn3">Timelønn (kr/t)</label>
+          <input type="number" id="timelonn3" value="300" step="5" oninput="beregnOvertid()">
+        </div>
+        <div class="field">
+          <label for="timer_ot">Antall overtidstimer</label>
+          <input type="number" id="timer_ot" value="10" step="1" oninput="beregnOvertid()">
+        </div>
+      </div>
+      <div id="res3"></div>
+    </div>
+  </div>
+
+  <div class="content-section">
+    <h2>Slik regner du ut timelønn</h2>
+    <p>Det er enkelt å konvertere mellom timelønn og årslønn. Formelen er:</p>
+    <p><strong>Årslønn = Timelønn × Timer per uke × Arbeidsuker per år</strong></p>
+    <p>En normal arbeidsuke i Norge er <strong>37,5 timer</strong>. Med 5 ukers ferie (25 dager) er det ca. <strong>47 arbeidsuker per år</strong>.</p>
+    <p>Eksempel: Timelønn 300 kr × 37,5 t × 47 uker = <strong>529 875 kr/år</strong></p>
+
+    <h3>Fra årslønn til timelønn</h3>
+    <p><strong>Timelønn = Årslønn ÷ (Timer per uke × Arbeidsuker per år)</strong></p>
+    <p>Eksempel: 650 000 kr ÷ (37,5 × 47) = <strong>368 kr per time</strong></p>
+
+    <h2 style="margin-top:2rem;">Typiske timelønner i Norge 2026</h2>
+    <table class="info-table">
+      <thead>
+        <tr><th>Yrke</th><th>Timelønn (ca.)</th><th>Årslønn (ca.)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Sykepleier</td><td>270–320 kr/t</td><td>480 000–570 000 kr</td></tr>
+        <tr><td>Lærer</td><td>280–340 kr/t</td><td>500 000–600 000 kr</td></tr>
+        <tr><td>Ingeniør</td><td>330–430 kr/t</td><td>590 000–770 000 kr</td></tr>
+        <tr><td>IT-utvikler</td><td>380–550 kr/t</td><td>680 000–980 000 kr</td></tr>
+        <tr><td>Butikkmedarbeider</td><td>190–240 kr/t</td><td>340 000–430 000 kr</td></tr>
+        <tr><td>Renholder</td><td>180–220 kr/t</td><td>320 000–390 000 kr</td></tr>
+        <tr><td>Lege (sykehus)</td><td>500–750 kr/t</td><td>890 000–1 340 000 kr</td></tr>
+        <tr><td>Gjennomsnitt (Norge 2024)</td><td>ca. 335 kr/t</td><td>ca. 597 000 kr</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:.85rem;color:var(--text-muted);">Kilde: SSB lønnsstatistikk. Beløp er omtrentlige og varierer med erfaring, bransje og geografi.</p>
+
+    <h2 style="margin-top:2rem;">Overtid i Norge – tillegg</h2>
+    <p>Arbeidsmiljøloven (§ 10-6) krever at overtid betales med minst <strong>40 % tillegg</strong> på timelønnen. Mange tariffavtaler har høyere satser:</p>
+    <table class="info-table">
+      <thead>
+        <tr><th>Tidspunkt</th><th>Typisk tillegg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Hverdager, dagtid (over 9 t)</td><td>40 % (lovpålagt minimum)</td></tr>
+        <tr><td>Kvelder (etter kl. 18/20)</td><td>50–100 % (tariff)</td></tr>
+        <tr><td>Lørdag</td><td>50–100 % (tariff)</td></tr>
+        <tr><td>Søndag og helligdag</td><td>100 % (tariff)</td></tr>
+        <tr><td>Natt (kl. 21–06)</td><td>50–115 % (tariff)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="faq">
+    <h2>Ofte stilte spørsmål om timelønn</h2>
+    <details>
+      <summary>Hva er minstelønn i Norge?</summary>
+      <div class="faq-body">Norge har ingen generell lovpålagt minstelønn, men mange bransjer har minstelønnsbestemmelser i tariffavtaler. Noen eksempler per 2026: Byggebransjen (håndverkere) fra ca. 260 kr/t, renholdsbransjen fra ca. 190 kr/t, og hotell- og restaurantbransjen fra ca. 185 kr/t. EUs lønnsdirektiv kan påvirke norsk lov fremover.</div>
+    </details>
+    <details>
+      <summary>Hva er overtidssatsen i Norge?</summary>
+      <div class="faq-body">Arbeidsmiljøloven krever minst <strong>40 % overtidstillegg</strong> for timer utover normalarbeidsdagen. Mange tariffavtaler gir høyere tillegg – opptil 100 % på søndager og helligdager. Avtal alltid overtidsbetaling skriftlig med arbeidsgiver.</div>
+    </details>
+    <details>
+      <summary>Hva er gjennomsnittlig timelønn i Norge?</summary>
+      <div class="faq-body">Ifølge SSB var gjennomsnittlig månedslønn i Norge ca. 55 000–57 000 kr i 2024/2025, noe som tilsvarer ca. <strong>330–360 kr per time</strong> basert på 37,5 timers uke. Lønnen varierer mye etter bransje, erfaring og utdanning.</div>
+    </details>
+    <details>
+      <summary>Hvordan beregner jeg timelønnen fra månedslønnen?</summary>
+      <div class="faq-body">Bruk formelen: Timelønn = Månedslønn × 12 ÷ (Timer per uke × Arbeidsuker per år). Eksempel: 50 000 kr/mnd × 12 = 600 000 kr/år. 600 000 ÷ (37,5 × 47) = ca. 341 kr per time.</div>
+    </details>
+    <details>
+      <summary>Hva er konsulentpris vs. timelønn?</summary>
+      <div class="faq-body">En konsulent (selvstending næringsdrivende) fakturerer en timerate som inkluderer: timelønn + arbeidsgiveravgift + sykepenger + pensjon + fortjeneste + overhead. Konsulentprisen er vanligvis 2–4 ganger høyere enn en vanlig timelønn for tilsvarende rolle.</div>
+    </details>
+    <details>
+      <summary>Hva betyr 100 % stilling i timer?</summary>
+      <div class="faq-body">En 100 % stilling i Norge er normalt <strong>37,5 timer per uke</strong> (7,5 timer per dag, 5 dager). Over et år (52 uker minus 5 ukers ferie) gir det ca. 47 × 37,5 = <strong>1 762,5 arbeidstimer per år</strong>.</div>
+    </details>
+  </div>
+
+  <div class="rl">
+    <h3>Relaterte kalkulatorer</h3>
+    <a href="/lønn-etter-skatt">Lønn etter skatt</a>
+    <a href="/skatt-kalkulator">Skattekalkulator</a>
+    <a href="/sparekalkulator">Sparekalkulator</a>
+    <a href="/kalkulatorer">Alle kalkulatorer →</a>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 inflasjonskalkulator.no &nbsp;|&nbsp; <a href="/">Hjem</a> &nbsp;|&nbsp; <a href="/kalkulatorer">Kalkulatorer</a></p>
+</footer>
+
+<script>
+function fmt(n) { return Math.round(n).toLocaleString('nb-NO') + ' kr'; }
+function fmtD(n, d) { return n.toFixed(d).replace('.', ','); }
+
+function visPanel(id, btn) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+
+// Panel 1: Timelønn → Årslønn
+function beregnTimeTilAar() {
+  const tl  = parseFloat(document.getElementById('timelonn1').value) || 0;
+  const tw  = parseFloat(document.getElementById('timer_uke').value) || 37.5;
+  const wu  = parseFloat(document.getElementById('uker_aar').value) || 47;
+  const skatt = parseFloat(document.getElementById('skatt1').value) || 25;
+
+  const perUke  = tl * tw;
+  const perMnd  = perUke * wu / 12;
+  const perAar  = tl * tw * wu;
+  const etterSkatt = perAar * (1 - skatt / 100);
+  const perMndEs = etterSkatt / 12;
+
+  document.getElementById('res1').innerHTML = `
+    <div class="result-grid">
+      <div class="res-card"><div class="r-label">Per time</div><div class="r-val">${fmt(tl)}</div><div class="r-sub">Brutto</div></div>
+      <div class="res-card"><div class="r-label">Per uke</div><div class="r-val">${fmt(perUke)}</div><div class="r-sub">${fmtD(tw,1)} timer</div></div>
+      <div class="res-card"><div class="r-label">Per måned</div><div class="r-val">${fmt(perMnd)}</div><div class="r-sub">Brutto</div></div>
+      <div class="res-card"><div class="r-label">Per år</div><div class="r-val">${fmt(perAar)}</div><div class="r-sub">Brutto</div></div>
+      <div class="res-card"><div class="r-label">Årslønn etter skatt</div><div class="r-val">${fmt(etterSkatt)}</div><div class="r-sub">${skatt} % skatt</div></div>
+      <div class="res-card"><div class="r-label">Mnd etter skatt</div><div class="r-val">${fmt(perMndEs)}</div><div class="r-sub">${skatt} % skatt</div></div>
+    </div>
+  `;
+}
+
+// Panel 2: Årslønn → Timelønn
+function maanedTilAar() {
+  const m = parseFloat(document.getElementById('maanedlonn2').value);
+  if (m > 0) {
+    document.getElementById('aarslonn2').value = Math.round(m * 12);
+    beregnAarTilTime();
+  }
+}
+function beregnAarTilTime() {
+  const al  = parseFloat(document.getElementById('aarslonn2').value) || 0;
+  const tw  = parseFloat(document.getElementById('timer_uke2').value) || 37.5;
+  const wu  = parseFloat(document.getElementById('uker_aar2').value) || 47;
+
+  const totalTimer = tw * wu;
+  const timelonn   = totalTimer > 0 ? al / totalTimer : 0;
+  const perUke     = al / wu;
+  const perMnd     = al / 12;
+
+  document.getElementById('res2').innerHTML = `
+    <div class="result-grid">
+      <div class="res-card"><div class="r-label">Timelønn</div><div class="r-val">${fmt(timelonn)}</div><div class="r-sub">per time</div></div>
+      <div class="res-card"><div class="r-label">Per uke</div><div class="r-val">${fmt(perUke)}</div><div class="r-sub">${fmtD(tw,1)} timer</div></div>
+      <div class="res-card"><div class="r-label">Per måned</div><div class="r-val">${fmt(perMnd)}</div><div class="r-sub">Brutto</div></div>
+      <div class="res-card"><div class="r-label">Total arbeidstimer/år</div><div class="r-val">${Math.round(totalTimer).toLocaleString('nb-NO')}</div><div class="r-sub">timer</div></div>
+    </div>
+  `;
+}
+
+// Panel 3: Overtid
+function beregnOvertid() {
+  const tl = parseFloat(document.getElementById('timelonn3').value) || 0;
+  const ot = parseFloat(document.getElementById('timer_ot').value) || 0;
+
+  const satser = [
+    { label: 'Minimum (40 % tillegg, AML)', pst: 40 },
+    { label: 'Kveld / lørdag (50 %)', pst: 50 },
+    { label: 'Kveld / lørdag (100 %)', pst: 100 },
+    { label: 'Søndag / helligdag (100 %)', pst: 100 },
+  ];
+
+  const rader = satser.map(s => {
+    const timePris = tl * (1 + s.pst / 100);
+    return `<tr>
+      <td>${s.label}</td>
+      <td>${fmt(tl)} + ${s.pst} % = ${fmt(timePris)}/t</td>
+      <td><strong>${fmt(timePris * ot)}</strong></td>
+    </tr>`;
+  }).join('');
+
+  document.getElementById('res3').innerHTML = `
+    <table class="ot-table">
+      <thead><tr><th>Type overtid</th><th>Timepris</th><th>${ot} timer totalt</th></tr></thead>
+      <tbody>${rader}</tbody>
+    </table>
+    <p style="font-size:.82rem;color:var(--text-muted);margin-top:.6rem;">Arbeidsmiljøloven krever minimum 40 % tillegg. Tariffavtaler kan gi høyere satser.</p>
+  `;
+}
+
+// Init
+beregnTimeTilAar();
+beregnAarTilTime();
+beregnOvertid();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Timelønnskalkulator",
+  "url": "https://inflasjonskalkulator.no/timelonn-kalkulator",
+  "description": "Konverter mellom timelønn, månedslønn og årslønn. Beregn hva timelønnen gir per år eller hva lønnen gir per time.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Web",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": "nb-NO",
+  "datePublished": "2026-12-01",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "NOK" },
+  "creator": { "@type": "Organization", "name": "inflasjonskalkulator.no", "url": "https://inflasjonskalkulator.no" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hva er minstelønn i Norge?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Norge har ingen generell lovpålagt minstelønn, men bransjevis minstelønn gjennom tariffavtaler. Byggbransjen fra ca. 260 kr/t, renholdsbransjen fra ca. 190 kr/t." }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva er overtidssatsen i Norge?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Arbeidsmiljøloven krever minst 40 % overtidstillegg. Mange tariffavtaler gir opptil 100 % på søndager og helligdager." }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva er gjennomsnittlig timelønn i Norge?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ca. 330–360 kr per time basert på SSB-data, tilsvarende en årslønn på ca. 597 000 kr." }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva betyr 100 % stilling i timer?",
+      "acceptedAnswer": { "@type": "Answer", "text": "En 100 % stilling i Norge er normalt 37,5 timer per uke. Med 47 arbeidsuker gir det ca. 1 762,5 arbeidstimer per år." }
+    }
+  ]
+}
+</script>
+</body>
+</html>
