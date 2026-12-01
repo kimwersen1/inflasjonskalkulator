@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sparekalkulator 2026 – Beregn sparing med rente</title>
+<meta name="description" content="Beregn hva sparepengene dine vokser til med rente på høyrentekonto, BSU eller sparefond. Gratis sparekalkulator for 2026 med rentes rente og månedlig sparing.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/sparekalkulator">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sparekalkulator 2026 – Beregn sparing med rente">
+<meta property="og:description" content="Se hva sparepengene dine vokser til med rente, rentes rente og månedlig sparing. Gratis og enkel sparekalkulator.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/sparekalkulator">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Sparekalkulator","url":"https://inflasjonskalkulator.no/sparekalkulator","description":"Beregn hva sparepengene dine vokser til med rente, rentes rente og månedlig sparing på høyrentekonto, BSU eller annen sparekonto.","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"},"datePublished":"2026-12-01"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er rentes rente?","acceptedAnswer":{"@type":"Answer","text":"Rentes rente betyr at renteinntektene dine også gir rente neste år. 100 000 kr med 4% rente gir 4 000 kr i rente første år. Andre år tjener du rente på 104 000 kr — ikke bare de opprinnelige 100 000. Over tid gir dette betydelig vekst, spesielt ved lange spareperioder."}},{"@type":"Question","name":"Hva er beste sparerente i 2026?","acceptedAnswer":{"@type":"Answer","text":"Høyrentekonto hos nettbanker (Instabank, Komplett Bank, Nordax Bank, Bank Norwegian m.fl.) tilbyr ofte de høyeste rentene. I 2026 ligger beste sparerenter typisk på 3–5% per år. BSU gir 10% skattefradrag i tillegg til rente — svært gunstig for unge under 34 år. Se vår oversikt over beste sparekonto for oppdaterte renter."}},{"@type":"Question","name":"Beskattes sparerenter?","acceptedAnswer":{"@type":"Answer","text":"Ja, renteinntekter på bankinnskudd beskattes som kapitalinntekt med 22% skatt. Beløp under 10 000 kr per år er skattefritt (skjermingsfradrag). BSU er et unntak — der får du i stedet 10% skattefradrag på innskuddet, opptil 5 000 kr i fradrag per år."}},{"@type":"Question","name":"Hva er BSU?","acceptedAnswer":{"@type":"Answer","text":"BSU (Boligsparing for Ungdom) er en særlig gunstig sparekonto for unge under 34 år som sparer til bolig. Du får 10% skattefradrag på innskudd (maks 27 500 kr per år, maks 300 000 kr totalt). BSU-pengene er øremerket boligkjøp. Etter 34 år kan du ikke lenger sette inn penger, men pengene kan stå til boligkjøpet."}},{"@type":"Question","name":"Hva er forskjellen mellom nominell og effektiv rente?","acceptedAnswer":{"@type":"Answer","text":"Nominell rente er den oppgitte årsrenten. Effektiv rente tar hensyn til hvor ofte renten godskrives (månedlig, kvartalsvis eller årlig). Godskrives renten månedlig, er effektiv rente litt høyere enn nominell rente på grunn av rentes rente innen året. Kalkulatoren beregner med månedlig rentetilskrivning som standard."}}]}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#1a7a4a;--green-light:#e8f5ee;--green-mid:#2a9d60;--green-dark:#114d2e;
+  --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
+  --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
+nav.topnav{background:var(--green-dark);padding:0.75rem 1.5rem;display:flex;align-items:center;gap:1.5rem}
+nav.topnav a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.9rem;font-weight:500}
+nav.topnav a:hover{color:#fff}
+nav.topnav .logo{font-family:var(--fh);font-weight:800;color:#fff;font-size:1.05rem;margin-right:auto}
+@media(max-width:600px){nav.topnav .hide-sm{display:none}}
+.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(46,160,90,0.25) 0%,transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
+.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,4.5vw,2.6rem);color:#fff;letter-spacing:-0.03em;line-height:1.15;margin-bottom:0.75rem}
+.hero p{color:rgba(255,255,255,0.65);font-size:1rem;max-width:520px;margin:0 auto}
+.wrap{max-width:800px;margin:0 auto;padding:0 1.5rem}
+.kalk-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);padding:2rem;margin:2rem 0;box-shadow:0 2px 8px rgba(0,0,0,0.05)}
+.kalk-card h2{font-family:var(--fh);font-weight:700;font-size:1.2rem;color:var(--green-dark);margin-bottom:1.5rem}
+.kalk-label{font-size:0.85rem;font-weight:600;color:var(--text-muted);margin-bottom:0.3rem;display:block}
+.kalk-input,.kalk-select{width:100%;padding:0.65rem 0.9rem;border:1.5px solid var(--border);border-radius:var(--rs);font-size:1rem;font-family:var(--fb);background:#fafaf8;color:var(--text);margin-bottom:1rem}
+.kalk-input:focus,.kalk-select:focus{outline:none;border-color:var(--green)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:500px){.grid2{grid-template-columns:1fr}}
+/* HURTIGVALG */
+.hurtig{display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:0.5rem}
+.hurtig button{background:var(--green-light);border:1.5px solid var(--border);border-radius:99px;padding:4px 12px;font-size:0.82rem;font-weight:600;color:var(--green-dark);cursor:pointer;transition:background .15s}
+.hurtig button:hover,.hurtig button.active{background:var(--green);color:#fff;border-color:var(--green)}
+/* SLIDER */
+.slider-wrap{margin-bottom:1rem}
+.slider-row{display:flex;align-items:center;gap:0.75rem}
+.slider-row input[type=range]{flex:1;accent-color:var(--green)}
+.slider-val{font-family:var(--fh);font-weight:700;font-size:1rem;color:var(--green-dark);min-width:60px;text-align:right}
+/* RESULTAT */
+.resultat{background:var(--green-dark);color:#fff;border-radius:var(--r);padding:1.75rem;text-align:center;margin:1.5rem 0}
+.resultat .val{font-family:var(--fh);font-size:2.5rem;font-weight:800;color:#6ee09e;line-height:1}
+.resultat .lbl{color:rgba(255,255,255,0.65);font-size:0.9rem;margin-top:0.4rem}
+.res-row{display:flex;justify-content:center;gap:2rem;margin-top:1.25rem;flex-wrap:wrap}
+.res-mini{text-align:center}
+.res-mini .v{font-family:var(--fh);font-size:1rem;font-weight:700;color:#a7f3d0}
+.res-mini .l{font-size:0.75rem;color:rgba(255,255,255,0.5)}
+/* TABELL */
+.tabell{width:100%;border-collapse:collapse;font-size:0.85rem;background:var(--white);border-radius:var(--r);overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,0.05);margin:1rem 0}
+.tabell th{background:var(--green-dark);color:#fff;font-family:var(--fh);font-weight:700;padding:0.6rem 0.8rem;text-align:left;font-size:0.78rem}
+.tabell td{padding:0.5rem 0.8rem;border-bottom:1px solid var(--border);font-size:0.83rem}
+.tabell tr:last-child td{border-bottom:none}
+.tabell tr:nth-child(even) td{background:#f7f8f5}
+.tabell td.plus{color:var(--green);font-weight:700}
+/* INNHOLD */
+.content{padding:1rem 0 2rem}
+.content h2{font-family:var(--fh);font-weight:700;font-size:1.3rem;color:var(--green-dark);margin:2rem 0 0.6rem;letter-spacing:-0.02em}
+.content p{margin-bottom:1rem;font-size:0.97rem}
+.content ul{margin:0.5rem 0 1rem 1.75rem}
+.content li{margin-bottom:0.4rem;font-size:0.97rem}
+.disclaimer{background:#fffbf0;border:1.5px solid #f0d060;border-radius:var(--rs);padding:0.9rem 1.1rem;font-size:0.85rem;color:#7a6000;margin:1rem 0}
+.faq-list{margin:1rem 0}
+details{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);margin-bottom:0.6rem;overflow:hidden}
+details summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:0.95rem;color:var(--green-dark)}
+details summary::after{content:'▼';font-size:0.7rem;color:var(--text-muted);transition:transform .2s}
+details[open] summary::after{transform:rotate(180deg)}
+details .faq-body{padding:0 1.25rem 1rem;font-size:0.93rem;color:var(--text)}
+.rl{display:flex;flex-wrap:wrap;gap:0.5rem;margin:1rem 0}
+.rl a{background:var(--green-light);color:var(--green-dark);text-decoration:none;font-size:0.85rem;font-weight:600;padding:6px 14px;border-radius:99px;border:1px solid var(--border);transition:background .15s}
+.rl a:hover{background:#d0ead9}
+footer{background:var(--green-dark);color:rgba(255,255,255,0.55);text-align:center;padding:2rem 1.5rem;font-size:0.85rem;margin-top:3rem}
+footer a{color:rgba(255,255,255,0.7);text-decoration:none}
+footer a:hover{color:#fff}
+</style>
+</head>
+<body>
+<nav class="topnav">
+  <span class="logo">💰 inflasjonskalkulator.no</span>
+  <a href="/" class="hide-sm">Hjem</a>
+  <a href="/kalkulatorer" class="hide-sm">Kalkulatorer</a>
+  <a href="/fond-kalkulator" class="hide-sm">Fondskalkulator</a>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-tag">Sparekalkulator</div>
+    <h1>Sparekalkulator</h1>
+    <p>Beregn hva sparepengene dine vokser til med rente, rentes rente og månedlig sparing på høyrentekonto eller BSU.</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="kalk-card">
+    <h2>🏦 Beregn sparingen din</h2>
+    <div class="grid2">
+      <div>
+        <label class="kalk-label">Startbeløp (kr)</label>
+        <input class="kalk-input" type="number" id="startbelop" value="10000" min="0" oninput="beregn()">
+      </div>
+      <div>
+        <label class="kalk-label">Månedlig sparing (kr)</label>
+        <input class="kalk-input" type="number" id="maanedlig" value="1000" min="0" oninput="beregn()">
+      </div>
+    </div>
+
+    <div class="slider-wrap">
+      <label class="kalk-label">Rentesats: <span id="renteLbl">4</span>% per år</label>
+      <div class="hurtig" id="renteHurtig">
+        <button onclick="settRente(2)" data-v="2">2% (lav)</button>
+        <button class="active" onclick="settRente(4)" data-v="4">4% (høyrentekonto)</button>
+        <button onclick="settRente(5)" data-v="5">5% (BSU)</button>
+        <button onclick="settRente(7)" data-v="7">7% (fond)</button>
+      </div>
+      <div class="slider-row">
+        <input type="range" id="renteSlider" min="0.5" max="15" step="0.25" value="4" oninput="sliderRente(this.value)">
+        <span class="slider-val"><span id="renteSliderVal">4</span>%</span>
+      </div>
+    </div>
+
+    <div class="slider-wrap">
+      <label class="kalk-label">Spareperiode: <span id="aarLbl">5</span> år</label>
+      <div class="hurtig" id="aarHurtig">
+        <button onclick="settAar(1)" data-v="1">1 år</button>
+        <button onclick="settAar(3)" data-v="3">3 år</button>
+        <button class="active" onclick="settAar(5)" data-v="5">5 år</button>
+        <button onclick="settAar(10)" data-v="10">10 år</button>
+      </div>
+      <div class="slider-row">
+        <input type="range" id="aarSlider" min="1" max="30" step="1" value="5" oninput="sliderAar(this.value)">
+        <span class="slider-val"><span id="aarSliderVal">5</span> år</span>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div>
+        <label class="kalk-label">Rentegodskriving</label>
+        <select class="kalk-select" id="renteGodsk" onchange="beregn()">
+          <option value="12">Månedlig (vanligst)</option>
+          <option value="4">Kvartalsvis</option>
+          <option value="1">Årlig</option>
+        </select>
+      </div>
+      <div>
+        <label class="kalk-label">Skatt på renteinntekt</label>
+        <select class="kalk-select" id="skatt" onchange="beregn()">
+          <option value="0">Ingen skatt (veiledende)</option>
+          <option value="22">22% kapitalskatt (standard)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="resultat">
+      <div class="val" id="res-total">–</div>
+      <div class="lbl">Estimert sparesaldo</div>
+      <div class="res-row">
+        <div class="res-mini"><div class="v" id="res-innskutt">–</div><div class="l">Totalt innskutt</div></div>
+        <div class="res-mini"><div class="v" id="res-renter">–</div><div class="l">Renteinntekter</div></div>
+        <div class="res-mini"><div class="v" id="res-gang">–</div><div class="l">Vekstfaktor</div></div>
+      </div>
+    </div>
+
+    <h2 style="font-family:var(--fh);font-weight:700;font-size:1rem;color:var(--green-dark);margin:1.5rem 0 0.5rem">Saldoutvikling år for år</h2>
+    <div style="overflow-x:auto">
+      <table class="tabell">
+        <thead><tr><th>År</th><th>Innskutt (kr)</th><th>Saldo (kr)</th><th>Renter (kr)</th></tr></thead>
+        <tbody id="tabellBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="content">
+    <h2>Hva er en sparekalkulator?</h2>
+    <p>En sparekalkulator lar deg se hva sparepengene dine vokser til over tid med en gitt rente. Du legger inn startbeløp, månedlig sparing og rentesats — og kalkulatoren viser den fremtidige saldoen inkludert <strong>rentes rente</strong>-effekten.</p>
+
+    <h2>Rentes rente — pengesparingens supereffekt</h2>
+    <p>Rentes rente betyr at renteinntektene dine også gir rente neste år. 100 000 kr med 4% rente gir 4 000 kr i rente første år. Andre år tjener du rente på 104 000 kr. Over 10 år blir 100 000 kr til nær 149 000 kr — uten månedlig sparing! Legger du til 1 000 kr i måneden, er saldoen over 262 000 kr etter 10 år.</p>
+
+    <h2>Velg riktig sparekonto</h2>
+    <ul>
+      <li><strong>Høyrentekonto:</strong> Nettbanker tilbyr ofte 3–5% rente uten binding. Enkleste valg for de fleste.</li>
+      <li><strong>BSU (under 34 år):</strong> 10% skattefradrag på innskudd. Øremerket boligkjøp. Svært gunstig.</li>
+      <li><strong>Aksjefond / indeksfond:</strong> Historisk 7–10% avkastning, men med risiko. Passer for 10+ år.</li>
+      <li><strong>Vanlig brukskonto:</strong> Nær null rente — dårlig valg for sparing.</li>
+    </ul>
+
+    <h2>Beskatning av sparerenter</h2>
+    <p>Renteinntekter fra bankkonto beskattes med 22% skatt (kapitalinntektskatt). Du kan velge å inkludere skatteeffekten i kalkulatoren. BSU er unntatt: der får du 10% skattefradrag på innskuddet i stedet.</p>
+
+    <div class="disclaimer">ℹ️ Kalkulatoren er kun til illustrasjon. Faktiske rentesatser endres over tid. Velg alltid «inkluder skatt» for et realistisk bilde av renteinntektene etter skatt.</div>
+  </div>
+
+  <section>
+    <h2 style="font-family:var(--fh);font-weight:700;font-size:1.3rem;color:var(--green-dark);margin:1.5rem 0 0.75rem">Vanlige spørsmål om sparing</h2>
+    <div class="faq-list">
+      <details><summary>Hva er rentes rente?</summary><div class="faq-body">Rentes rente betyr at renteinntektene dine også gir rente neste år. 100 000 kr med 4% rente gir 4 000 kr i rente første år. Andre år tjener du rente på 104 000 kr — ikke bare de opprinnelige 100 000. Over tid gir dette betydelig vekst, spesielt ved lange spareperioder.</div></details>
+      <details><summary>Hva er beste sparerente i 2026?</summary><div class="faq-body">Høyrentekonto hos nettbanker (Instabank, Komplett Bank, Nordax Bank, Bank Norwegian m.fl.) tilbyr ofte de høyeste rentene. I 2026 ligger beste sparerenter typisk på 3–5% per år. BSU gir 10% skattefradrag i tillegg til rente — svært gunstig for unge under 34 år. Se vår oversikt over beste sparekonto for oppdaterte renter.</div></details>
+      <details><summary>Beskattes sparerenter?</summary><div class="faq-body">Ja, renteinntekter på bankinnskudd beskattes som kapitalinntekt med 22% skatt. BSU er et unntak — der får du i stedet 10% skattefradrag på innskuddet, opptil 5 000 kr i fradrag per år.</div></details>
+      <details><summary>Hva er BSU?</summary><div class="faq-body">BSU (Boligsparing for Ungdom) er en særlig gunstig sparekonto for unge under 34 år som sparer til bolig. Du får 10% skattefradrag på innskudd (maks 27 500 kr per år, maks 300 000 kr totalt). BSU-pengene er øremerket boligkjøp.</div></details>
+      <details><summary>Hva er forskjellen mellom nominell og effektiv rente?</summary><div class="faq-body">Nominell rente er den oppgitte årsrenten. Effektiv rente tar hensyn til hvor ofte renten godskrives (månedlig, kvartalsvis eller årlig). Godskrives renten månedlig, er effektiv rente litt høyere enn nominell rente på grunn av rentes rente innen året.</div></details>
+    </div>
+  </section>
+
+  <section>
+    <h2 style="font-family:var(--fh);font-weight:700;font-size:1.1rem;color:var(--green-dark);margin:2rem 0 0.5rem">Relaterte kalkulatorer</h2>
+    <div class="rl">
+      <a href="/fond-kalkulator">📈 Fond kalkulator</a>
+      <a href="/renters-rente-kalkulator">🔄 Renters rente kalkulator</a>
+      <a href="/boligverdi-kalkulator">🏠 Boligverdi kalkulator</a>
+      <a href="/artikler/beste-sparekonto-2026">💰 Beste sparekonto 2026</a>
+      <a href="/kalkulatorer">📋 Alle kalkulatorer</a>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <p>inflasjonskalkulator.no &nbsp;·&nbsp; <a href="/personvern">Personvern</a> &nbsp;·&nbsp; Kun til informasjon – ikke finansiell rådgivning</p>
+</footer>
+
+<script>
+function fmt(n){return new Intl.NumberFormat('no-NO',{maximumFractionDigits:0}).format(Math.round(n));}
+
+function sliderRente(v){
+  document.getElementById('renteLbl').textContent=v;
+  document.getElementById('renteSliderVal').textContent=v;
+  document.querySelectorAll('#renteHurtig button').forEach(b=>{
+    b.classList.toggle('active', parseFloat(b.dataset.v)===parseFloat(v));
+  });
+  beregn();
+}
+function settRente(v){
+  document.getElementById('renteSlider').value=v;
+  sliderRente(v);
+}
+function sliderAar(v){
+  document.getElementById('aarLbl').textContent=v;
+  document.getElementById('aarSliderVal').textContent=v;
+  document.querySelectorAll('#aarHurtig button').forEach(b=>{
+    b.classList.toggle('active', parseInt(b.dataset.v)===parseInt(v));
+  });
+  beregn();
+}
+function settAar(v){
+  document.getElementById('aarSlider').value=v;
+  sliderAar(v);
+}
+
+function beregn(){
+  const start = parseFloat(document.getElementById('startbelop').value)||0;
+  const maanedlig = parseFloat(document.getElementById('maanedlig').value)||0;
+  const renteAar = parseFloat(document.getElementById('renteSlider').value)||4;
+  const aar = parseInt(document.getElementById('aarSlider').value)||5;
+  const godsk = parseInt(document.getElementById('renteGodsk').value)||12;
+  const skattPct = parseFloat(document.getElementById('skatt').value)||0;
+
+  // Netto rente etter skatt
+  const nettoAarRente = renteAar * (1 - skattPct / 100);
+  const rPeriode = nettoAarRente / 100 / godsk;
+  const maanederPerPeriode = 12 / godsk;
+
+  const tbody = document.getElementById('tabellBody');
+  tbody.innerHTML = '';
+
+  let saldo = start;
+  let totalInnskutt = start;
+  let totalRenter = 0;
+
+  for(let y = 1; y <= aar; y++){
+    const perioderIAar = godsk;
+    for(let p = 0; p < perioderIAar; p++){
+      // Månedlig sparing (legges til i begynnelsen av hver periode)
+      saldo += maanedlig * maanederPerPeriode;
+      totalInnskutt += maanedlig * maanederPerPeriode;
+      const rente = saldo * rPeriode;
+      saldo += rente;
+      totalRenter += rente;
+    }
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td>${y}</td><td>${fmt(totalInnskutt)} kr</td><td><strong>${fmt(saldo)} kr</strong></td><td class="plus">+${fmt(totalRenter)} kr</td>`;
+    tbody.appendChild(tr);
+  }
+
+  document.getElementById('res-total').textContent = fmt(saldo) + ' kr';
+  document.getElementById('res-innskutt').textContent = fmt(totalInnskutt) + ' kr';
+  document.getElementById('res-renter').textContent = '+' + fmt(totalRenter) + ' kr';
+  const gang = saldo / (totalInnskutt || 1);
+  document.getElementById('res-gang').textContent = gang.toFixed(2) + '×';
+}
+
+beregn();
+</script>
+</body>
+</html>
