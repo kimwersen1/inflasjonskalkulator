@@ -3,29 +3,528 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Promillekalkulator – Beregn promille og promillegrense 2026</title>
-<meta name="description" content="Beregn promille basert på vekt, kjønn og antall drikkenheter. Se når du er edru nok til å kjøre. Gratis og presis.">
-<link rel="canonical" href="https://inflasjonskalkulator.no/promille-kalkulator">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Promillekalkulator – Beregn promille og promillegrense 2026">
-<meta property="og:description" content="Beregn promille basert på vekt, kjønn og antall drikkenheter. Se når du er edru nok til å kjøre.">
+<meta property="og:title" content="Promillekalkulator 2026 – beregn promille og alkohol">
+<meta property="og:description" content="Beregn promille etter alkoholinntak. Se hvor lang tid det tar å bli edru og om du kan kjøre. Gratis promillekalkulator.">
 <meta property="og:url" content="https://inflasjonskalkulator.no/promille-kalkulator">
-<meta property="og:image" content="https://inflasjonskalkulator.no/og-index.svg">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
 <meta property="og:locale" content="nb_NO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Promillekalkulator 2026 – beregn promille og alkohol">
+<meta name="twitter:description" content="Beregn promille etter alkoholinntak. Se hvor lang tid det tar å bli edru og om du kan kjøre.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/promille-kalkulator">
+<title>Promillekalkulator 2026 – beregn promille nøyaktig</title>
+<meta name="description" content="Beregn promille etter alkoholinntak basert på vekt, kjønn og antall drikkevarer. Se når du er under grensen for å kjøre. Gratis og presis promillekalkulator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --green: #1a7a4a;
+    --green-light: #e8f5ee;
+    --green-mid: #2a9d60;
+    --green-dark: #114d2e;
+    --red: #c0392b;
+    --red-light: #fdf0ee;
+    --amber: #d35400;
+    --amber-light: #fef5ec;
+    --text: #1a1a1a;
+    --text-muted: #5a6472;
+    --bg: #f7f8f5;
+    --white: #ffffff;
+    --border: #dde3d8;
+    --card-shadow: 0 1px 3px rgba(0,0,0,0.07);
+    --font-head: 'Syne', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+  body { font-family: var(--font-body); background: var(--bg); color: var(--text); line-height: 1.6; }
+  a { color: var(--green); }
+  nav { background: var(--white); border-bottom: 1px solid var(--border); }
+  .nav-inner { max-width: 900px; margin: 0 auto; padding: 0 1.25rem; height: 56px; display: flex; align-items: center; gap: 1.5rem; }
+  .nav-logo { font-family: var(--font-head); font-weight: 800; font-size: 1.1rem; color: var(--green-dark); text-decoration: none; }
+  .nav-links { display: flex; gap: 1.25rem; list-style: none; }
+  .nav-links a { font-size: .85rem; font-weight: 500; color: var(--text-muted); text-decoration: none; }
+  .nav-links a:hover { color: var(--green); }
+  main { max-width: 900px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-family: var(--font-head); font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; color: var(--green-dark); margin-bottom: .5rem; }
+  .subtitle { color: var(--text-muted); font-size: 1rem; margin-bottom: 2rem; }
+
+  /* Warning banner */
+  .disclaimer-banner {
+    background: #fff3cd;
+    border: 1px solid #ffc107;
+    border-radius: var(--radius-sm);
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.5rem;
+    font-size: .9rem;
+    color: #856404;
+    display: flex;
+    gap: .75rem;
+    align-items: flex-start;
+  }
+  .disclaimer-banner .icon { font-size: 1.2rem; flex-shrink: 0; }
+
+  /* Calculator card */
+  .calc-card { background: var(--white); border-radius: var(--radius); border: 1px solid var(--border); padding: 1.75rem; box-shadow: var(--card-shadow); margin-bottom: 1.5rem; }
+  .calc-card h2 { font-family: var(--font-head); font-size: 1.1rem; font-weight: 700; margin-bottom: 1.25rem; color: var(--green-dark); }
+
+  /* Form grid */
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.25rem; }
+  @media(max-width: 540px) { .form-grid { grid-template-columns: 1fr; } }
+  .field label { display: block; font-size: .85rem; font-weight: 500; color: var(--text-muted); margin-bottom: .35rem; }
+  .field input, .field select {
+    width: 100%; padding: .6rem .9rem;
+    border: 1.5px solid var(--border); border-radius: var(--radius-sm);
+    font-family: var(--font-body); font-size: 1rem;
+    background: var(--white); color: var(--text);
+    transition: border-color .15s;
+  }
+  .field input:focus, .field select:focus { outline: none; border-color: var(--green); }
+
+  /* Drinks section */
+  .drinks-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: .75rem; }
+  .drinks-header h3 { font-family: var(--font-head); font-weight: 700; font-size: 1rem; }
+  .btn-add { background: var(--green-light); color: var(--green-dark); border: 1.5px solid var(--green); padding: .4rem .9rem; border-radius: 6px; cursor: pointer; font-size: .85rem; font-weight: 600; }
+  .btn-add:hover { background: var(--green); color: white; }
+
+  .drink-row { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: .6rem; align-items: end; margin-bottom: .6rem; }
+  @media(max-width: 540px) { .drink-row { grid-template-columns: 1fr 1fr; } }
+  .drink-row label { font-size: .8rem; font-weight: 500; color: var(--text-muted); }
+  .drink-row input, .drink-row select {
+    width: 100%; padding: .5rem .75rem;
+    border: 1.5px solid var(--border); border-radius: var(--radius-sm);
+    font-family: var(--font-body); font-size: .95rem;
+    background: var(--white); color: var(--text);
+  }
+  .drink-row input:focus, .drink-row select:focus { outline: none; border-color: var(--green); }
+  .btn-rm { background: var(--red-light); color: var(--red); border: none; border-radius: 6px; padding: .5rem .75rem; cursor: pointer; font-size: 1rem; }
+  .btn-rm:hover { background: var(--red); color: white; }
+
+  /* Quick drink presets */
+  .quick-drinks { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.25rem; }
+  .quick-drink { background: var(--bg); border: 1.5px solid var(--border); color: var(--text-muted); padding: .35rem .8rem; border-radius: 6px; cursor: pointer; font-size: .8rem; font-weight: 500; }
+  .quick-drink:hover { border-color: var(--green); color: var(--green); background: var(--green-light); }
+
+  /* Time settings */
+  .tid-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem; margin-bottom: 1.25rem; }
+  @media(max-width: 540px) { .tid-row { grid-template-columns: 1fr; } }
+
+  /* Result */
+  .result-box { border-radius: var(--radius-sm); padding: 1.25rem 1.5rem; margin-top: 1.5rem; }
+  .result-box.green { background: var(--green-light); border: 1.5px solid var(--green); }
+  .result-box.amber { background: var(--amber-light); border: 1.5px solid var(--amber); }
+  .result-box.red { background: var(--red-light); border: 1.5px solid var(--red); }
+  .result-promille { font-family: var(--font-head); font-size: 2.4rem; font-weight: 800; }
+  .result-box.green .result-promille { color: var(--green-dark); }
+  .result-box.amber .result-promille { color: var(--amber); }
+  .result-box.red .result-promille { color: var(--red); }
+  .result-label { font-size: .9rem; color: var(--text-muted); margin-bottom: .75rem; }
+  .result-status { font-weight: 600; font-size: 1rem; margin-bottom: .5rem; }
+  .result-box.green .result-status { color: var(--green-dark); }
+  .result-box.amber .result-status { color: var(--amber); }
+  .result-box.red .result-status { color: var(--red); }
+  .result-extra { font-size: .9rem; color: var(--text-muted); }
+
+  /* Timeline */
+  .timeline-box { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 1rem 1.25rem; margin-top: 1rem; }
+  .timeline-box h4 { font-family: var(--font-head); font-weight: 700; font-size: .95rem; margin-bottom: .75rem; }
+  .timeline-row { display: flex; justify-content: space-between; align-items: center; padding: .4rem 0; border-bottom: 1px solid var(--border); font-size: .9rem; }
+  .timeline-row:last-child { border-bottom: none; }
+  .tl-time { font-weight: 600; }
+  .tl-val { color: var(--text-muted); }
+  .tl-status { font-size: .8rem; padding: .2rem .6rem; border-radius: 20px; }
+  .tl-status.ok { background: var(--green-light); color: var(--green-dark); }
+  .tl-status.warn { background: var(--amber-light); color: var(--amber); }
+  .tl-status.bad { background: var(--red-light); color: var(--red); }
+
+  /* Content sections */
+  .content-section { margin-top: 2.5rem; }
+  .content-section h2 { font-family: var(--font-head); font-size: 1.3rem; font-weight: 700; margin-bottom: 1rem; color: var(--green-dark); }
+  .content-section h3 { font-family: var(--font-head); font-size: 1.05rem; font-weight: 700; margin: 1.25rem 0 .6rem; color: var(--text); }
+  .content-section p { color: var(--text-muted); font-size: .95rem; margin-bottom: .9rem; line-height: 1.7; }
+  .content-section ul { color: var(--text-muted); font-size: .95rem; padding-left: 1.25rem; margin-bottom: .9rem; }
+  .content-section ul li { margin-bottom: .3rem; }
+
+  /* Info table */
+  .info-table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 1rem 0; }
+  .info-table th { background: var(--green-light); color: var(--green-dark); font-family: var(--font-head); font-weight: 700; text-align: left; padding: .6rem .9rem; }
+  .info-table td { padding: .55rem .9rem; border-bottom: 1px solid var(--border); }
+  .info-table tr:last-child td { border-bottom: none; }
+  .info-table tr:nth-child(even) td { background: var(--bg); }
+
+  /* FAQ */
+  .faq { margin-top: 2.5rem; }
+  .faq h2 { font-family: var(--font-head); font-size: 1.3rem; font-weight: 700; margin-bottom: 1.25rem; color: var(--green-dark); }
+  details { border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: .6rem; background: var(--white); }
+  summary { padding: 1rem 1.25rem; cursor: pointer; font-weight: 600; font-size: .95rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: '+'; font-size: 1.2rem; color: var(--green); }
+  details[open] summary::after { content: '−'; }
+  details[open] .faq-body { padding: 0 1.25rem 1rem; color: var(--text-muted); font-size: .92rem; line-height: 1.7; }
+
+  /* Related links */
+  .rl { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+  .rl h3 { font-family: var(--font-head); font-weight: 700; margin-bottom: .75rem; }
+  .rl a { display: inline-block; background: var(--green-light); color: var(--green-dark); padding: .35rem .9rem; border-radius: 20px; font-size: .85rem; font-weight: 500; text-decoration: none; margin: .25rem; }
+  .rl a:hover { background: var(--green); color: white; }
+
+  footer { background: var(--green-dark); color: rgba(255,255,255,.7); text-align: center; padding: 2rem 1rem; font-size: .85rem; margin-top: 4rem; }
+  footer a { color: rgba(255,255,255,.85); }
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">inflasjonskalkulator.no</a>
+    <ul class="nav-links">
+      <li><a href="/">Hjem</a></li>
+      <li><a href="/kalkulatorer">Kalkulatorer</a></li>
+    </ul>
+  </div>
+</nav>
+<main>
+  <h1>Promillekalkulator</h1>
+  <p class="subtitle">Beregn promille basert på alkoholinntak, vekt og kjønn – se når du er edru nok til å kjøre.</p>
+
+  <div class="disclaimer-banner">
+    <span class="icon">⚠️</span>
+    <span><strong>Kun veiledende.</strong> Promillekalkulator gir estimater basert på gjennomsnittsformler. Individuelle faktorer som trøtthet, medikamenter og mageinnhold påvirker faktisk promille. Kjør aldri med over 0,2‰ – eller 0 ‰ for nyutstedte førerkort (under 2 år). Resultatene er ikke juridisk bindende.</span>
+  </div>
+
+  <div class="calc-card">
+    <h2>Din informasjon</h2>
+    <div class="form-grid">
+      <div class="field">
+        <label for="vekt">Kroppsvekt (kg)</label>
+        <input type="number" id="vekt" value="75" min="30" max="200" step="1">
+      </div>
+      <div class="field">
+        <label for="kjonn">Kjønn</label>
+        <select id="kjonn">
+          <option value="mann">Mann</option>
+          <option value="kvinne">Kvinne</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="drinks-header">
+      <h3>Hva har du drukket?</h3>
+      <button class="btn-add" onclick="leggTilDrikke()">+ Legg til drikke</button>
+    </div>
+    <div class="quick-drinks">
+      <span class="quick-drink" onclick="hurtigDrikke('Øl (0,5L)', 0.5, 4.7)">🍺 Øl 0,5L</span>
+      <span class="quick-drink" onclick="hurtigDrikke('Øl (0,33L)', 0.33, 4.7)">🍺 Øl 0,33L</span>
+      <span class="quick-drink" onclick="hurtigDrikke('Hvitvin (1 glass)', 0.15, 12.5)">🥂 Hvitvin</span>
+      <span class="quick-drink" onclick="hurtigDrikke('Rødvin (1 glass)', 0.15, 13.5)">🍷 Rødvin</span>
+      <span class="quick-drink" onclick="hurtigDrikke('Vin (flaske)', 0.75, 13)">🍾 Hel flaske vin</span>
+      <span class="quick-drink" onclick="hurtigDrikke('Shots (4 cl)', 0.04, 40)">🥃 Shot (4 cl)</span>
+      <span class="quick-drink" onclick="hurtigDrikke('Cider (0,5L)', 0.5, 4.5)">🍹 Cider</span>
+      <span class="quick-drink" onclick="hurtigDrikke('Kveldsøl (0,5L)', 0.5, 6.5)">🍺 Sterk øl</span>
+    </div>
+    <div id="drikke-liste"></div>
+
+    <div class="tid-row">
+      <div class="field">
+        <label for="starttid">Starttid (første drikke)</label>
+        <input type="time" id="starttid" value="20:00">
+      </div>
+      <div class="field">
+        <label for="beregntid">Beregn promille kl.</label>
+        <input type="time" id="beregntid" value="23:00">
+      </div>
+    </div>
+
+    <div id="resultat"></div>
+    <div id="timeline-boks"></div>
+  </div>
+
+  <div class="content-section">
+    <h2>Slik fungerer promilleberegningen</h2>
+    <p>Promillekalkulator bruker den anerkjente <strong>Widmark-formelen</strong>, som beregner blodalkohol basert på mengde alkohol konsumert, kroppsvekt og en fordeling­sfaktor som varierer mellom kjønn:</p>
+    <ul>
+      <li><strong>Menn:</strong> Fordelingsfaktor (r) = 0,70</li>
+      <li><strong>Kvinner:</strong> Fordelingsfaktor (r) = 0,60</li>
+    </ul>
+    <p>Kroppen bryter ned alkohol med ca. <strong>0,15 ‰ per time</strong> (0,10–0,20 ‰ varierer per person). Dette kalles eliminasjonshastigheten og er den viktigste faktoren for når du er edru igjen.</p>
+    <h3>Widmark-formelen</h3>
+    <p><em>Promille = (alkohol i gram) ÷ (vekt × r) − (nedbrytning × timer)</em></p>
+    <p>Alkohol i gram = volum (liter) × styrke (%) × 0,789 (alkoholens densitet)</p>
+
+    <h2 style="margin-top:2rem;">Promillegrenser i Norge</h2>
+    <table class="info-table">
+      <thead>
+        <tr><th>Promille (‰)</th><th>Status</th><th>Konsekvens</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>0,00–0,19 ‰</td><td>✅ Lovlig å kjøre</td><td>Under grensen – men promillekalkulator anbefaler alltid 0,0 ‰</td></tr>
+        <tr><td>0,20–0,49 ‰</td><td>⚠️ Bot</td><td>Administrativ reaksjon, prikker i førerkortet</td></tr>
+        <tr><td>0,50–0,79 ‰</td><td>🚫 Straffbart</td><td>Bot + betinget tap av førerkortet</td></tr>
+        <tr><td>0,80–1,19 ‰</td><td>🚫 Straffbart</td><td>Bot + ubetinget tap av førerkortet (inntil 1 år)</td></tr>
+        <tr><td>1,20 ‰ og over</td><td>🚫 Alvorlig</td><td>Fengsel opptil 1 år + tap av førerkortet (inntil 3 år)</td></tr>
+      </tbody>
+    </table>
+    <p><strong>Merk:</strong> For nyutstedte førerkort (under 2 år), motorsykkel over 25 kW, og yrkessjåfører gjelder 0,0 ‰ som grense.</p>
+
+    <h2 style="margin-top:2rem;">Typiske alkoholinnhold</h2>
+    <table class="info-table">
+      <thead>
+        <tr><th>Drikke</th><th>Volum</th><th>Alkohol %</th><th>Alkohol (gram)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Pils / lettøl</td><td>0,33 L</td><td>4,5–4,7 %</td><td>ca. 12 g</td></tr>
+        <tr><td>Pils (stor flaske)</td><td>0,50 L</td><td>4,5–4,7 %</td><td>ca. 18 g</td></tr>
+        <tr><td>Hvitvin (glass)</td><td>0,15 L</td><td>12–12,5 %</td><td>ca. 14 g</td></tr>
+        <tr><td>Rødvin (glass)</td><td>0,15 L</td><td>13–14 %</td><td>ca. 15 g</td></tr>
+        <tr><td>Vin (flaske)</td><td>0,75 L</td><td>12–13 %</td><td>ca. 71 g</td></tr>
+        <tr><td>Shot / brennevin</td><td>0,04 L</td><td>40 %</td><td>ca. 13 g</td></tr>
+        <tr><td>Cider</td><td>0,33 L</td><td>4,5 %</td><td>ca. 12 g</td></tr>
+        <tr><td>Rusbrus / sider</td><td>0,33 L</td><td>4–5 %</td><td>ca. 11 g</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="faq">
+    <h2>Ofte stilte spørsmål om promille</h2>
+    <details>
+      <summary>Hva er promillegrensen i Norge?</summary>
+      <div class="faq-body">Promillegrensen for bilkjøring i Norge er <strong>0,2 ‰</strong> (promille). For nyutstedte førerkort (under 2 år fra utstedelse), motorsykkel over 25 kW og yrkessjåfører er grensen <strong>0,0 ‰</strong>. Overstiger du 0,2 ‰, risikerer du bot og prikker. Over 0,5 ‰ er det straffbart og kan føre til tap av førerkortet.</div>
+    </details>
+    <details>
+      <summary>Hvor lenge tar det å bli edru?</summary>
+      <div class="faq-body">Kroppen bryter ned alkohol med ca. <strong>0,10–0,15 ‰ per time</strong> for en gjennomsnittsperson. Eksempel: Drikker du 3 enheter som gir 1,2 ‰ promille, tar det ca. 8–10 timer å bli edru (under 0,2 ‰). Søvn påvirker ikke nedbrytningshastigheten – kroppen jobber like raskt enten du sover eller er våken.</div>
+    </details>
+    <details>
+      <summary>Påvirker mat promillen?</summary>
+      <div class="faq-body">Ja. Et fullt magesekk forsinker opptaket av alkohol og gjør at topp-promillen kommer seinere og er noe lavere. Men mat <em>fjerner ikke</em> alkohol fra blodet – det bremser bare opptaket. Kroppen bryter fremdeles ned samme mengde alkohol over tid.</div>
+    </details>
+    <details>
+      <summary>Er kaffe eller vann effektivt mot promille?</summary>
+      <div class="faq-body">Nei. Kaffe, vann, energidrikk og andre tiltak påvirker ikke kroppens evne til å bryte ned alkohol. Eneste som hjelper er <strong>tid</strong>. Kaffe kan gjøre deg mer våken, men promillen er den samme.</div>
+    </details>
+    <details>
+      <summary>Kan du sjekke promille selv?</summary>
+      <div class="faq-body">En promillekalkulator gir et estimat, men er ikke like nøyaktig som en godkjent alkometer. Politiet bruker godkjente alkometere og blodprøver som er juridisk bindende. Bruk alltid promillekalkulator som et veiledende verktøy – aldri som bekreftelse på at det er trygt å kjøre.</div>
+    </details>
+    <details>
+      <summary>Hva er Widmark-formelen?</summary>
+      <div class="faq-body">Widmark-formelen er en matematisk modell utviklet av den svenske legen Erik Widmark på 1920-tallet. Den beregner blodalkohol basert på: mengde ren alkohol i gram, personens vekt, og en kjønnsspesifikk fordelingsfaktor (menn: 0,70 / kvinner: 0,60). Formelen er fortsatt standard i rettsmedisinske beregninger verden over.</div>
+    </details>
+    <details>
+      <summary>Hvor mye alkohol kan du drikke og likevel kjøre?</summary>
+      <div class="faq-body">Det er vanskelig å gi et generelt svar, da det avhenger av vekt, kjønn og nedbrytningshastighet. Som tommelfingerregel: for en mann på 80 kg tilsvarer 1 middels glass vin eller 1 stor øl ca. 0,3–0,4 ‰ like etter inntak. Bruk promillekalkulator til å beregne din situasjon – og alltid vent til promillen er under 0,2 ‰ (eller 0,0 ‰ ved nytt kort).</div>
+    </details>
+    <details>
+      <summary>Hva er "en enhet alkohol"?</summary>
+      <div class="faq-body">En alkoholenhet = ca. 12–13 gram ren alkohol. Det tilsvarer omtrent: 1 pils (0,33 L, 4,5 %), 1 glass vin (0,12–0,15 L, 12 %), eller 1 shot (0,04 L, 40 %). Helsedirektoratet anbefaler maks 14 enheter per uke for menn og 7 for kvinner, med minst 2 alkoholfrie dager i uken.</div>
+    </details>
+  </div>
+
+  <div class="rl">
+    <h3>Relaterte kalkulatorer</h3>
+    <a href="/bmi-kalkulator">BMI-kalkulator</a>
+    <a href="/kalori-kalkulator">Kalorikalulator</a>
+    <a href="/sparekalkulator">Sparekalkulator</a>
+    <a href="/kalkulatorer">Alle kalkulatorer →</a>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 inflasjonskalkulator.no &nbsp;|&nbsp; <a href="/">Hjem</a> &nbsp;|&nbsp; <a href="/kalkulatorer">Kalkulatorer</a></p>
+  <p style="margin-top:.5rem;font-size:.8rem;opacity:.7;">Kun til informasjonsformål. Kjør aldri etter å ha drukket alkohol.</p>
+</footer>
+
+<script>
+// Drikkeliste
+let drikker = [];
+let neste_id = 0;
+
+const DRIKKETYPE = [
+  {navn:'Pils (0,33 L)', liter:0.33, pst:4.7},
+  {navn:'Pils (0,5 L)',  liter:0.5,  pst:4.7},
+  {navn:'Hvitvin (glass)', liter:0.15, pst:12.5},
+  {navn:'Rødvin (glass)', liter:0.15, pst:13.5},
+  {navn:'Vin (flaske)',  liter:0.75, pst:13},
+  {navn:'Shot (4 cl)',   liter:0.04, pst:40},
+  {navn:'Cider (0,5 L)',liter:0.5,  pst:4.5},
+  {navn:'Sterk øl (0,5 L)',liter:0.5,pst:6.5},
+  {navn:'Rusbrus',      liter:0.33, pst:4.5},
+  {navn:'Egendefinert', liter:0.33, pst:5},
+];
+
+function leggTilDrikke(navn, liter, pst) {
+  const id = neste_id++;
+  drikker.push({id, navn: navn||'Pils (0,5 L)', liter: liter||0.5, pst: pst||4.7});
+  renderDrikker();
+}
+
+function hurtigDrikke(navn, liter, pst) {
+  leggTilDrikke(navn, liter, pst);
+}
+
+function fjernDrikke(id) {
+  drikker = drikker.filter(d => d.id !== id);
+  renderDrikker();
+}
+
+function oppdaterDrikke(id, felt, verdi) {
+  const d = drikker.find(d => d.id === id);
+  if (!d) return;
+  if (felt === 'type') {
+    const t = DRIKKETYPE[+verdi];
+    if (t) { d.navn = t.navn; d.liter = t.liter; d.pst = t.pst; }
+  } else {
+    d[felt] = parseFloat(verdi) || 0;
+  }
+  renderDrikker();
+}
+
+function renderDrikker() {
+  const el = document.getElementById('drikke-liste');
+  if (drikker.length === 0) {
+    el.innerHTML = '<p style="color:var(--text-muted);font-size:.9rem;margin-bottom:.75rem;">Legg til drikker ovenfor, eller bruk hurtigvalg.</p>';
+    beregnPromille();
+    return;
+  }
+  el.innerHTML = drikker.map((d, idx) => `
+    <div class="drink-row" id="drikke-${d.id}">
+      <div>
+        ${idx === 0 ? '<label>Type</label>' : ''}
+        <select onchange="oppdaterDrikke(${d.id},'type',this.value)">
+          ${DRIKKETYPE.map((t,i) => `<option value="${i}" ${t.navn===d.navn?'selected':''}>${t.navn}</option>`).join('')}
+        </select>
+      </div>
+      <div>
+        ${idx === 0 ? '<label>Volum (liter)</label>' : ''}
+        <input type="number" value="${d.liter}" step="0.05" min="0.01" max="3" onchange="oppdaterDrikke(${d.id},'liter',this.value)" oninput="oppdaterDrikke(${d.id},'liter',this.value)">
+      </div>
+      <div>
+        ${idx === 0 ? '<label>Alkohol %</label>' : ''}
+        <input type="number" value="${d.pst}" step="0.1" min="0.1" max="96" onchange="oppdaterDrikke(${d.id},'pst',this.value)" oninput="oppdaterDrikke(${d.id},'pst',this.value)">
+      </div>
+      <div>
+        ${idx === 0 ? '<label>&nbsp;</label>' : ''}
+        <button class="btn-rm" onclick="fjernDrikke(${d.id})" title="Fjern">×</button>
+      </div>
+    </div>
+  `).join('');
+  beregnPromille();
+}
+
+// Widmark-formelen
+function beregnPromille() {
+  const vekt = parseFloat(document.getElementById('vekt').value) || 75;
+  const kjonn = document.getElementById('kjonn').value;
+  const r = kjonn === 'mann' ? 0.70 : 0.60;
+  const eliminasjon = 0.15; // ‰ per time
+
+  // Tidsdiff
+  const starttid = document.getElementById('starttid').value || '20:00';
+  const beregntid = document.getElementById('beregntid').value || '23:00';
+  const [sh, sm] = starttid.split(':').map(Number);
+  const [bh, bm] = beregntid.split(':').map(Number);
+  let timer = (bh * 60 + bm - (sh * 60 + sm)) / 60;
+  if (timer < 0) timer += 24; // neste dag
+
+  // Totalt alkohol gram
+  let totalAlkGram = 0;
+  for (const d of drikker) {
+    totalAlkGram += d.liter * (d.pst / 100) * 789; // 789 g/L
+  }
+
+  // Widmark
+  const toppPromille = totalAlkGram / (vekt * r);
+  const beregnPromilleVal = Math.max(0, toppPromille - eliminasjon * timer);
+
+  // Timeline
+  const tidspunkter = [];
+  for (let t = 0; t <= 24; t += 1) {
+    const p = Math.max(0, toppPromille - eliminasjon * t);
+    const kl = new Date();
+    kl.setHours(sh, sm, 0, 0);
+    kl.setTime(kl.getTime() + t * 3600000);
+    tidspunkter.push({timer: t, promille: p, kl: kl.getHours().toString().padStart(2,'0') + ':' + kl.getMinutes().toString().padStart(2,'0')});
+  }
+
+  // Finn tidspunkt under 0.2 ‰
+  const edruTid = tidspunkter.find(t => t.promille < 0.2);
+  const edruKl = edruTid ? edruTid.kl : null;
+
+  // Render resultat
+  const resEl = document.getElementById('resultat');
+  if (drikker.length === 0) {
+    resEl.innerHTML = '';
+    document.getElementById('timeline-boks').innerHTML = '';
+    return;
+  }
+
+  let klasse = 'green';
+  let statusTekst = '';
+  if (beregnPromilleVal >= 1.2) { klasse = 'red'; statusTekst = '🚫 Svært høy promille – alvorlig straffbart å kjøre'; }
+  else if (beregnPromilleVal >= 0.8) { klasse = 'red'; statusTekst = '🚫 Høy promille – tap av førekortet'; }
+  else if (beregnPromilleVal >= 0.5) { klasse = 'red'; statusTekst = '🚫 Over 0,5 ‰ – straffbart å kjøre'; }
+  else if (beregnPromilleVal >= 0.2) { klasse = 'amber'; statusTekst = '⚠️ Over 0,2 ‰ – ikke lov å kjøre'; }
+  else if (beregnPromilleVal > 0) { klasse = 'green'; statusTekst = '✅ Under 0,2 ‰ – lovlig, men ikke 0,0 ‰'; }
+  else { klasse = 'green'; statusTekst = '✅ 0,0 ‰ – edru'; }
+
+  resEl.innerHTML = `
+    <div class="result-box ${klasse}">
+      <div class="result-label">Estimert promille kl. ${beregntid}</div>
+      <div class="result-promille">${beregnPromilleVal.toFixed(2)} ‰</div>
+      <div class="result-status">${statusTekst}</div>
+      <div class="result-extra">
+        Totalt alkohol: ${totalAlkGram.toFixed(0)} gram · Topp-promille: ${toppPromille.toFixed(2)} ‰
+        ${edruTid && beregnPromilleVal >= 0.2 ? ` · Under 0,2 ‰ ca. kl. <strong>${edruKl}</strong>` : ''}
+      </div>
+    </div>
+  `;
+
+  // Timeline
+  const tlEl = document.getElementById('timeline-boks');
+  const tlRader = tidspunkter.filter((t, i) => i % 2 === 0 && t.timer <= 16).slice(0, 9);
+  tlEl.innerHTML = `
+    <div class="timeline-box">
+      <h4>Promille over tid</h4>
+      ${tlRader.map(t => {
+        let s = t.promille < 0.2 ? 'ok' : (t.promille < 0.5 ? 'warn' : 'bad');
+        let st = t.promille < 0.2 ? (t.promille < 0.01 ? 'Edru' : '< 0,2 ‰') : (t.promille < 0.5 ? '0,2–0,5 ‰' : '> 0,5 ‰');
+        return `<div class="timeline-row">
+          <span class="tl-time">Kl. ${t.kl}</span>
+          <span class="tl-val">${t.promille.toFixed(2)} ‰</span>
+          <span class="tl-status ${s}">${st}</span>
+        </div>`;
+      }).join('')}
+    </div>
+  `;
+}
+
+// Init
+leggTilDrikke('Pils (0,5 L)', 0.5, 4.7);
+leggTilDrikke('Hvitvin (glass)', 0.15, 12.5);
+
+document.getElementById('vekt').addEventListener('input', beregnPromille);
+document.getElementById('kjonn').addEventListener('change', beregnPromille);
+document.getElementById('starttid').addEventListener('change', beregnPromille);
+document.getElementById('beregntid').addEventListener('change', beregnPromille);
+</script>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
+  "@type": "WebApplication",
   "name": "Promillekalkulator",
-  "description": "Beregn estimert promillenivå basert på kjønn, vekt, antall drikker og tid. Viser promillegrenser og konsekvenser.",
   "url": "https://inflasjonskalkulator.no/promille-kalkulator",
+  "description": "Beregn promille basert på alkoholinntak, kroppsvekt og kjønn. Se når du er under grensen for å kjøre bil.",
   "applicationCategory": "HealthApplication",
   "operatingSystem": "Web",
-  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "NOK"},
-  "publisher": {"@type": "Organization", "name": "inflasjonskalkulator.no", "url": "https://inflasjonskalkulator.no"}
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": "nb-NO",
+  "datePublished": "2026-12-01",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "NOK" },
+  "creator": { "@type": "Organization", "name": "inflasjonskalkulator.no", "url": "https://inflasjonskalkulator.no" }
 }
 </script>
 <script type="application/ld+json">
@@ -36,542 +535,30 @@
     {
       "@type": "Question",
       "name": "Hva er promillegrensen i Norge?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Promillegrensen i Norge er 0,2 promille for bilkjøring. Det vil si at du ikke kan ha mer enn 0,2 gram alkohol per kilo blod når du kjører bil. Grensen ble senket fra 0,5 til 0,2 promille i 2001."}
-    },
-    {
-      "@type": "Question",
-      "name": "Hvordan regner man ut promille?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Promille beregnes med Widmarks formel: Promille = (alkohol i gram) / (kroppsvekt i kg × distribusjonsfaktor). Distribusjonsfaktoren er 0,7 for menn og 0,6 for kvinner. I tillegg forbrennes alkohol med ca. 0,15 promille per time."}
-    },
-    {
-      "@type": "Question",
-      "name": "Hva er straffen for promillekjøring i Norge?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Straffen avhenger av promillenivå: 0,2–0,5 promille gir normalt bøter tilsvarende 1,5 månedslønn. 0,5–1,2 promille gir vanligvis tap av førerkort og betinget/ubetinget fengsel. Over 1,2 promille gir ubetinget fengsel og minst 2 års tap av førerkort."}
+      "acceptedAnswer": { "@type": "Answer", "text": "Promillegrensen for bilkjøring i Norge er 0,2 ‰ (promille). For nyutstedte førerkort (under 2 år), motorsykkel over 25 kW og yrkessjåfører er grensen 0,0 ‰." }
     },
     {
       "@type": "Question",
       "name": "Hvor lenge tar det å bli edru?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Kroppen forbrenner alkohol med ca. 0,10–0,15 promille per time. Gjennomsnittlig forbrenningshastighet er 0,15 promille per time. Det finnes ingen rask måte å bli edru på – kaffe, mat eller vann øker ikke forbrenningshastigheten."}
+      "acceptedAnswer": { "@type": "Answer", "text": "Kroppen bryter ned alkohol med ca. 0,10–0,15 ‰ per time. Søvn påvirker ikke nedbrytningshastigheten." }
     },
     {
       "@type": "Question",
-      "name": "Er promillekalkulator nøyaktig?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Promillekalkulator gir kun et estimat basert på gjennomsnittsverdier. Faktisk promille kan variere med faktorer som medisiner, matvaner, alkoholtoleranse og individuelle forskjeller i metabolisme. Kalkulatoren skal aldri brukes som grunnlag for å bestemme om man kan kjøre bil."}
+      "name": "Påvirker mat promillen?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ja – mat forsinker opptaket av alkohol, men fjerner ikke alkoholen. Kroppen bryter fremdeles ned samme mengde over tid." }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva er Widmark-formelen?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Widmark-formelen beregner blodalkohol basert på mengde ren alkohol i gram, personens vekt og en kjønnsspesifikk fordelingsfaktor (menn: 0,70 / kvinner: 0,60)." }
+    },
+    {
+      "@type": "Question",
+      "name": "Er kaffe effektivt mot promille?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Nei. Kaffe, vann og andre tiltak påvirker ikke kroppens evne til å bryte ned alkohol. Eneste som hjelper er tid." }
     }
   ]
 }
 </script>
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--green:#1a7a4a;--green-light:#e8f5ee;--green-mid:#2a9d60;--green-dark:#114d2e;--text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#ffffff;--border:#dde3d8;--red:#c0392b;--red-light:#fdf2f2;--yellow:#e67e22;--yellow-light:#fef9f0;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px}
-body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
-.nav-dd:hover 
-
-.hero{background:var(--green-dark);padding:3.5rem 1.5rem 4.5rem}
-.wrap{max-width:800px;margin:0 auto;padding:0 1.5rem}
-.bc{font-size:0.82rem;color:rgba(255,255,255,0.5);margin-bottom:1rem}
-.bc a{color:rgba(255,255,255,0.6);text-decoration:none}
-.bc span{margin:0 6px}
-.hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.78rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 14px;border-radius:99px;margin-bottom:1.1rem}
-h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.35rem,3.2vw,2.3rem);color:#fff;letter-spacing:-0.03em;line-height:1.1;margin-bottom:0.75rem}
-.hero p{color:rgba(255,255,255,0.65);font-size:1rem;max-width:560px;font-weight:300}
-.kalk-wrap{margin-top:-2rem;position:relative;z-index:10}
-.kalk-card{background:var(--white);border-radius:var(--r);border:1px solid var(--border);box-shadow:0 4px 20px rgba(0,0,0,0.1);padding:2rem}
-.kalk-title{font-family:var(--fh);font-weight:700;font-size:1.25rem;color:var(--green-dark);margin-bottom:1.5rem}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-@media(max-width:540px){.grid2{grid-template-columns:1fr}}
-.field{margin-bottom:1rem}
-.field label{display:block;font-size:0.78rem;font-weight:500;text-transform:uppercase;letter-spacing:0.06em;color:var(--text-muted);margin-bottom:5px}
-.field input,.field select{width:100%;height:48px;padding:0 1rem;border:1.5px solid var(--border);border-radius:var(--rs);font-family:var(--fb);font-size:1rem;color:var(--text);background:var(--bg);outline:none;transition:border-color 0.15s;-moz-appearance:textfield}
-.field input::-webkit-outer-spin-button,.field input::-webkit-inner-spin-button{-webkit-appearance:none}
-.field input:focus,.field select:focus{border-color:var(--green-mid);background:#fff}
-.drink-row{display:grid;grid-template-columns:2fr 1fr 1fr;gap:0.75rem;align-items:end;margin-bottom:0.75rem}
-@media(max-width:480px){.drink-row{grid-template-columns:1fr 1fr;}.drink-row .field:first-child{grid-column:1/-1}}
-.add-drink-btn{background:transparent;border:1.5px dashed var(--border);border-radius:var(--rs);color:var(--green);font-family:var(--fh);font-weight:700;font-size:0.88rem;padding:0.65rem 1rem;cursor:pointer;width:100%;margin-bottom:1rem;transition:all 0.15s}
-.add-drink-btn:hover{border-color:var(--green);background:var(--green-light)}
-.remove-btn{height:48px;width:40px;border:none;background:transparent;color:#aaa;font-size:1.3rem;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center}
-.remove-btn:hover{color:var(--red)}
-.kalk-btn{width:100%;height:52px;background:var(--green);color:#fff;border:none;border-radius:var(--rs);font-family:var(--fh);font-weight:700;font-size:1rem;cursor:pointer;transition:background 0.15s;margin-top:0.5rem}
-.kalk-btn:hover{background:var(--green-mid)}
-.result-box{display:none;margin-top:1.5rem}
-.result-box.show{display:block}
-/* Promille meter */
-.promille-meter{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);padding:1.5rem;margin-bottom:1rem}
-.meter-label{font-family:var(--fh);font-weight:700;font-size:1rem;color:var(--green-dark);margin-bottom:1rem;display:flex;justify-content:space-between;align-items:center}
-.meter-value{font-size:2.2rem;font-weight:800}
-.meter-bar-wrap{background:#eee;border-radius:99px;height:14px;overflow:hidden;position:relative;margin-bottom:0.5rem}
-.meter-bar{height:100%;border-radius:99px;transition:width 0.6s ease,background 0.4s}
-.meter-zones{display:flex;justify-content:space-between;font-size:0.72rem;color:var(--text-muted)}
-.status-box{border-radius:var(--rs);padding:1rem 1.25rem;margin-top:0.75rem;font-weight:500;font-size:0.95rem}
-.status-green{background:var(--green-light);border:1px solid #b2dfc6;color:var(--green-dark)}
-.status-yellow{background:var(--yellow-light);border:1px solid #f0c080;color:#7d4a00}
-.status-red{background:var(--red-light);border:1px solid #f0b8b8;color:var(--red)}
-.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1rem}
-@media(max-width:500px){.result-grid{grid-template-columns:1fr 1fr}}
-.result-item{background:var(--green-light);border:1px solid #b2dfc6;border-radius:var(--rs);padding:1rem;text-align:center}
-.result-item .val{display:block;font-family:var(--fh);font-size:1.3rem;font-weight:800;color:var(--green-dark)}
-.result-item .lbl{font-size:0.72rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.05em;margin-top:4px}
-.disclaimer{background:#fffbea;border:1px solid #f0c040;border-radius:var(--rs);padding:1rem 1.25rem;font-size:0.85rem;color:#7a6000;margin-top:1rem}
-.section{padding:2.5rem 0}
-.sec-title{font-family:var(--fh);font-weight:700;font-size:1.35rem;color:var(--green-dark);margin-bottom:0.75rem}
-.prose p{margin-bottom:1rem;font-size:0.97rem}
-.prose h3{font-family:var(--fh);font-weight:600;font-size:1.05rem;color:var(--green-dark);margin:1.5rem 0 0.5rem}
-.promille-tabell{width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem}
-.promille-tabell th{background:var(--green-dark);color:#fff;padding:0.75rem 1rem;text-align:left;font-family:var(--fh);font-size:0.85rem}
-.promille-tabell td{padding:0.7rem 1rem;border-bottom:1px solid var(--border)}
-.promille-tabell tr:nth-child(even){background:var(--green-light)}
-.badge{display:inline-block;padding:3px 10px;border-radius:99px;font-size:0.78rem;font-weight:600}
-.badge-green{background:#d4f0e2;color:#155c35}
-.badge-yellow{background:#fce9c8;color:#8a4e00}
-.badge-red{background:#fddede;color:#8b1a1a}
-.badge-dark-red{background:#f5b8b8;color:#6b0000}
-.faq-item{background:var(--white);border:1px solid var(--border);border-radius:var(--r);margin-bottom:0.75rem}
-.faq-q{font-family:var(--fh);font-weight:700;font-size:0.95rem;color:var(--green-dark);padding:1.1rem 1.25rem}
-.faq-a{padding:0 1.25rem 1.1rem;font-size:0.93rem;color:var(--text-muted);line-height:1.6}
-.relatert{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:1.5rem 2rem;margin:2rem 0}
-.relatert h2{font-family:var(--fh);font-weight:700;font-size:1.1rem;color:var(--green-dark);margin-bottom:1rem}
-.rl{display:flex;flex-wrap:wrap;gap:0.75rem}
-.rl a{background:var(--green-light);color:var(--green-dark);text-decoration:none;font-weight:500;font-size:0.88rem;padding:8px 16px;border-radius:99px;border:1px solid #b2dfc6;white-space:nowrap}
-footer{background:var(--green-dark);color:rgba(255,255,255,0.6);padding:2rem 1.5rem;text-align:center;font-size:0.88rem;margin-top:2rem}
-footer a{color:rgba(255,255,255,0.8);text-decoration:none}
-.fl{display:flex;justify-content:center;gap:2rem;margin-bottom:0.75rem;flex-wrap:wrap}
-</style>
-<link rel="stylesheet" href="/nav.css">
-</head>
-<body>
-<nav>
-  <a href="/" class="nav-logo">inflasjonskalkulator<span>.no</span></a>
-  <ul class="nav-links">
-    <li><a href="/kalkulatorer">Kalkulatorer</a></li>
-    <li><a href="/artikler">Artikler</a></li>
-    <li><a href="/kpi-rapport">KPI-rapport</a></li>
-    <li><a href="/ressurser">Ressurser</a></li>
-  </ul>
-  <button class="nav-search-btn" onclick="openSearch()" aria-label="Søk">
-    <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-    <span class="nav-search-label">Søk</span>
-  </button>
-  <button class="nav-burger" id="nav-burger" onclick="toggleMenu()" aria-label="Åpne meny" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
-<div class="nav-mobile" id="nav-mobile">
-  <div class="nav-section">Kalkulatorer</div>
-  <a href="/">📊 Inflasjonskalkulator</a>
-  <a href="/husleiekalkulator">🏠 Husleiekalkulator</a>
-  <a href="/lønnskalkulator">💼 Lønnskalkulator</a>
-  <a href="/boliglånskalkulator">🏡 Boliglånskalkulator</a>
-  <a href="/renters-rente-kalkulator">📈 Renters rente</a>
-  <a href="/nettolønn-kalkulator">💰 Nettolønnskalkulator</a>
-  <a href="/pensjonskalkulator">🏦 Pensjonskalkulator</a>
-  <a href="/kalkulatorer" class="nav-mobile-alle">→ Se alle kalkulatorer</a>
-  <div class="nav-section">Artikler &amp; mer</div>
-  <a href="/artikler">📰 Artikler</a>
-  <a href="/kpi-rapport">📋 KPI-rapport</a>
-  <a href="/ressurser">🔗 Ressurser</a>
-</div>
-<div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
-  <div class="nav-search-box">
-    <div class="nav-search-input-wrap">
-      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-      <input class="nav-search-input" id="searchInput" placeholder="Søk etter kalkulator eller artikkel..." autocomplete="off" oninput="doSearch(this.value)" onkeydown="searchKey(event)">
-      <button class="nav-search-close" onclick="closeSearch()">ESC</button>
-    </div>
-    <div class="nav-search-results" id="searchResults"></div>
-  </div>
-</div>
-
-<div class="hero">
-  <div class="wrap">
-    <div class="bc"><a href="/">Hjem</a><span>›</span>Promillekalkulator</div>
-    <div class="hero-tag">🍺 Gratis kalkulator</div>
-    <h1>Promillekalkulator</h1>
-    <p>Beregn estimert promille basert på kjønn, vekt, antall drikker og drikketid. Promillegrensen i Norge er 0,2 promille.</p>
-  </div>
-</div>
-
-<div class="wrap kalk-wrap">
-  <div class="kalk-card">
-    <div class="kalk-title">🍺 Beregn din estimerte promille</div>
-
-    <div class="grid2">
-      <div class="field">
-        <label>Kjønn</label>
-        <select id="kjonn">
-          <option value="mann">Mann</option>
-          <option value="kvinne">Kvinne</option>
-        </select>
-      </div>
-      <div class="field">
-        <label>Kroppsvekt (kg)</label>
-        <input type="number" id="vekt" value="75" min="30" max="200" step="1">
-      </div>
-    </div>
-
-    <div class="field">
-      <label>Drikketid (timer)</label>
-      <input type="number" id="drikketid" value="2" min="0" max="24" step="0.5">
-    </div>
-
-    <div class="field">
-      <label>Drikker</label>
-      <div id="drikker-liste">
-        <div class="drink-row" data-idx="0">
-          <div class="field">
-            <label>Type drikke</label>
-            <select class="drink-type">
-              <option value="0.5|4.7">Øl, pils (0,5 l, 4,7%)</option>
-              <option value="0.33|4.7">Øl, pils (0,33 l, 4,7%)</option>
-              <option value="0.5|3.5">Lettøl (0,5 l, 3,5%)</option>
-              <option value="0.5|7.0">Sterk øl (0,5 l, 7%)</option>
-              <option value="0.15|12">Vin, glass (1,5 dl, 12%)</option>
-              <option value="0.75|12">Vin, flaske (0,75 l, 12%)</option>
-              <option value="0.04|40">Brennevin, shot (4 cl, 40%)</option>
-              <option value="0.33|5.0">Cider (0,33 l, 5%)</option>
-              <option value="custom">Egendefinert</option>
-            </select>
-          </div>
-          <div class="field custom-fields" style="display:none">
-            <label>cl</label>
-            <input type="number" class="drink-cl" value="50" min="1" max="1000" step="1" placeholder="cl">
-          </div>
-          <div class="field custom-fields" style="display:none">
-            <label>%</label>
-            <input type="number" class="drink-pct" value="5" min="0" max="96" step="0.1" placeholder="%">
-          </div>
-          <div class="field">
-            <label>Antall</label>
-            <input type="number" class="drink-antall" value="2" min="1" max="30" step="1">
-          </div>
-          <button class="remove-btn" onclick="removeDrink(this)" title="Fjern">×</button>
-        </div>
-      </div>
-      <button class="add-drink-btn" onclick="addDrink()">+ Legg til drikke</button>
-    </div>
-
-    <button class="kalk-btn" onclick="beregn()">Beregn promille</button>
-
-    <div class="result-box" id="result">
-      <div class="promille-meter">
-        <div class="meter-label">
-          <span>Estimert promille</span>
-          <span class="meter-value" id="promille-val">0,00</span>
-        </div>
-        <div class="meter-bar-wrap">
-          <div class="meter-bar" id="meter-bar" style="width:0%;background:var(--green)"></div>
-        </div>
-        <div class="meter-zones">
-          <span>0,0</span>
-          <span>0,2 (grense)</span>
-          <span>0,5</span>
-          <span>1,2+</span>
-        </div>
-        <div class="status-box" id="status-box"></div>
-      </div>
-
-      <div class="result-grid">
-        <div class="result-item">
-          <span class="val" id="res-alkohol">0 g</span>
-          <span class="lbl">Alkohol inntatt</span>
-        </div>
-        <div class="result-item">
-          <span class="val" id="res-peak">0,00</span>
-          <span class="lbl">Topp-promille</span>
-        </div>
-        <div class="result-item">
-          <span class="val" id="res-edru">0 t</span>
-          <span class="lbl">Timer til 0,0 ‰</span>
-        </div>
-      </div>
-
-      <div class="disclaimer">
-        ⚠️ <strong>Viktig:</strong> Kalkulatoren gir kun et estimat. Faktisk promille varierer med individuelle faktorer. Bruk aldri kalkulatoren som grunnlag for å bestemme om du kan kjøre bil.
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="wrap">
-  <div class="section">
-    <h2 class="sec-title">Promillegrenser og straff i Norge</h2>
-    <table class="promille-tabell">
-      <thead>
-        <tr><th>Promillenivå</th><th>Kategori</th><th>Konsekvenser</th></tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Under 0,2 ‰</td>
-          <td><span class="badge badge-green">Lovlig</span></td>
-          <td>Lovlig å kjøre. Kan likevel påvirke kjøringen.</td>
-        </tr>
-        <tr>
-          <td>0,2 – 0,5 ‰</td>
-          <td><span class="badge badge-yellow">Straffbart</span></td>
-          <td>Bøter ≈ 1,5 månedslønn. Normalt ikke tap av førerrett.</td>
-        </tr>
-        <tr>
-          <td>0,5 – 1,2 ‰</td>
-          <td><span class="badge badge-red">Alvorlig</span></td>
-          <td>Tap av førerrett 12–24 mnd. Betinget/ubetinget fengsel.</td>
-        </tr>
-        <tr>
-          <td>Over 1,2 ‰</td>
-          <td><span class="badge badge-dark-red">Meget alvorlig</span></td>
-          <td>Ubetinget fengsel. Tap av førerrett minimum 2 år.</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <div class="prose">
-      <p>Norges promillegrense på <strong>0,2 promille</strong> er blant de laveste i Europa. Grensen ble senket fra 0,5 promille til 0,2 promille i 2001. Selv om du er under grensen, kan alkohol påvirke reaksjonstid og kjøreevne.</p>
-      <h3>Hva skjer ved 0,5–1,2 promille?</h3>
-      <p>Forbudet mot promillekjøring over 0,5 promille fører vanligvis til tap av førerrett i 12–24 måneder avhengig av eksakt promille, betinget eller ubetinget fengsel, og en bot. Gjentatte lovbrudd straffes strengere.</p>
-      <h3>Over 1,2 promille</h3>
-      <p>Ved over 1,2 promille regnes dette som grov promillekjøring. Du risikerer ubetinget fengsel, tap av førerrett i minimum 2 år, og inndragning av bil i gjentakelsestilfeller.</p>
-    </div>
-  </div>
-
-  <div class="section" style="border-top:1px solid var(--border)">
-    <h2 class="sec-title">Slik beregnes promille – Widmarks formel</h2>
-    <div class="prose">
-      <p>Promille beregnes med <strong>Widmarks formel</strong>, oppkalt etter den svenske legen Erik Widmark:</p>
-      <p style="background:var(--green-light);border:1px solid #b2dfc6;border-radius:var(--rs);padding:1rem;font-family:monospace;font-size:0.93rem">Promille = alkohol (gram) ÷ (kroppsvekt × distribusjonsfaktor)</p>
-      <h3>Distribusjonsfaktor</h3>
-      <p>Distribusjonsfaktoren er 0,7 for menn og 0,6 for kvinner. Kvinner har typisk høyere fettprosent og lavere andel kroppsvann, som betyr at alkoholen fordeles i et mindre volum.</p>
-      <h3>Forbrenningshastighet</h3>
-      <p>Kroppen forbrenner alkohol med <strong>ca. 0,10–0,15 promille per time</strong> (gjennomsnitt: 0,15). Det betyr at kaffe, vann, mat eller søvn ikke hjelper – kroppen bruker den tiden den trenger. Bare tid hjelper.</p>
-      <h3>Omregning av alkohol</h3>
-      <p>En flaske pils (0,5 liter, 4,7 %) inneholder: 0,5 × 0,047 × 0,789 (tetthet) × 1000 = <strong>ca. 18,5 gram</strong> ren alkohol. En standard vin-enhet (1,5 dl, 12 %) inneholder ca. 14,2 gram.</p>
-    </div>
-  </div>
-
-  <div class="section" style="border-top:1px solid var(--border)">
-    <h2 class="sec-title">Vanlige spørsmål om promille</h2>
-    <div class="faq-item">
-      <div class="faq-q">Hva er promillegrensen i Norge?</div>
-      <div class="faq-a">Promillegrensen i Norge er 0,2 promille for bilkjøring. Grensen ble senket fra 0,5 til 0,2 promille i 2001. For yrkessjåfører og de som kjører med passasjerer i næring gjelder 0,0-grense.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-q">Hvor lenge er man påvirket av alkohol?</div>
-      <div class="faq-a">Kroppen forbrenner 0,10–0,15 promille per time. Hvis du har 1,0 promille, tar det ca. 7–8 timer å komme ned til 0,0. Merk at du kan ha alkohol i kroppen neste morgen etter en kveld med mye drikking.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-q">Kan man drikke noe og kjøre bil?</div>
-      <div class="faq-a">Teknisk sett er grensen 0,2 promille. For en person på 80 kg betyr det ca. 1 enhet alkohol (1 pils). Men selv under grensen kan alkohol påvirke reaksjonstid og vurderingsevne. Det tryggeste er å ikke drikke noe hvis man skal kjøre.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-q">Er promillekalkulator nøyaktig?</div>
-      <div class="faq-a">En promillekalkulator gir kun et estimat. Faktisk promille varierer basert på individuelle faktorer som metabolisme, medisiner, matvaner og alkoholtoleranse. Bruk aldri kalkulatoren til å avgjøre om du kan kjøre bil.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-q">Hjelper mat å senke promillen raskere?</div>
-      <div class="faq-a">Mat kan bremse opptaket av alkohol i blodet, noe som gjør at topp-promillen blir noe lavere og nåes seinere. Men mat øker ikke forbrenningshastigheten. Kroppen forbrenner alkohol i samme tempo uavhengig av mat, kaffe eller søvn.</div>
-    </div>
-  </div>
-
-  <div class="relatert">
-    <h2>🔗 Relaterte kalkulatorer</h2>
-    <div class="rl">
-      <a href="/lønnskalkulator">💼 Lønnskalkulator</a>
-      <a href="/tabelltrekk-kalkulator">💳 Tabelltrekk kalkulator</a>
-      <a href="/nettolønn-kalkulator">💰 Nettolønnskalkulator</a>
-      <a href="/sykepenger-kalkulator">🏥 Sykepengekalkulator</a>
-      <a href="/dagpenger-kalkulator">💼 Dagpenger kalkulator</a>
-      <a href="/bostøtte-kalkulator">🏘️ Bostøtte kalkulator</a>
-    </div>
-  </div>
-</div>
-
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-cols">
-      <div>
-        <div class="footer-col-title">Lønn &amp; skatt</div>
-        <a href="/lønnskalkulator">Lønnskalkulator</a>
-        <a href="/nettolønn-kalkulator">Nettolønnskalkulator</a>
-        <a href="/timelønnskalkulator">Timelønn kalkulator</a>
-        <a href="/tabelltrekk-kalkulator">Tabelltrekk kalkulator</a>
-        <a href="/kjøregodtgjørelse-kalkulator">Kjøregodtgjørelse</a>
-        <a href="/feriepengekalkulator">Feriepengekalkulator</a>
-      </div>
-      <div>
-        <div class="footer-col-title">Trygd &amp; støtte</div>
-        <a href="/sykepenger-kalkulator">Sykepengekalkulator</a>
-        <a href="/foreldrepenger-kalkulator">Foreldrepenger</a>
-        <a href="/uforetrygd-kalkulator">Uføretrygd kalkulator</a>
-        <a href="/dagpenger-kalkulator">Dagpenger kalkulator</a>
-        <a href="/bostøtte-kalkulator">Bostøtte kalkulator</a>
-        <a href="/barnebidrag-kalkulator">Barnebidrag kalkulator</a>
-      </div>
-      <div>
-        <div class="footer-col-title">Pensjon &amp; sparing</div>
-        <a href="/pensjonskalkulator">Pensjonskalkulator</a>
-        <a href="/skatt-pensjon-kalkulator">Skatt på pensjon</a>
-        <a href="/formuesskatt-kalkulator">Formuesskatt</a>
-        <a href="/renters-rente-kalkulator">Renters rente</a>
-        <a href="/mva-kalkulator">MVA-kalkulator</a>
-        <a href="/">Inflasjonskalkulator</a>
-      </div>
-      <div>
-        <div class="footer-col-title">Artikler</div>
-        <a href="/artikler/beste-sparekonto-2026">Beste sparekonto</a>
-        <a href="/artikler/beste-kredittkort-2026">Beste kredittkort</a>
-        <a href="/artikler/beste-forbrukslan-2026">Beste forbrukslån</a>
-        <a href="/artikler/bsu-2026">BSU 2026</a>
-        <a href="/artikler/skatt-pa-aksjegevinst">Skatt aksjegevinst</a>
-        <a href="/artikler">Alle artikler →</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>Tall basert på <a href="https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen" target="_blank" rel="noopener">SSBs Konsumprisindeks</a>. Kun veiledende.</span>
-      <span>&copy; 2026 inflasjonskalkulator.no</span>
-    </div>
-  </div>
-</footer>
-
-<script>
-
-const DRINK_TEMPLATES = {
-  'mann': { r: 0.7 },
-  'kvinne': { r: 0.6 }
-};
-
-function getAlkoholGram(drinkRow) {
-  const type = drinkRow.querySelector('.drink-type').value;
-  const antall = parseFloat(drinkRow.querySelector('.drink-antall').value) || 0;
-  let liter, pct;
-  if (type === 'custom') {
-    const cl = parseFloat(drinkRow.querySelector('.drink-cl').value) || 0;
-    pct = parseFloat(drinkRow.querySelector('.drink-pct').value) || 0;
-    liter = cl / 100;
-  } else {
-    const parts = type.split('|');
-    liter = parseFloat(parts[0]);
-    pct = parseFloat(parts[1]);
-  }
-  // Alkohol gram = liter × (pct/100) × 789 (tetthet alkohol g/L)
-  return antall * liter * (pct / 100) * 789;
-}
-
-function beregn() {
-  const kjonn = document.getElementById('kjonn').value;
-  const vekt = parseFloat(document.getElementById('vekt').value) || 70;
-  const drikketid = parseFloat(document.getElementById('drikketid').value) || 0;
-  const r = kjonn === 'mann' ? 0.7 : 0.6;
-  const forbrenning = 0.15; // promille per time
-
-  const rows = document.querySelectorAll('#drikker-liste .drink-row');
-  let totalAlkohol = 0;
-  rows.forEach(row => { totalAlkohol += getAlkoholGram(row); });
-
-  // Widmarks formel
-  const promille_topp = totalAlkohol / (vekt * r * 1000) * 1000;
-  // Etter drikketid har man allerede forbrent noe
-  const promille_nu = Math.max(0, promille_topp - (forbrenning * drikketid));
-  const timer_til_null = Math.max(0, promille_nu / forbrenning);
-
-  // Vis resultat
-  document.getElementById('promille-val').textContent = promille_nu.toFixed(2).replace('.', ',');
-  document.getElementById('res-alkohol').textContent = Math.round(totalAlkohol) + ' g';
-  document.getElementById('res-peak').textContent = promille_topp.toFixed(2).replace('.', ',');
-  document.getElementById('res-edru').textContent = timer_til_null.toFixed(1).replace('.', ',') + ' t';
-
-  // Meter bar (skala 0–1.5 promille)
-  const pct = Math.min(100, (promille_nu / 1.5) * 100);
-  const bar = document.getElementById('meter-bar');
-  bar.style.width = pct + '%';
-
-  let barColor, statusHtml, statusClass;
-  if (promille_nu < 0.2) {
-    barColor = '#1a7a4a';
-    statusClass = 'status-green';
-    statusHtml = '✅ Under lovlig grense (0,2 ‰) – men alkohol kan likevel påvirke kjøringen.';
-  } else if (promille_nu < 0.5) {
-    barColor = '#e67e22';
-    statusClass = 'status-yellow';
-    statusHtml = '⚠️ Over promillegrensen (0,2 ‰) – straffbart. Bøter tilsvarende ca. 1,5 månedslønn.';
-  } else if (promille_nu < 1.2) {
-    barColor = '#c0392b';
-    statusClass = 'status-red';
-    statusHtml = '🚨 Alvorlig promillekjøring – tap av førerrett og fengsel. Ikke kjør!';
-  } else {
-    barColor = '#8b0000';
-    statusClass = 'status-red';
-    statusHtml = '🚨 Meget alvorlig – ubetinget fengsel og tap av førerrett i minimum 2 år. Absolutt ikke kjør!';
-  }
-  bar.style.background = barColor;
-  const sb = document.getElementById('status-box');
-  sb.className = 'status-box ' + statusClass;
-  sb.innerHTML = statusHtml;
-
-  document.getElementById('result').classList.add('show');
-}
-
-function addDrink() {
-  const liste = document.getElementById('drikker-liste');
-  const idx = liste.querySelectorAll('.drink-row').length;
-  const div = document.createElement('div');
-  div.className = 'drink-row';
-  div.dataset.idx = idx;
-  div.innerHTML = `
-    <div class="field">
-      <label>Type drikke</label>
-      <select class="drink-type" onchange="toggleCustom(this)">
-        <option value="0.5|4.7">Øl, pils (0,5 l, 4,7%)</option>
-        <option value="0.33|4.7">Øl, pils (0,33 l, 4,7%)</option>
-        <option value="0.5|3.5">Lettøl (0,5 l, 3,5%)</option>
-        <option value="0.5|7.0">Sterk øl (0,5 l, 7%)</option>
-        <option value="0.15|12">Vin, glass (1,5 dl, 12%)</option>
-        <option value="0.75|12">Vin, flaske (0,75 l, 12%)</option>
-        <option value="0.04|40">Brennevin, shot (4 cl, 40%)</option>
-        <option value="0.33|5.0">Cider (0,33 l, 5%)</option>
-        <option value="custom">Egendefinert</option>
-      </select>
-    </div>
-    <div class="field custom-fields" style="display:none">
-      <label>cl</label>
-      <input type="number" class="drink-cl" value="50" min="1" max="1000" step="1">
-    </div>
-    <div class="field custom-fields" style="display:none">
-      <label>%</label>
-      <input type="number" class="drink-pct" value="5" min="0" max="96" step="0.1">
-    </div>
-    <div class="field">
-      <label>Antall</label>
-      <input type="number" class="drink-antall" value="1" min="1" max="30" step="1">
-    </div>
-    <button class="remove-btn" onclick="removeDrink(this)" title="Fjern">×</button>
-  `;
-  liste.appendChild(div);
-}
-
-function removeDrink(btn) {
-  const rows = document.querySelectorAll('#drikker-liste .drink-row');
-  if (rows.length <= 1) return; // behold minst én
-  btn.closest('.drink-row').remove();
-}
-
-function toggleCustom(sel) {
-  const row = sel.closest('.drink-row');
-  const customFields = row.querySelectorAll('.custom-fields');
-  customFields.forEach(f => f.style.display = sel.value === 'custom' ? '' : 'none');
-}
-
-// Bind initial drink-type change
-document.querySelector('.drink-type').addEventListener('change', function(){ toggleCustom(this); });
-</script>
-<script>
-const PAGES=[{icon:'📊',name:'Inflasjonskalkulator',url:'/',type:'Kalkulator'},{icon:'🏠',name:'Husleiekalkulator',url:'/husleiekalkulator',type:'Kalkulator'},{icon:'💼',name:'Lønnskalkulator',url:'/lønnskalkulator',type:'Kalkulator'},{icon:'💰',name:'Nettolønnskalkulator',url:'/nettolønn-kalkulator',type:'Kalkulator'},{icon:'🏖️',name:'Feriepengekalkulator',url:'/feriepengekalkulator',type:'Kalkulator'},{icon:'💳',name:'Tabelltrekk kalkulator',url:'/tabelltrekk-kalkulator',type:'Kalkulator'},{icon:'👶',name:'Foreldrepenger kalkulator',url:'/foreldrepenger-kalkulator',type:'Kalkulator'},{icon:'🏛️',name:'Skatt på pensjon',url:'/skatt-pensjon-kalkulator',type:'Kalkulator'},{icon:'⏱️',name:'Timelønn kalkulator',url:'/timelønnskalkulator',type:'Kalkulator'},{icon:'♿',name:'Uføretrygd kalkulator',url:'/uforetrygd-kalkulator',type:'Kalkulator'},{icon:'🚗',name:'Kjøregodtgjørelse',url:'/kjøregodtgjørelse-kalkulator',type:'Kalkulator'},{icon:'🏥',name:'Sykepengekalkulator',url:'/sykepenger-kalkulator',type:'Kalkulator'},{icon:'📜',name:'Arveavgift kalkulator',url:'/arveavgift-kalkulator',type:'Kalkulator'},{icon:'💼',name:'Dagpenger kalkulator',url:'/dagpenger-kalkulator',type:'Kalkulator'},{icon:'🏘️',name:'Bostøtte kalkulator',url:'/bostøtte-kalkulator',type:'Kalkulator'},{icon:'🏡',name:'Eiendomsskatt kalkulator',url:'/eiendomsskatt-kalkulator',type:'Kalkulator'},{icon:'🍺',name:'Promillekalkulator',url:'/promille-kalkulator',type:'Kalkulator'},{icon:'📈',name:'Renters rente-kalkulator',url:'/renters-rente-kalkulator',type:'Kalkulator'},{icon:'🧾',name:'MVA-kalkulator',url:'/mva-kalkulator',type:'Kalkulator'},{icon:'🏦',name:'Pensjonskalkulator',url:'/pensjonskalkulator',type:'Kalkulator'},{icon:'💰',name:'Formuesskatt kalkulator',url:'/formuesskatt-kalkulator',type:'Kalkulator'},{icon:'👶',name:'Barnebidrag kalkulator',url:'/barnebidrag-kalkulator',type:'Kalkulator'},{icon:'📖',name:'Hva er inflasjon?',url:'/artikler/hva-er-inflasjon',type:'Artikkel'},{icon:'🏠',name:'Husleieøkning 2026',url:'/artikler/husleieoekning-2026',type:'Artikkel'},{icon:'💼',name:'Reallønnsvekst 2026',url:'/artikler/reallonnsvekst-2026',type:'Artikkel'},{icon:'💰',name:'Nominell rente',url:'/artikler/nominell-rente',type:'Artikkel'},{icon:'📈',name:'Kroneverdi historisk',url:'/artikler/kroneverdi-historisk',type:'Artikkel'},{icon:'🏖️',name:'Feriepenger prosent',url:'/artikler/feriepenger-prosent',type:'Artikkel'},{icon:'🏠',name:'Indeksregulering husleie',url:'/artikler/indeksregulering-husleie',type:'Artikkel'},{icon:'📊',name:'Konsumprisindeksen 2026',url:'/artikler/konsumprisindeksen-2026',type:'Artikkel'},{icon:'📉',name:'Rentehevinger og inflasjon',url:'/artikler/rentehevinger-og-inflasjon',type:'Artikkel'},{icon:'🛡️',name:'Beskytt sparepengene',url:'/artikler/slik-beskytter-du-sparepengene',type:'Artikkel'},{icon:'📊',name:'Norsk inflasjon historisk',url:'/artikler/norsk-inflasjon-historisk',type:'Artikkel'},{icon:'💳',name:'Beste kredittkort 2026',url:'/artikler/beste-kredittkort-2026',type:'Artikkel'},{icon:'🏦',name:'Beste sparekonto 2026',url:'/artikler/beste-sparekonto-2026',type:'Artikkel'},{icon:'💸',name:'Beste forbrukslån 2026',url:'/artikler/beste-forbrukslan-2026',type:'Artikkel'},{icon:'🔄',name:'Refinansiering av gjeld',url:'/artikler/refinansiering-av-gjeld',type:'Artikkel'},{icon:'🏦',name:'BSU 2026',url:'/artikler/bsu-2026',type:'Artikkel'},{icon:'📋',name:'SIFO-budsjett',url:'/artikler/sifo-budsjett',type:'Artikkel'},{icon:'📈',name:'Skatt på aksjegevinst',url:'/artikler/skatt-pa-aksjegevinst',type:'Artikkel'},{icon:'💰',name:'Skatt på utbytte',url:'/artikler/skatt-pa-utbytte',type:'Artikkel'}];
-let selIdx=-1;
-function openSearch(){document.getElementById('searchOverlay').classList.add('open');setTimeout(()=>document.getElementById('searchInput').focus(),50);doSearch('');}
-function closeSearch(){document.getElementById('searchOverlay').classList.remove('open');document.getElementById('searchInput').value='';selIdx=-1;}
-function closeSearchOnBg(e){if(e.target===document.getElementById('searchOverlay'))closeSearch();}
-document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();openSearch();}if(e.key==='Escape')closeSearch();});
-function doSearch(q){const r=document.getElementById('searchResults');selIdx=-1;if(!q.trim()){r.innerHTML='<div class="nav-search-section">Populære</div>'+PAGES.slice(0,8).map(renderItem).join('');return;}const low=q.toLowerCase();const hits=PAGES.filter(p=>p.name.toLowerCase().includes(low));if(!hits.length){r.innerHTML='<div class="nav-search-empty">Ingen treff for «'+q+'»</div>';return;}const calcs=hits.filter(p=>p.type==='Kalkulator');const arts=hits.filter(p=>p.type==='Artikkel');let html='';if(calcs.length)html+='<div class="nav-search-section">Kalkulatorer</div>'+calcs.map(renderItem).join('');if(arts.length)html+='<div class="nav-search-section">Artikler</div>'+arts.map(renderItem).join('');r.innerHTML=html;}
-function renderItem(p){return`<a href="${p.url}" class="nav-search-item"><span class="nav-search-item-icon">${p.icon}</span><span class="nav-search-item-label">${p.name}</span><span class="nav-search-item-type">${p.type}</span></a>`;}
-function searchKey(e){const items=document.querySelectorAll('.nav-search-item');if(e.key==='ArrowDown'){selIdx=Math.min(selIdx+1,items.length-1);highlight(items);e.preventDefault();}if(e.key==='ArrowUp'){selIdx=Math.max(selIdx-1,0);highlight(items);e.preventDefault();}if(e.key==='Enter'&&selIdx>=0){items[selIdx].click();}}
-function highlight(items){items.forEach((el,i)=>el.classList.toggle('selected',i===selIdx));}
-</script>
-<script src="/nav.js"></script>
 </body>
 </html>
