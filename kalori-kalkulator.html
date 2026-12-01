@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kalori Kalkulator – Beregn dagsbehov og TDEE 2026</title>
+<meta name="description" content="Beregn ditt daglige kaloriebehov (TDEE) basert på alder, kjønn, vekt, høyde og aktivitetsnivå. Gratis kalori kalkulator med Harris-Benedict og Mifflin-formel.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/kalori-kalkulator">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kalori Kalkulator – Beregn daglig kaloriebehov">
+<meta property="og:description" content="Gratis kalori kalkulator. Finn ditt TDEE og kaloribehov for vektnedgang, vedlikehold eller vektøkning. Basert på Harris-Benedict og Mifflin-St Jeor formel.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/kalori-kalkulator">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Kalori Kalkulator","url":"https://inflasjonskalkulator.no/kalori-kalkulator","description":"Beregn ditt daglige kaloriebehov (TDEE) basert på alder, kjønn, vekt, høyde og aktivitetsnivå. Gratis og oppdatert.","applicationCategory":"HealthApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er TDEE?","acceptedAnswer":{"@type":"Answer","text":"TDEE (Total Daily Energy Expenditure) er det totale antall kalorier kroppen din forbrenner i løpet av en dag, inkludert fysisk aktivitet. Det er summen av BMR (basalstoffskiftet) pluss energiforbruket fra all aktivitet. TDEE er nøkkelen til å forstå om du spiser for mye, for lite eller akkurat passe."}},{"@type":"Question","name":"Hva er BMR?","acceptedAnswer":{"@type":"Answer","text":"BMR (Basal Metabolic Rate) eller basalstoffskiftet er antall kalorier kroppen din trenger for å opprettholde grunnleggende livsfunksjoner i hvile – pust, hjerteslag, temperaturregulering og organfunksjoner. BMR utgjør typisk 60–75% av det totale energiforbruket."}},{"@type":"Question","name":"Hva er forskjellen på Harris-Benedict og Mifflin-St Jeor?","acceptedAnswer":{"@type":"Answer","text":"Harris-Benedict (1919) er den klassiske formelen og er godt kjent. Mifflin-St Jeor (1990) regnes i dag som mer nøyaktig for de fleste, spesielt for normalvektige og overvektige. Begge gir et estimat — eksakt kaloribehov varierer fra person til person og krever måling over tid."}},{"@type":"Question","name":"Hvor mange kalorier trenger jeg for å gå ned i vekt?","acceptedAnswer":{"@type":"Answer","text":"For å gå ned omtrent 0,5 kg per uke bør du spise ca. 500 kalorier under ditt TDEE. For 1 kg per uke er det 1000 kalorier per dag under TDEE. Ikke gå under 1200 kcal (kvinner) eller 1500 kcal (menn) uten medisinsk tilsyn, da kroppen trenger et minimum av næringsstoffer."}},{"@type":"Question","name":"Stemmer kalkulatoren for alle?","acceptedAnswer":{"@type":"Answer","text":"Kalorikatorer er estimater basert på gjennomsnittsdata og formler. Faktorer som muskelmasse, hormonell status, alder og individuell metabolisme påvirker det faktiske behovet. Bruk kalkulatoren som et startpunkt, og juster inntak basert på faktisk vektendring over 2–4 uker."}}]}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#1a7a4a;--green-light:#e8f5ee;--green-mid:#2a9d60;--green-dark:#114d2e;
+  --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
+  --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
+nav.topnav{background:var(--green-dark);padding:0.75rem 1.5rem;display:flex;align-items:center;gap:1.5rem}
+nav.topnav a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.9rem;font-weight:500}
+nav.topnav a:hover{color:#fff}
+nav.topnav .logo{font-family:var(--fh);font-weight:800;color:#fff;font-size:1.05rem;margin-right:auto}
+@media(max-width:600px){nav.topnav .hide-sm{display:none}}
+.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(46,160,90,0.25) 0%,transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
+.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,4.5vw,2.6rem);color:#fff;letter-spacing:-0.03em;line-height:1.15;margin-bottom:0.75rem}
+.hero p{color:rgba(255,255,255,0.65);font-size:1rem;max-width:520px;margin:0 auto}
+.wrap{max-width:800px;margin:0 auto;padding:0 1.5rem}
+/* KALKULATOR */
+.kalk-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);padding:2rem;margin:2rem 0;box-shadow:0 2px 8px rgba(0,0,0,0.05)}
+.kalk-card h2{font-family:var(--fh);font-weight:700;font-size:1.2rem;color:var(--green-dark);margin-bottom:1.5rem}
+.kalk-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+@media(max-width:560px){.kalk-grid{grid-template-columns:1fr}}
+.kalk-label{font-size:0.85rem;font-weight:600;color:var(--text-muted);margin-bottom:0.3rem;display:block}
+.kalk-input,.kalk-select{width:100%;padding:0.65rem 0.9rem;border:1.5px solid var(--border);border-radius:var(--rs);font-size:1rem;font-family:var(--fb);background:#fafaf8;color:var(--text)}
+.kalk-input:focus,.kalk-select:focus{outline:none;border-color:var(--green)}
+/* RESULTAT */
+.res-main{background:var(--green-dark);color:#fff;border-radius:var(--r);padding:1.75rem;text-align:center;margin:1.5rem 0}
+.res-main .val{font-family:var(--fh);font-size:2.8rem;font-weight:800;color:#6ee09e;line-height:1}
+.res-main .lbl{color:rgba(255,255,255,0.65);font-size:0.9rem;margin-top:0.4rem}
+.res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin-bottom:1.5rem}
+@media(max-width:480px){.res-grid{grid-template-columns:1fr}}
+.res-box{background:var(--green-light);border:1.5px solid #c0dbc8;border-radius:var(--r);padding:1rem;text-align:center}
+.res-box .val{font-family:var(--fh);font-size:1.4rem;font-weight:800;color:var(--green-dark)}
+.res-box .lbl{font-size:0.75rem;color:var(--text-muted);margin-top:0.2rem}
+/* VEKTMÅL TABELL */
+.maal-tabell{width:100%;border-collapse:collapse;font-size:0.88rem;background:var(--white);border-radius:var(--r);overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,0.05);margin:1.5rem 0}
+.maal-tabell th{background:var(--green-dark);color:#fff;font-family:var(--fh);font-weight:700;padding:0.6rem 0.9rem;text-align:left;font-size:0.8rem}
+.maal-tabell td{padding:0.55rem 0.9rem;border-bottom:1px solid var(--border)}
+.maal-tabell tr:last-child td{border-bottom:none}
+.maal-tabell tr:nth-child(even) td{background:#f7f8f5}
+.maal-tabell .aktiv td{background:var(--green-light);font-weight:600}
+/* FORDELING */
+.fordeling{margin:1.5rem 0}
+.fordeling h3{font-family:var(--fh);font-weight:700;font-size:0.95rem;color:var(--green-dark);margin-bottom:0.75rem}
+.fordeling-rad{display:flex;align-items:center;gap:0.75rem;margin-bottom:0.5rem}
+.ford-label{font-size:0.82rem;width:120px;flex-shrink:0;color:var(--text-muted)}
+.ford-bar-wrap{flex:1;height:20px;background:#eee;border-radius:99px;overflow:hidden}
+.ford-bar{height:100%;border-radius:99px;transition:width .4s}
+.ford-val{font-size:0.82rem;font-weight:600;width:60px;text-align:right;flex-shrink:0}
+/* INNHOLD */
+.content{padding:1rem 0 2rem}
+.content h2{font-family:var(--fh);font-weight:700;font-size:1.3rem;color:var(--green-dark);margin:2rem 0 0.6rem;letter-spacing:-0.02em}
+.content p{margin-bottom:1rem;font-size:0.97rem}
+.content ul{margin:0.5rem 0 1rem 1.75rem}
+.content li{margin-bottom:0.4rem;font-size:0.97rem}
+.formel-box{background:var(--green-light);padding:1rem;border-radius:var(--rs);font-family:monospace;font-size:0.85rem;margin:0.75rem 0;border-left:3px solid var(--green)}
+/* FAQ */
+.faq-list{margin:1rem 0}
+details{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);margin-bottom:0.6rem;overflow:hidden}
+details summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:0.95rem;color:var(--green-dark)}
+details summary::after{content:'▼';font-size:0.7rem;color:var(--text-muted);transition:transform .2s}
+details[open] summary::after{transform:rotate(180deg)}
+details .faq-body{padding:0 1.25rem 1rem;font-size:0.93rem;color:var(--text)}
+.rl{display:flex;flex-wrap:wrap;gap:0.5rem;margin:1rem 0}
+.rl a{background:var(--green-light);color:var(--green-dark);text-decoration:none;font-size:0.85rem;font-weight:600;padding:6px 14px;border-radius:99px;border:1.5px solid #c0dbc8;transition:background .15s}
+.rl a:hover{background:#d0ead9}
+.advarsel{background:#fff8e1;border:1.5px solid #f9ca24;border-radius:var(--rs);padding:0.9rem 1rem;font-size:0.88rem;color:#7a5c00;margin:1rem 0}
+footer{background:var(--green-dark);color:rgba(255,255,255,0.6);text-align:center;padding:2rem 1.5rem;font-size:0.85rem;margin-top:3rem}
+footer a{color:rgba(255,255,255,0.75);text-decoration:none}
+</style>
+</head>
+<body>
+<nav class="topnav">
+  <a href="/" class="logo">inflasjonskalkulator.no</a>
+  <a href="/kalkulatorer">Kalkulatorer</a>
+  <a href="/artikler" class="hide-sm">Artikler</a>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-tag">Helse · Gratis</div>
+    <h1>Kalori Kalkulator</h1>
+    <p>Beregn ditt daglige kaloriebehov (TDEE) og basalstoffskifte (BMR) basert på alder, vekt, høyde og aktivitetsnivå.</p>
+  </div>
+</div>
+
+<div class="wrap">
+
+<div class="kalk-card">
+  <h2>🔥 Beregn daglig kaloribehov</h2>
+  <div class="kalk-grid">
+    <div>
+      <label class="kalk-label">Kjønn</label>
+      <select class="kalk-select" id="kjonn" onchange="beregn()">
+        <option value="mann">Mann</option>
+        <option value="kvinne">Kvinne</option>
+      </select>
+    </div>
+    <div>
+      <label class="kalk-label">Alder (år)</label>
+      <input type="number" class="kalk-input" id="alder" value="30" min="10" max="100" oninput="beregn()">
+    </div>
+    <div>
+      <label class="kalk-label">Vekt (kg)</label>
+      <input type="number" class="kalk-input" id="vekt" value="75" min="30" max="300" oninput="beregn()">
+    </div>
+    <div>
+      <label class="kalk-label">Høyde (cm)</label>
+      <input type="number" class="kalk-input" id="hoyde" value="175" min="100" max="250" oninput="beregn()">
+    </div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <label class="kalk-label">Aktivitetsnivå</label>
+    <select class="kalk-select" id="aktivitet" onchange="beregn()">
+      <option value="1.2">Stillesittende (lite/ingen trening)</option>
+      <option value="1.375" selected>Lett aktiv (1–3 dager/uke trening)</option>
+      <option value="1.55">Moderat aktiv (3–5 dager/uke trening)</option>
+      <option value="1.725">Svært aktiv (6–7 dager/uke, hardt)</option>
+      <option value="1.9">Ekstremt aktiv (fysisk jobb + daglig trening)</option>
+    </select>
+  </div>
+  <div style="margin-bottom:1rem">
+    <label class="kalk-label">Formel</label>
+    <select class="kalk-select" id="formel" onchange="beregn()">
+      <option value="mifflin" selected>Mifflin-St Jeor (anbefalt)</option>
+      <option value="harris">Harris-Benedict (klassisk)</option>
+    </select>
+  </div>
+
+  <div class="res-main">
+    <div class="val" id="res-tdee">0</div>
+    <div class="lbl">kcal/dag (TDEE – vedlikehold)</div>
+  </div>
+
+  <div class="res-grid">
+    <div class="res-box">
+      <div class="val" id="res-bmr">0</div>
+      <div class="lbl">BMR (hvile)</div>
+    </div>
+    <div class="res-box">
+      <div class="val" id="res-ned">0</div>
+      <div class="lbl">Vektnedgang (−500 kcal)</div>
+    </div>
+    <div class="res-box">
+      <div class="val" id="res-opp">0</div>
+      <div class="lbl">Vektøkning (+500 kcal)</div>
+    </div>
+  </div>
+
+  <div class="fordeling">
+    <h3>Makronæringsstoff-fordeling (anbefalt)</h3>
+    <div class="fordeling-rad">
+      <span class="ford-label">Protein (30 %)</span>
+      <div class="ford-bar-wrap"><div class="ford-bar" id="bar-prot" style="width:30%;background:#1a7a4a"></div></div>
+      <span class="ford-val" id="ford-prot-g">0 g</span>
+    </div>
+    <div class="fordeling-rad">
+      <span class="ford-label">Karbohydrat (40 %)</span>
+      <div class="ford-bar-wrap"><div class="ford-bar" id="bar-karb" style="width:40%;background:#2a9d60"></div></div>
+      <span class="ford-val" id="ford-karb-g">0 g</span>
+    </div>
+    <div class="fordeling-rad">
+      <span class="ford-label">Fett (30 %)</span>
+      <div class="ford-bar-wrap"><div class="ford-bar" id="bar-fett" style="width:30%;background:#d97706"></div></div>
+      <span class="ford-val" id="ford-fett-g">0 g</span>
+    </div>
+  </div>
+
+  <table class="maal-tabell" id="maal-tabell">
+    <thead><tr><th>Mål</th><th>Daglig inntak</th><th>Per uke</th></tr></thead>
+    <tbody>
+      <tr data-maal="tap2"><td>Raskt vekttap (−1 kg/uke)</td><td id="mt-tap2">0 kcal</td><td>−7 000 kcal</td></tr>
+      <tr data-maal="tap1" class="aktiv"><td>✓ Moderat vekttap (−0,5 kg/uke)</td><td id="mt-tap1">0 kcal</td><td>−3 500 kcal</td></tr>
+      <tr data-maal="vedl"><td>Vedlikehold</td><td id="mt-vedl">0 kcal</td><td>±0 kcal</td></tr>
+      <tr data-maal="opp1"><td>Langsom vektøkning (+0,25 kg/uke)</td><td id="mt-opp1">0 kcal</td><td>+1 750 kcal</td></tr>
+      <tr data-maal="opp2"><td>Bulking (+0,5 kg/uke)</td><td id="mt-opp2">0 kcal</td><td>+3 500 kcal</td></tr>
+    </tbody>
+  </table>
+
+  <div class="advarsel">⚠️ <strong>Merk:</strong> Kalkulatoren er veiledende. Faktisk kaloribehov varierer. Ikke gå under 1 200 kcal (kvinner) / 1 500 kcal (menn) uten medisinsk oppfølging.
+  </div>
+</div>
+
+<div class="content">
+
+<h2>Hva er kalorier?</h2>
+<p>En kalori (kcal) er en måleenhet for energi i mat. Kroppen bruker kalorier som drivstoff til alt fra pust og hjerteslaget til fysisk aktivitet. Spiser du mer kalorier enn du forbrenner, lagres overskuddet som fett. Spiser du mindre, bruker kroppen lagret fett som energi.</p>
+
+<h2>Slik beregnes kaloribehovet</h2>
+<p>Kalkulatoren bruker Mifflin-St Jeor-formelen (anbefalt av ernæringsfysiologer) for å beregne BMR, deretter multipliseres dette med en aktivitetsfaktor:</p>
+<div class="formel-box">
+  <strong>Menn:</strong> BMR = (10 × vekt) + (6.25 × høyde) − (5 × alder) + 5<br>
+  <strong>Kvinner:</strong> BMR = (10 × vekt) + (6.25 × høyde) − (5 × alder) − 161<br><br>
+  TDEE = BMR × aktivitetsfaktor
+</div>
+<p>Harris-Benedict-formelen (1919) er den klassiske og gir lignende, men litt høyere verdier:</p>
+<div class="formel-box">
+  <strong>Menn:</strong> BMR = 88.362 + (13.397 × vekt) + (4.799 × høyde) − (5.677 × alder)<br>
+  <strong>Kvinner:</strong> BMR = 447.593 + (9.247 × vekt) + (3.098 × høyde) − (4.330 × alder)
+</div>
+
+<h2>Aktivitetsfaktorer</h2>
+<table style="width:100%;border-collapse:collapse;font-size:0.88rem;background:var(--white);border-radius:var(--r);overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,0.05);margin:0.75rem 0">
+  <thead><tr style="background:var(--green-dark);color:#fff"><th style="padding:0.6rem 0.9rem;text-align:left">Nivå</th><th style="padding:0.6rem 0.9rem">Faktor</th><th style="padding:0.6rem 0.9rem;text-align:left">Beskrivelse</th></tr></thead>
+  <tbody>
+    <tr><td style="padding:0.5rem 0.9rem;border-bottom:1px solid var(--border)">Stillesittende</td><td style="padding:0.5rem 0.9rem;border-bottom:1px solid var(--border);text-align:center">1,2</td><td style="padding:0.5rem 0.9rem;border-bottom:1px solid var(--border)">Kontorjobb, lite bevegelse</td></tr>
+    <tr style="background:#f7f8f5"><td style="padding:0.5rem 0.9rem;border-bottom:1px solid var(--border)">Lett aktiv</td><td style="padding:0.5rem 0.9rem;border-bottom:1px solid var(--border);text-align:center">1,375</td><td style="padding:0.5rem 0.9rem;border-bottom:1px solid var(--border)">1–3 treningsøkter/uke</td></tr>
+    <tr><td style="padding:0.5rem 0.9rem;border-bottom:1px solid var(--border)">Moderat aktiv</td><td style="padding:0.5rem 0.9rem;border-bottom:1px solid var(--border);text-align:center">1,55</td><td style="padding:0.5rem 0.9rem;border-bottom:1px solid var(--border)">3–5 treningsøkter/uke</td></tr>
+    <tr style="background:#f7f8f5"><td style="padding:0.5rem 0.9rem;border-bottom:1px solid var(--border)">Svært aktiv</td><td style="padding:0.5rem 0.9rem;border-bottom:1px solid var(--border);text-align:center">1,725</td><td style="padding:0.5rem 0.9rem;border-bottom:1px solid var(--border)">Hard trening 6–7 dager/uke</td></tr>
+    <tr><td style="padding:0.5rem 0.9rem">Ekstremt aktiv</td><td style="padding:0.5rem 0.9rem;text-align:center">1,9</td><td style="padding:0.5rem 0.9rem">Fysisk jobb + daglig hard trening</td></tr>
+  </tbody>
+</table>
+
+<h2>Ofte stilte spørsmål</h2>
+<div class="faq-list">
+  <details>
+    <summary>Hva er TDEE?</summary>
+    <div class="faq-body">TDEE (Total Daily Energy Expenditure) er det totale antall kalorier kroppen din forbrenner i løpet av en dag, inkludert fysisk aktivitet. Det er summen av BMR (basalstoffskiftet) pluss energiforbruket fra all aktivitet. TDEE er nøkkelen til å forstå om du spiser for mye, for lite eller akkurat passe.</div>
+  </details>
+  <details>
+    <summary>Hva er BMR?</summary>
+    <div class="faq-body">BMR (Basal Metabolic Rate) eller basalstoffskiftet er antall kalorier kroppen din trenger for å opprettholde grunnleggende livsfunksjoner i hvile – pust, hjerteslag, temperaturregulering og organfunksjoner. BMR utgjør typisk 60–75% av det totale energiforbruket.</div>
+  </details>
+  <details>
+    <summary>Hva er forskjellen på Harris-Benedict og Mifflin-St Jeor?</summary>
+    <div class="faq-body">Harris-Benedict (1919) er den klassiske formelen og er godt kjent. Mifflin-St Jeor (1990) regnes i dag som mer nøyaktig for de fleste, spesielt for normalvektige og overvektige. Begge gir et estimat — eksakt kaloribehov varierer fra person til person og krever måling over tid.</div>
+  </details>
+  <details>
+    <summary>Hvor mange kalorier trenger jeg for å gå ned i vekt?</summary>
+    <div class="faq-body">For å gå ned omtrent 0,5 kg per uke bør du spise ca. 500 kalorier under ditt TDEE. For 1 kg per uke er det 1000 kalorier per dag under TDEE. Ikke gå under 1200 kcal (kvinner) eller 1500 kcal (menn) uten medisinsk tilsyn.</div>
+  </details>
+  <details>
+    <summary>Stemmer kalkulatoren for alle?</summary>
+    <div class="faq-body">Kalorikalkulatorer er estimater basert på gjennomsnittsdata og formler. Faktorer som muskelmasse, hormonell status, alder og individuell metabolisme påvirker det faktiske behovet. Bruk kalkulatoren som et startpunkt, og juster inntak basert på faktisk vektendring over 2–4 uker.</div>
+  </details>
+</div>
+
+<h2>Se også</h2>
+<div class="rl">
+  <a href="/bmi-kalkulator">BMI Kalkulator</a>
+  <a href="/alkohol-kalkulator">Alkohol Kalkulator</a>
+  <a href="/nettolønn-kalkulator">Nettolønn-kalkulator</a>
+  <a href="/kalkulatorer">Alle kalkulatorer</a>
+  <a href="/">Inflasjonskalkulator</a>
+</div>
+
+</div>
+</div>
+
+<footer>
+  <p>&copy; 2026 inflasjonskalkulator.no &mdash; <a href="/">Hjem</a> · <a href="/kalkulatorer">Kalkulatorer</a> · <a href="/artikler">Artikler</a></p>
+</footer>
+
+<script>
+function beregn() {
+  const kjonn = document.getElementById('kjonn').value;
+  const alder = parseFloat(document.getElementById('alder').value) || 30;
+  const vekt = parseFloat(document.getElementById('vekt').value) || 70;
+  const hoyde = parseFloat(document.getElementById('hoyde').value) || 170;
+  const akt = parseFloat(document.getElementById('aktivitet').value) || 1.375;
+  const formel = document.getElementById('formel').value;
+
+  let bmr;
+  if (formel === 'mifflin') {
+    if (kjonn === 'mann') {
+      bmr = (10 * vekt) + (6.25 * hoyde) - (5 * alder) + 5;
+    } else {
+      bmr = (10 * vekt) + (6.25 * hoyde) - (5 * alder) - 161;
+    }
+  } else {
+    if (kjonn === 'mann') {
+      bmr = 88.362 + (13.397 * vekt) + (4.799 * hoyde) - (5.677 * alder);
+    } else {
+      bmr = 447.593 + (9.247 * vekt) + (3.098 * hoyde) - (4.330 * alder);
+    }
+  }
+
+  const tdee = Math.round(bmr * akt);
+  bmr = Math.round(bmr);
+
+  document.getElementById('res-tdee').textContent = tdee.toLocaleString('nb-NO');
+  document.getElementById('res-bmr').textContent = bmr.toLocaleString('nb-NO');
+  document.getElementById('res-ned').textContent = Math.max(1200, tdee - 500).toLocaleString('nb-NO');
+  document.getElementById('res-opp').textContent = (tdee + 500).toLocaleString('nb-NO');
+
+  // Makro
+  const protKcal = tdee * 0.30;
+  const karbKcal = tdee * 0.40;
+  const fettKcal = tdee * 0.30;
+  document.getElementById('ford-prot-g').textContent = Math.round(protKcal / 4) + ' g';
+  document.getElementById('ford-karb-g').textContent = Math.round(karbKcal / 4) + ' g';
+  document.getElementById('ford-fett-g').textContent = Math.round(fettKcal / 9) + ' g';
+
+  // Mål-tabell
+  document.getElementById('mt-tap2').textContent = Math.max(1200, tdee - 1000).toLocaleString('nb-NO') + ' kcal';
+  document.getElementById('mt-tap1').textContent = Math.max(1200, tdee - 500).toLocaleString('nb-NO') + ' kcal';
+  document.getElementById('mt-vedl').textContent = tdee.toLocaleString('nb-NO') + ' kcal';
+  document.getElementById('mt-opp1').textContent = (tdee + 250).toLocaleString('nb-NO') + ' kcal';
+  document.getElementById('mt-opp2').textContent = (tdee + 500).toLocaleString('nb-NO') + ' kcal';
+}
+
+beregn();
+</script>
+</body>
+</html>

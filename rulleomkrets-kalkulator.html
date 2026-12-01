@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rulleomkrets Kalkulator – Beregn hjulets omkrets (sykkel, bil, el-sykkel)</title>
+<meta name="description" content="Beregn rulleomkrets (hjulets omkrets) for sykkel, el-sykkel og bil. Finn riktig sykkelcomputer-innstilling fra dekkstørrelse. Gratis og enkel kalkulator.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/rulleomkrets-kalkulator">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rulleomkrets Kalkulator – Hjuloverkrets for sykkel og bil">
+<meta property="og:description" content="Beregn rulleomkrets for sykkel, el-sykkel og bil. Riktig innstilling for sykkelcomputer og speedometer fra dekkstørrelse.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/rulleomkrets-kalkulator">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Rulleomkrets Kalkulator","url":"https://inflasjonskalkulator.no/rulleomkrets-kalkulator","description":"Beregn rulleomkrets for sykkel, el-sykkel og bil fra dekkstørrelse. Riktig sykkelcomputer-innstilling. Gratis.","applicationCategory":"UtilityApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er rulleomkrets?","acceptedAnswer":{"@type":"Answer","text":"Rulleomkrets (også kalt hjuloverkrets eller wheel circumference) er distansen hjulet tilbakelegger per omdreining. For et sykkelhjul beregnes den som π × (felgdiameter + 2 × dekkbredde). Rulleomkretsen brukes til å kalibrere sykkelcomputere slik at de viser riktig hastighet og distanse."}},{"@type":"Question","name":"Hvordan stiller jeg inn sykkelcomputer med rulleomkrets?","acceptedAnswer":{"@type":"Answer","text":"Finn dekkstørrelsen på sykkelen (f.eks. 700×25c), bruk kalkulatoren til å beregne rulleomkretsen i mm, og skriv inn dette tallet i sykkelcomputerens innstillinger. Tallene varierer mellom 1500 og 2500 mm for vanlige sykkelstørrelser. Noen computere bruker cm i stedet for mm — del på 10 i så fall."}},{"@type":"Question","name":"Hva betyr 700c og 26 tommer?","acceptedAnswer":{"@type":"Answer","text":"700c er det vanligste formatet for veisykkel og hybridsykkel, med en ytre diameter på ca. 622 mm for felgen. 26-tommers hjul brukes mest på eldre terrengsykler og noen el-sykler. MTB-sykler bruker i dag oftest 27,5'' (650b) eller 29'' (700c) hjul."}},{"@type":"Question","name":"Kan jeg bruke kalkulatoren for el-sykkel?","acceptedAnswer":{"@type":"Answer","text":"Ja! El-sykler bruker de samme dekkformatene som vanlige sykler (vanligst 26'', 27,5'', 28'' og 700c). Finn dekkstørrelsen på siden av dekket og bruk kalkulatoren på nøyaktig samme måte."}},{"@type":"Question","name":"Hva er forskjellen på ETRTO og tomme-format?","acceptedAnswer":{"@type":"Answer","text":"ETRTO (European Tyre and Rim Technical Organisation) er det standardiserte formatet som viser dekkbredde × felgdiameter i mm, f.eks. 25-622 for et 700×25c dekk. Tommeformatet (26×2.0) er det tradisjonelle amerikanske formatet. Begge er angitt på siden av dekket."}}]}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#1a7a4a;--green-light:#e8f5ee;--green-mid:#2a9d60;--green-dark:#114d2e;
+  --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
+  --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
+nav.topnav{background:var(--green-dark);padding:0.75rem 1.5rem;display:flex;align-items:center;gap:1.5rem}
+nav.topnav a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.9rem;font-weight:500}
+nav.topnav a:hover{color:#fff}
+nav.topnav .logo{font-family:var(--fh);font-weight:800;color:#fff;font-size:1.05rem;margin-right:auto}
+@media(max-width:600px){nav.topnav .hide-sm{display:none}}
+.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(46,160,90,0.25) 0%,transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
+.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,4.5vw,2.6rem);color:#fff;letter-spacing:-0.03em;line-height:1.15;margin-bottom:0.75rem}
+.hero p{color:rgba(255,255,255,0.65);font-size:1rem;max-width:520px;margin:0 auto}
+.wrap{max-width:800px;margin:0 auto;padding:0 1.5rem}
+/* KALKULATOR */
+.kalk-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);padding:2rem;margin:2rem 0;box-shadow:0 2px 8px rgba(0,0,0,0.05)}
+.kalk-card h2{font-family:var(--fh);font-weight:700;font-size:1.2rem;color:var(--green-dark);margin-bottom:1.5rem}
+.kalk-label{font-size:0.85rem;font-weight:600;color:var(--text-muted);margin-bottom:0.3rem;display:block}
+.kalk-input,.kalk-select{width:100%;padding:0.65rem 0.9rem;border:1.5px solid var(--border);border-radius:var(--rs);font-size:1rem;font-family:var(--fb);background:#fafaf8;color:var(--text);margin-bottom:1rem}
+.kalk-input:focus,.kalk-select:focus{outline:none;border-color:var(--green)}
+/* TABS */
+.tab-row{display:flex;gap:0.5rem;margin-bottom:1.5rem}
+.tab-btn{padding:0.5rem 1.25rem;border-radius:99px;border:1.5px solid var(--border);background:var(--white);font-size:0.88rem;font-weight:600;cursor:pointer;font-family:var(--fb);color:var(--text-muted);transition:all .15s}
+.tab-btn.active{background:var(--green);color:#fff;border-color:var(--green)}
+.tab-panel{display:none}
+.tab-panel.active{display:block}
+/* RESULTAT */
+.resultat{background:var(--green-dark);color:#fff;border-radius:var(--r);padding:1.75rem;text-align:center;margin:1.5rem 0}
+.resultat .val{font-family:var(--fh);font-size:2.8rem;font-weight:800;color:#6ee09e;line-height:1}
+.resultat .lbl{color:rgba(255,255,255,0.65);font-size:0.9rem;margin-top:0.4rem}
+.res-row{display:flex;justify-content:center;gap:2rem;margin-top:1rem;flex-wrap:wrap}
+.res-mini{text-align:center}
+.res-mini .v{font-family:var(--fh);font-size:1.1rem;font-weight:700;color:#a7f3d0}
+.res-mini .l{font-size:0.75rem;color:rgba(255,255,255,0.5)}
+/* OPPSLAGSTABELL */
+.opps-tabell{width:100%;border-collapse:collapse;font-size:0.85rem;background:var(--white);border-radius:var(--r);overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,0.05);margin:1rem 0}
+.opps-tabell th{background:var(--green-dark);color:#fff;font-family:var(--fh);font-weight:700;padding:0.6rem 0.8rem;text-align:left;font-size:0.78rem}
+.opps-tabell td{padding:0.5rem 0.8rem;border-bottom:1px solid var(--border);font-size:0.83rem}
+.opps-tabell tr:last-child td{border-bottom:none}
+.opps-tabell tr:nth-child(even) td{background:#f7f8f5}
+.opps-tabell tr.aktiv td{background:var(--green-light);font-weight:700}
+/* INNHOLD */
+.content{padding:1rem 0 2rem}
+.content h2{font-family:var(--fh);font-weight:700;font-size:1.3rem;color:var(--green-dark);margin:2rem 0 0.6rem;letter-spacing:-0.02em}
+.content p{margin-bottom:1rem;font-size:0.97rem}
+.content ul{margin:0.5rem 0 1rem 1.75rem}
+.content li{margin-bottom:0.4rem;font-size:0.97rem}
+.formel-box{background:var(--green-light);padding:1rem;border-radius:var(--rs);font-family:monospace;font-size:0.85rem;margin:0.75rem 0;border-left:3px solid var(--green)}
+/* FAQ */
+.faq-list{margin:1rem 0}
+details{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);margin-bottom:0.6rem;overflow:hidden}
+details summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:0.95rem;color:var(--green-dark)}
+details summary::after{content:'▼';font-size:0.7rem;color:var(--text-muted);transition:transform .2s}
+details[open] summary::after{transform:rotate(180deg)}
+details .faq-body{padding:0 1.25rem 1rem;font-size:0.93rem;color:var(--text)}
+.rl{display:flex;flex-wrap:wrap;gap:0.5rem;margin:1rem 0}
+.rl a{background:var(--green-light);color:var(--green-dark);text-decoration:none;font-size:0.85rem;font-weight:600;padding:6px 14px;border-radius:99px;border:1.5px solid #c0dbc8;transition:background .15s}
+.rl a:hover{background:#d0ead9}
+footer{background:var(--green-dark);color:rgba(255,255,255,0.6);text-align:center;padding:2rem 1.5rem;font-size:0.85rem;margin-top:3rem}
+footer a{color:rgba(255,255,255,0.75);text-decoration:none}
+</style>
+</head>
+<body>
+<nav class="topnav">
+  <a href="/" class="logo">inflasjonskalkulator.no</a>
+  <a href="/kalkulatorer">Kalkulatorer</a>
+  <a href="/artikler" class="hide-sm">Artikler</a>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-tag">Sykkel · Kalkulator</div>
+    <h1>Rulleomkrets Kalkulator</h1>
+    <p>Beregn hjulets rulleomkrets for sykkelcomputer, el-sykkel og bil. Finn riktig innstilling fra dekkstørrelse.</p>
+  </div>
+</div>
+
+<div class="wrap">
+
+<div class="kalk-card">
+  <h2>🚲 Beregn rulleomkrets</h2>
+  <div class="tab-row">
+    <button class="tab-btn active" onclick="byttTab('forhands',this)">Fra vanlig dekkstørrelse</button>
+    <button class="tab-btn" onclick="byttTab('manuell',this)">Manuell (mm)</button>
+  </div>
+
+  <!-- FORHÅNDSDEFINERTE STØRRELSER -->
+  <div class="tab-panel active" id="tab-forhands">
+    <label class="kalk-label">Sykkeltype</label>
+    <select class="kalk-select" id="sykkeltype" onchange="oppdaterDekkListe()">
+      <option value="vei">Veisykkel / Hybridsykkel (700c)</option>
+      <option value="mtb275">Terrengsykkel 27,5'' (650b)</option>
+      <option value="mtb29">Terrengsykkel 29'' (700c)</option>
+      <option value="26">26-tommer (BMX, eldre MTB, el-sykkel)</option>
+      <option value="28">28-tommer (hollandsk, el-sykkel)</option>
+      <option value="20">20-tommer (foldesykkel, BMX)</option>
+    </select>
+    <label class="kalk-label">Dekkstørrelse</label>
+    <select class="kalk-select" id="dekkstorrelse" onchange="beregnFraValgt()">
+    </select>
+  </div>
+
+  <!-- MANUELL INPUT -->
+  <div class="tab-panel" id="tab-manuell">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+      <div>
+        <label class="kalk-label">Felgdiameter (mm)</label>
+        <input type="number" class="kalk-input" id="felg-mm" value="622" min="300" max="800" oninput="beregnManuell()">
+      </div>
+      <div>
+        <label class="kalk-label">Dekkbredde (mm)</label>
+        <input type="number" class="kalk-input" id="dekk-mm" value="25" min="10" max="120" oninput="beregnManuell()">
+      </div>
+    </div>
+  </div>
+
+  <div class="resultat" id="resultat">
+    <div class="val" id="res-mm">2105</div>
+    <div class="lbl">mm (sykkelcomputer-innstilling)</div>
+    <div class="res-row">
+      <div class="res-mini"><div class="v" id="res-cm">210,5</div><div class="l">cm</div></div>
+      <div class="res-mini"><div class="v" id="res-m">2,105</div><div class="l">meter</div></div>
+      <div class="res-mini"><div class="v" id="res-rev">475</div><div class="l">omdr./km</div></div>
+    </div>
+  </div>
+
+  <p style="font-size:0.85rem;color:var(--text-muted);margin-top:0.5rem">
+    💡 Skriv inn dette tallet (i mm) i sykkelcomputerens hjulomkrets-innstilling.
+  </p>
+</div>
+
+<div class="kalk-card" style="margin-top:0">
+  <h2>📋 Vanlige dekkstørrelser – oppslagstabell</h2>
+  <table class="opps-tabell" id="full-tabell">
+    <thead><tr><th>Dekkstørrelse</th><th>ETRTO</th><th>Rulleomkrets (mm)</th><th>Type</th></tr></thead>
+    <tbody>
+      <tr><td>700×23c</td><td>23-622</td><td>2096</td><td>Veisykkel</td></tr>
+      <tr><td>700×25c</td><td>25-622</td><td>2105</td><td>Veisykkel</td></tr>
+      <tr><td>700×28c</td><td>28-622</td><td>2136</td><td>Veisykkel/Gravel</td></tr>
+      <tr><td>700×32c</td><td>32-622</td><td>2155</td><td>Hybridsykkel/Gravel</td></tr>
+      <tr><td>700×35c</td><td>35-622</td><td>2168</td><td>Hybridsykkel</td></tr>
+      <tr><td>700×38c</td><td>38-622</td><td>2180</td><td>Hybridsykkel</td></tr>
+      <tr><td>700×40c</td><td>40-622</td><td>2200</td><td>Hybridsykkel/el-sykkel</td></tr>
+      <tr><td>27,5×2.0''</td><td>50-584</td><td>2143</td><td>MTB 27,5''</td></tr>
+      <tr><td>27,5×2.1''</td><td>54-584</td><td>2155</td><td>MTB 27,5''</td></tr>
+      <tr><td>27,5×2.25''</td><td>57-584</td><td>2165</td><td>MTB 27,5''</td></tr>
+      <tr><td>29×2.0''</td><td>50-622</td><td>2286</td><td>MTB 29''</td></tr>
+      <tr><td>29×2.1''</td><td>54-622</td><td>2298</td><td>MTB 29''</td></tr>
+      <tr><td>29×2.25''</td><td>57-622</td><td>2318</td><td>MTB 29''</td></tr>
+      <tr><td>26×1.5''</td><td>37-559</td><td>1890</td><td>MTB 26'' / El-sykkel</td></tr>
+      <tr><td>26×1.75''</td><td>44-559</td><td>1929</td><td>MTB 26'' / El-sykkel</td></tr>
+      <tr><td>26×2.0''</td><td>50-559</td><td>1954</td><td>MTB 26''</td></tr>
+      <tr><td>26×2.1''</td><td>54-559</td><td>1965</td><td>MTB 26''</td></tr>
+      <tr><td>28×1.5''</td><td>40-622</td><td>2200</td><td>Hollandsk / El-sykkel</td></tr>
+      <tr><td>28×1.6''</td><td>42-622</td><td>2224</td><td>Hollandsk / El-sykkel</td></tr>
+      <tr><td>20×1.75''</td><td>44-406</td><td>1546</td><td>Foldesykkel / BMX</td></tr>
+      <tr><td>20×2.0''</td><td>50-406</td><td>1559</td><td>Foldesykkel / BMX</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="content">
+
+<h2>Hva er rulleomkrets?</h2>
+<p>Rulleomkrets (hjuloverkrets eller wheel circumference) er distansen hjulet tilbakelegger per omdreining. Den tilsvarer omtrent hjulets ytre omkrets i praksis og er nøkkelnummeret du trenger for å kalibrere sykkelcomputeren korrekt.</p>
+<div class="formel-box">
+  Rulleomkrets = π × (felgdiameter + 2 × dekkbredde)<br>
+  <span style="color:var(--text-muted);font-size:0.78rem">Eksempel: 700×25c → π × (622 + 2×25) ≈ 2105 mm</span>
+</div>
+<p>I praksis er den faktiske rulleomkretsen noe lavere enn den teoretiske, fordi dekket flater ut litt under belastning. Kalkulatoren bruker standardverdier som er kalibrert for realistisk bruk.</p>
+
+<h2>Slik bruker du rulleomkretsen</h2>
+<ol style="margin-left:1.5rem;font-size:0.95rem">
+  <li style="margin-bottom:0.5rem">Finn dekkstørrelsen på siden av dekket (f.eks. <strong>700×25c</strong> eller <strong>25-622</strong>)</li>
+  <li style="margin-bottom:0.5rem">Bruk kalkulatoren over til å finne rulleomkretsen i mm</li>
+  <li style="margin-bottom:0.5rem">Gå inn i sykkelcomputerens innstillinger og finn «Hjulomkrets» eller «Wheel circumference»</li>
+  <li style="margin-bottom:0.5rem">Skriv inn verdien i mm (f.eks. 2105)</li>
+  <li>Test med en kjent distanse og juster ved behov</li>
+</ol>
+
+<h2>Ofte stilte spørsmål</h2>
+<div class="faq-list">
+  <details>
+    <summary>Hva er rulleomkrets?</summary>
+    <div class="faq-body">Rulleomkrets (også kalt hjuloverkrets eller wheel circumference) er distansen hjulet tilbakelegger per omdreining. For et sykkelhjul beregnes den som π × (felgdiameter + 2 × dekkbredde). Rulleomkretsen brukes til å kalibrere sykkelcomputere slik at de viser riktig hastighet og distanse.</div>
+  </details>
+  <details>
+    <summary>Hvordan stiller jeg inn sykkelcomputer med rulleomkrets?</summary>
+    <div class="faq-body">Finn dekkstørrelsen på sykkelen (f.eks. 700×25c), bruk kalkulatoren til å beregne rulleomkretsen i mm, og skriv inn dette tallet i sykkelcomputerens innstillinger. Tallene varierer mellom 1500 og 2500 mm for vanlige sykkelstørrelser. Noen computere bruker cm i stedet for mm — del på 10 i så fall.</div>
+  </details>
+  <details>
+    <summary>Hva betyr 700c og 26 tommer?</summary>
+    <div class="faq-body">700c er det vanligste formatet for veisykkel og hybridsykkel, med en ytre diameter på ca. 622 mm for felgen. 26-tommers hjul brukes mest på eldre terrengsykler og noen el-sykler. MTB-sykler bruker i dag oftest 27,5'' (650b) eller 29'' (700c) hjul.</div>
+  </details>
+  <details>
+    <summary>Kan jeg bruke kalkulatoren for el-sykkel?</summary>
+    <div class="faq-body">Ja! El-sykler bruker de samme dekkformatene som vanlige sykler (vanligst 26'', 27,5'', 28'' og 700c). Finn dekkstørrelsen på siden av dekket og bruk kalkulatoren på nøyaktig samme måte.</div>
+  </details>
+  <details>
+    <summary>Hva er forskjellen på ETRTO og tomme-format?</summary>
+    <div class="faq-body">ETRTO (European Tyre and Rim Technical Organisation) er det standardiserte formatet som viser dekkbredde × felgdiameter i mm, f.eks. 25-622 for et 700×25c dekk. Tommeformatet (26×2.0) er det tradisjonelle amerikanske formatet. Begge er angitt på siden av dekket.</div>
+  </details>
+</div>
+
+<h2>Se også</h2>
+<div class="rl">
+  <a href="/bmi-kalkulator">BMI Kalkulator</a>
+  <a href="/kalori-kalkulator">Kalori Kalkulator</a>
+  <a href="/alkohol-kalkulator">Alkohol Kalkulator</a>
+  <a href="/kalkulatorer">Alle kalkulatorer</a>
+  <a href="/">Inflasjonskalkulator</a>
+</div>
+
+</div>
+</div>
+
+<footer>
+  <p>&copy; 2026 inflasjonskalkulator.no &mdash; <a href="/">Hjem</a> · <a href="/kalkulatorer">Kalkulatorer</a> · <a href="/artikler">Artikler</a></p>
+</footer>
+
+<script>
+// Dekkdata: [navn, felgDiam_mm, dekkBredde_mm]
+const DEKK = {
+  vei: [
+    ['700×23c', 622, 23],
+    ['700×25c', 622, 25],
+    ['700×28c', 622, 28],
+    ['700×32c', 622, 32],
+    ['700×35c', 622, 35],
+    ['700×38c', 622, 38],
+    ['700×40c', 622, 40],
+  ],
+  mtb275: [
+    ['27,5×1.9''', 584, 48],
+    ['27,5×2.0''', 584, 50],
+    ['27,5×2.1''', 584, 54],
+    ['27,5×2.25''', 584, 57],
+    ['27,5×2.4''', 584, 61],
+  ],
+  mtb29: [
+    ['29×2.0''', 622, 50],
+    ['29×2.1''', 622, 54],
+    ['29×2.25''', 622, 57],
+    ['29×2.4''', 622, 61],
+  ],
+  '26': [
+    ['26×1.5''', 559, 37],
+    ['26×1.75''', 559, 44],
+    ['26×2.0''', 559, 50],
+    ['26×2.1''', 559, 54],
+    ['26×2.25''', 559, 57],
+  ],
+  '28': [
+    ['28×1.5''', 622, 40],
+    ['28×1.6''', 622, 42],
+    ['28×1.75''', 622, 44],
+    ['28×2.0''', 622, 50],
+  ],
+  '20': [
+    ['20×1.5''', 406, 40],
+    ['20×1.75''', 406, 44],
+    ['20×2.0''', 406, 50],
+    ['20×2.125''', 406, 54],
+  ],
+};
+
+function beregnOmkrets(felg, dekk) {
+  // Praktisk rulleomkrets (justert med faktor 0.97 for dekkdeformasjon)
+  return Math.round(Math.PI * (felg + 2 * dekk) * 0.97);
+}
+
+function visResultat(mm) {
+  document.getElementById('res-mm').textContent = mm.toLocaleString('nb-NO');
+  document.getElementById('res-cm').textContent = (mm / 10).toFixed(1);
+  document.getElementById('res-m').textContent = (mm / 1000).toFixed(3);
+  document.getElementById('res-rev').textContent = Math.round(1000000 / mm).toLocaleString('nb-NO');
+}
+
+function oppdaterDekkListe() {
+  const type = document.getElementById('sykkeltype').value;
+  const sel = document.getElementById('dekkstorrelse');
+  sel.innerHTML = '';
+  DEKK[type].forEach(d => {
+    const o = document.createElement('option');
+    o.value = JSON.stringify([d[1], d[2]]);
+    o.textContent = d[0];
+    sel.appendChild(o);
+  });
+  beregnFraValgt();
+}
+
+function beregnFraValgt() {
+  const v = JSON.parse(document.getElementById('dekkstorrelse').value);
+  visResultat(beregnOmkrets(v[0], v[1]));
+}
+
+function beregnManuell() {
+  const felg = parseFloat(document.getElementById('felg-mm').value) || 622;
+  const dekk = parseFloat(document.getElementById('dekk-mm').value) || 25;
+  visResultat(beregnOmkrets(felg, dekk));
+}
+
+function byttTab(id, btn) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('tab-' + id).classList.add('active');
+  if (id === 'manuell') beregnManuell();
+  else beregnFraValgt();
+}
+
+// Init
+oppdaterDekkListe();
+</script>
+</body>
+</html>
