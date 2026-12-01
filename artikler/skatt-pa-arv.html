@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skatt på Arv 2026 – Arveavgift, Regler og Kalkulator | Inflasjonskalkulator.no</title>
+  <meta name="description" content="Komplett guide til skatt på arv og arveavgift 2026: arveavgiften ble avskaffet i 2014, men arv kan fremdeles utløse skatt. Forstå reglene – med kalkulator.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/skatt-pa-arv">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Skatt på Arv 2026 – Arveavgift, Regler og Kalkulator",
+    "description": "Arveavgiften ble avskaffet i 2014, men arv kan fremdeles utløse skatteplikt. Les om skatt på arv, forskudd på arv, og hva som gjelder i 2026.",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+    "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no", "logo": {"@type": "ImageObject", "url": "https://inflasjonskalkulator.no/favicon.ico"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://inflasjonskalkulator.no/artikler/skatt-pa-arv"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Er det arveavgift i Norge?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Nei, arveavgiften i Norge ble avskaffet 1. januar 2014. Det betales ikke lenger arveavgift på arv mottatt etter dette. Arv du mottar i dag er i utgangspunktet skattefritt. Arveavgiftsloven opphørte å gjelde for arv og gaver etter 2013."}
+      },
+      {
+        "@type": "Question",
+        "name": "Betaler man skatt på arv i 2026?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Selve arven er i utgangspunktet skattefri i 2026 – arveavgiften ble fjernet i 2014. Men indirekte kan arv utløse skatt: hvis du arver fast eiendom og selger den med gevinst, betaler du 22 % skatt av gevinsten. Likeledes for aksjer og fond. Skjermingsmodellen gjelder for aksjearv. Renteinntekter fra arvet kapital er skattepliktige som vanlig kapitalinntekt."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er inngangsverdi på arvet eiendom og aksjer?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Inngangsverdien på arvet eiendom er som hovedregel markedsverdien på dødsfallstidspunktet (arveavgiftsverdien fra 2013 og bakover, eller faktisk markedsverdi). For aksjer arvet etter 2014 settes inngangsverdien til omsetningsverdien på dødsfallstidspunktet. Inngangsverdi er viktig fordi den fastsetter utgangspunktet for gevinst/tapberegningen når du selger."}
+      },
+      {
+        "@type": "Question",
+        "name": "Er forskudd på arv skattefritt?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Ja, forskudd på arv er i utgangspunktet skattefritt for mottakeren (gavegiveren har allerede betalt skatt på midlene). Det er ingen gaveavgift eller skatt på gaver mellom privatpersoner i Norge fra 2014. Men mottaker overtar donators inngangsverdi på eiendeler som aksjer og fast eiendom, noe som betyr at gevinst ved fremtidig salg kan bli skattepliktig."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva med arv av bolig – betaler man skatt?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Selve arvingen av boligen er skattefri. Men hvis du selger boligen etterpå, gjelder de vanlige reglene for boligsalg: du betaler 22 % skatt av gevinsten dersom du ikke oppfyller botidskravet (eid i minst ett år og bodd der i minst ett av de siste to årene). Mange arver bolig og selger den uten å oppfylle botidskravet, og betaler da 22 % av gevinsten."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er skattesatsen på arvet eiendom solgt med gevinst?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Skattesatsen er 22 % av netto gevinst (salgspris minus inngangsverdi og kostnader). Eksempel: du arver en hytte med inngangsverdi 1 000 000 kr og selger for 1 500 000 kr. Gevinst = 500 000 kr. Skatt = 500 000 × 22 % = 110 000 kr. Fritaksregelen for primærbolig (bodd der minst 1 av 2 siste år) gjelder ikke for hytte."}
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --cyan:#0e7490;
+      --cyan-dark:#164e63;
+      --cyan-mid:#0891b2;
+      --cyan-light:#ecfeff;
+      --cyan-border:#a5f3fc;
+      --text:#1a1a1a;
+      --text-secondary:#555;
+      --bg:#fff;
+      --card-bg:#f9fafb;
+      --border:#e5e7eb;
+      --radius:12px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--bg);line-height:1.7;font-size:1rem}
+    a{color:var(--cyan);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    .nav{background:var(--cyan-dark);padding:.85rem 1.5rem;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
+    .nav a{color:#fff;font-size:.93rem;opacity:.85;transition:opacity .2s}
+    .nav a:hover{opacity:1;text-decoration:none}
+    .nav a.brand{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;opacity:1}
+
+    .hero{background:linear-gradient(135deg,var(--cyan-dark) 0%,var(--cyan-mid) 100%);color:#fff;padding:3rem 1.5rem 2.5rem;text-align:center}
+    .hero .tag{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:20px;font-size:.8rem;font-weight:600;padding:.3rem .9rem;margin-bottom:1rem;letter-spacing:.03em}
+    .hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.2;margin-bottom:.75rem}
+    .hero p{font-size:1.05rem;opacity:.9;max-width:600px;margin:0 auto 1.5rem}
+    .hero .meta{font-size:.85rem;opacity:.7}
+
+    .container{max-width:800px;margin:0 auto;padding:0 1rem}
+    .content{padding:2.5rem 0 3rem}
+
+    .faktaboks{background:var(--cyan-light);border:1.5px solid var(--cyan-border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin-bottom:2.5rem}
+    .faktaboks h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;color:var(--cyan-dark);margin-bottom:1rem}
+    .fakta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.85rem}
+    .fakta-item{background:#fff;border-radius:8px;padding:.85rem 1rem;border:1px solid var(--cyan-border)}
+    .fakta-item .label{font-size:.78rem;font-weight:600;color:var(--cyan);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+    .fakta-item .value{font-size:1.1rem;font-weight:700;color:var(--cyan-dark)}
+    .fakta-item .note{font-size:.78rem;color:var(--text-secondary);margin-top:.15rem}
+
+    .kalkulator{background:var(--card-bg);border:1.5px solid var(--cyan-border);border-radius:var(--radius);padding:1.75rem;margin:2rem 0}
+    .kalkulator h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.2rem;color:var(--cyan-dark);margin-bottom:.5rem}
+    .kalkulator p{font-size:.9rem;color:var(--text-secondary);margin-bottom:1.25rem}
+    .input-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+    .input-group{display:flex;flex-direction:column;gap:.35rem}
+    .input-group label{font-size:.85rem;font-weight:600;color:var(--text)}
+    .input-group input, .input-group select{border:1.5px solid var(--border);border-radius:8px;padding:.6rem .9rem;font-size:.95rem;font-family:'DM Sans',sans-serif;transition:border-color .2s;width:100%;background:#fff}
+    .input-group input:focus, .input-group select:focus{outline:none;border-color:var(--cyan-mid)}
+    .input-hint{font-size:.78rem;color:var(--text-secondary);margin-top:.2rem}
+    .btn-calc{background:var(--cyan);color:#fff;border:none;border-radius:8px;padding:.75rem 2rem;font-size:1rem;font-weight:600;font-family:'DM Sans',sans-serif;cursor:pointer;transition:background .2s;width:100%;margin-top:.5rem}
+    .btn-calc:hover{background:var(--cyan-dark)}
+    .resultat{background:var(--cyan-light);border:1.5px solid var(--cyan-border);border-radius:8px;padding:1.25rem;margin-top:1.25rem;display:none}
+    .resultat.vis{display:block}
+    .res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.85rem}
+    .res-card{background:#fff;border-radius:8px;padding:.85rem 1rem;border:1px solid var(--cyan-border);text-align:center}
+    .rc-label{font-size:.75rem;font-weight:600;color:var(--cyan);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.4rem}
+    .rc-val{font-size:1.3rem;font-weight:800;color:var(--cyan-dark)}
+    .rc-sub{font-size:.78rem;color:var(--text-secondary);margin-top:.2rem}
+    .res-note{font-size:.85rem;color:var(--text-secondary);margin-top:.9rem;padding-top:.75rem;border-top:1px solid var(--cyan-border)}
+    .res-note strong{color:var(--cyan-dark)}
+    .res-green{color:#059669;font-weight:700;font-size:1.2rem}
+    .res-warn{color:#b45309;font-weight:700}
+
+    .section{margin-bottom:2.5rem}
+    .section h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:var(--cyan-dark);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:2px solid var(--cyan-border)}
+    .section h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1.05rem;color:var(--cyan);margin:1.25rem 0 .6rem}
+    .section p{margin-bottom:.9rem;color:var(--text)}
+    .section ul{padding-left:1.4rem;margin-bottom:.9rem}
+    .section li{margin-bottom:.4rem}
+
+    .tbl-wrap{overflow-x:auto;margin:1rem 0}
+    table{width:100%;border-collapse:collapse;font-size:.93rem}
+    thead{background:var(--cyan);color:#fff}
+    th{padding:.7rem 1rem;text-align:left;font-weight:600}
+    td{padding:.6rem 1rem;border-bottom:1px solid var(--border)}
+    tr:last-child td{border-bottom:none}
+    tr:nth-child(even) td{background:var(--cyan-light)}
+    .hl{background:var(--cyan-light)!important;font-weight:700}
+    .pos{color:#059669;font-weight:600}
+    .neg{color:#dc2626;font-weight:600}
+    .strong{font-weight:700}
+
+    .info-box{background:var(--cyan-light);border-left:4px solid var(--cyan-mid);border-radius:0 8px 8px 0;padding:1rem 1.25rem;margin:1.25rem 0;font-size:.93rem}
+    .info-box strong{color:var(--cyan-dark)}
+    .warn-box{background:#fffbeb;border-left:4px solid #d97706;border-radius:0 8px 8px 0;padding:1rem 1.25rem;margin:1.25rem 0;font-size:.93rem}
+    .warn-box strong{color:#78350f}
+
+    .eksempel{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.5rem;margin:1.25rem 0}
+    .eksempel h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--cyan-dark);margin-bottom:.75rem}
+    .eks-steg{display:flex;flex-direction:column;gap:.5rem}
+    .eks-rad{display:flex;justify-content:space-between;align-items:center;padding:.4rem .5rem;border-radius:6px;font-size:.93rem}
+    .eks-rad:nth-child(even){background:rgba(0,0,0,.03)}
+    .eks-rad.sum{background:var(--cyan-light);font-weight:700;border:1px solid var(--cyan-border);margin-top:.4rem}
+    .eks-rad span:first-child{color:var(--text-secondary)}
+    .eks-rad span:last-child{font-weight:600;color:var(--cyan-dark)}
+    .eks-rad.sum span{color:var(--cyan-dark)}
+
+    .tidslinje{display:flex;flex-direction:column;gap:.5rem;margin:1.25rem 0}
+    .tl-rad{display:flex;gap:1rem;align-items:flex-start}
+    .tl-aar{min-width:60px;font-weight:700;color:var(--cyan-dark);font-size:.95rem;padding-top:.1rem}
+    .tl-tekst{font-size:.93rem;color:var(--text)}
+
+    .faq{margin-top:2.5rem}
+    .faq h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:var(--cyan-dark);margin-bottom:1.25rem;padding-bottom:.5rem;border-bottom:2px solid var(--cyan-border)}
+    details{border:1px solid var(--border);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden}
+    summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:.5rem;background:var(--card-bg)}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:'＋';font-size:1.1rem;color:var(--cyan);flex-shrink:0}
+    details[open] summary::after{content:'－'}
+    details[open] summary{background:var(--cyan-light)}
+    .faq-body{padding:1rem 1.25rem;font-size:.95rem;color:var(--text)}
+    .faq-body p{margin-bottom:.6rem}
+
+    .relatert{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin-top:2.5rem}
+    .relatert h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.06em;margin-bottom:1rem}
+    .rl{display:flex;flex-wrap:wrap;gap:.6rem}
+    .rl a{background:#fff;border:1.5px solid var(--border);border-radius:20px;padding:.4rem 1rem;font-size:.88rem;font-weight:500;color:var(--text);transition:border-color .2s,color .2s}
+    .rl a:hover{border-color:var(--cyan-mid);color:var(--cyan);text-decoration:none}
+
+    footer{background:var(--cyan-dark);color:rgba(255,255,255,.75);text-align:center;padding:1.5rem;font-size:.85rem;margin-top:3rem}
+    footer a{color:rgba(255,255,255,.85)}
+
+    @media(max-width:600px){
+      .input-row{grid-template-columns:1fr}
+      .fakta-grid{grid-template-columns:1fr 1fr}
+      .res-grid{grid-template-columns:1fr 1fr}
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="/" class="brand">💹 Inflasjonskalkulator.no</a>
+  <a href="/kalkulatorer">Alle kalkulatorer</a>
+  <a href="/artikler/">Artikler</a>
+</nav>
+
+<div class="hero">
+  <div class="container">
+    <div class="tag">Skatt &amp; Arv</div>
+    <h1>Skatt på Arv 2026</h1>
+    <p>Er det skatt på arv i Norge? Arveavgiften ble avskaffet i 2014, men arv kan fremdeles utløse skatteplikt. Her er alt du trenger å vite.</p>
+    <div class="meta">Oppdatert desember 2026 · Skatteetaten regler 2026</div>
+  </div>
+</div>
+
+<div class="container">
+<div class="content">
+
+  <!-- FAKTABOKS -->
+  <div class="faktaboks">
+    <h2>🏛️ Arv og skatt 2026 – nøkkeltall</h2>
+    <div class="fakta-grid">
+      <div class="fakta-item">
+        <div class="label">Arveavgift i dag</div>
+        <div class="value">0 %</div>
+        <div class="note">Avskaffet 1. januar 2014</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Skatt på gevinst ved salg</div>
+        <div class="value">22 %</div>
+        <div class="note">Av gevinst (arvet eiendom, aksjer)</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Gaveavgift</div>
+        <div class="value">0 %</div>
+        <div class="note">Ingen gaveavgift mellom privatpersoner</div>
+      </div>
+      <div class="fakta-item">
+        <div class="label">Inngangsverdi arv</div>
+        <div class="value">Markedsverdi</div>
+        <div class="note">På dødsfallstidspunktet</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KALKULATOR -->
+  <div class="kalkulator">
+    <h2>🧮 Arveskatt-kalkulator 2026</h2>
+    <p>Beregn eventuell skatt ved salg av arvet eiendom, hytte eller aksjer. Selve arven er skattefri – skatten utløses kun ved salg med gevinst.</p>
+
+    <div class="input-row">
+      <div class="input-group">
+        <label for="arvType">Type arvet formue</label>
+        <select id="arvType">
+          <option value="eiendom_bolig">Bolig (kan ha fritak)</option>
+          <option value="eiendom_hytte">Fritidsbolig/hytte</option>
+          <option value="eiendom_annen">Annen fast eiendom</option>
+          <option value="aksjer">Aksjer / fond</option>
+        </select>
+      </div>
+      <div class="input-group">
+        <label for="inngangsverdi">Inngangsverdi (arvet til) (kr)</label>
+        <input type="number" id="inngangsverdi" placeholder="f.eks. 2500000" min="0">
+        <div class="input-hint">Markedsverdi på dødsfallstidspunktet</div>
+      </div>
+    </div>
+    <div class="input-row">
+      <div class="input-group">
+        <label for="salgsverdi">Salgsverdi (kr)</label>
+        <input type="number" id="salgsverdi" placeholder="f.eks. 3200000" min="0">
+      </div>
+      <div class="input-group">
+        <label for="botidBolig">Oppfyller du botidskravet for bolig?</label>
+        <select id="botidBolig">
+          <option value="nei">Nei (eiet og bodd &lt; krav)</option>
+          <option value="ja">Ja (eiet 1 år + bodd 1 av 2 år)</option>
+        </select>
+        <div class="input-hint">Kun relevant for bolig</div>
+      </div>
+    </div>
+
+    <button class="btn-calc" onclick="beregnArvSkatt()">Beregn eventuell skatt</button>
+
+    <div class="resultat" id="res">
+      <div class="res-grid">
+        <div class="res-card">
+          <div class="rc-label">Gevinst</div>
+          <div class="rc-val" id="resGevinst">–</div>
+          <div class="rc-sub">Salgspris minus inngangsverdi</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">Skatt (22 %)</div>
+          <div class="rc-val" id="resSkatt">–</div>
+          <div class="rc-sub">Kapitalinntektsskatt</div>
+        </div>
+        <div class="res-card">
+          <div class="rc-label">Du sitter igjen med</div>
+          <div class="rc-val" id="resNetto">–</div>
+          <div class="rc-sub">Etter eventuell skatt</div>
+        </div>
+      </div>
+      <div class="res-note" id="resNote"></div>
+    </div>
+  </div>
+
+  <!-- ARVEAVGIFT -->
+  <div class="section">
+    <h2>Arveavgiften i Norge – historikk og avskaffelse</h2>
+    <p>Mange tror fremdeles at det er arveavgift i Norge. Det er feil – <strong>arveavgiften ble avskaffet 1. januar 2014</strong> av Solberg-regjeringen. Fra det tidspunktet betales det ingen arveavgift på arv fra dødsbo, og heller ingen gaveavgift på gaver mellom privatpersoner.</p>
+
+    <div class="tidslinje">
+      <div class="tl-rad">
+        <div class="tl-aar">Før 2014</div>
+        <div class="tl-tekst">Arveavgift gjaldt. Satsene var 6–15 % for arv fra foreldre (avhengig av beløp), og opp til 15 % for arv fra andre.</div>
+      </div>
+      <div class="tl-rad">
+        <div class="tl-aar">Jan 2014</div>
+        <div class="tl-tekst">Arveavgiftsloven opphevet. Ingen arveavgift eller gaveavgift for arv og gaver etter dette tidspunktet.</div>
+      </div>
+      <div class="tl-rad">
+        <div class="tl-aar">2014–i dag</div>
+        <div class="tl-tekst">Arv er skattefri. Men indirekte skatt kan utløses ved salg av arvet formue med gevinst (22 % kapitalinntektsskatt).</div>
+      </div>
+    </div>
+
+    <div class="warn-box">
+      <strong>⚠️ Viktig:</strong> Selv om arveavgiften er borte, kan du fremdeles betale skatt på arv <em>indirekte</em> – for eksempel hvis du selger arvet eiendom eller aksjer med gevinst. Les videre for å forstå når dette gjelder.
+    </div>
+  </div>
+
+  <!-- SKATT VED SALG -->
+  <div class="section">
+    <h2>Skatt ved salg av arvet eiendom og aksjer</h2>
+    <p>Det er ikke skatten på selve arven som er problemet, men skatten som kan oppstå når du <em>selger</em> arvet formue. Regelen er: <strong>gevinst = salgspris minus inngangsverdi</strong>. Gevinsten beskattes med 22 %.</p>
+
+    <h3>Fast eiendom (bolig, hytte, tomt)</h3>
+    <p>Inngangsverdien settes til markedsverdien på dødsfallstidspunktet. Er du usikker, benyttes verditakst eller ligningsverdi justert til markedsverdi.</p>
+    <ul>
+      <li><strong>Primærbolig (fritakssregelen):</strong> Du slipper skatt hvis du har eid boligen i minst 12 måneder og bodd der i minst 12 av de siste 24 månedene. Arvinger som overtar bolig og selger raskt uten å bo der, vil typisk <em>ikke</em> oppfylle botidskravet.</li>
+      <li><strong>Fritidsbolig/hytte:</strong> Fritidsregelens krav er: eid i minst 5 år og brukt som fritidsbolig i minst 5 av de siste 8 år. Mange arvinger oppfyller ikke dette og betaler da 22 % av gevinsten.</li>
+      <li><strong>Utleiebolig og tomt:</strong> Alltid skattepliktig gevinst ved salg.</li>
+    </ul>
+
+    <div class="eksempel">
+      <h3>📌 Eksempel: Arvet hytte – salg med gevinst</h3>
+      <div class="eks-steg">
+        <div class="eks-rad">
+          <span>Inngangsverdi (markedsverdi ved arv)</span>
+          <span>1 800 000 kr</span>
+        </div>
+        <div class="eks-rad">
+          <span>Salgspris</span>
+          <span>2 400 000 kr</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Gevinst</span>
+          <span>600 000 kr</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Skatt (22 % av gevinst)</span>
+          <span>132 000 kr</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Netto etter skatt</span>
+          <span>2 268 000 kr</span>
+        </div>
+      </div>
+    </div>
+
+    <h3>Aksjer og fond</h3>
+    <p>For aksjer og fond arvet etter 2013 settes inngangsverdien til omsetningsverdien på dødsfallstidspunktet. Selger du aksjene til høyere kurs enn dette, betaler du 22 % (× 1,72 oppjusteringsfaktor = effektiv sats ca. 37,84 %) av gevinsten – men dette er skjermingsfradrag-reglene via aksjesparekonto og ordinær aksjebeskating, ikke en særskilt arveskatt.</p>
+
+    <div class="info-box">
+      <strong>💡 Tips:</strong> Inngangsverdi er avgjørende. Dokumenter alltid markedsverdien på arvetidspunktet med en takst eller meglervurdering. Dette kan spare deg for mye skatt hvis verdien stiger kraftig etter arvet.
+    </div>
+  </div>
+
+  <!-- FORSKUDD PÅ ARV -->
+  <div class="section">
+    <h2>Forskudd på arv og gaver – er det skattepliktig?</h2>
+    <p>Mange foreldre gir barna penger eller eiendeler mens de lever – enten som rene gaver eller som forskudd på arv. Hva gjelder skattemessig?</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Hva</th>
+            <th>Skattepliktig for mottaker?</th>
+            <th>Merknad</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Pengegave (kontanter)</td>
+            <td class="pos">Nei</td>
+            <td>Ingen gaveavgift mellom privatpersoner</td>
+          </tr>
+          <tr>
+            <td>Bolig som gave/forskudd</td>
+            <td class="pos">Nei – selve gaven</td>
+            <td>Men mottaker overtar donators inngangsverdi</td>
+          </tr>
+          <tr>
+            <td>Aksjer som gave</td>
+            <td class="pos">Nei – selve gaven</td>
+            <td>Mottaker overtar donators inngangsverdi og skjermingsgrunnlag</td>
+          </tr>
+          <tr>
+            <td>Salg av arvet formue med gevinst</td>
+            <td class="neg">Ja – 22 % av gevinst</td>
+            <td>Kapitalinntektsskatt – ikke arveskatt</td>
+          </tr>
+          <tr>
+            <td>Renteinntekter fra arvet kapital</td>
+            <td class="neg">Ja – 22 %</td>
+            <td>Vanlig kapitalinntektsskatt</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Kontinuitetsprinsippet – viktig for aksjer og bolig</h3>
+    <p>Når du mottar aksjer eller fast eiendom som gave, overtar du <em>giverens</em> inngangsverdi (kontinuitetsprinsippet). Det betyr at latente gevinster fra giverens tid følger med – du betaler skatt av hele gevinsten fra giverens kjøp, ikke bare fra mottakstidspunktet.</p>
+
+    <div class="eksempel">
+      <h3>📌 Eksempel: Bolig som forskudd på arv – kontinuitetsprinsippet</h3>
+      <div class="eks-steg">
+        <div class="eks-rad">
+          <span>Far kjøpte boligen for</span>
+          <span>800 000 kr (1995)</span>
+        </div>
+        <div class="eks-rad">
+          <span>Far gir boligen til deg (2024), verdi da</span>
+          <span>4 000 000 kr</span>
+        </div>
+        <div class="eks-rad">
+          <span>Du selger til</span>
+          <span>4 500 000 kr (2026)</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Gevinst (fra fars inngangsverdi: 4 500 000 − 800 000)</span>
+          <span>3 700 000 kr</span>
+        </div>
+        <div class="eks-rad sum">
+          <span>Skatt (22 %) – med mindre botidskrav er oppfylt</span>
+          <span>814 000 kr</span>
+        </div>
+      </div>
+    </div>
+    <p style="font-size:.85rem;color:var(--text-secondary)">Merk: Hvis du oppfyller botidskravet (bor der i minst 1 av 2 siste år), slipper du skatten på gevinsten. Planer om overføring bør alltid diskuteres med en regnskapsfører eller skatteadvokat.</p>
+  </div>
+
+  <!-- ARVEOPPGJØR -->
+  <div class="section">
+    <h2>Praktiske skatteregler ved arveoppgjør</h2>
+
+    <h3>Inngangsverdi – slik fastsetter du den</h3>
+    <p>For å beregne eventuell gevinst ved salg trenger du inngangsverdien. Praktisk fremgangsmåte:</p>
+    <ul>
+      <li>Bolig: Innhent en meglerverdi/takst på dødstidspunktet, eller bruk boligens ligningsverdi justert med SSBs prisindeks</li>
+      <li>Hytte: Hytteverdi satt av megler eller takstmann på dødstidspunktet</li>
+      <li>Aksjer og fond: Kursverdien på dødsfallsdagen (notert fra børsen)</li>
+      <li>Bankinnestående: Alltid inngangsverdi = beløpet – ingen gevinst</li>
+    </ul>
+
+    <h3>Skifte og skatteplikt</h3>
+    <p>Skiftet (fordeling av arv) er ikke i seg selv skattepliktig. Du betaler ikke skatt av å overta arv. Det er kun etterfølgende salg med gevinst som utløser skatt – og bare for aksjer/eiendom, ikke for kontanter og bankinnskudd.</p>
+
+    <h3>Når gjelder fritaksregelen for arvet bolig?</h3>
+    <p>Du kan selge en arvet bolig skattefritt hvis <em>du</em> (arvingen) har:</p>
+    <ul>
+      <li>Eid boligen i minst 12 måneder, <strong>og</strong></li>
+      <li>Bodd i boligen som din primærbolig i minst 12 av de siste 24 månedene</li>
+    </ul>
+    <p>Det er <em>din</em> botid og eiertid etter at du arvet som teller, ikke avdødes.</p>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq">
+    <h2>Ofte stilte spørsmål om skatt på arv</h2>
+
+    <details>
+      <summary>Er det arveavgift i Norge i 2026?</summary>
+      <div class="faq-body">
+        <p>Nei. Arveavgiften i Norge ble avskaffet 1. januar 2014. Det betales ikke arveavgift på arv mottatt etter dette tidspunktet. Arveavgiftsloven ble opphevet, og det er ingen planer om å gjeninnføre den per 2026.</p>
+        <p>Merk at dette ikke betyr at arv aldri fører til skatt – se spørsmålet under for detaljer om indirekte skatt.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Betaler man skatt på arv i 2026?</summary>
+      <div class="faq-body">
+        <p>Selve arven er skattefri. Men det kan oppstå skatteplikt indirekte: hvis du selger arvet eiendom eller aksjer med gevinst, betaler du 22 % kapitalinntektsskatt av gevinsten. Renteinntekter og utbytte fra arvet kapital er også skattepliktige som vanlig kapitalinntekt.</p>
+        <p>Kontanter og bankinnskudd er alltid skattefrie å arve og bruke.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva er inngangsverdien på arvet eiendom?</summary>
+      <div class="faq-body">
+        <p>Inngangsverdien på arvet fast eiendom settes som hovedregel til markedsverdien på dødsfallstidspunktet. Det betyr at gevinsten bare beregnes fra det tidspunktet du arvet – ikke fra da avdøde kjøpte eiendommen. Dette er en fordel sammenlignet med å motta eiendommen som gave, der du overtar donators inngangsverdi.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Er forskudd på arv skattefritt?</summary>
+      <div class="faq-body">
+        <p>Ja, selve gaven/forskuddet er skattefritt for mottakeren. Men pass opp for kontinuitetsprinsippet: hvis du mottar aksjer eller fast eiendom som gave, overtar du giverens inngangsverdi – ikke markedsverdien på gavetidspunktet. Det betyr at du ved et fremtidig salg kan bli skattepliktig for hele gevinsten fra giverens opprinnelige kjøp, ikke bare økningen etter at du mottok eiendelen.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hva er skattesatsen på arvet eiendom solgt med gevinst?</summary>
+      <div class="faq-body">
+        <p>Skattesatsen er 22 % av netto gevinst (salgspris minus inngangsverdi, minus eventuelle kostnader). Eksempel: inngangsverdi 2 000 000 kr, salgspris 2 600 000 kr, gevinst = 600 000 kr, skatt = 600 000 × 22 % = 132 000 kr. Fritaksregelen for primærbolig kan gjøre gevinsten skattefri dersom du oppfyller eiertid og botidskravene.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Betales det skatt på arv fra utlandet?</summary>
+      <div class="faq-body">
+        <p>Arv fra utlandet er i utgangspunktet skattefri i Norge på samme måte som innenlandsk arv (ingen arveavgift). Men noen land har egne arveavgifter – for eksempel USA – og du kan bli skattepliktig i arvelaters hjemland. Videre gjelder de norske reglene om kapitalinntektsskatt ved salg av arvet formue selv om formuen kommer fra utlandet. Sjekk skatteavtalen mellom Norge og det aktuelle landet.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- RELATERT -->
+  <div class="relatert">
+    <h2>Relaterte kalkulatorer og artikler</h2>
+    <div class="rl">
+      <a href="/skattekalkulator">Skattekalkulator 2026</a>
+      <a href="/arveavgift-kalkulator">Arveavgift-kalkulator</a>
+      <a href="/artikler/formuesskatt">Formuesskatt 2026</a>
+      <a href="/artikler/skatt-pa-aksjegevinst">Skatt på aksjegevinst</a>
+      <a href="/artikler/skatteoppgjor-2026">Skatteoppgjøret 2026</a>
+      <a href="/artikler/pensjonssparing">Pensjonssparing 2026</a>
+      <a href="/nettolønn-kalkulator">Nettolønn-kalkulator</a>
+    </div>
+  </div>
+
+</div><!-- /content -->
+</div><!-- /container -->
+
+<footer>
+  <p>© 2026 Inflasjonskalkulator.no · <a href="/personvern">Personvern</a></p>
+  <p style="margin-top:.4rem;font-size:.8rem;opacity:.7">Informasjonen er kun veiledende. Konsulter en skatteadvokat eller regnskapsfører for bindende råd om arv og skatt.</p>
+</footer>
+
+<script>
+  function fmt(n) {
+    return Math.round(n).toLocaleString('nb-NO') + ' kr';
+  }
+
+  function beregnArvSkatt() {
+    var arvType = document.getElementById('arvType').value;
+    var inngangsverdi = parseFloat(document.getElementById('inngangsverdi').value) || 0;
+    var salgsverdi = parseFloat(document.getElementById('salgsverdi').value) || 0;
+    var botid = document.getElementById('botidBolig').value;
+
+    if (inngangsverdi <= 0 || salgsverdi <= 0) {
+      alert('Vennligst fyll inn inngangsverdi og salgsverdi.');
+      return;
+    }
+
+    var gevinst = Math.max(0, salgsverdi - inngangsverdi);
+    var tap = salgsverdi < inngangsverdi ? inngangsverdi - salgsverdi : 0;
+    var skatt = 0;
+    var netto = salgsverdi;
+    var note = '';
+
+    // Fritaksregel for bolig
+    if (arvType === 'eiendom_bolig' && botid === 'ja') {
+      skatt = 0;
+      note = '<strong class="res-green">✅ Skattefri gevinst!</strong> Du oppfyller botidskravet for primærbolig (eid 1 år + bodd 1 av 2 år). Gevinsten er skattefri.';
+    } else if (gevinst > 0) {
+      skatt = gevinst * 0.22;
+      netto = salgsverdi - skatt;
+
+      if (arvType === 'eiendom_bolig') {
+        note = '<strong>Bolig – botidskrav ikke oppfylt:</strong> Du betaler 22 % av gevinsten på ' + fmt(gevinst) + '. Vurder å bo i boligen i 1 av 2 år for å bli skattefri.';
+      } else if (arvType === 'eiendom_hytte') {
+        note = '<strong>Fritidsbolig:</strong> Skattefritak krever 5 års eierskap og 5 av 8 år bruk. Betaler 22 % av gevinsten på ' + fmt(gevinst) + '.';
+      } else if (arvType === 'aksjer') {
+        note = '<strong>Aksjer:</strong> 22 % kapitalinntektsskatt av gevinst på ' + fmt(gevinst) + '. Merk: for aksjer gjelder skjermingsfradrag og oppjusteringsfaktor; faktisk sats kan bli ca. 37,84 %.';
+      } else {
+        note = '<strong>Eiendom:</strong> 22 % kapitalinntektsskatt av gevinsten på ' + fmt(gevinst) + '.';
+      }
+    } else if (tap > 0) {
+      note = '<strong>Tap ved salg:</strong> Du har et tap på ' + fmt(tap) + '. Tap på salg av eiendom (utenom primærbolig der fritaket gjelder) er fradragsberettiget.';
+    } else {
+      note = 'Ingen gevinst – salgspris er lik inngangsverdi. Ingen skatt.';
+    }
+
+    document.getElementById('resGevinst').textContent = gevinst > 0 ? fmt(gevinst) : (tap > 0 ? '−' + fmt(tap) : fmt(0));
+    document.getElementById('resSkatt').textContent = fmt(skatt);
+    document.getElementById('resNetto').textContent = fmt(netto);
+    document.getElementById('resNote').innerHTML = note;
+    document.getElementById('res').classList.add('vis');
+  }
+</script>
+
+</body>
+</html>
