@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skattelistene 2026 – Søk på Inntekt, Se Hvem som Søkte på Deg</title>
+  <meta name="description" content="Alt om skattelistene 2026: Slik søker du i skattelistene på Skatteetaten, se hvem som har søkt på deg, hva skattelistene viser og når de publiseres.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/skattelistene">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy:#1e3a5f;
+      --navy-dark:#0f2340;
+      --navy-mid:#2563a8;
+      --navy-light:#eff6ff;
+      --navy-border:#bfdbfe;
+      --text:#1a1a2e;
+      --muted:#6b7280;
+      --bg:#ffffff;
+      --card:#f9fafb;
+      --border:#e5e7eb;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--bg);line-height:1.7}
+    a{color:var(--navy-mid);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    nav{background:#fff;border-bottom:1px solid var(--border);padding:0 1rem;position:sticky;top:0;z-index:100}
+    .nav-inner{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
+    .nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;color:var(--text)}
+    .nav-links{display:flex;gap:1.5rem;font-size:.9rem}
+    .nav-links a{color:var(--muted)}
+
+    .hero{background:linear-gradient(135deg,var(--navy-dark) 0%,var(--navy) 100%);color:#fff;padding:3rem 1rem 2.5rem}
+    .hero-inner{max-width:900px;margin:0 auto}
+    .hero-tag{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:.25rem .9rem;font-size:.8rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;margin-bottom:1rem}
+    .hero h1{font-family:'Syne',sans-serif;font-size:clamp(1.7rem,4vw,2.5rem);font-weight:800;line-height:1.2;margin-bottom:1rem}
+    .hero-sub{font-size:1.05rem;opacity:.9;max-width:620px;margin-bottom:1.5rem}
+    .hero-meta{font-size:.85rem;opacity:.7}
+
+    .quick-facts{background:var(--navy-light);border:1px solid var(--navy-border);border-radius:12px;padding:1.5rem;margin:2rem 0}
+    .quick-facts h2{font-family:'Syne',sans-serif;font-size:1.1rem;color:var(--navy);margin-bottom:1rem}
+    .facts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+    .fact-item{background:#fff;border:1px solid var(--navy-border);border-radius:8px;padding:1rem}
+    .fact-label{font-size:.8rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+    .fact-value{font-family:'Syne',sans-serif;font-size:1.2rem;font-weight:800;color:var(--navy)}
+    .fact-note{font-size:.8rem;color:var(--muted);margin-top:.2rem}
+
+    .content{max-width:900px;margin:0 auto;padding:2rem 1rem}
+    h2{font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:800;color:var(--text);margin:2.5rem 0 1rem}
+    h3{font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:700;color:var(--navy);margin:1.8rem 0 .7rem}
+    p{margin-bottom:1rem;color:#374151}
+    ul,ol{margin:0 0 1rem 1.5rem}
+    li{margin-bottom:.5rem;color:#374151}
+
+    .step-cards{display:grid;gap:1rem;margin:1.5rem 0}
+    .step-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.3rem;display:flex;gap:1rem;align-items:flex-start}
+    .step-num{background:var(--navy);color:#fff;border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:1rem;flex-shrink:0}
+    .step-content h3{margin:0 0 .4rem;font-size:1rem;color:var(--navy)}
+    .step-content p{margin:0;font-size:.92rem}
+
+    .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;margin:1.5rem 0}
+    .info-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.3rem}
+    .info-card h3{margin:0 0 .5rem;font-size:1rem;color:var(--navy)}
+    .info-card p{margin:0;font-size:.88rem;color:#374151}
+
+    .hl-box{background:var(--navy-light);border-left:4px solid var(--navy-mid);border-radius:0 10px 10px 0;padding:1.2rem 1.5rem;margin:1.5rem 0}
+    .hl-box strong{color:var(--navy)}
+
+    .alert-box{background:#fef9c3;border:1px solid #fde047;border-radius:10px;padding:1.2rem 1.5rem;margin:1.5rem 0}
+    .alert-box strong{color:#854d0e}
+
+    .table-wrap{overflow-x:auto;margin:1.5rem 0}
+    table{width:100%;border-collapse:collapse;font-size:.93rem}
+    th{background:var(--navy);color:#fff;padding:.7rem 1rem;text-align:left;font-weight:600;font-size:.85rem}
+    td{padding:.65rem 1rem;border-bottom:1px solid var(--border)}
+    tr:nth-child(even) td{background:var(--navy-light)}
+    tr:hover td{background:#dbeafe}
+
+    .faq-item{border:1px solid var(--border);border-radius:10px;margin-bottom:.8rem;overflow:hidden}
+    .faq-q{padding:1rem 1.2rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;background:#fff}
+    .faq-q:hover{background:var(--navy-light)}
+    .faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s}
+    .faq-item.open .faq-a{max-height:400px;padding:1rem 1.2rem}
+    .faq-item.open .faq-arrow{transform:rotate(180deg)}
+    .faq-arrow{transition:transform .3s;color:var(--navy-mid);font-size:1.1rem}
+
+    .timeline{margin:1.5rem 0}
+    .timeline-item{display:flex;gap:1rem;margin-bottom:1.2rem}
+    .timeline-dot{width:12px;height:12px;background:var(--navy-mid);border-radius:50%;margin-top:.45rem;flex-shrink:0}
+    .timeline-line{width:2px;background:var(--navy-border);margin:0 5px;min-height:40px}
+    .timeline-label{font-weight:600;color:var(--navy);font-size:.95rem}
+    .timeline-desc{font-size:.88rem;color:var(--muted);margin-top:.1rem}
+
+    .relatert{background:var(--navy-light);border:1px solid var(--navy-border);border-radius:12px;padding:1.5rem;margin:2.5rem 0}
+    .relatert h3{font-family:'Syne',sans-serif;color:var(--navy);margin:0 0 1rem;font-size:1rem}
+    .rl{display:flex;flex-wrap:wrap;gap:.6rem}
+    .rl a{background:#fff;border:1px solid var(--navy-border);border-radius:20px;padding:.4rem .9rem;font-size:.85rem;color:var(--navy-mid);font-weight:500}
+    .rl a:hover{background:var(--navy);color:#fff;text-decoration:none}
+
+    footer{background:#f9fafb;border-top:1px solid var(--border);padding:2rem 1rem;margin-top:3rem}
+    .footer-inner{max-width:900px;margin:0 auto;text-align:center;font-size:.85rem;color:var(--muted)}
+
+    @media(max-width:600px){
+      .facts-grid{grid-template-columns:1fr 1fr}
+      .hero h1{font-size:1.6rem}
+      .step-card{flex-direction:column;gap:.5rem}
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="/">💰 Inflasjonskalkulator.no</a>
+    <div class="nav-links">
+      <a href="/artikler/">Artikler</a>
+      <a href="/kalkulatorer.html">Kalkulatorer</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-tag">Skatt &amp; Økonomi</div>
+    <h1>Skattelistene 2026 – Slik Søker du og Ser Hvem som Søkte på Deg</h1>
+    <p class="hero-sub">Alt om skattelistene: Søk på inntekt og formue, finn ut hvem som har søkt på deg, og forstå hva skattelistene faktisk viser og ikke viser.</p>
+    <div class="hero-meta">Oppdatert: 1. desember 2026 · Basert på Skatteetatens tjenester 2026</div>
+  </div>
+</div>
+
+<div class="content">
+
+  <div class="quick-facts">
+    <h2>📋 Skattelistene 2026 – Nøkkelinformasjon</h2>
+    <div class="facts-grid">
+      <div class="fact-item">
+        <div class="fact-label">Publiseres</div>
+        <div class="fact-value">Oktober</div>
+        <div class="fact-note">Hvert år etter skatteoppgjøret</div>
+      </div>
+      <div class="fact-item">
+        <div class="fact-label">Hvem kan søke</div>
+        <div class="fact-value">Alle</div>
+        <div class="fact-note">Åpent for alle med BankID</div>
+      </div>
+      <div class="fact-item">
+        <div class="fact-label">Kan du se hvem søkte</div>
+        <div class="fact-value">Ja</div>
+        <div class="fact-note">I 3 måneder etter søket</div>
+      </div>
+      <div class="fact-item">
+        <div class="fact-label">Viser</div>
+        <div class="fact-value">Inntekt, formue, skatt</div>
+        <div class="fact-note">Ikke lønn spesifikt</div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Hva er Skattelistene?</h2>
+  <p>Skattelistene er Norges offisielle offentliggjøring av skattedata for alle norske skatteytere. Hvert år, etter at skatteoppgjøret er ferdig (vanligvis oktober), publiserer Skatteetaten en oversikt over norske innbyggeres <strong>inntekt, formue og betalte skatt</strong>.</p>
+  <p>Prinsippet om offentlige skattelister er gammelt i Norge — det har eksistert i over 100 år. Tanken er åpenhet om inntekstsforskjeller i samfunnet. Men reglene om hvem som kan søke og hva som skjer når du gjør det, har endret seg mye de siste årene.</p>
+
+  <div class="hl-box">
+    <strong>Kort oppsummert:</strong> Du kan søke på hvem som helst i skattelistene. Men den du søker på, vil få beskjed om at du har søkt — og se navnet ditt. Anonymt søk er ikke mulig.
+  </div>
+
+  <h2>Hva Viser Skattelistene?</h2>
+  <p>Skattelistene viser tre tall for hver skattyter:</p>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>💰 Alminnelig inntekt</h3>
+      <p>Summen av alle inntektskilder — lønn, næringsinntekt, kapitalinntekter osv. — fratrukket fradrag. <em>Ikke</em> bruttolønn alene.</p>
+    </div>
+    <div class="info-card">
+      <h3>🏠 Netto formue</h3>
+      <p>Verdien av eiendeler (bolig, sparepenger, bil m.m.) minus gjeld. Mange har negativ netto formue.</p>
+    </div>
+    <div class="info-card">
+      <h3>📊 Betalt skatt</h3>
+      <p>Totalt beløp betalt i skatt for skatteåret. Inkluderer inntektsskatt og eventuell formuesskatt.</p>
+    </div>
+  </div>
+
+  <div class="alert-box">
+    <strong>Merk:</strong> Skattelistene viser <em>ikke</em> nøyaktig lønn fra arbeidsgiver. "Alminnelig inntekt" inkluderer fradrag og kan avvike betraktelig fra faktisk årslønn. En person med 700 000 kr i bruttolønn kan stå med 580 000 kr i alminnelig inntekt etter fradrag.
+  </div>
+
+  <h2>Slik Søker du i Skattelistene 2026</h2>
+  <div class="step-cards">
+    <div class="step-card">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <h3>Gå til Skatteetaten.no</h3>
+        <p>Gå til <strong>skatteetaten.no</strong> og søk etter "skattelistene" eller gå direkte til skattelistene-siden. Sidene er tilgjengelige fra oktober hvert år.</p>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <h3>Logg inn med BankID</h3>
+        <p>Du <em>må</em> logge inn med BankID for å søke. Anonymt søk er ikke mulig. Når du logger inn, samtykker du til at du vil bli synlig for de du søker på.</p>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <h3>Søk på navn eller postnummer</h3>
+        <p>Du kan søke på <strong>personnavn</strong> (fornavn + etternavn) eller <strong>postnummer</strong> for å se alle i et område. Velg riktig år i nedtrekksmenyen.</p>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <h3>Se resultatene</h3>
+        <p>Du ser navn, postnummer/sted, alminnelig inntekt, netto formue og betalt skatt. Tallene gjelder for skatteåret du valgte.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>Søk i Skattelistene etter Postnummer</h2>
+  <p>Du kan søke i skattelistene på <strong>postnummer</strong> for å få en oversikt over alle registrerte skatteytere i et område. Dette er nyttig for å:</p>
+  <ul>
+    <li>Få et generelt bilde av inntektsnivå i et nabolag</li>
+    <li>Se naboers inntekt og formue (husk: de ser at du søkte)</li>
+    <li>Analysere sosioøkonomiske forskjeller mellom områder</li>
+  </ul>
+  <p>Søk på postnummer fungerer på samme måte: logg inn på skatteetaten.no, velg "postnummer" som søkekriterie, skriv inn postnummeret og velg årstall.</p>
+
+  <h2>Hvem Har Søkt på Meg i Skattelistene?</h2>
+  <p>En av de mest stilte spørsmålene: <em>Kan jeg se hvem som har søkt på meg i skattelistene?</em></p>
+  <p><strong>Ja — men bare i en begrenset periode.</strong> Når noen søker på deg i skattelistene, registreres dette, og du kan se det i <strong>tre måneder</strong> etter at søket ble gjort.</p>
+
+  <div class="step-cards">
+    <div class="step-card">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <h3>Logg inn på Skatteetaten.no</h3>
+        <p>Gå til skatteetaten.no og logg inn med BankID.</p>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <h3>Finn "Hvem har søkt på meg"</h3>
+        <p>Under skattelistene-seksjonen finner du en lenke/funksjon for å se hvem som har søkt på deg. Du ser navn, tidspunkt og hvilken type søk det ble gjort.</p>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <h3>Sjekk listen</h3>
+        <p>Du ser en liste med navnene på alle som har søkt på deg de siste 3 månedene. Søk eldre enn 3 måneder er ikke lenger synlige.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="hl-box">
+    <strong>Viktig:</strong> Du ser bare søk gjort de siste <strong>tre månedene</strong>. Søk gjort mer enn tre måneder tilbake vises ikke. Vil du vite om noen søkte på deg rett etter at skattelistene ble publisert i oktober, må du sjekke innen januar.
+  </div>
+
+  <h2>Når Publiseres Skattelistene 2026?</h2>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-line"></div>
+      </div>
+      <div>
+        <div class="timeline-label">Juni/Juli — Skatteoppgjøret</div>
+        <div class="timeline-desc">De fleste mottar skatteoppgjøret. Du ser om du får tilbake penger eller skylder restskatt.</div>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-line"></div>
+      </div>
+      <div>
+        <div class="timeline-label">Oktober — Skattelistene publiseres</div>
+        <div class="timeline-desc">Skatteetaten publiserer årets skattelister. Du kan nå søke på alle norske skatteytere for det aktuelle skatteåret.</div>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-line"></div>
+      </div>
+      <div>
+        <div class="timeline-label">Oktober–januar — Peak søketid</div>
+        <div class="timeline-desc">Flest nordmenn søker i skattelistene rett etter publisering. Mye medieomtale av de rikeste skattyterne.</div>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div>
+        <div class="timeline-dot"></div>
+      </div>
+      <div>
+        <div class="timeline-label">Neste år — Nye lister</div>
+        <div class="timeline-desc">Skattelistene oppdateres hvert år. Tallene for 2025-inntekter publiseres i oktober 2026.</div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Skattelistene 2025 og 2024 – Se Historiske Data</h2>
+  <p>Skatteetaten gir tilgang til skattelister for <strong>flere år tilbake</strong>. Du kan altså søke på en person for skatteår 2024, 2023, 2022 og lenger tilbake. Dette er nyttig for å:</p>
+  <ul>
+    <li>Se utvikling i inntekt over flere år</li>
+    <li>Sjekke formuesutviklingen til selskaper eller enkeltpersoner</li>
+    <li>Journalistisk arbeid og forskning</li>
+  </ul>
+  <p>Husk: For hvert søk du gjør — uansett årstall — vil den du søker på kunne se at du søkte. Det gjelder søk på alle årstall.</p>
+
+  <h2>Hva Betyr Tallene i Skattelistene?</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Begrep</th>
+          <th>Hva det betyr</th>
+          <th>Eksempel</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Alminnelig inntekt</strong></td><td>Alle inntekter minus fradrag (minstefradrag, gjeldsrenter, mv.)</td><td>700k lønn − 120k fradrag = 580k</td></tr>
+        <tr><td><strong>Netto formue</strong></td><td>Eiendeler minus gjeld. Negativ = mer gjeld enn eiendeler</td><td>3M bolig − 2,5M lån = 500k</td></tr>
+        <tr><td><strong>Betalt skatt</strong></td><td>Totalt betalte skatter for skatteåret (inkl. forskuddstrekk)</td><td>160 000 kr</td></tr>
+        <tr><td><strong>0 i formue</strong></td><td>Enten ingen eiendeler, eller negativ netto formue (vises som 0)</td><td>Typisk for unge med studielån</td></tr>
+        <tr><td><strong>Blank rad</strong></td><td>Personen er ikke registrert som skattepliktig i Norge det aktuelle år</td><td>Emigrert, nyinnflyttet, barn</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Reglene om Anonymitet – Slik Fungerer det</h2>
+  <p>Mange tror det er mulig å søke anonymt i skattelistene. Det <strong>er det ikke</strong>. Her er reglene:</p>
+  <ul>
+    <li>Du <em>må</em> logge inn med BankID for å søke</li>
+    <li>Alle søk registreres med ditt navn og tidspunkt</li>
+    <li>Den du søker på, kan se <strong>ditt navn</strong> og tidspunkt i 3 måneder</li>
+    <li>Medier (aviser, TV) kan søke uten at den som søkes på varsles — men kun journalister med legitimt formål</li>
+    <li>Det er ingen unntak for privatpersoner — søker du, blir du sett</li>
+  </ul>
+
+  <div class="alert-box">
+    <strong>Pass på:</strong> Det finnes nettsteder og apper som hevder å gi anonym tilgang til skattelistene. Dette er ikke mulig via den offisielle kanalen (Skatteetaten), og slike tjenester kan bryte norsk lovgivning. Bruk alltid den offisielle tjenesten på skatteetaten.no.
+  </div>
+
+  <h2>Kan man Skjule seg fra Skattelistene?</h2>
+  <p>Det er ikke mulig å reservere seg mot å bli inkludert i skattelistene. All inntekt og formue er offentlig informasjon i Norge. Men noen grupper er unntatt fra at adresse vises:</p>
+  <ul>
+    <li>Personer med <strong>adressesperre</strong> (kode 6 eller 7) vises med bare navn og kommune, ikke spesifikk adresse</li>
+    <li>Mindreårige (under 17 år) er ikke med i skattelistene</li>
+    <li>Noen offentlige personer og politikere har av sikkerhetshensyn skjult adresseinfo</li>
+  </ul>
+
+  <h2>Ofte Stilte Spørsmål om Skattelistene</h2>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Kan jeg søke anonymt i skattelistene? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>Nei. For å søke i skattelistene via Skatteetatens offisielle tjeneste, må du logge inn med BankID. Søket ditt registreres, og den du søker på, kan se ditt navn og tidspunkt for søket i de påfølgende tre månedene. Det finnes ingen lovlig måte å søke anonymt på for privatpersoner.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Hvordan ser jeg hvem som har søkt på meg? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>Logg inn på skatteetaten.no med BankID og gå til skattelistene. Der finner du en funksjon for å se hvem som har søkt på deg. Du ser navn og tidspunkt for søk gjort de siste tre månedene. Søk eldre enn tre måneder er ikke synlige.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Hva viser skattelistene? Viser de lønn? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>Skattelistene viser alminnelig inntekt, netto formue og betalt skatt. Alminnelig inntekt er <em>ikke</em> det samme som bruttolønn — det er summen av alle inntekter minus fradrag (minstefradrag, rentefradrag, m.m.). En person med 700 000 kr i bruttolønn kan stå med for eksempel 580 000 kr i alminnelig inntekt.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Når publiseres skattelistene 2026? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>Skattelistene for skatteåret 2025 publiseres normalt i <strong>oktober 2026</strong>, etter at skatteoppgjøret er ferdig behandlet. Skatteetaten kunngjør den nøyaktige datoen på sine nettsider. De siste årene har listene typisk kommet i løpet av andre halvdel av oktober.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Kan jeg reservere meg mot skattelistene? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>Nei, det er ikke mulig for privatpersoner å reservere seg mot å bli inkludert i skattelistene. Offentliggjøring av skattedata er lovpålagt i Norge. Det eneste unntaket er at personer med adressesperre (kode 6 eller 7) ikke viser spesifikk adresse, kun navn og kommune.</p></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Er det greit å søke på andre i skattelistene? <span class="faq-arrow">▼</span></div>
+    <div class="faq-a"><p>Ja, skattelistene er offentlige og det er lovlig å søke på andre. Men husk at den du søker på, vil se at du har gjort det. Det er god folkeskikk å tenke over om du har en god grunn til å søke på noen — søker du på kolleger, naboer eller bekjente, bør du være forberedt på å forklare hvorfor.</p></div>
+  </div>
+
+  <script>
+  function toggleFaq(el){
+    const item = el.closest('.faq-item');
+    item.classList.toggle('open');
+  }
+  </script>
+
+  <h2>Skattelistene og Personvern</h2>
+  <p>Skattelister og personvern er et tema med stor debatt i Norge. Datatilsynet har ved flere anledninger vurdert om offentliggjøringen er i tråd med EUs personvernforordning (GDPR).</p>
+  <p>Det norske standpunktet er at skatteåpenhet er et viktig demokratisk prinsipp som veier tyngre enn personvernhensyn. Dette synet er forankret i skatteforvaltningsloven § 9-9.</p>
+  <p>Selv om det er lovlig, betyr det ikke at det er uetisk å søke på andre. Datatilsynet anbefaler at man tenker seg om før man søker på bekjente og kolleger.</p>
+
+  <div class="relatert">
+    <h3>🔗 Relaterte artikler</h3>
+    <div class="rl">
+      <a href="/artikler/skatteoppgjor-2026">Skatteoppgjør 2026</a>
+      <a href="/artikler/skattekort-guide">Skattekort Guide</a>
+      <a href="/artikler/tabelltrekk-kalkulator">Tabelltrekk Kalkulator</a>
+      <a href="/artikler/skatt-pa-pensjon">Skatt på Pensjon</a>
+      <a href="/artikler/median-lonn-norge">Medianlønn Norge</a>
+      <a href="/artikler/gjennomsnittslonn-norge">Gjennomsnittslønn</a>
+      <a href="/">Inflasjonskalkulator</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <p>© 2026 Inflasjonskalkulator.no · <a href="/personvern.html">Personvern</a></p>
+    <p style="margin-top:.5rem">Informasjonen er basert på Skatteetatens offentlige tjenester. For offisielle opplysninger, se skatteetaten.no.</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Skattelistene 2026 – Slik Søker du og Ser Hvem som Søkte på Deg",
+  "description": "Alt om skattelistene 2026: Slik søker du i skattelistene på Skatteetaten, se hvem som har søkt på deg, hva skattelistene viser og når de publiseres.",
+  "url": "https://inflasjonskalkulator.no/artikler/skattelistene",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+  "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no", "url": "https://inflasjonskalkulator.no"}
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kan jeg søke anonymt i skattelistene?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Nei. For å søke i skattelistene via Skatteetatens offisielle tjeneste, må du logge inn med BankID. Søket ditt registreres, og den du søker på kan se ditt navn og tidspunkt for søket i tre måneder. Det finnes ingen lovlig måte å søke anonymt på for privatpersoner."}
+    },
+    {
+      "@type": "Question",
+      "name": "Hvordan ser jeg hvem som har søkt på meg?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Logg inn på skatteetaten.no med BankID og gå til skattelistene. Der finner du en funksjon for å se hvem som har søkt på deg. Du ser navn og tidspunkt for søk gjort de siste tre månedene."}
+    },
+    {
+      "@type": "Question",
+      "name": "Hva viser skattelistene?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Skattelistene viser alminnelig inntekt, netto formue og betalt skatt. Alminnelig inntekt er ikke det samme som bruttolønn — det er alle inntekter minus fradrag."}
+    },
+    {
+      "@type": "Question",
+      "name": "Når publiseres skattelistene 2026?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Skattelistene for skatteåret 2025 publiseres normalt i oktober 2026, etter at skatteoppgjøret er ferdig behandlet."}
+    },
+    {
+      "@type": "Question",
+      "name": "Kan jeg reservere meg mot skattelistene?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Nei, det er ikke mulig for privatpersoner å reservere seg mot å bli inkludert i skattelistene. Offentliggjøring av skattedata er lovpålagt i Norge."}
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
