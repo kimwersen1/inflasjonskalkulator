@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMI Kalkulator 2026 – Beregn din kroppsmasseindeks (KMI)</title>
+<meta name="description" content="Gratis BMI kalkulator på norsk. Beregn din kroppsmasseindeks (KMI) basert på høyde og vekt. Se hva din BMI betyr for kvinner og menn.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/bmi-kalkulator">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BMI Kalkulator 2026 – Beregn din kroppsmasseindeks (KMI)">
+<meta property="og:description" content="Gratis BMI kalkulator på norsk. Beregn din BMI og se hva resultatet betyr for helsen din.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/bmi-kalkulator">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"BMI Kalkulator","description":"Gratis BMI kalkulator (kroppsmasseindeks / KMI) på norsk. Beregn BMI basert på høyde og vekt.","url":"https://inflasjonskalkulator.no/bmi-kalkulator","applicationCategory":"HealthApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"},"publisher":{"@type":"Organization","name":"inflasjonskalkulator.no","url":"https://inflasjonskalkulator.no"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er normal BMI?","acceptedAnswer":{"@type":"Answer","text":"Normal BMI er mellom 18,5 og 24,9. BMI under 18,5 regnes som undervekt, 25–29,9 som overvekt, og 30 eller høyere som fedme ifølge WHOs klassifisering."}},{"@type":"Question","name":"Hva er BMI for kvinner?","acceptedAnswer":{"@type":"Answer","text":"BMI-grensene er de samme for kvinner og menn: normalt 18,5–24,9. Noen hevder at kvinner naturlig har noe høyere fettprosent enn menn ved samme BMI, men WHOs offisielle grenser er kjønnsnøytrale."}},{"@type":"Question","name":"Hva er formelen for BMI?","acceptedAnswer":{"@type":"Answer","text":"BMI beregnes som: BMI = vekt (kg) / høyde² (m²). For en person på 70 kg og 175 cm: BMI = 70 / (1,75 × 1,75) = 22,9."}},{"@type":"Question","name":"Hva er KMI?","acceptedAnswer":{"@type":"Answer","text":"KMI er det norske uttrykket for BMI (Body Mass Index), og står for kroppsmasseindeks. KMI og BMI brukes om hverandre og betyr det samme."}},{"@type":"Question","name":"Er BMI nøyaktig?","acceptedAnswer":{"@type":"Answer","text":"BMI er et enkelt screeningverktøy, men det skiller ikke mellom muskelvev og fett. En muskuløs person kan ha høy BMI uten å ha overvekt i medisinsk forstand. BMI bør sees i sammenheng med livmål, blodprøver og generell helse."}}]}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#1a7a4a;--green-light:#e8f5ee;--green-mid:#2a9d60;--green-dark:#114d2e;
+  --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
+  --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
+  /* BMI farger */
+  --bmi-under:#3b82f6;
+  --bmi-normal:#1a7a4a;
+  --bmi-over:#f6b93b;
+  --bmi-fedme:#e55039;
+  --bmi-fedme2:#c0392b;
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
+/* HERO */
+.hero{background:var(--green-dark);padding:3rem 1.5rem 2.5rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(46,160,90,0.25) 0%,transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
+.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,4.5vw,2.8rem);color:#fff;letter-spacing:-0.03em;line-height:1.15;margin-bottom:0.5rem}
+.hero p{color:rgba(255,255,255,0.7);font-size:1rem;max-width:520px;margin:0 auto}
+/* WRAP */
+.wrap{max-width:800px;margin:0 auto;padding:0 1.5rem}
+/* KALKULATOR */
+.kalkulatorkort{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:2rem;margin:2rem auto;box-shadow:0 2px 12px rgba(0,0,0,0.05)}
+.kalkulatorkort h2{font-family:var(--fh);font-weight:700;font-size:1.3rem;color:var(--green-dark);margin-bottom:1.5rem;letter-spacing:-0.02em}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.form-group{display:flex;flex-direction:column;gap:0.4rem}
+.form-group label{font-size:0.85rem;font-weight:500;color:var(--text-muted)}
+.form-group input, .form-group select{border:1.5px solid var(--border);border-radius:var(--rs);padding:0.65rem 0.9rem;font-family:var(--fb);font-size:1rem;color:var(--text);background:var(--bg);transition:border-color 0.15s;width:100%}
+.form-group input:focus,.form-group select:focus{outline:none;border-color:var(--green)}
+.btn-beregn{background:var(--green);color:#fff;border:none;border-radius:var(--rs);padding:0.9rem 2rem;font-family:var(--fh);font-weight:700;font-size:1rem;cursor:pointer;width:100%;margin-top:0.5rem;transition:background 0.15s}
+.btn-beregn:hover{background:var(--green-mid)}
+/* RESULTAT */
+.resultat{margin-top:1.75rem;display:none}
+.resultat.vis{display:block}
+.bmi-tall{font-family:var(--fh);font-weight:800;font-size:3rem;text-align:center;line-height:1.1}
+.bmi-kategori{text-align:center;font-family:var(--fh);font-weight:700;font-size:1.1rem;margin-top:0.25rem;margin-bottom:1.25rem}
+/* BMI SCALE */
+.bmi-scale{margin:1.5rem 0}
+.bmi-scale-bar{display:flex;border-radius:99px;overflow:hidden;height:16px;margin-bottom:0.5rem}
+.bmi-seg-under{background:var(--bmi-under);flex:185}
+.bmi-seg-normal{background:var(--bmi-normal);flex:65}
+.bmi-seg-over{background:var(--bmi-over);flex:50}
+.bmi-seg-fedme{background:var(--bmi-fedme);flex:50}
+.bmi-seg-fedme2{background:var(--bmi-fedme2);flex:50}
+.bmi-pointer-wrap{position:relative;height:20px}
+.bmi-pointer{position:absolute;width:2px;background:var(--text);transform:translateX(-50%);height:100%}
+.bmi-pointer::after{content:'▲';position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);font-size:0.9rem;color:var(--text)}
+.bmi-labels{display:flex;justify-content:space-between;font-size:0.75rem;color:var(--text-muted);margin-top:20px}
+/* INFO RADER */
+.res-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0.75rem;margin:1.25rem 0}
+.res-card{background:var(--bg);border:1px solid var(--border);border-radius:var(--rs);padding:0.9rem;text-align:center}
+.res-card-num{font-family:var(--fh);font-weight:700;font-size:1.25rem;color:var(--text)}
+.res-card-lbl{font-size:0.75rem;color:var(--text-muted);margin-top:2px}
+/* TABELL */
+.bmi-tabell{width:100%;border-collapse:collapse;font-size:0.93rem;background:var(--white);border-radius:var(--r);overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,0.05);margin:1.5rem 0}
+.bmi-tabell th{background:var(--green-dark);color:#fff;font-family:var(--fh);font-weight:700;padding:0.8rem 1rem;text-align:left;font-size:0.85rem}
+.bmi-tabell td{padding:0.7rem 1rem;border-bottom:1px solid var(--border);font-size:0.9rem}
+.bmi-tabell tr:last-child td{border-bottom:none}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:middle}
+/* INNHOLD */
+.content{padding:2rem 0 1rem}
+.content h2{font-family:var(--fh);font-weight:700;font-size:1.35rem;color:var(--green-dark);margin:2.25rem 0 0.6rem;letter-spacing:-0.02em}
+.content p{margin-bottom:1rem;font-size:0.97rem}
+.content ul{margin:0.5rem 0 1rem 1.75rem}
+.content li{margin-bottom:0.4rem;font-size:0.97rem}
+.info-box{background:var(--green-light);border-left:4px solid var(--green);border-radius:0 var(--rs) var(--rs) 0;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.95rem}
+.warn-box{background:#fff8e1;border-left:4px solid #f39c12;border-radius:0 var(--rs) var(--rs) 0;padding:1rem 1.25rem;margin:1.5rem 0;font-size:0.93rem;color:#7a5a00}
+/* FAQ */
+.faq-item{background:var(--white);border:1px solid var(--border);border-radius:var(--rs);margin-bottom:0.75rem;overflow:hidden}
+.faq-q{font-family:var(--fh);font-weight:700;font-size:0.95rem;color:var(--green-dark);padding:1rem 1.25rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.faq-q::after{content:"+";font-size:1.4rem;color:var(--green);transition:transform 0.2s;flex-shrink:0}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{padding:0 1.25rem;font-size:0.93rem;color:var(--text-muted);max-height:0;overflow:hidden;transition:max-height 0.3s,padding 0.3s}
+.faq-item.open .faq-a{max-height:300px;padding:0 1.25rem 1rem}
+/* RELATERT */
+.relatert{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:1.5rem 2rem;margin:2rem 0}
+.relatert h2{font-family:var(--fh);font-weight:700;font-size:1.05rem;color:var(--green-dark);margin-bottom:1rem}
+.rl{display:flex;flex-wrap:wrap;gap:0.75rem}
+.rl a{background:var(--green-light);color:var(--green-dark);text-decoration:none;font-weight:500;font-size:0.88rem;padding:8px 16px;border-radius:99px;border:1px solid #b2dfc6;white-space:nowrap;transition:background 0.15s}
+.rl a:hover{background:#c8ecd8}
+footer{background:var(--green-dark);color:rgba(255,255,255,0.6);padding:2rem 1.5rem;text-align:center;font-size:0.88rem;margin-top:3rem}
+footer a{color:rgba(255,255,255,0.8);text-decoration:none}
+.fl{display:flex;justify-content:center;gap:2rem;margin-bottom:0.75rem;flex-wrap:wrap}
+@media(max-width:600px){.form-row{grid-template-columns:1fr}.res-grid{grid-template-columns:1fr 1fr}}
+</style>
+<link rel="stylesheet" href="/nav.css">
+</head>
+<body>
+<nav>
+  <a href="/" class="nav-logo">inflasjonskalkulator<span>.no</span></a>
+  <ul class="nav-links">
+    <li><a href="/kalkulatorer">Kalkulatorer</a></li>
+    <li><a href="/artikler">Artikler</a></li>
+    <li><a href="/kpi-rapport">KPI-rapport</a></li>
+    <li><a href="/ressurser">Ressurser</a></li>
+  </ul>
+  <button class="nav-search-btn" onclick="openSearch()" aria-label="Søk">
+    <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+    <span class="nav-search-label">Søk</span>
+  </button>
+  <button class="nav-burger" id="nav-burger" onclick="toggleMenu()" aria-label="Åpne meny" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+<div class="nav-mobile" id="nav-mobile">
+  <div class="nav-section">Kalkulatorer</div>
+  <a href="/bmi-kalkulator">⚖️ BMI Kalkulator</a>
+  <a href="/skattekalkulator">🧾 Skattekalkulator 2026</a>
+  <a href="/">📊 Inflasjonskalkulator</a>
+  <a href="/kpi-kalkulator">📈 KPI Kalkulator</a>
+  <a href="/kalkulatorer" class="nav-mobile-alle">→ Se alle kalkulatorer</a>
+  <div class="nav-section">Artikler &amp; mer</div>
+  <a href="/artikler">📰 Artikler</a>
+  <a href="/kpi-rapport">📋 KPI-rapport</a>
+</div>
+<div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
+  <div class="nav-search-box">
+    <div class="nav-search-input-wrap">
+      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input class="nav-search-input" id="searchInput" placeholder="Søk etter kalkulator eller artikkel..." autocomplete="off" oninput="doSearch(this.value)" onkeydown="searchKey(event)">
+      <button class="nav-search-close" onclick="closeSearch()">ESC</button>
+    </div>
+    <div class="nav-search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="hero-tag">Kalkulator · Helse</div>
+  <h1>BMI Kalkulator</h1>
+  <p>Beregn din kroppsmasseindeks (KMI) og finn ut hva resultatet betyr</p>
+</div>
+
+<div class="wrap">
+  <div class="kalkulatorkort">
+    <h2>⚖️ Beregn din BMI / KMI</h2>
+    <div class="form-row">
+      <div class="form-group">
+        <label for="hoyde">Høyde (cm)</label>
+        <input type="number" id="hoyde" placeholder="175" min="50" max="250" value="175">
+      </div>
+      <div class="form-group">
+        <label for="vekt">Vekt (kg)</label>
+        <input type="number" id="vekt" placeholder="70" min="10" max="400" value="70" step="0.1">
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label for="kjonn">Kjønn</label>
+        <select id="kjonn">
+          <option value="ingen">Velg (valgfritt)</option>
+          <option value="kvinne">Kvinne</option>
+          <option value="mann">Mann</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="alder">Alder (år)</label>
+        <input type="number" id="alder" placeholder="30" min="2" max="120" value="30">
+      </div>
+    </div>
+    <button class="btn-beregn" onclick="beregnBMI()">Beregn BMI</button>
+
+    <div class="resultat" id="resultat">
+      <div class="bmi-tall" id="bmi-tall">—</div>
+      <div class="bmi-kategori" id="bmi-kategori">—</div>
+
+      <div class="bmi-scale">
+        <div class="bmi-scale-bar">
+          <div class="bmi-seg-under"></div>
+          <div class="bmi-seg-normal"></div>
+          <div class="bmi-seg-over"></div>
+          <div class="bmi-seg-fedme"></div>
+          <div class="bmi-seg-fedme2"></div>
+        </div>
+        <div class="bmi-pointer-wrap"><div class="bmi-pointer" id="bmi-pointer"></div></div>
+        <div class="bmi-labels">
+          <span>Under 16</span>
+          <span>18,5</span>
+          <span>25</span>
+          <span>30</span>
+          <span>35+</span>
+        </div>
+      </div>
+
+      <div class="res-grid">
+        <div class="res-card">
+          <div class="res-card-num" id="res-idealvekt">— kg</div>
+          <div class="res-card-lbl">Idealvekt (BMI 22)</div>
+        </div>
+        <div class="res-card">
+          <div class="res-card-num" id="res-normalvekt-fra">— kg</div>
+          <div class="res-card-lbl">Normalvekt fra</div>
+        </div>
+        <div class="res-card">
+          <div class="res-card-num" id="res-normalvekt-til">— kg</div>
+          <div class="res-card-lbl">Normalvekt til</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="content">
+    <h2>BMI-tabell – kategorier og grenser</h2>
+    <table class="bmi-tabell">
+      <thead>
+        <tr><th>Kategori</th><th>BMI</th><th>Beskrivelse</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><span class="dot" style="background:var(--bmi-under)"></span>Alvorlig undervekt</td><td>Under 16,0</td><td>Medisinsk oppfølging anbefalt</td></tr>
+        <tr><td><span class="dot" style="background:#60a5fa"></span>Undervekt</td><td>16,0 – 18,4</td><td>Under anbefalt normalvekt</td></tr>
+        <tr><td><span class="dot" style="background:var(--bmi-normal)"></span>Normalvekt</td><td>18,5 – 24,9</td><td>Anbefalt vektintervall (WHO)</td></tr>
+        <tr><td><span class="dot" style="background:var(--bmi-over)"></span>Overvekt</td><td>25,0 – 29,9</td><td>Noe over anbefalt vekt</td></tr>
+        <tr><td><span class="dot" style="background:var(--bmi-fedme)"></span>Fedme grad I</td><td>30,0 – 34,9</td><td>Økt helserisiko</td></tr>
+        <tr><td><span class="dot" style="background:var(--bmi-fedme2)"></span>Fedme grad II–III</td><td>35,0 og over</td><td>Betydelig økt helserisiko</td></tr>
+      </tbody>
+    </table>
+
+    <div class="warn-box">⚠️ <strong>BMI er kun veiledende.</strong> Kalkulatoren er ikke et medisinsk verktøy. Snakk med lege ved spørsmål om din helse.</div>
+
+    <h2>Hva er BMI?</h2>
+    <p>BMI (Body Mass Index) — på norsk <strong>kroppsmasseindeks (KMI)</strong> — er et mål på forholdet mellom vekt og høyde. Det beregnes som:</p>
+    <div class="info-box">
+      <strong>Formel:</strong> BMI = vekt (kg) / høyde² (m²)<br>
+      <strong>Eksempel:</strong> 70 kg, 175 cm → BMI = 70 / (1,75 × 1,75) = <strong>22,9</strong>
+    </div>
+
+    <h2>BMI for kvinner vs. menn</h2>
+    <p>WHOs offisielle BMI-grenser er de samme for kvinner og menn. I praksis har kvinner naturlig noe høyere fettprosent enn menn ved lik BMI, men grensene for normalvekt (18,5–24,9) gjelder begge kjønn.</p>
+    <p>For <strong>barn og ungdom</strong> brukes alderskorrigerte BMI-tabeller, siden kroppen endrer seg mye i vekstfasen.</p>
+
+    <h2>Begrensninger ved BMI</h2>
+    <ul>
+      <li><strong>Skiller ikke muskler fra fett:</strong> En muskuløs person kan ha høy BMI uten å ha helsefarlig overvekt</li>
+      <li><strong>Tar ikke hensyn til fettfordeling:</strong> Mageomkrets er også et viktig mål</li>
+      <li><strong>Etniske forskjeller:</strong> For asiatiske grupper anbefales lavere grenseverdier</li>
+      <li><strong>Ikke for gravide:</strong> BMI er ikke egnet under graviditet</li>
+    </ul>
+
+    <h2>Vanlige spørsmål om BMI</h2>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Hva er normal BMI?</div><div class="faq-a">Normal BMI er mellom 18,5 og 24,9. BMI under 18,5 regnes som undervekt, 25–29,9 som overvekt, og 30 eller høyere som fedme ifølge WHOs klassifisering.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Hva er BMI for kvinner?</div><div class="faq-a">BMI-grensene er de samme for kvinner og menn: normalt 18,5–24,9. Noen hevder at kvinner naturlig har noe høyere fettprosent enn menn ved samme BMI, men WHOs offisielle grenser er kjønnsnøytrale.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Hva er formelen for BMI?</div><div class="faq-a">BMI beregnes som: BMI = vekt (kg) / høyde² (m²). For en person på 70 kg og 175 cm: BMI = 70 / (1,75 × 1,75) = 22,9.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Hva er KMI?</div><div class="faq-a">KMI er det norske uttrykket for BMI (Body Mass Index), og står for kroppsmasseindeks. KMI og BMI brukes om hverandre og betyr det samme.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Er BMI nøyaktig?</div><div class="faq-a">BMI er et enkelt screeningverktøy, men det skiller ikke mellom muskelvev og fett. En muskuløs person kan ha høy BMI uten å ha overvekt i medisinsk forstand. BMI bør sees i sammenheng med livmål, blodprøver og generell helse.</div></div>
+  </div>
+
+  <div class="relatert">
+    <h2>Andre kalkulatorer</h2>
+    <div class="rl">
+      <a href="/skattekalkulator">🧾 Skattekalkulator 2026</a>
+      <a href="/nettolønn-kalkulator">💰 Nettolønnskalkulator</a>
+      <a href="/">📊 Inflasjonskalkulator</a>
+      <a href="/kpi-kalkulator">📈 KPI Kalkulator</a>
+      <a href="/pensjonskalkulator">🏦 Pensjonskalkulator</a>
+      <a href="/kalkulatorer">→ Alle kalkulatorer</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="fl">
+    <a href="/">Inflasjonskalkulator</a>
+    <a href="/kalkulatorer">Alle kalkulatorer</a>
+    <a href="/bmi-kalkulator">BMI Kalkulator</a>
+    <a href="/skattekalkulator">Skattekalkulator</a>
+  </div>
+  <span>Kun veiledende. Ikke medisinsk rådgivning. Snakk med lege ved helsebekymringer.</span><br>
+  <span style="display:block;margin-top:4px;">© 2026 inflasjonskalkulator.no</span>
+</footer>
+
+<script>
+// BMI-skala: 16–35+ mappes til 0–100% av bar-bredden
+function bmiTilProsent(bmi) {
+  // Skala: 10 → 0%, 40 → 100%
+  const min = 10, max = 40;
+  return Math.min(100, Math.max(0, (bmi - min) / (max - min) * 100));
+}
+
+function beregnBMI() {
+  const hoyde = parseFloat(document.getElementById('hoyde').value) / 100;
+  const vekt = parseFloat(document.getElementById('vekt').value);
+
+  if (!hoyde || !vekt || hoyde < 0.5 || hoyde > 2.5) return;
+
+  const bmi = vekt / (hoyde * hoyde);
+  const bmiRundet = Math.round(bmi * 10) / 10;
+
+  // Kategori
+  let kategori = '', farge = '';
+  if (bmi < 16) { kategori = 'Alvorlig undervekt'; farge = '#1d4ed8'; }
+  else if (bmi < 18.5) { kategori = 'Undervekt'; farge = '#3b82f6'; }
+  else if (bmi < 25) { kategori = 'Normalvekt ✓'; farge = '#1a7a4a'; }
+  else if (bmi < 30) { kategori = 'Overvekt'; farge = '#d97706'; }
+  else if (bmi < 35) { kategori = 'Fedme – grad I'; farge = '#e55039'; }
+  else { kategori = 'Fedme – grad II/III'; farge = '#c0392b'; }
+
+  document.getElementById('bmi-tall').textContent = bmiRundet.toFixed(1).replace('.', ',');
+  document.getElementById('bmi-tall').style.color = farge;
+  document.getElementById('bmi-kategori').textContent = kategori;
+  document.getElementById('bmi-kategori').style.color = farge;
+
+  // Peker
+  const pst = bmiTilProsent(bmi);
+  document.getElementById('bmi-pointer').style.left = pst + '%';
+
+  // Idealvekt og normalvektintervall
+  const h2 = hoyde * hoyde;
+  document.getElementById('res-idealvekt').textContent = Math.round(22 * h2) + ' kg';
+  document.getElementById('res-normalvekt-fra').textContent = Math.round(18.5 * h2) + ' kg';
+  document.getElementById('res-normalvekt-til').textContent = Math.round(24.9 * h2) + ' kg';
+
+  document.getElementById('resultat').classList.add('vis');
+}
+
+window.addEventListener('DOMContentLoaded', () => beregnBMI());
+
+// Søk
+const PAGES=[{icon:'⚖️',name:'BMI Kalkulator',url:'/bmi-kalkulator',type:'Kalkulator'},{icon:'🧾',name:'Skattekalkulator 2026',url:'/skattekalkulator',type:'Kalkulator'},{icon:'📊',name:'Inflasjonskalkulator',url:'/',type:'Kalkulator'},{icon:'📈',name:'KPI Kalkulator',url:'/kpi-kalkulator',type:'Kalkulator'},{icon:'💰',name:'Nettolønnskalkulator',url:'/nettolønn-kalkulator',type:'Kalkulator'},{icon:'🏠',name:'Husleiekalkulator',url:'/husleiekalkulator',type:'Kalkulator'}];
+let selIdx=-1;
+function openSearch(){document.getElementById('searchOverlay').classList.add('open');setTimeout(()=>document.getElementById('searchInput').focus(),50);doSearch('');}
+function closeSearch(){document.getElementById('searchOverlay').classList.remove('open');document.getElementById('searchInput').value='';selIdx=-1;}
+function closeSearchOnBg(e){if(e.target===document.getElementById('searchOverlay'))closeSearch();}
+document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();openSearch();}if(e.key==='Escape')closeSearch();});
+function doSearch(q){const r=document.getElementById('searchResults');selIdx=-1;if(!q.trim()){r.innerHTML='<div class="nav-search-section">Populære</div>'+PAGES.slice(0,8).map(renderItem).join('');return;}const low=q.toLowerCase();const hits=PAGES.filter(p=>p.name.toLowerCase().includes(low));if(!hits.length){r.innerHTML='<div class="nav-search-empty">Ingen treff for «'+q+'»</div>';return;}r.innerHTML=hits.map(renderItem).join('');}
+function renderItem(p){return`<a href="${p.url}" class="nav-search-item"><span class="nav-search-item-icon">${p.icon}</span><span class="nav-search-item-label">${p.name}</span><span class="nav-search-item-type">${p.type}</span></a>`;}
+function searchKey(e){const items=document.querySelectorAll('.nav-search-item');if(e.key==='ArrowDown'){selIdx=Math.min(selIdx+1,items.length-1);highlight(items);e.preventDefault();}if(e.key==='ArrowUp'){selIdx=Math.max(selIdx-1,0);highlight(items);e.preventDefault();}if(e.key==='Enter'&&selIdx>=0){items[selIdx].click();}}
+function highlight(items){items.forEach((el,i)=>el.classList.toggle('selected',i===selIdx));}
+function toggleMenu(){const m=document.getElementById('nav-mobile');const b=document.getElementById('nav-burger');const open=m.classList.toggle('open');b.setAttribute('aria-expanded',open);}
+</script>
+<script src="/nav.js"></script>
+</body>
+</html>
