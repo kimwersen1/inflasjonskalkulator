@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lønnstrinn 2026 – Oslo Kommune, Staten og Kommunal Sektor</title>
+  <meta name="description" content="Komplett guide til lønnstrinn i offentlig sektor 2026. Tabeller for lønnstrinn Oslo kommune, staten og KS-området. Finn din lønn basert på lønnstrinn.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/lonnstrinn">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue: #1d4ed8;
+      --blue-dark: #1e3a8a;
+      --blue-mid: #3b82f6;
+      --blue-light: #eff6ff;
+      --blue-border: #bfdbfe;
+      --text: #1e293b;
+      --muted: #64748b;
+      --bg: #f8faff;
+      --white: #ffffff;
+      --radius: 12px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    a { color: var(--blue-mid); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    nav { background: var(--white); border-bottom: 1px solid var(--blue-border); padding: 0 16px; position: sticky; top: 0; z-index: 100; }
+    .nav-inner { max-width: 860px; margin: 0 auto; display: flex; align-items: center; gap: 16px; height: 56px; }
+    .nav-logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.1rem; color: var(--blue-dark); text-decoration: none; }
+    .nav-logo span { color: var(--blue-mid); }
+    .nav-links { display: flex; gap: 20px; margin-left: auto; }
+    .nav-links a { font-size: 0.9rem; color: var(--muted); font-weight: 500; }
+
+    .hero { background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%); color: white; padding: 56px 16px 48px; text-align: center; }
+    .hero-badge { display: inline-block; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); border-radius: 999px; padding: 4px 14px; font-size: 0.8rem; font-weight: 600; letter-spacing: .5px; text-transform: uppercase; margin-bottom: 18px; }
+    .hero h1 { font-family: 'Syne', sans-serif; font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 800; line-height: 1.15; margin-bottom: 16px; }
+    .hero p { font-size: 1.1rem; opacity: .9; max-width: 580px; margin: 0 auto; }
+
+    .container { max-width: 860px; margin: 0 auto; padding: 0 16px; }
+
+    .info-card { background: var(--white); border: 1px solid var(--blue-border); border-radius: var(--radius); padding: 24px 28px; margin: 32px 0; }
+    .info-card h2 { font-family: 'Syne', sans-serif; font-size: 1.3rem; font-weight: 800; color: var(--blue-dark); margin-bottom: 16px; }
+    .info-card p { margin-bottom: 12px; }
+    .info-card p:last-child { margin-bottom: 0; }
+
+    section { margin: 36px 0; }
+    section h2 { font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--blue-dark); margin-bottom: 16px; }
+    section h3 { font-family: 'Syne', sans-serif; font-size: 1.15rem; font-weight: 700; color: var(--blue); margin: 24px 0 10px; }
+    section p { margin-bottom: 14px; }
+    section ul, section ol { padding-left: 22px; margin-bottom: 14px; }
+    section li { margin-bottom: 8px; }
+
+    .highlight { background: var(--blue-light); border-left: 4px solid var(--blue-mid); border-radius: 0 var(--radius) var(--radius) 0; padding: 16px 20px; margin: 20px 0; }
+    .highlight strong { color: var(--blue-dark); }
+
+    .table-wrap { overflow-x: auto; margin: 20px 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+    th { background: var(--blue-dark); color: white; padding: 10px 14px; text-align: left; font-family: 'Syne', sans-serif; font-weight: 700; }
+    td { padding: 10px 14px; border-bottom: 1px solid var(--blue-border); }
+    tr:nth-child(even) td { background: var(--blue-light); }
+    tr:last-child td { border-bottom: none; }
+
+    /* TAB SWITCHER */
+    .tab-nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .tab-btn { padding: 8px 18px; border-radius: 999px; border: 1.5px solid var(--blue-border); background: var(--white); color: var(--muted); font-weight: 600; font-size: 0.9rem; cursor: pointer; font-family: 'DM Sans', sans-serif; }
+    .tab-btn.active { background: var(--blue); color: white; border-color: var(--blue); }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    .faq { margin: 36px 0; }
+    .faq h2 { font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--blue-dark); margin-bottom: 20px; }
+    details { background: var(--white); border: 1px solid var(--blue-border); border-radius: var(--radius); margin-bottom: 10px; overflow: hidden; }
+    summary { padding: 16px 20px; font-weight: 600; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; color: var(--blue-dark); }
+    summary::after { content: '+'; font-size: 1.3rem; color: var(--blue-mid); flex-shrink: 0; }
+    details[open] summary::after { content: '−'; }
+    details[open] summary { border-bottom: 1px solid var(--blue-border); }
+    .faq-body { padding: 16px 20px; font-size: 0.95rem; }
+    .faq-body p { margin-bottom: 10px; }
+    .faq-body p:last-child { margin-bottom: 0; }
+
+    .relatert { background: var(--white); border: 1px solid var(--blue-border); border-radius: var(--radius); padding: 24px 28px; margin: 36px 0; }
+    .relatert h2 { font-family: 'Syne', sans-serif; font-size: 1.1rem; font-weight: 800; margin-bottom: 14px; color: var(--blue-dark); }
+    .rl { display: flex; flex-wrap: wrap; gap: 8px; }
+    .rl a { background: var(--blue-light); border: 1px solid var(--blue-border); color: var(--blue-dark); padding: 6px 14px; border-radius: 999px; font-size: 0.88rem; font-weight: 500; text-decoration: none; }
+    .rl a:hover { background: var(--blue-border); }
+
+    footer { background: var(--blue-dark); color: rgba(255,255,255,0.7); text-align: center; padding: 28px 16px; font-size: 0.85rem; margin-top: 48px; }
+    footer a { color: rgba(255,255,255,0.9); }
+
+    @media (max-width: 600px) {
+      .hero { padding: 40px 16px 36px; }
+      .info-card, .relatert { padding: 18px; }
+      table { font-size: 0.85rem; }
+      td, th { padding: 8px 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="/">Inflasjons<span>kalkulator</span></a>
+    <div class="nav-links">
+      <a href="/">Kalkulator</a>
+      <a href="/kalkulatorer">Verktøy</a>
+      <a href="/artikler/">Artikler</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="container">
+    <span class="hero-badge">🏛️ Offentlig Sektor</span>
+    <h1>Lønnstrinn 2026</h1>
+    <p>Komplett guide til lønnstrinnsystemet i offentlig sektor — Oslo kommune, staten og KS-kommunene. Finn din lønn basert på lønnstrinn.</p>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="info-card">
+    <h2>Hva er lønnstrinn?</h2>
+    <p>Lønnstrinn er et system for lønnsfastsettelse i offentlig sektor. I stedet for individuelle lønnsforhandlinger for hver ansatt, er lønnen knyttet til et <strong>lønnstrinn</strong> — et tall mellom typisk 19 og 90 — som automatisk angir grunnlønnen din.</p>
+    <p>Systemet brukes i:</p>
+    <ul>
+      <li><strong>Oslo kommunes tariffavtale</strong> — kalt «Oslo kommunes lønnsplan»</li>
+      <li><strong>Staten (Spekter og staten)</strong> — statens lønnstrinnstabell</li>
+      <li><strong>KS-kommunene</strong> — kommunalt og fylkeskommunalt tariffområde</li>
+    </ul>
+    <p>Hvert lønnstrinn tilsvarer en bestemt årslønn (grunnlønn). Hvorfra du starter avhenger av utdanning, stilling og ansiennitet.</p>
+  </div>
+
+  <section>
+    <h2>Lønnstrinn tabeller 2026</h2>
+    <p>Velg sektor for å se gjeldende lønnstrinntabell:</p>
+
+    <div class="tab-nav">
+      <button class="tab-btn active" onclick="visTab('oslo')">Oslo kommune</button>
+      <button class="tab-btn" onclick="visTab('stat')">Staten</button>
+      <button class="tab-btn" onclick="visTab('ks')">KS-kommunene</button>
+    </div>
+
+    <div id="tab-oslo" class="tab-panel active">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Lønnstrinn</th>
+              <th>Årslønn 2025 (kr)</th>
+              <th>Mnd.lønn 2025 (kr)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>19</td><td>365 500</td><td>30 458</td></tr>
+            <tr><td>22</td><td>380 400</td><td>31 700</td></tr>
+            <tr><td>25</td><td>395 800</td><td>32 983</td></tr>
+            <tr><td>28</td><td>411 700</td><td>34 308</td></tr>
+            <tr><td>31</td><td>428 600</td><td>35 717</td></tr>
+            <tr><td>34</td><td>446 500</td><td>37 208</td></tr>
+            <tr><td>37</td><td>465 300</td><td>38 775</td></tr>
+            <tr><td>40</td><td>484 900</td><td>40 408</td></tr>
+            <tr><td>43</td><td>505 500</td><td>42 125</td></tr>
+            <tr><td>46</td><td>527 100</td><td>43 925</td></tr>
+            <tr><td>49</td><td>549 700</td><td>45 808</td></tr>
+            <tr><td>52</td><td>573 300</td><td>47 775</td></tr>
+            <tr><td>55</td><td>598 000</td><td>49 833</td></tr>
+            <tr><td>58</td><td>623 700</td><td>51 975</td></tr>
+            <tr><td>61</td><td>650 400</td><td>54 200</td></tr>
+            <tr><td>64</td><td>678 200</td><td>56 517</td></tr>
+            <tr><td>67</td><td>707 000</td><td>58 917</td></tr>
+            <tr><td>70</td><td>736 900</td><td>61 408</td></tr>
+            <tr><td>74</td><td>779 400</td><td>64 950</td></tr>
+            <tr><td>78</td><td>824 600</td><td>68 717</td></tr>
+            <tr><td>82</td><td>872 400</td><td>72 700</td></tr>
+            <tr><td>86</td><td>922 900</td><td>76 908</td></tr>
+            <tr><td>90</td><td>976 400</td><td>81 367</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:0.85rem; color:var(--muted)">* Tabellen viser utvalgte lønnstrinn. Fullstendig tabell er tilgjengelig fra Oslo kommunes personalavdeling. Satsene justeres ved tariffoppgjøret.</p>
+    </div>
+
+    <div id="tab-stat" class="tab-panel">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Lønnstrinn</th>
+              <th>Årslønn 2025 (kr)</th>
+              <th>Mnd.lønn 2025 (kr)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>19</td><td>364 200</td><td>30 350</td></tr>
+            <tr><td>22</td><td>379 100</td><td>31 592</td></tr>
+            <tr><td>25</td><td>394 600</td><td>32 883</td></tr>
+            <tr><td>28</td><td>410 500</td><td>34 208</td></tr>
+            <tr><td>31</td><td>427 400</td><td>35 617</td></tr>
+            <tr><td>34</td><td>445 100</td><td>37 092</td></tr>
+            <tr><td>37</td><td>464 000</td><td>38 667</td></tr>
+            <tr><td>40</td><td>483 400</td><td>40 283</td></tr>
+            <tr><td>43</td><td>503 900</td><td>41 992</td></tr>
+            <tr><td>46</td><td>525 500</td><td>43 792</td></tr>
+            <tr><td>49</td><td>548 100</td><td>45 675</td></tr>
+            <tr><td>52</td><td>571 700</td><td>47 642</td></tr>
+            <tr><td>55</td><td>596 400</td><td>49 700</td></tr>
+            <tr><td>58</td><td>622 000</td><td>51 833</td></tr>
+            <tr><td>61</td><td>648 800</td><td>54 067</td></tr>
+            <tr><td>64</td><td>676 600</td><td>56 383</td></tr>
+            <tr><td>67</td><td>705 500</td><td>58 792</td></tr>
+            <tr><td>70</td><td>735 500</td><td>61 292</td></tr>
+            <tr><td>74</td><td>778 000</td><td>64 833</td></tr>
+            <tr><td>78</td><td>823 100</td><td>68 592</td></tr>
+            <tr><td>82</td><td>871 100</td><td>72 592</td></tr>
+            <tr><td>86</td><td>921 400</td><td>76 783</td></tr>
+            <tr><td>90</td><td>974 900</td><td>81 242</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:0.85rem; color:var(--muted)">* Tabellen viser utvalgte lønnstrinn fra Statens lønnsplan. Fullstendig tabell finnes hos Kommunal- og distriktsdepartementet. Satsene justeres ved tariffoppgjøret.</p>
+    </div>
+
+    <div id="tab-ks" class="tab-panel">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Lønnstrinn</th>
+              <th>Årslønn 2025 (kr)</th>
+              <th>Mnd.lønn 2025 (kr)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>19</td><td>363 400</td><td>30 283</td></tr>
+            <tr><td>22</td><td>378 300</td><td>31 525</td></tr>
+            <tr><td>25</td><td>393 800</td><td>32 817</td></tr>
+            <tr><td>28</td><td>409 700</td><td>34 142</td></tr>
+            <tr><td>31</td><td>426 500</td><td>35 542</td></tr>
+            <tr><td>34</td><td>444 300</td><td>37 025</td></tr>
+            <tr><td>37</td><td>463 100</td><td>38 592</td></tr>
+            <tr><td>40</td><td>482 500</td><td>40 208</td></tr>
+            <tr><td>43</td><td>503 000</td><td>41 917</td></tr>
+            <tr><td>46</td><td>524 500</td><td>43 708</td></tr>
+            <tr><td>49</td><td>547 100</td><td>45 592</td></tr>
+            <tr><td>52</td><td>570 700</td><td>47 558</td></tr>
+            <tr><td>55</td><td>595 300</td><td>49 608</td></tr>
+            <tr><td>58</td><td>620 900</td><td>51 742</td></tr>
+            <tr><td>61</td><td>647 600</td><td>53 967</td></tr>
+            <tr><td>64</td><td>675 400</td><td>56 283</td></tr>
+            <tr><td>67</td><td>704 200</td><td>58 683</td></tr>
+            <tr><td>70</td><td>734 200</td><td>61 183</td></tr>
+            <tr><td>74</td><td>776 600</td><td>64 717</td></tr>
+            <tr><td>78</td><td>821 700</td><td>68 475</td></tr>
+            <tr><td>82</td><td>869 700</td><td>72 475</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:0.85rem; color:var(--muted)">* Tabellen viser utvalgte lønnstrinn fra KS Hoved-tariffavtalen. Fullstendig tabell finnes hos KS (ks.no). Satsene justeres ved tariffoppgjøret.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Typiske lønnstrinn per stilling</h2>
+    <p>Her er typiske startplasseringer og topplasseringer for vanlige stillinger i offentlig sektor:</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Stilling</th>
+            <th>Typisk starttrinn</th>
+            <th>Topplasering</th>
+            <th>Sektor</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Barnehageassistent</td><td>19–25</td><td>35–42</td><td>Kommunal</td></tr>
+          <tr><td>Helsefagarbeider</td><td>25–30</td><td>40–47</td><td>Kommunal</td></tr>
+          <tr><td>Lærer (3-årig)</td><td>34–38</td><td>50–55</td><td>Kommunal/statlig</td></tr>
+          <tr><td>Adjunkt m/oppr.</td><td>38–42</td><td>52–58</td><td>Kommunal/statlig</td></tr>
+          <tr><td>Lektor</td><td>44–48</td><td>58–65</td><td>Kommunal/statlig</td></tr>
+          <tr><td>Sykepleier</td><td>36–40</td><td>50–56</td><td>Kommunal/statlig</td></tr>
+          <tr><td>Spesialsykepleier</td><td>44–50</td><td>58–65</td><td>Kommunal/statlig</td></tr>
+          <tr><td>Rådgiver (kommune)</td><td>46–52</td><td>60–68</td><td>Kommunal</td></tr>
+          <tr><td>Seniorrådgiver (stat)</td><td>58–64</td><td>72–78</td><td>Statlig</td></tr>
+          <tr><td>Avdelingsleder</td><td>60–66</td><td>74–82</td><td>Begge</td></tr>
+          <tr><td>Enhetsleder</td><td>66–72</td><td>80–88</td><td>Kommunal</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="highlight">
+      <strong>Merk:</strong> Disse er veiledende. Det faktiske lønnstrinnet avhenger av utdanning, ansiennitet, eventuelt tillegg og lokal lønnspolitikk.
+    </div>
+  </section>
+
+  <section>
+    <h2>Slik fungerer lønnstrinn-systemet</h2>
+
+    <h3>Ansiennitet og opprykk</h3>
+    <p>I de fleste offentlige tariffavtaler gir <strong>ansiennitet</strong> automatisk lønnsopprykk. Typiske trinn for opprykk er etter 2, 4, 6, 8 og 10 år. Konkrete regler varierer mellom tariffavtaler og stillingskoder.</p>
+    <p>Eksempel: En nyutdannet sykepleier starter kanskje på lønnstrinn 36. Etter 2 år rykker de opp til trinn 38, etter 4 år til trinn 40, og så videre.</p>
+
+    <h3>Sentrale og lokale forhandlinger</h3>
+    <p>Lønnstrinntabellene er resultat av to typer forhandlinger:</p>
+    <ul>
+      <li><strong>Sentrale forhandlinger</strong> — mellom fagforeningene (LO, Unio, YS, Akademikerne) og arbeidsgiversiden (Staten, KS, Oslo kommune). Fastsetter generelle tillegg og justeringer av lønnstrinntabellen.</li>
+      <li><strong>Lokale forhandlinger</strong> — på den enkelte arbeidsplass. Kan gi individuelle tillegg utover det sentrale oppgjøret.</li>
+    </ul>
+
+    <h3>Spesialtillegg og garantilønn</h3>
+    <p>I tillegg til grunnlønnen per lønnstrinn kan ansatte ha:</p>
+    <ul>
+      <li><strong>Funksjonstillegg</strong> — for spesielle oppgaver eller ansvar</li>
+      <li><strong>Stedbundne tillegg</strong> — f.eks. særskilte geografiske områder</li>
+      <li><strong>Ubekvemstillegg</strong> — for kveldsarbeid, helligdager og natt</li>
+      <li><strong>Kvalifikasjonstillegg</strong> — for ekstra utdanning eller kompetanse</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Forskjell mellom Oslo kommune og staten</h2>
+    <p>Oslo kommune og staten har <strong>separate tariffavtaler</strong> og lønnstrinnstabeller. Lønnsnivåene er likevel svært like — forskjellen er typisk 1 000–3 000 kr per år på de fleste trinn.</p>
+    <p>Oslo kommune er landets største kommunale arbeidsgiver, og kommunens tariffavtale er en av de viktigste i Norge. Mange kommuner utenfor KS-systemet bruker Oslo kommunes satser som referansepunkt.</p>
+    <div class="highlight">
+      <strong>Eksempel lønnstrinn 50:</strong> Oslo kommune ≈ 553 000 kr/år — Staten ≈ 550 500 kr/år — KS-kommunene ≈ 549 000 kr/år. Liten forskjell mellom sektorene på samme trinn.
+    </div>
+  </section>
+
+  <div class="faq">
+    <h2>Ofte stilte spørsmål om lønnstrinn</h2>
+
+    <details>
+      <summary>Hva betyr lønnstrinn i Oslo kommune?</summary>
+      <div class="faq-body">
+        <p>Lønnstrinn i Oslo kommune er et nummer (vanligvis mellom 19 og 90) som bestemmer din årslønn. Hvert trinn tilsvarer et fast kronebeløp. Trinn 50 i Oslo kommune tilsvarer for eksempel ca. 553 000 kr i årslønn (2025-satser). Lønnstrinnet ditt fastsettes basert på utdanning, stilling og ansiennitet.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hvordan rykker jeg opp i lønnstrinn?</summary>
+      <div class="faq-body">
+        <p>Opprykk i lønnstrinn skjer på to måter: <strong>ansiennitetstrinn</strong> (automatisk etter et visst antall år i stillingen) og <strong>lokale forhandlinger</strong> (individuelle tillegg). Automatisk opprykk skjer typisk etter 2, 4, 6 og 8 år. Du kan sjekke din tariffavtales stillingskode for eksakte regler.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Er lønnstrinn det samme for alle kommuner?</summary>
+      <div class="faq-body">
+        <p>Nei — det finnes tre hovedsystemer. KS-kommunene (de fleste norske kommuner) følger KS Hoved-tariffavtalen. Oslo kommune har sin egen tariffavtale (Oslo kommunes lønnssystem). Staten (statlige virksomheter) har en tredje tariffavtale. Alle bruker lønnstrinnssystemet, men med litt ulike satser og regler.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Hvor finner jeg fullstendig lønnstrinntabell?</summary>
+      <div class="faq-body">
+        <p>Fullstendige lønnstrinntabeller er tilgjengelig fra:</p>
+        <ul>
+          <li><strong>Oslo kommune:</strong> oslokommune.no / personalportalen</li>
+          <li><strong>Staten:</strong> Kommunal- og distriktsdepartementet (kdd.no) eller regjeringen.no</li>
+          <li><strong>KS-kommunene:</strong> ks.no (Kommunenes interesseorganisasjon)</li>
+        </ul>
+        <p>Din fagforening (Utdanningsforbundet, Sykepleierforbundet, Fagforbundet osv.) har alltid oppdaterte tabeller for ditt tariffområde.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Har lønnstrinn noe å si for feriepenger og pensjon?</summary>
+      <div class="faq-body">
+        <p>Ja — lønnstrinnet påvirker grunnlønnen din, og feriepenger beregnes som en prosentsats av lønn opptjent i fjoråret (vanligvis 10,2 % i offentlig sektor). Pensjonsgrunnlaget beregnes også av lønnen, inkludert eventuelt tillegg, som igjen er koblet til lønnstrinnet.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Kan man forhandle lønn i offentlig sektor?</summary>
+      <div class="faq-body">
+        <p>Ja, men det er annerledes enn i privat sektor. I offentlig sektor skjer lønnsforhandling primært gjennom <strong>lokale forhandlinger</strong> som holdes på arbeidsplassen mellom tillitsvalgte og arbeidsgiver — vanligvis én gang per år. Du kan fremsette krav via din fagforening. Individuelle forhandlinger er sjeldnere enn i privat sektor, men forekommer ved ansettelse og ved særlige kompetansebehov.</p>
+      </div>
+    </details>
+  </div>
+
+  <div class="relatert">
+    <h2>Relatert informasjon</h2>
+    <div class="rl">
+      <a href="/artikler/laerer-lonn">Lærerlønn 2026</a>
+      <a href="/artikler/gjennomsnittslonn-norge">Gjennomsnittslønn Norge</a>
+      <a href="/artikler/median-lonn-norge">Medianlønn Norge</a>
+      <a href="/artikler/minstelonn-norge">Minstelønn Norge</a>
+      <a href="/artikler/arslonn-kalkulator">Årslønn kalkulator</a>
+      <a href="/artikler/lonnsoppgjor-2026">Lønnsoppgjøret 2026</a>
+      <a href="/artikler/overtid-regler">Overtid regler</a>
+      <a href="/artikler/oppsigelsestid-regler">Oppsigelsestid regler</a>
+      <a href="/artikler/skatteoppgjor-2026">Skatteoppgjøret 2026</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="container">
+    <p>© 2026 inflasjonskalkulator.no &mdash; <a href="/personvern">Personvern</a></p>
+    <p style="margin-top:6px; font-size:0.8rem; opacity:.7">Lønnstrinntabellene er basert på offentlig tilgjengelige tariffavtaler. Sjekk alltid oppdaterte satser hos din fagforening eller arbeidsgiver.</p>
+  </div>
+</footer>
+
+<script>
+function visTab(id) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + id).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Lønnstrinn 2026 – Oslo Kommune, Staten og Kommunal Sektor",
+  "description": "Komplett guide til lønnstrinn i offentlig sektor 2026 med tabeller for Oslo kommune, staten og KS-kommunene.",
+  "url": "https://inflasjonskalkulator.no/artikler/lonnstrinn",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Inflasjonskalkulator.no",
+    "url": "https://inflasjonskalkulator.no"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hva betyr lønnstrinn i Oslo kommune?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lønnstrinn i Oslo kommune er et nummer (vanligvis mellom 19 og 90) som bestemmer din årslønn. Hvert trinn tilsvarer et fast kronebeløp. Lønnstrinnet fastsettes basert på utdanning, stilling og ansiennitet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvordan rykker jeg opp i lønnstrinn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Opprykk skjer via ansiennitetstrinn (automatisk etter et visst antall år i stillingen) og lokale forhandlinger. Automatisk opprykk skjer typisk etter 2, 4, 6 og 8 år."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Er lønnstrinn det samme for alle kommuner?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nei – det finnes tre hovedsystemer: KS-kommunene (de fleste kommuner), Oslo kommune med sin egen avtale, og Staten. Alle bruker lønnstrinnssystemet, men med litt ulike satser og regler."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan man forhandle lønn i offentlig sektor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja – gjennom lokale forhandlinger på arbeidsplassen mellom tillitsvalgte og arbeidsgiver, vanligvis én gang per år. Du kan fremsette krav via din fagforening."
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
