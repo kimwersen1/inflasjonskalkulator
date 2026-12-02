@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uføretrygd Skatt Kalkulator 2026 – Beregn Skatt på Uføretrygd | Inflasjonskalkulator.no</title>
+  <meta name="description" content="Beregn nøyaktig hvor mye skatt du betaler på uføretrygd i 2026. Se utbetaling etter skatt, trygdeavgift, halvt skattetrekk i desember og årsbeløp fra NAV.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/uforetrygd-skatt-kalkulator">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Uføretrygd Skatt Kalkulator 2026 – Beregn Skatt på Uføretrygd",
+    "description": "Interaktiv kalkulator som viser nøyaktig skatt på uføretrygd i 2026. Inkluderer trygdeavgift, trinnskatt, personfradrag og halvt skattetrekk i desember.",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
+    "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+    "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no", "logo": {"@type": "ImageObject", "url": "https://inflasjonskalkulator.no/favicon.ico"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://inflasjonskalkulator.no/artikler/uforetrygd-skatt-kalkulator"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Hvor mye skatt betaler man på uføretrygd i 2026?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Uføretrygd beskattes som lønnsinntekt. Du betaler trygdeavgift på 7,8 % + inntektsskatt (22 % kommunalskatt) + eventuell trinnskatt. Med personfradrag på 108 550 kr i 2026 og minstefradrag er effektiv skatt for de fleste uføre mellom 15 % og 28 % av bruttoutbetaling, avhengig av inntektsnivå."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er halvt skattetrekk i desember for uføretrygd?",
+        "acceptedAnswer": {"@type": "Answer", "text": "NAV trekker kun halvt skattetrekk i desember på uføretrygd. Dette betyr at du i desember får utbetalt mer enn vanlig – omtrent halvparten av det vanlige skattetrekket frigjøres. Merk: Det trekkes heller ikke skatt i juni. Halvt trekk i desember kompenserer at det ikke trekkes skatt i juni. Det er 10,5 skattemåneder totalt i ett år for uføre."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er trygdeavgift på uføretrygd 2026?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Trygdeavgiften på uføretrygd er 7,8 % i 2026. Dette er samme sats som for lønn. Trygdeavgiften inngår i det totale skattetrekket NAV gjør fra ytelsene. Merk at trygdeavgiften er lavere enn for selvstendig næringsdrivende (11 % for næringsinntekt)."}
+      },
+      {
+        "@type": "Question",
+        "name": "Kan uføre ha ekstra inntekt ved siden av uføretrygden?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Ja. NAV opererer med et inntektsfribeløp – i 2026 er dette 0,4 G (ca. 55 227 kr per år). Inntekt over dette kan føre til redusert uføretrygd. Reduksjonsgraden avhenger av uføregrad. Du beholder full uføretrygd opp til fribelø pet, og mellom fribelø pet og inntektsgrensen reduseres trygden gradvis. All inntekt beskattes separat etter ordinære skatteregler."}
+      },
+      {
+        "@type": "Question",
+        "name": "Når utbetaler NAV uføretrygd i 2026?",
+        "acceptedAnswer": {"@type": "Answer", "text": "NAV utbetaler uføretrygd den 20. i hver måned. Hvis den 20. er en helligdag eller helg, utbetales det den nærmeste foregående virkedagen. I desember utbetales det med halvt skattetrekk, og i juni trekkes det ikke skatt. Årsoppgaven fra NAV viser total utbetalt beløp og trukket skatt for skattemeldingen."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er minstesats for uføretrygd i 2026?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Minstesatsen for ordinær uføretrygd (ung ufør) er 2,91 G per år i 2026, tilsvarende ca. 401 778 kr brutto. For uføre uten særregel er minstesatsen 2,28 G (ca. 314 795 kr). Faktisk utbetaling avhenger av tidligere inntekt og uføregrad. Uføretrygden beregnes som 66 % av gjennomsnittlig pensjonsgivende inntekt de siste 3 (alternativt 5) år, begrenset oppad."}
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --lime:#65a30d;
+      --lime-dark:#3f6212;
+      --lime-mid:#84cc16;
+      --lime-light:#f7fee7;
+      --lime-border:#d9f99d;
+      --text:#1a1a1a;
+      --text-secondary:#555;
+      --bg:#fff;
+      --card-bg:#f9fafb;
+      --border:#e5e7eb;
+      --radius:12px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--bg);line-height:1.7;font-size:1rem}
+    a{color:var(--lime-dark);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    nav{background:var(--lime-dark);padding:0.75rem 1.5rem;display:flex;align-items:center;gap:1rem}
+    nav a{color:#fff;font-family:'Syne',sans-serif;font-weight:700;font-size:1.05rem}
+    nav a:hover{text-decoration:none;opacity:0.85}
+
+    .hero{background:linear-gradient(135deg,var(--lime-dark) 0%,var(--lime) 100%);color:#fff;padding:3rem 1.5rem 2.5rem;text-align:center}
+    .hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.2;margin-bottom:0.75rem}
+    .hero p{font-size:1.1rem;opacity:0.9;max-width:620px;margin:0 auto}
+
+    .container{max-width:800px;margin:0 auto;padding:0 1.25rem}
+
+    .calc-box{background:var(--lime-light);border:1.5px solid var(--lime-border);border-radius:var(--radius);padding:1.75rem;margin:2rem 0}
+    .calc-box h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:var(--lime-dark);margin-bottom:1.25rem}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    @media(max-width:540px){.form-grid{grid-template-columns:1fr}}
+    .form-group{display:flex;flex-direction:column;gap:0.35rem}
+    .form-group label{font-size:0.875rem;font-weight:600;color:var(--lime-dark)}
+    .form-group input,.form-group select{
+      padding:0.6rem 0.85rem;border:1.5px solid var(--lime-border);border-radius:8px;
+      font-family:'DM Sans',sans-serif;font-size:1rem;background:#fff;
+      transition:border-color 0.2s;width:100%
+    }
+    .form-group input:focus,.form-group select:focus{outline:none;border-color:var(--lime)}
+    .calc-btn{
+      display:block;width:100%;margin-top:1.25rem;padding:0.85rem;
+      background:var(--lime);color:#fff;font-family:'Syne',sans-serif;font-weight:700;
+      font-size:1.05rem;border:none;border-radius:8px;cursor:pointer;transition:background 0.2s
+    }
+    .calc-btn:hover{background:var(--lime-dark)}
+    .result-box{margin-top:1.25rem;padding:1.25rem;background:#fff;border-radius:8px;border:1.5px solid var(--lime-border);display:none}
+    .result-row{display:flex;justify-content:space-between;align-items:center;padding:0.5rem 0;border-bottom:1px solid var(--border)}
+    .result-row:last-child{border-bottom:none;font-weight:700;color:var(--lime-dark);font-size:1.1rem}
+    .result-label{color:var(--text-secondary);font-size:0.9rem}
+    .result-val{font-weight:600;color:var(--text)}
+    .result-val.positive{color:var(--lime-dark)}
+    .result-val.negative{color:#dc2626}
+
+    .month-row{display:flex;justify-content:space-between;padding:0.4rem 0;border-bottom:1px solid var(--border);font-size:0.875rem}
+    .month-row:last-child{border-bottom:none}
+    .month-name{color:var(--text-secondary)}
+    .month-val{font-weight:600}
+    .month-special{color:var(--lime-dark);font-size:0.75rem;font-weight:600;background:var(--lime-light);padding:0.1rem 0.4rem;border-radius:999px;margin-left:0.4rem}
+
+    .section{padding:2rem 0 1rem}
+    .section h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.35rem;color:var(--lime-dark);margin-bottom:1rem}
+    .section h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;color:var(--lime-dark);margin:1.25rem 0 0.6rem}
+    .section p{margin-bottom:0.85rem;color:var(--text)}
+
+    .tbl-wrap{overflow-x:auto;margin:1rem 0}
+    table{width:100%;border-collapse:collapse;font-size:0.9rem}
+    th{background:var(--lime);color:#fff;padding:0.6rem 0.75rem;text-align:left;font-weight:600}
+    td{padding:0.55rem 0.75rem;border-bottom:1px solid var(--border)}
+    tr:last-child td{border-bottom:none}
+    tr:nth-child(even) td{background:var(--lime-light)}
+
+    .hl{background:var(--lime-light);border-left:4px solid var(--lime);border-radius:0 var(--radius) var(--radius) 0;padding:1rem 1.25rem;margin:1.25rem 0}
+    .hl strong{color:var(--lime-dark)}
+
+    .faq{margin:1rem 0}
+    .faq details{border:1px solid var(--border);border-radius:var(--radius);margin-bottom:0.75rem;overflow:hidden}
+    .faq summary{padding:1rem 1.25rem;font-weight:600;cursor:pointer;background:var(--card-bg);list-style:none;display:flex;justify-content:space-between;align-items:center}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary::after{content:'＋';font-size:1.2rem;color:var(--lime);transition:transform 0.2s}
+    .faq details[open] summary::after{content:'−'}
+    .faq .faq-body{padding:1rem 1.25rem;border-top:1px solid var(--border);font-size:0.95rem;color:var(--text-secondary)}
+
+    .rl{padding:2rem 0 2.5rem}
+    .rl h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;color:var(--lime-dark);margin-bottom:0.75rem}
+    .rl-links{display:flex;flex-wrap:wrap;gap:0.5rem}
+    .rl a{display:inline-block;background:var(--lime-light);color:var(--lime-dark);border:1px solid var(--lime-border);border-radius:999px;padding:0.35rem 1rem;font-size:0.875rem;font-weight:500;transition:background 0.2s}
+    .rl a:hover{background:var(--lime-border);text-decoration:none}
+
+    footer{background:var(--lime-dark);color:rgba(255,255,255,0.8);text-align:center;padding:1.5rem;font-size:0.85rem}
+    footer a{color:rgba(255,255,255,0.8)}
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/">Inflasjonskalkulator.no</a>
+</nav>
+
+<div class="hero">
+  <h1>Uføretrygd Skatt Kalkulator 2026</h1>
+  <p>Beregn nøyaktig skatt på uføretrygd – se månedlig utbetaling etter skatt, halvt trekk i desember og total årsutbetaling fra NAV.</p>
+</div>
+
+<div class="container">
+
+  <!-- KALKULATOR -->
+  <div class="calc-box">
+    <h2>🧮 Beregn skatt på uføretrygd</h2>
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="brutto">Månedlig bruttoutbetaling (kr)</label>
+        <input type="number" id="brutto" placeholder="f.eks. 25000" min="0" step="100">
+      </div>
+      <div class="form-group">
+        <label for="uforegrad">Uføregrad (%)</label>
+        <select id="uforegrad">
+          <option value="100">100 % ufør</option>
+          <option value="80">80 %</option>
+          <option value="60">60 %</option>
+          <option value="50">50 %</option>
+          <option value="40">40 %</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="kommune">Kommuneskatt (%)</label>
+        <select id="kommune">
+          <option value="22">22 % (standard)</option>
+          <option value="21.5">21,5 %</option>
+          <option value="22.5">22,5 %</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="alder">Alder</label>
+        <select id="alder">
+          <option value="standard">Under 67 år</option>
+          <option value="pensjon">67 år eller eldre</option>
+        </select>
+      </div>
+    </div>
+    <button class="calc-btn" onclick="beregnSkatt()">Beregn utbetaling etter skatt</button>
+    <div class="result-box" id="skattResult">
+      <div class="result-row">
+        <span class="result-label">Månedlig brutto (NAV)</span>
+        <span class="result-val" id="r-brutto">–</span>
+      </div>
+      <div class="result-row">
+        <span class="result-label">Trygdeavgift (7,8 %)</span>
+        <span class="result-val negative" id="r-trygd">–</span>
+      </div>
+      <div class="result-row">
+        <span class="result-label">Inntektsskatt + trinnskatt</span>
+        <span class="result-val negative" id="r-inntekt">–</span>
+      </div>
+      <div class="result-row">
+        <span class="result-label">Totalt skattetrekk per måned</span>
+        <span class="result-val negative" id="r-total-skatt">–</span>
+      </div>
+      <div class="result-row">
+        <span class="result-label">Effektiv skatteprosent</span>
+        <span class="result-val" id="r-effektiv">–</span>
+      </div>
+      <div class="result-row">
+        <span class="result-label">Netto per vanlig måned</span>
+        <span class="result-val positive" id="r-netto">–</span>
+      </div>
+      <div class="result-row">
+        <span class="result-label">Netto i desember (halvt skattetrekk)</span>
+        <span class="result-val positive" id="r-des">–</span>
+      </div>
+      <div class="result-row">
+        <span class="result-label">Netto i juni (intet skattetrekk)</span>
+        <span class="result-val positive" id="r-jun">–</span>
+      </div>
+      <div class="result-row">
+        <span class="result-label">Total netto utbetaling per år</span>
+        <span class="result-val" id="r-aar">–</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MÅNEDSOVERSIKT -->
+  <div class="calc-box" id="maanedsboks" style="display:none">
+    <h2>📅 Månedlig utbetaling – oversikt</h2>
+    <div id="maanedTabell"></div>
+    <p style="font-size:0.8rem;color:var(--text-secondary);margin-top:0.75rem">*NAV utbetaler den 20. i måneden. Se nav.no for eksakte utbetalingsdatoer.</p>
+  </div>
+
+  <!-- FORKLARING -->
+  <div class="section">
+    <h2>Slik beregnes skatt på uføretrygd</h2>
+    <p>Uføretrygd beskattes som <strong>lønnsinntekt</strong>, ikke som pensjon. Det betyr at du betaler de samme skattene som vanlige arbeidstakere – med noen viktige unntak knyttet til skattetrekkstidspunkt gjennom året.</p>
+
+    <h3>Skatteelementer for uføretrygd 2026</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Skattekomponent</th><th>Sats 2026</th><th>Merknad</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Trygdeavgift</td><td>7,8 %</td><td>Av brutto uføretrygd</td></tr>
+          <tr><td>Alminnelig inntektsskatt</td><td>22,0 %</td><td>Etter fradrag (personfradrag, minstefradrag)</td></tr>
+          <tr><td>Trinnskatt trinn 1</td><td>1,7 %</td><td>Inntekt over 217 400 kr/år</td></tr>
+          <tr><td>Trinnskatt trinn 2</td><td>4,0 %</td><td>Inntekt over 306 050 kr/år</td></tr>
+          <tr><td>Trinnskatt trinn 3</td><td>13,6 %</td><td>Inntekt over 697 150 kr/år</td></tr>
+          <tr><td>Trinnskatt trinn 4</td><td>16,6 %</td><td>Inntekt over 942 400 kr/år</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Viktige fradrag som reduserer skatten</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Fradrag</th><th>Beløp 2026</th><th>Effekt</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Personfradrag</td><td>108 550 kr</td><td>Trekkes fra inntekten før 22 % skatt</td></tr>
+          <tr><td>Minstefradrag</td><td>Min 32 000 kr, maks 92 000 kr (46 % av inntekt)</td><td>Standardfradrag – gjelder også uføretrygd</td></tr>
+          <tr><td>Særfradrag (sykdom)</td><td>Vurderes individuelt</td><td>Kan søkes ved store utgifter til sykdom</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- HALVT SKATTETREKK DESEMBER -->
+  <div class="section">
+    <h2>Halvt skattetrekk i desember – slik fungerer det</h2>
+    <p>NAV trekker <strong>ikke skatt i juni</strong> og <strong>halvt skattetrekk i desember</strong>. Resultatet er 10,5 skattemåneder totalt per år, noe som er normen for alle som mottar ytelser fra NAV.</p>
+
+    <div class="hl">
+      <strong>Eksempel:</strong> Du mottar 25 000 kr/mnd brutto med normalt skattetrekk på 5 000 kr/mnd.<br>
+      • Vanlig måned: 20 000 kr netto<br>
+      • Juni (intet trekk): 25 000 kr netto<br>
+      • Desember (halvt trekk): 22 500 kr netto<br>
+      • Årsutbetaling: 10 × 20 000 + 25 000 + 22 500 = <strong>247 500 kr netto</strong>
+    </div>
+
+    <p>Det halvte skattetrekket i desember er ikke en "julegave" – det kompenserer at det ikke trekkes skatt i juni. Totalt betaler du like mye skatt over hele året som om det var trukket jevnt.</p>
+  </div>
+
+  <!-- UTBETALINGSSATSER 2026 -->
+  <div class="section">
+    <h2>Uføretrygd 2026 – satser og utbetaling fra NAV</h2>
+    <p>Uføretrygden beregnes som 66 % av pensjonsgivende inntekt de siste 3 år (eller de beste 3 av de siste 5 år), begrenset til 6 G (828 408 kr i 2026).</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Inntektsgrunnlag</th><th>Brutto år</th><th>Brutto/mnd</th><th>Netto/mnd (ca.)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Minstesats (ung ufør, 2,91 G)</td><td>401 778 kr</td><td>33 482 kr</td><td>ca. 26 500 kr</td></tr>
+          <tr><td>Minstesats ordinær (2,28 G)</td><td>314 795 kr</td><td>26 233 kr</td><td>ca. 20 800 kr</td></tr>
+          <tr><td>66 % av 400 000 kr (tidl. lønn)</td><td>264 000 kr</td><td>22 000 kr</td><td>ca. 17 500 kr</td></tr>
+          <tr><td>66 % av 500 000 kr (tidl. lønn)</td><td>330 000 kr</td><td>27 500 kr</td><td>ca. 21 700 kr</td></tr>
+          <tr><td>66 % av 700 000 kr (tidl. lønn)</td><td>462 000 kr</td><td>38 500 kr</td><td>ca. 29 500 kr</td></tr>
+          <tr><td>Maks (66 % av 6 G)</td><td>546 749 kr</td><td>45 562 kr</td><td>ca. 34 500 kr</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:0.85rem;color:var(--text-secondary)">*Netto er estimert med standard fradrag. Faktisk beløp avhenger av individuell skattemelding.</p>
+  </div>
+
+  <!-- INNTEKT VED SIDEN AV -->
+  <div class="section">
+    <h2>Kan du ha inntekt ved siden av uføretrygden?</h2>
+    <p>Ja – NAV opererer med et <strong>inntektsfribeløp på 0,4 G</strong> (ca. 55 227 kr i 2026). Du kan tjene opp til dette uten at uføretrygden reduseres.</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Din arbeidsinntekt</th><th>Effekt på uføretrygd</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Under 55 227 kr/år</td><td>Ingen reduksjon – full uføretrygd</td></tr>
+          <tr><td>55 227 – inntektsgrense</td><td>Gradvis reduksjon (1 kr trekk per ekstra krone over fribelø pet)</td></tr>
+          <tr><td>Over inntektsgrensen</td><td>Uføretrygden stanses for perioden</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="hl">
+      <strong>Viktig:</strong> Inntektsgrensen beregnes som: (100 % − uføregrad) × pensjonsgivende inntekt + fribeløp. Du MÅ melde fra til NAV hvis du jobber, uavhengig av om inntekten overstiger fribeløpet.
+    </div>
+  </div>
+
+  <!-- SKATT VED GRADERT UFØRETRYGD -->
+  <div class="section">
+    <h2>Skatt ved gradert uføretrygd</h2>
+    <p>Ved gradert uføretrygd (40 %–99 %) mottar du en andel av full uføretrygd fra NAV, og resten er forventet dekket av arbeidsinntekt. Begge inntektene beskattes, men de beregnes separat:</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Uføregrad</th><th>Del fra NAV</th><th>Forventet arbeidsinntekt</th><th>Samlet beskatning</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>100 %</td><td>Full uføretrygd</td><td>Kun inntil fribeløp</td><td>Som lønnsmottaker</td></tr>
+          <tr><td>80 %</td><td>80 % av full uføretrygd</td><td>20 % stilling</td><td>Begge beskattes separat</td></tr>
+          <tr><td>60 %</td><td>60 % av full uføretrygd</td><td>40 % stilling</td><td>Begge beskattes separat</td></tr>
+          <tr><td>50 %</td><td>50 % av full uføretrygd</td><td>50 % stilling</td><td>Begge beskattes separat</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="section">
+    <h2>Ofte stilte spørsmål om skatt på uføretrygd</h2>
+    <div class="faq">
+      <details>
+        <summary>Hvor mye skatt betaler man på uføretrygd i 2026?</summary>
+        <div class="faq-body">Uføretrygd beskattes som lønnsinntekt med trygdeavgift (7,8 %) + inntektsskatt (22 %) + eventuell trinnskatt. Med personfradrag og minstefradrag er effektiv skatt for de fleste mellom 15 % og 28 %. Bruk kalkulatoren over for ditt eksakte beløp.</div>
+      </details>
+      <details>
+        <summary>Hva er halvt skattetrekk i desember for uføretrygd?</summary>
+        <div class="faq-body">NAV trekker halvt skattetrekk i desember og intet skattetrekk i juni. Dette gir 10,5 skattemåneder per år. I desember får du dermed utbetalt mer enn en vanlig måned. Dette er ikke ekstra penger – det utjevner at juni-trekket er bortfalt.</div>
+      </details>
+      <details>
+        <summary>Hva er trygdeavgift på uføretrygd 2026?</summary>
+        <div class="faq-body">Trygdeavgiften er 7,8 % av brutto uføretrygd i 2026. Samme sats som for lønn. Den trekkes automatisk av NAV og er inkludert i det totale skattetrekket.</div>
+      </details>
+      <details>
+        <summary>Kan uføre ha ekstra inntekt ved siden av uføretrygden?</summary>
+        <div class="faq-body">Ja. Fribeløpet er 0,4 G (ca. 55 227 kr) i 2026. Inntekt over dette kan føre til redusert uføretrygd. Du må alltid melde fra til NAV ved arbeidsinntekt, uansett størrelse.</div>
+      </details>
+      <details>
+        <summary>Når utbetaler NAV uføretrygd i 2026?</summary>
+        <div class="faq-body">NAV utbetaler den 20. i hver måned. Er den 20. en helligdag eller helg, utbetales det den nærmeste foregående virkedagen. Årsoppgaven fra NAV viser total utbetalt beløp for skattemeldingen.</div>
+      </details>
+      <details>
+        <summary>Hva er minstesats for uføretrygd i 2026?</summary>
+        <div class="faq-body">Minstesats for ung ufør er 2,91 G (ca. 401 778 kr/år, 33 482 kr/mnd brutto). Ordinær minstesats er 2,28 G (ca. 314 795 kr/år, 26 233 kr/mnd brutto). Faktisk beløp avhenger av uføregrad og tidligere inntekt.</div>
+      </details>
+    </div>
+  </div>
+
+  <!-- RELATERT -->
+  <div class="rl">
+    <h2>Relatert innhold</h2>
+    <div class="rl-links">
+      <a href="/uforetrygd-kalkulator">Uføretrygd kalkulator</a>
+      <a href="/artikler/uforetrygd-satser">Uføretrygd satser 2026</a>
+      <a href="/artikler/uforetrygd-soknad">Søke uføretrygd</a>
+      <a href="/skatt-kalkulator">Skattekalkulator</a>
+      <a href="/lonn-etter-skatt">Lønn etter skatt</a>
+      <a href="/artikler/pensjonssparing">Pensjonssparing</a>
+      <a href="/artikler/foreldrepenger-kalkulator">Foreldrepenger kalkulator</a>
+      <a href="/">Inflasjonskalkulator</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>Inflasjonskalkulator.no – informasjon er veiledende. Skattesatser kan endres. <a href="/">Hjem</a></p>
+</footer>
+
+<script>
+  function fmt(n){return Math.round(n).toLocaleString('no-NO') + ' kr'}
+  function fmtPct(n){return n.toFixed(1).replace('.',',') + ' %'}
+
+  var MAANEDER = ['Januar','Februar','Mars','April','Mai','Juni','Juli','August','September','Oktober','November','Desember'];
+
+  function beregnSkatt(){
+    var brutto = parseFloat(document.getElementById('brutto').value) || 0;
+    if(brutto <= 0){alert('Vennligst fyll inn brutto månedlig utbetaling.');return;}
+
+    var kommuneSats = parseFloat(document.getElementById('kommune').value) / 100;
+
+    // Årsberegning
+    var aarsbrutto = brutto * 12;
+
+    // Trygdeavgift
+    var trygdeavgiftSats = 0.078;
+    var trygdAvgift = brutto * trygdeavgiftSats;
+
+    // Minstefradrag (46 % av inntekt, min 32000, maks 92000 per år)
+    var minste = Math.min(Math.max(aarsbrutto * 0.46, 32000), 92000);
+    // Personfradrag
+    var personfradrag = 108550;
+
+    // Alminnelig inntekt etter fradrag
+    var alminneligInntekt = Math.max(0, aarsbrutto - minste - personfradrag);
+    var inntektsskattAar = alminneligInntekt * kommuneSats;
+
+    // Trinnskatt
+    var trinnskatt = 0;
+    if(aarsbrutto > 217400) trinnskatt += (Math.min(aarsbrutto, 306050) - 217400) * 0.017;
+    if(aarsbrutto > 306050) trinnskatt += (Math.min(aarsbrutto, 697150) - 306050) * 0.040;
+    if(aarsbrutto > 697150) trinnskatt += (Math.min(aarsbrutto, 942400) - 697150) * 0.136;
+    if(aarsbrutto > 942400) trinnskatt += (aarsbrutto - 942400) * 0.166;
+
+    var totalSkattAar = (trygdAvgift * 12) + inntektsskattAar + trinnskatt;
+    var maanedligSkatt = totalSkattAar / 10.5; // 10.5 skattemåneder
+
+    var inntektsskattMnd = (inntektsskattAar + trinnskatt) / 10.5;
+    var nettoVanlig = brutto - maanedligSkatt;
+    var nettoDesember = brutto - (maanedligSkatt / 2);
+    var nettoJuni = brutto; // Intet trekk i juni
+    var nettoAar = (nettoVanlig * 10) + nettoDesember + nettoJuni;
+    var effektivPct = (totalSkattAar / aarsbrutto) * 100;
+
+    document.getElementById('r-brutto').textContent = fmt(brutto);
+    document.getElementById('r-trygd').textContent = '−' + fmt(trygdAvgift);
+    document.getElementById('r-inntekt').textContent = '−' + fmt(inntektsskattMnd - trygdAvgift < 0 ? 0 : inntektsskattMnd - trygdAvgift);
+    document.getElementById('r-total-skatt').textContent = '−' + fmt(maanedligSkatt);
+    document.getElementById('r-effektiv').textContent = fmtPct(effektivPct);
+    document.getElementById('r-netto').textContent = fmt(nettoVanlig);
+    document.getElementById('r-des').textContent = fmt(nettoDesember);
+    document.getElementById('r-jun').textContent = fmt(nettoJuni);
+    document.getElementById('r-aar').textContent = fmt(nettoAar);
+
+    var box = document.getElementById('skattResult');
+    box.style.display = 'block';
+
+    // Månedsoversikt
+    var rows = '';
+    for(var i = 0; i < 12; i++){
+      var netto, special = '';
+      if(i === 5){ // Juni = index 5
+        netto = nettoJuni;
+        special = '<span class="month-special">Intet trekk</span>';
+      } else if(i === 11){ // Desember = index 11
+        netto = nettoDesember;
+        special = '<span class="month-special">Halvt trekk</span>';
+      } else {
+        netto = nettoVanlig;
+      }
+      rows += '<div class="month-row">'
+        + '<span class="month-name">' + MAANEDER[i] + special + '</span>'
+        + '<span class="month-val">' + fmt(netto) + '</span>'
+        + '</div>';
+    }
+    document.getElementById('maanedTabell').innerHTML = rows;
+    document.getElementById('maanedsboks').style.display = 'block';
+
+    box.scrollIntoView({behavior:'smooth', block:'nearest'});
+  }
+</script>
+
+</body>
+</html>
