@@ -146,13 +146,13 @@ h1 span{color:#6ee7a9}
 footer{background:#0f172a;color:rgba(255,255,255,0.5);text-align:center;padding:2rem 1rem;font-size:0.82rem;margin-top:3rem}
 footer a{color:rgba(255,255,255,0.8);text-decoration:none}
 .fl{display:flex;justify-content:center;gap:2rem;margin-bottom:0.75rem;flex-wrap:wrap}
-    nav{background:#0f172a;padding:0 1.5rem}
-    .nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:54px}
-    .nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;color:#fff;text-decoration:none}
-    .nav-links{display:flex;gap:1.5rem;list-style:none}
-    .nav-links a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.88rem;font-weight:500}
-    .nav-links a:hover{color:#fff}
-    @media(max-width:600px){.nav-links{display:none}}
+    
+    
+    
+    
+    
+    
+    @media(max-width:600px){}
   </style>
 <link rel="stylesheet" href="/nav.css">
 </head>
@@ -473,6 +473,29 @@ footer a{color:rgba(255,255,255,0.8);text-decoration:none}
 <script>
 function openSearch(){const s=document.createElement('div');s.id='search-overlay';s.innerHTML='<div class="search-box"><input id="s-inp" placeholder="Søk på nettstedet..." autofocus><div id="s-res"></div></div>';document.body.appendChild(s);document.getElementById('s-inp').addEventListener('input',function(){const q=this.value.toLowerCase();const pages=[{name:'Barnetrygd 2026',url:'/artikler/barnetrygd-satser'},{name:'Barnebidrag kalkulator',url:'/barnebidrag-kalkulator'},{name:'Foreldrepenger kalkulator',url:'/foreldrepenger-kalkulator'},{name:'Bostøtte kalkulator',url:'/bostøtte-kalkulator'},{name:'Skattekalkulator',url:'/skattekalkulator'},{name:'Minstelønn Norge',url:'/artikler/minstelоnn-norge'},{name:'Uføretrygd satser',url:'/artikler/uforetrygd-satser'}];const r=pages.filter(p=>p.name.toLowerCase().includes(q));document.getElementById('s-res').innerHTML=r.map(p=>'<a href="'+p.url+'">'+p.name+'</a>').join('');});s.addEventListener('click',function(e){if(e.target===s)s.remove();});}
 function toggleMenu(){const m=document.getElementById('nav-mobile');const b=document.getElementById('nav-burger');const open=m.classList.toggle('open');b.setAttribute('aria-expanded',open);}
+</script>
+<script>
+function toggleMobileNav(){
+  var m=document.getElementById('nav-mobile');
+  var b=document.getElementById('navBurger');
+  if(m){m.classList.toggle('open');}
+  if(b){b.classList.toggle('open');}
+}
+function closeSearch(){
+  var o=document.getElementById('searchOverlay');
+  if(o){o.classList.remove('open');}
+}
+function closeSearchOnBg(e){
+  if(e.target===document.getElementById('searchOverlay'))closeSearch();
+}
+function doSearch(v){
+  var r=document.getElementById('searchResults');
+  if(!r)return;
+  if(!v||v.length<2){r.innerHTML='';return;}
+  r.innerHTML='<div class="nav-search-empty">Søker...</div>';
+}
+function searchKey(e){if(e.key==='Escape')closeSearch();}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSearch();});
 </script>
 </body>
 </html>

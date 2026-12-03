@@ -99,13 +99,13 @@ nav ul a:hover { color: #fff; }
 footer { background: var(--green-dark); color: rgba(255,255,255,0.6); padding: 2rem 1.5rem; text-align: center; font-size: 0.88rem; }
 footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
 @media(max-width:600px) { .stat-grid { grid-template-columns: 1fr 1fr; } nav ul { display: none; } .cta-card { flex-direction: column; } }
-    nav{background:#0f172a;padding:0 1.5rem}
-    .nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:54px}
-    .nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;color:#fff;text-decoration:none}
-    .nav-links{display:flex;gap:1.5rem;list-style:none}
-    .nav-links a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.88rem;font-weight:500}
-    .nav-links a:hover{color:#fff}
-    @media(max-width:600px){.nav-links{display:none}}
+    
+    
+    
+    
+    
+    
+    @media(max-width:600px){}
   </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Article","headline":"Hva er BSU? Alt du trenger å vite om boligsparing for ungdom","description":"BSU er Norges beste spareordning for unge under 34 år. Lær hva BSU er, reglene for 2026, skattefradraget og hvilken bank som gir høyest rente.","url":"https://inflasjonskalkulator.no/artikler/hva-er-bsu","datePublished":"2026-11-30","dateModified":"2026-11-30","publisher":{"@type":"Organization","name":"inflasjonskalkulator.no","url":"https://inflasjonskalkulator.no"}}
@@ -113,6 +113,7 @@ footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er BSU?","acceptedAnswer":{"@type":"Answer","text":"BSU står for Boligsparing for Ungdom og er en særskilt spareordning i Norge for personer under 34 år. Du får skattefradrag på 10 % av årets innskudd (maks 2 750 kr per år) og banken tilbyr normalt høyere rente enn på vanlige sparekontoer."}},{"@type":"Question","name":"Hvem kan ha BSU?","acceptedAnswer":{"@type":"Answer","text":"BSU er for alle mellom 13 og 33 år (du kan ikke opprette ny BSU-konto etter fylte 34 år). Du kan ha BSU selv om du allerede eier bolig, men du kan ikke bruke pengene med skattefordel til kjøp av en bolig du allerede eier."}},{"@type":"Question","name":"Hvor mye kan jeg spare i BSU per år?","acceptedAnswer":{"@type":"Answer","text":"I 2026 kan du spare maksimalt 27 500 kr per år i BSU. Total saldo kan ikke overstige 300 000 kr. Skattefradraget er 10 % av årets innskudd – altså inntil 2 750 kr i skattefradrag per år."}},{"@type":"Question","name":"Hva skjer med BSU etter 34 år?","acceptedAnswer":{"@type":"Answer","text":"Du mister retten til skattefradrag på nye innskudd etter fylte 34 år. Pengene som allerede står på BSU-kontoen beholder du, og de fortsetter å vokse med bankrenten. Du kan ta dem ut når du vil, men uten den skattemessige fordelen nye innskudd gir."}},{"@type":"Question","name":"Kan jeg ha BSU i flere banker?","acceptedAnswer":{"@type":"Answer","text":"Nei, du kan bare ha én BSU-konto av gangen i Norge. Vil du bytte bank, må du flytte hele BSU-saldoen til ny bank. Du velger selv hvilken bank du vil ha BSU i."}},{"@type":"Question","name":"Er BSU bedre enn aksjer?","acceptedAnswer":{"@type":"Answer","text":"For unge under 34 år som skal kjøpe bolig, er BSU nesten alltid det beste valget – skattefordelen på 10 % er en garantert, risikofri avkastning. Når BSU-kvoten er fylt opp, kan aksjer via aksjesparekonto (ASK) gi høyere forventet avkastning over tid, men med høyere risiko."}}]}
 </script>
+<link rel="stylesheet" href="/nav.css">
 </head>
 <body>
 <nav>
@@ -123,8 +124,35 @@ footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
       <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
       <li><a href="/artikler/">Artikler</a></li>
     </ul>
+    <button class="nav-burger" id="navBurger" aria-label="Meny" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
+<div class="nav-mobile" id="nav-mobile">
+  <div class="nav-section">Kalkulatorer</div>
+  <a href="/">📊 Inflasjonskalkulator</a>
+  <a href="/kpi-kalkulator">📈 KPI Kalkulator</a>
+  <a href="/husleiekalkulator">🏠 Husleiekalkulator</a>
+  <a href="/lonnskalkulator">💼 Lønnskalkulator</a>
+  <a href="/boliglanskalkulator">🏡 Boliglånskalkulator</a>
+  <a href="/renters-rente-kalkulator">📈 Renters rente</a>
+  <a href="/nettolonn-kalkulator">💰 Nettolønnskalkulator</a>
+  <a href="/pensjonskalkulator">🏦 Pensjonskalkulator</a>
+  <a href="/kalkulatorer.html" class="nav-mobile-alle">→ Se alle kalkulatorer</a>
+  <div class="nav-section">Artikler &amp; mer</div>
+  <a href="/artikler/">📰 Artikler</a>
+</div>
+<div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
+  <div class="nav-search-box">
+    <div class="nav-search-input-wrap">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input class="nav-search-input" id="searchInput" placeholder="Søk etter kalkulator eller artikkel..." autocomplete="off" oninput="doSearch(this.value)" onkeydown="searchKey(event)">
+      <button class="nav-search-close" onclick="closeSearch()">ESC</button>
+    </div>
+    <div class="nav-search-results" id="searchResults"></div>
+  </div>
+</div>
 
 <div class="article-hero">
   <div class="container">

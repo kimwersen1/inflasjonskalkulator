@@ -28,11 +28,11 @@
     a{color:var(--teal-mid);text-decoration:none}
     a:hover{text-decoration:underline}
 
-    nav{background:#fff;border-bottom:1px solid var(--border);padding:0 1rem;position:sticky;top:0;z-index:100}
-    .nav-inner{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
-    .nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;color:var(--text)}
-    .nav-links{display:flex;gap:1.5rem;font-size:.9rem}
-    .nav-links a{color:var(--muted)}
+    
+    
+    
+    
+    
 
     .hero{background:linear-gradient(135deg,var(--teal-dark) 0%,var(--teal) 100%);color:#fff;padding:3rem 1rem 2.5rem}
     .hero-inner{max-width:900px;margin:0 auto}
@@ -104,18 +104,47 @@
       .step-card{flex-direction:column;gap:.6rem}
     }
   </style>
+<link rel="stylesheet" href="/nav.css">
 </head>
 <body>
 
 <nav>
   <div class="nav-inner">
-    <a class="nav-logo" href="/">💰 Inflasjonskalkulator.no</a>
-    <div class="nav-links">
-      <a href="/artikler/">Artikler</a>
-      <a href="/kalkulatorer.html">Kalkulatorer</a>
-    </div>
+    <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
+    <ul class="nav-links">
+      <li><a href="/">Hjem</a></li>
+      <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
+      <li><a href="/artikler/">Artikler</a></li>
+    </ul>
+    <button class="nav-burger" id="navBurger" aria-label="Meny" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
+<div class="nav-mobile" id="nav-mobile">
+  <div class="nav-section">Kalkulatorer</div>
+  <a href="/">📊 Inflasjonskalkulator</a>
+  <a href="/kpi-kalkulator">📈 KPI Kalkulator</a>
+  <a href="/husleiekalkulator">🏠 Husleiekalkulator</a>
+  <a href="/lonnskalkulator">💼 Lønnskalkulator</a>
+  <a href="/boliglanskalkulator">🏡 Boliglånskalkulator</a>
+  <a href="/renters-rente-kalkulator">📈 Renters rente</a>
+  <a href="/nettolonn-kalkulator">💰 Nettolønnskalkulator</a>
+  <a href="/pensjonskalkulator">🏦 Pensjonskalkulator</a>
+  <a href="/kalkulatorer.html" class="nav-mobile-alle">→ Se alle kalkulatorer</a>
+  <div class="nav-section">Artikler &amp; mer</div>
+  <a href="/artikler/">📰 Artikler</a>
+</div>
+<div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
+  <div class="nav-search-box">
+    <div class="nav-search-input-wrap">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input class="nav-search-input" id="searchInput" placeholder="Søk etter kalkulator eller artikkel..." autocomplete="off" oninput="doSearch(this.value)" onkeydown="searchKey(event)">
+      <button class="nav-search-close" onclick="closeSearch()">ESC</button>
+    </div>
+    <div class="nav-search-results" id="searchResults"></div>
+  </div>
+</div>
 
 <div class="hero">
   <div class="hero-inner">

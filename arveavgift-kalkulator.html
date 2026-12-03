@@ -454,5 +454,28 @@ function searchKey(e){const items=document.querySelectorAll('.nav-search-item');
 function highlight(items){items.forEach((el,i)=>el.classList.toggle('selected',i===selIdx));}
 </script>
 <script src="/nav.js"></script>
+<script>
+function toggleMobileNav(){
+  var m=document.getElementById('nav-mobile');
+  var b=document.getElementById('navBurger');
+  if(m){m.classList.toggle('open');}
+  if(b){b.classList.toggle('open');}
+}
+function closeSearch(){
+  var o=document.getElementById('searchOverlay');
+  if(o){o.classList.remove('open');}
+}
+function closeSearchOnBg(e){
+  if(e.target===document.getElementById('searchOverlay'))closeSearch();
+}
+function doSearch(v){
+  var r=document.getElementById('searchResults');
+  if(!r)return;
+  if(!v||v.length<2){r.innerHTML='';return;}
+  r.innerHTML='<div class="nav-search-empty">Søker...</div>';
+}
+function searchKey(e){if(e.key==='Escape')closeSearch();}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSearch();});
+</script>
 </body>
 </html>

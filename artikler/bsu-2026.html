@@ -105,13 +105,13 @@ nav ul a:hover { color: #fff; }
 .skatt-box p { font-size: 0.93rem; color: #1a4a2a; margin-bottom: 0; }
 footer { background: var(--green-dark); color: rgba(255,255,255,0.6); padding: 2rem 1.5rem; text-align: center; font-size: 0.88rem; }
 footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
-    nav{background:#0f172a;padding:0 1.5rem}
-    .nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:54px}
-    .nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;color:#fff;text-decoration:none}
-    .nav-links{display:flex;gap:1.5rem;list-style:none}
-    .nav-links a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.88rem;font-weight:500}
-    .nav-links a:hover{color:#fff}
-    @media(max-width:600px){.nav-links{display:none}}
+    
+    
+    
+    
+    
+    
+    @media(max-width:600px){}
   </style>
 <link rel="stylesheet" href="/nav.css">
 
@@ -123,13 +123,13 @@ footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
 .see-also-link:hover{border-color:#1a7a4a;box-shadow:0 2px 8px rgba(26,122,74,0.1);}
 .see-also-link-desc{font-size:0.78rem;color:#5a7a66;font-weight:400;margin-left:auto;}
 @media(max-width:600px){.see-also-link-desc{display:none;}}
-    nav{background:#0f172a;padding:0 1.5rem}
-    .nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:54px}
-    .nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;color:#fff;text-decoration:none}
-    .nav-links{display:flex;gap:1.5rem;list-style:none}
-    .nav-links a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.88rem;font-weight:500}
-    .nav-links a:hover{color:#fff}
-    @media(max-width:600px){.nav-links{display:none}}
+    
+    
+    
+    
+    
+    
+    @media(max-width:600px){}
   </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Article","headline":"BSU 2026 – beste BSU-rente og regler for ungdom","description":"Sammenlign BSU-renter 2026 og finn banken med høyest rente. Se regler, skattefradrag og beregn hva BSU kan gi deg i boligsparing.","url":"https://inflasjonskalkulator.no/artikler/bsu-2026","datePublished":"2026-11-23","dateModified":"2026-11-27","publisher":{"@type":"Organization","name":"inflasjonskalkulator.no","url":"https://inflasjonskalkulator.no"}}
@@ -498,5 +498,28 @@ function searchKey(e){const items=document.querySelectorAll('.nav-search-item');
 function highlight(items){items.forEach((el,i)=>el.classList.toggle('selected',i===selIdx));}
 </script>
 <script src="/nav.js"></script>
+<script>
+function toggleMobileNav(){
+  var m=document.getElementById('nav-mobile');
+  var b=document.getElementById('navBurger');
+  if(m){m.classList.toggle('open');}
+  if(b){b.classList.toggle('open');}
+}
+function closeSearch(){
+  var o=document.getElementById('searchOverlay');
+  if(o){o.classList.remove('open');}
+}
+function closeSearchOnBg(e){
+  if(e.target===document.getElementById('searchOverlay'))closeSearch();
+}
+function doSearch(v){
+  var r=document.getElementById('searchResults');
+  if(!r)return;
+  if(!v||v.length<2){r.innerHTML='';return;}
+  r.innerHTML='<div class="nav-search-empty">Søker...</div>';
+}
+function searchKey(e){if(e.key==='Escape')closeSearch();}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSearch();});
+</script>
 </body>
 </html>
