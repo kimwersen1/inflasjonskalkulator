@@ -1,1154 +1,905 @@
 <!DOCTYPE html>
-<html lang="no">
+<html lang="nb">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sykepleier lønn 2025 – hva tjener sykepleiere egentlig?</title>
-<meta name="description" content="Komplett guide til sykepleierlønn i 2025. Se lønn per sektor, spesialitet, erfaring og geografi. Sammenlign offentlig vs privat, og beregn din faktiske lønn.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://inflasjonskalkulator.no/artikler/sykepleier-lonn">
-<link rel="stylesheet" href="/nav.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Sykepleier lønn 2025 – hva tjener sykepleiere egentlig?",
-  "description": "Komplett guide til sykepleierlønn i 2025. Se lønn per sektor, spesialitet, erfaring og geografi.",
-  "datePublished": "2025-01-10",
-  "dateModified": "2025-01-10",
-  "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
-  "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
-  "mainEntityOfPage": {"@type": "WebPage", "@id": "https://inflasjonskalkulator.no/artikler/sykepleier-lonn"}
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Hva tjener en sykepleier i 2025?",
-      "acceptedAnswer": {"@type": "Answer", "text": "En nyutdannet sykepleier tjener typisk 490 000–530 000 kr i året. Med 5–10 års erfaring kan man forvente 560 000–640 000 kr. Spesialsykepleiere, ledere og de med lang erfaring kan tjene godt over 700 000 kr."}
-    },
-    {
-      "@type": "Question",
-      "name": "Tjener sykepleiere mer i privat enn offentlig sektor?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Privatprivat sektor betaler ofte 5–15% høyere grunnlønn enn offentlig, men offentlig ansatte har bedre pensjonsordninger (2% innskuddspensjon vs Statens pensjonskasse), mer forutsigbare vakter og sterkere fagforeningsstøtte."}
-    },
-    {
-      "@type": "Question",
-      "name": "Hvilke tillegg kan sykepleiere forvente?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Sykepleiere på turnus kan forvente kvelds- og nattillegg (25–45 kr/t), helgetillegg (25–65 kr/t) og røntgentillegg for spesifikke avdelinger. Totalt kan tillegg utgjøre 50 000–120 000 kr ekstra per år for aktive turnusarbeidere."}
-    },
-    {
-      "@type": "Question",
-      "name": "Hva er lønnsforskjellen mellom sykehus og kommunehelsetjeneste?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Sykehus (helseforetak) betaler typisk 10–20 000 kr mer per år i grunnlønn enn kommunehelsetjeneste. Spesialavdelinger på sykehus (intensiv, anestesi, operasjon) betaler ytterligere 30 000–80 000 kr over generelle sykehusavdelinger."}
-    },
-    {
-      "@type": "Question",
-      "name": "Lønner det seg å ta spesialisering som sykepleier?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Absolutt. En anestesi- eller intensivsykepleier tjener typisk 80 000–150 000 kr mer per år enn en generell sykepleier. Videreutdanning er vanligvis 2 år og arbeidsgiver dekker ofte studiekostnadene om man binder seg til en periode."}
-    },
-    {
-      "@type": "Question",
-      "name": "Hvilke byer betaler mest for sykepleiere?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Oslo og Akershus betaler gjerne 40 000–80 000 kr mer per år enn distrikter, delvis grunnet kommunens lønnspolitikk og delvis grunnet rekrutteringstillegg. Tromsø og andre nordnorske kommuner betaler også relativt høyt for å rekruttere og beholde personell."}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sykepleier lønn 2025 – hva tjener sykepleiere i Norge?</title>
+  <meta name="description" content="Hva tjener en sykepleier i Norge? Nyutdannet ~510 000 kr, spesialsykepleier 650 000–780 000 kr, avdelingssykepleier 700 000+ kr. Full guide med kalkulator, tillegg og sektoroversikt.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/sykepleier-lonn">
+  <link rel="stylesheet" href="/nav.css">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Sykepleier lønn 2025 – hva tjener sykepleiere i Norge?">
+  <meta property="og:description" content="Komplett oversikt over sykepleieres lønn i Norge – fra nyutdannet til spesialsykepleier og avdelingssykepleier, med tabeller og interaktiv kalkulator.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://inflasjonskalkulator.no/artikler/sykepleier-lonn">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- LD+JSON: Article -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Sykepleier lønn 2025 – hva tjener sykepleiere i Norge?",
+    "description": "Komplett lønnsguide for sykepleiere i Norge. Oversikt over lønn for nyutdannet sykepleier, spesialsykepleier, jordmor og avdelingssykepleier.",
+    "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+    "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+    "datePublished": "2025-01-10",
+    "dateModified": "2025-10-01",
+    "mainEntityOfPage": "https://inflasjonskalkulator.no/artikler/sykepleier-lonn"
+  }
+  </script>
+
+  <!-- LD+JSON: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Hva tjener en nyutdannet sykepleier?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En nyutdannet sykepleier tjener typisk mellom 490 000 og 530 000 kr i årslønn (2025). Månedslønnen er rundt 41 000–44 000 kr, avhengig av arbeidsgiver (kommune, helseforetak eller privat) og eventuell ansiennitet fra studietiden."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hva tjener en spesialsykepleier?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En spesialsykepleier (f.eks. intensivsykepleier, anestesisykepleier eller operasjonssykepleier) tjener typisk 620 000–780 000 kr per år. De mest erfarne spesialsykepleierne i Oslo og store sykehus kan komme opp i 800 000–850 000 kr."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hva tjener en avdelingssykepleier?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En avdelingssykepleier (mellomleder) tjener typisk 680 000–780 000 kr per år, avhengig av helseforetak, avdelingens størrelse og erfaring. Enhetsledere og oversykepleiere kan tjene 750 000–900 000 kr."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Får sykepleiere tillegg for natt og helg?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ja. Sykepleiere i turnus får ubekvemstillegg etter tariffavtalen (Spekter eller KS). Natt gir tillegg på 55–65 kr/t, helg 65–75 kr/t, og helligdager 90–110 kr/t ekstra. For en sykepleier i fullt turnus kan dette utgjøre 50 000–100 000 kr i tillegg per år."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Tjener sykepleiere mer i privat sektor?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Det varierer. Privat klinikk og vikarbyrå kan gi 10–20 % høyere timesats enn offentlig sektor. Til gjengjeld er pensjonsordningene i offentlig sektor (OFP/KLP) ofte bedre. Mange velger det offentlige for trygghet og pensjon."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er lønnen for en jordmor?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En jordmor tjener typisk 580 000–720 000 kr per år. Jordmødre er sykepleiere med videreutdanning og får spesialisttillegg. I privat fødeklinikk kan lønnen være 10–15 % høyere enn i det offentlige."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'DM Sans', sans-serif; background: #f8fafc; color: #1e293b; line-height: 1.7; }
+
+    /* ── BREADCRUMB ── */
+    .breadcrumb { max-width: 860px; margin: 0 auto; padding: 14px 20px 0; font-size: 0.82rem; color: #64748b; }
+    .breadcrumb a { color: #0f8f5f; text-decoration: none; }
+    .breadcrumb a:hover { text-decoration: underline; }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, #021a0e 0%, #064e3b 55%, #047857 100%);
+      color: #fff; text-align: center; padding: 64px 20px 56px;
     }
-  ]
-}
-</script>
-<style>
-  :root {
-    --accent: #9d174d;
-    --accent-light: #db2777;
-    --accent-pale: #fce7f3;
-    --bg: #fff;
-    --text: #1a1a1a;
-    --muted: #6b7280;
-    --border: #e5e7eb;
-    --hero-grad: linear-gradient(135deg, #1a0010 0%, #4a0025 55%, #9d174d 100%);
-  }
+    .hero-badge { display: inline-block; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); border-radius: 20px; padding: 4px 14px; font-size: 0.78rem; letter-spacing: .05em; margin-bottom: 18px; }
+    .hero h1 { font-family: 'Syne', sans-serif; font-size: clamp(1.6rem, 4vw, 2.6rem); font-weight: 800; max-width: 740px; margin: 0 auto 16px; line-height: 1.2; }
+    .hero-lead { font-size: 1.08rem; color: rgba(255,255,255,0.85); max-width: 620px; margin: 0 auto 32px; }
+    .hero-stats { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .stat-pill { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); border-radius: 24px; padding: 10px 20px; font-size: 0.9rem; }
+    .stat-pill strong { display: block; font-size: 1.15rem; color: #6ee7b7; }
 
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    /* ── IMAGE ── */
+    .hero-img { max-width: 860px; margin: -24px auto 0; padding: 0 20px; }
+    .hero-img img { width: 100%; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.18); display: block; }
+    .hero-img figcaption { font-size: 0.75rem; color: #94a3b8; text-align: center; margin-top: 6px; }
 
-  body {
-    font-family: 'DM Sans', sans-serif;
-    color: var(--text);
-    background: var(--bg);
-    line-height: 1.65;
-  }
+    /* ── MAIN LAYOUT ── */
+    .container { max-width: 860px; margin: 0 auto; padding: 40px 20px 60px; }
 
-  /* ── Hero ── */
-  .hero {
-    background: var(--hero-grad);
-    color: #fff;
-    padding: 4rem 1.5rem 3.5rem;
-    text-align: center;
-  }
+    /* ── INTRO BOX ── */
+    .intro-box { background: #fff; border-radius: 12px; border-left: 4px solid #047857; padding: 24px 28px; margin-bottom: 36px; box-shadow: 0 1px 6px rgba(0,0,0,0.06); }
+    .intro-box p { margin-bottom: 10px; }
+    .intro-box p:last-child { margin-bottom: 0; }
 
-  .hero-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    background: rgba(255,255,255,0.12);
-    border: 1px solid rgba(255,255,255,0.2);
-    border-radius: 100px;
-    padding: 5px 14px;
-    font-size: 0.78rem;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    margin-bottom: 1.25rem;
-  }
+    /* ── SECTIONS ── */
+    h2 { font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 700; color: #064e3b; margin: 40px 0 14px; }
+    h3 { font-family: 'Syne', sans-serif; font-size: 1.1rem; font-weight: 700; color: #047857; margin: 28px 0 10px; }
+    p { margin-bottom: 16px; }
 
-  .hero h1 {
-    font-family: 'Syne', sans-serif;
-    font-size: clamp(1.9rem, 5vw, 3rem);
-    font-weight: 800;
-    line-height: 1.15;
-    max-width: 740px;
-    margin: 0 auto 1rem;
-  }
+    /* ── TABLES ── */
+    .table-wrap { overflow-x: auto; margin: 20px 0 32px; border-radius: 10px; box-shadow: 0 1px 6px rgba(0,0,0,0.07); }
+    table { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.93rem; }
+    thead th { background: #064e3b; color: #fff; padding: 11px 14px; text-align: left; font-weight: 600; }
+    tbody tr:nth-child(even) { background: #f0fdf4; }
+    tbody td { padding: 10px 14px; border-bottom: 1px solid #e2e8f0; }
+    tbody tr:last-child td { border-bottom: none; }
+    .highlight { background: #d1fae5 !important; font-weight: 600; }
 
-  .hero-lead {
-    font-size: 1.1rem;
-    opacity: 0.85;
-    max-width: 580px;
-    margin: 0 auto 2rem;
-    line-height: 1.6;
-  }
+    /* ── INFO CARDS ── */
+    .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap: 16px; margin: 20px 0 32px; }
+    .info-card { background: #fff; border-radius: 10px; padding: 20px; border-top: 3px solid #047857; box-shadow: 0 1px 6px rgba(0,0,0,0.06); text-align: center; }
+    .info-card .ic-val { font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800; color: #047857; }
+    .info-card .ic-label { font-size: 0.82rem; color: #64748b; margin-top: 4px; }
 
-  .hero-stats {
-    display: flex;
-    gap: 1.5rem;
-    justify-content: center;
-    flex-wrap: wrap;
-    margin-top: 2rem;
-  }
+    /* ── CALCULATOR ── */
+    .calc-box { background: linear-gradient(135deg, #064e3b 0%, #047857 100%); border-radius: 16px; padding: 32px; margin: 36px 0; color: #fff; }
+    .calc-box h2 { color: #fff; margin-top: 0; }
+    .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap: 16px; margin: 20px 0; }
+    .calc-group label { display: block; font-size: 0.82rem; margin-bottom: 6px; color: rgba(255,255,255,0.8); }
+    .calc-group select { width: 100%; padding: 10px 12px; border-radius: 8px; border: none; font-size: 0.95rem; background: rgba(255,255,255,0.15); color: #fff; cursor: pointer; }
+    .calc-group select option { background: #064e3b; color: #fff; }
+    .calc-btn { background: #fff; color: #047857; border: none; border-radius: 10px; padding: 12px 28px; font-size: 1rem; font-weight: 600; cursor: pointer; transition: transform .15s; margin-top: 8px; }
+    .calc-btn:hover { transform: scale(1.03); }
+    .calc-result { background: rgba(255,255,255,0.12); border-radius: 12px; padding: 24px; margin-top: 20px; display: none; }
+    .calc-result.show { display: block; }
+    .res-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.15); font-size: 0.95rem; }
+    .res-row:last-child { border-bottom: none; }
+    .res-val { font-weight: 700; font-size: 1.1rem; color: #6ee7b7; }
 
-  .hero-stat {
-    background: rgba(255,255,255,0.1);
-    border: 1px solid rgba(255,255,255,0.15);
-    border-radius: 12px;
-    padding: 1rem 1.5rem;
-    min-width: 140px;
-    text-align: center;
-  }
+    /* ── FAQ ── */
+    .faq-wrap { margin: 24px 0; }
+    .faq-item { background: #fff; border-radius: 10px; margin-bottom: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); overflow: hidden; }
+    .faq-q { padding: 16px 20px; cursor: pointer; font-weight: 600; display: flex; justify-content: space-between; align-items: center; color: #064e3b; }
+    .faq-q::after { content: '+'; font-size: 1.3rem; transition: transform .2s; }
+    .faq-q.open::after { transform: rotate(45deg); }
+    .faq-a { padding: 0 20px; max-height: 0; overflow: hidden; transition: max-height .3s ease, padding .2s; color: #475569; font-size: 0.95rem; }
+    .faq-a.open { max-height: 300px; padding: 0 20px 16px; }
 
-  .hero-stat-val {
-    font-family: 'Syne', sans-serif;
-    font-size: 1.6rem;
-    font-weight: 800;
-    display: block;
-    line-height: 1.1;
-  }
+    /* ── INTERNAL LINKS ── */
+    .related-links { background: #f0fdf4; border-radius: 10px; padding: 20px 24px; margin: 32px 0; }
+    .related-links h3 { margin-top: 0; color: #064e3b; }
+    .related-links ul { list-style: none; }
+    .related-links li { padding: 4px 0; }
+    .related-links a { color: #047857; text-decoration: none; font-weight: 500; }
+    .related-links a:hover { text-decoration: underline; }
 
-  .hero-stat-lbl {
-    font-size: 0.75rem;
-    opacity: 0.7;
-    margin-top: 4px;
-    display: block;
-  }
+    /* ── CTA ── */
+    .cta-box { background: #064e3b; color: #fff; border-radius: 14px; padding: 28px 32px; text-align: center; margin: 36px 0; }
+    .cta-box h3 { color: #6ee7b7; font-family: 'Syne', sans-serif; font-size: 1.3rem; margin-bottom: 10px; }
+    .cta-box p { color: rgba(255,255,255,0.85); margin-bottom: 18px; }
+    .cta-btn { display: inline-block; background: #fff; color: #064e3b; border-radius: 8px; padding: 12px 28px; font-weight: 700; text-decoration: none; transition: transform .15s; }
+    .cta-btn:hover { transform: scale(1.03); }
 
-  /* ── Layout ── */
-  .content-wrap {
-    max-width: 820px;
-    margin: 0 auto;
-    padding: 2.5rem 1.5rem 4rem;
-  }
-
-  /* ── Avsnitt ── */
-  .section { margin-bottom: 3rem; }
-
-  .section-title {
-    font-family: 'Syne', sans-serif;
-    font-size: 1.5rem;
-    font-weight: 800;
-    margin-bottom: 1rem;
-    color: var(--accent);
-    padding-bottom: 0.5rem;
-    border-bottom: 3px solid var(--accent-pale);
-  }
-
-  .section p { margin-bottom: 1rem; color: #374151; font-size: 1rem; }
-
-  /* ── Tabeller ── */
-  .table-wrap { overflow-x: auto; margin: 1.5rem 0; border-radius: 12px; border: 1px solid var(--border); }
-
-  table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
-  thead { background: var(--accent); color: #fff; }
-  thead th { padding: 0.85rem 1rem; text-align: left; font-weight: 600; white-space: nowrap; }
-  tbody tr:nth-child(even) { background: #fdf2f8; }
-  tbody td { padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); vertical-align: middle; }
-  tbody tr:last-child td { border-bottom: none; }
-  .td-num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 500; }
-  .td-green { color: #15803d; font-weight: 600; }
-  .td-blue { color: #1d4ed8; font-weight: 500; }
-
-  /* ── Kalkulator ── */
-  .calc-box {
-    background: linear-gradient(135deg, #1a0010, #4a0025);
-    color: #fff;
-    border-radius: 20px;
-    padding: 2rem;
-    margin: 2rem 0;
-  }
-
-  .calc-box h3 {
-    font-family: 'Syne', sans-serif;
-    font-size: 1.3rem;
-    font-weight: 800;
-    margin-bottom: 1.5rem;
-  }
-
-  .calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-
-  @media (max-width: 540px) { .calc-grid { grid-template-columns: 1fr; } }
-
-  .calc-field label {
-    display: block;
-    font-size: 0.8rem;
-    font-weight: 600;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-    color: rgba(255,255,255,0.6);
-    margin-bottom: 6px;
-  }
-
-  .calc-field select, .calc-field input {
-    width: 100%;
-    padding: 0.65rem 0.9rem;
-    border-radius: 8px;
-    border: 1px solid rgba(255,255,255,0.2);
-    background: rgba(255,255,255,0.08);
-    color: #fff;
-    font-size: 0.95rem;
-    font-family: 'DM Sans', sans-serif;
-    appearance: none;
-  }
-
-  .calc-field select option { background: #3b0025; color: #fff; }
-
-  .calc-result {
-    margin-top: 1.5rem;
-    background: rgba(255,255,255,0.08);
-    border-radius: 12px;
-    padding: 1.25rem;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-    gap: 1rem;
-  }
-
-  .calc-res-item { text-align: center; }
-  .calc-res-val {
-    font-family: 'Syne', sans-serif;
-    font-size: 1.5rem;
-    font-weight: 800;
-    color: #f9a8d4;
-    display: block;
-  }
-  .calc-res-lbl {
-    font-size: 0.72rem;
-    color: rgba(255,255,255,0.55);
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-  }
-
-  /* ── Info-bokser ── */
-  .info-box {
-    border-left: 4px solid var(--accent);
-    background: var(--accent-pale);
-    border-radius: 0 10px 10px 0;
-    padding: 1rem 1.25rem;
-    margin: 1.5rem 0;
-    font-size: 0.95rem;
-  }
-
-  .info-box strong { color: var(--accent); }
-
-  /* ── Kort-grid ── */
-  .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
-
-  .stat-card {
-    background: #fff;
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 1.25rem;
-    border-top: 4px solid var(--accent);
-  }
-
-  .stat-card-val {
-    font-family: 'Syne', sans-serif;
-    font-size: 1.75rem;
-    font-weight: 800;
-    color: var(--accent);
-    display: block;
-    line-height: 1;
-    margin-bottom: 4px;
-  }
-
-  .stat-card-lbl { font-size: 0.82rem; color: var(--muted); }
-  .stat-card-sub { font-size: 0.78rem; color: #9ca3af; margin-top: 4px; }
-
-  /* ── Bilde ── */
-  .article-img {
-    width: 100%;
-    border-radius: 16px;
-    overflow: hidden;
-    margin: 2rem 0;
-    aspect-ratio: 16/7;
-    background: var(--hero-grad);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: relative;
-  }
-
-  .article-img img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-  }
-
-  .article-img-fallback {
-    text-align: center;
-    color: rgba(255,255,255,0.7);
-    padding: 2rem;
-  }
-
-  .article-img-fallback .img-icon { font-size: 3.5rem; display: block; margin-bottom: 0.5rem; }
-  .article-img-fallback p { font-size: 1rem; }
-
-  /* ── FAQ ── */
-  .faq-list { margin-top: 1.5rem; }
-
-  .faq-item {
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    margin-bottom: 0.75rem;
-    overflow: hidden;
-  }
-
-  .faq-q {
-    width: 100%;
-    text-align: left;
-    background: none;
-    border: none;
-    padding: 1rem 1.25rem;
-    font-size: 1rem;
-    font-weight: 600;
-    cursor: pointer;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1rem;
-    font-family: 'DM Sans', sans-serif;
-    color: var(--text);
-  }
-
-  .faq-q:hover { background: var(--accent-pale); }
-  .faq-q .faq-icon { font-size: 1.1rem; transition: transform 0.25s; flex-shrink: 0; color: var(--accent); }
-  .faq-q.open .faq-icon { transform: rotate(45deg); }
-
-  .faq-a {
-    display: none;
-    padding: 0 1.25rem 1rem;
-    color: #374151;
-    font-size: 0.95rem;
-    line-height: 1.65;
-    border-top: 1px solid var(--border);
-  }
-
-  .faq-a.open { display: block; }
-
-  /* ── Relaterte lenker ── */
-  .related-links {
-    background: #f9fafb;
-    border-radius: 14px;
-    padding: 1.5rem;
-    margin: 2.5rem 0;
-  }
-
-  .related-links h3 {
-    font-family: 'Syne', sans-serif;
-    font-size: 1rem;
-    font-weight: 800;
-    margin-bottom: 1rem;
-    color: var(--muted);
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    font-size: 0.75rem;
-  }
-
-  .related-links ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; }
-
-  .related-links a {
-    display: inline-block;
-    background: #fff;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 0.4rem 0.9rem;
-    font-size: 0.88rem;
-    color: var(--accent);
-    text-decoration: none;
-    font-weight: 500;
-    transition: background 0.15s, border-color 0.15s;
-  }
-
-  .related-links a:hover { background: var(--accent-pale); border-color: var(--accent); }
-
-  /* ── Steg-liste ── */
-  .step-list { counter-reset: step; list-style: none; margin: 1rem 0; }
-  .step-list li {
-    counter-increment: step;
-    padding: 1rem 1rem 1rem 3.5rem;
-    position: relative;
-    border-left: 2px solid var(--accent-pale);
-    margin-bottom: 1rem;
-  }
-  .step-list li::before {
-    content: counter(step);
-    position: absolute;
-    left: -16px;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    background: var(--accent);
-    color: #fff;
-    font-weight: 800;
-    font-size: 0.85rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: 'Syne', sans-serif;
-  }
-  .step-list strong { display: block; font-size: 1rem; margin-bottom: 4px; }
-  .step-list p { margin: 0; font-size: 0.93rem; color: #374151; }
-</style>
+    /* ── FOOTER ── */
+    footer { background: #021a0e; color: rgba(255,255,255,0.7); text-align: center; padding: 24px 20px; font-size: 0.85rem; }
+    footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+  </style>
 </head>
 <body>
 
+<!-- NAV -->
 <nav>
   <div class="nav-inner">
-    <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
+    <a href="/" class="nav-logo">💰 Inflasjonskalkulator</a>
     <ul class="nav-links">
       <li><a href="/">Hjem</a></li>
-      <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
-      <li><a href="/artikler/">Artikler</a></li>
+      <li><a href="/kalkulatorer">Kalkulatorer</a></li>
+      <li><a href="/artikler">Artikler</a></li>
     </ul>
-    <button class="nav-burger" id="nav-burger" aria-label="Åpne meny">
+    <button class="nav-search-btn" onclick="openSearch()" aria-label="Søk">
+      <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <span class="nav-search-label">Søk</span>
+    </button>
+    <button class="nav-burger" id="navBurger" aria-label="Åpne meny" aria-expanded="false" onclick="toggleMobileNav()">
       <span></span><span></span><span></span>
     </button>
   </div>
 </nav>
-
+<div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
+  <div class="nav-search-box">
+    <div class="nav-search-input-wrap">
+      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input class="nav-search-input" id="searchInput" placeholder="Søk etter kalkulator eller artikkel..." autocomplete="off" oninput="doSearch(this.value)" onkeydown="searchKey(event)">
+      <button class="nav-search-close" onclick="closeSearch()">ESC</button>
+    </div>
+    <div class="nav-search-results" id="searchResults"></div>
+  </div>
+</div>
 <div class="nav-mobile" id="nav-mobile">
-  <div class="nav-section">Kalkulatorer</div>
-  <a href="/">📊 Inflasjonskalkulator</a>
-  <a href="/kpi-kalkulator">📈 KPI Kalkulator</a>
-  <a href="/husleiekalkulator">🏠 Husleiekalkulator</a>
-  <a href="/lønnskalkulator">💼 Lønnskalkulator</a>
-  <div class="nav-section">Artikler</div>
+  <div class="nav-section">Navigasjon</div>
+  <a href="/">🏠 Hjem</a>
+  <a href="/kalkulatorer">🔢 Kalkulatorer</a>
+  <a href="/artikler">📰 Artikler</a>
   <a href="/artikler/sykepleier-lonn" class="nav-mobile-alle">🏥 Sykepleier lønn</a>
-  <a href="/artikler/laege-lonn">👨‍⚕️ Lege lønn</a>
-  <a href="/artikler/ingeniør-lonn">⚙️ Ingeniør lønn</a>
-  <a href="/artikler/" class="nav-mobile-alle">→ Alle artikler</a>
 </div>
 
-<section class="hero">
-  <div class="hero-badge">🏥 Helse &amp; lønn 2025</div>
-  <h1>Sykepleier lønn 2025 – hva tjener sykepleiere egentlig?</h1>
-  <p class="hero-lead">Komplett oversikt over sykepleierlønn fordelt på sektor, spesialitet, erfaring og geografi. Beregn din forventede lønn og se hva du kan tjene mer.</p>
+<script>
+function toggleMobileNav() {
+  const m = document.getElementById('nav-mobile');
+  const b = document.getElementById('navBurger');
+  if (!m || !b) return;
+  const open = m.classList.toggle('open');
+  b.classList.toggle('open', open);
+  b.setAttribute('aria-expanded', open);
+}
+document.addEventListener('click', function(e) {
+  const m = document.getElementById('nav-mobile');
+  const b = document.getElementById('navBurger');
+  if (!m || !m.classList.contains('open')) return;
+  if (!m.contains(e.target) && !b.contains(e.target)) {
+    m.classList.remove('open'); b.classList.remove('open'); b.setAttribute('aria-expanded','false');
+  }
+});
+</script>
 
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+  <a href="/">Hjem</a> › <a href="/artikler">Artikler</a> › Sykepleier lønn 2025
+</div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-badge">Lønn &amp; karriere · Oppdatert 2025</div>
+  <h1>Sykepleier lønn 2025 – hva tjener sykepleiere i Norge?</h1>
+  <p class="hero-lead">Fra nyutdannet betjent til spesialsykepleier og avdelingsleder – komplett lønnsguide for norske sykepleiere med tabeller, tillegg og interaktiv kalkulator.</p>
   <div class="hero-stats">
-    <div class="hero-stat">
-      <span class="hero-stat-val">510 000</span>
-      <span class="hero-stat-lbl">Nyutdannet (kr/år)</span>
-    </div>
-    <div class="hero-stat">
-      <span class="hero-stat-val">620 000</span>
-      <span class="hero-stat-lbl">10 år erfaring (kr/år)</span>
-    </div>
-    <div class="hero-stat">
-      <span class="hero-stat-val">780 000</span>
-      <span class="hero-stat-lbl">Spesialsykepleier (kr/år)</span>
-    </div>
-    <div class="hero-stat">
-      <span class="hero-stat-val">82 000</span>
-      <span class="hero-stat-lbl">Aktive sykepleiere i Norge</span>
-    </div>
+    <div class="stat-pill"><strong>~510 000 kr</strong> Nyutdannet sykepleier</div>
+    <div class="stat-pill"><strong>~640 000 kr</strong> Erfaren sykepleier (10 år)</div>
+    <div class="stat-pill"><strong>~750 000 kr</strong> Spesialsykepleier</div>
+    <div class="stat-pill"><strong>~780 000 kr</strong> Avdelingssykepleier</div>
   </div>
-</section>
+</header>
 
-<div class="content-wrap">
+<!-- HERO IMAGE -->
+<figure class="hero-img">
+  <img
+    src="https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=1200&auto=format&fit=crop&q=80"
+    alt="Sykepleier på sykehus i Norge – lønnsguide 2025"
+    width="1200" height="500"
+    loading="eager"
+  >
+  <figcaption>Foto: Unsplash – Illustrasjon av sykepleier i arbeid</figcaption>
+</figure>
 
-  <!-- Bilde -->
-  <div class="article-img">
-    <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=1200&q=80&auto=format&fit=crop"
-         alt="Sykepleier på jobb ved sykehus i Norge"
-         loading="lazy" width="1200" height="525">
-  </div>
+<!-- MAIN -->
+<div class="container">
 
-  <!-- Intro -->
-  <div class="section">
-    <h2 class="section-title">Sykepleierlønn i Norge – oversikten</h2>
-    <p>Sykepleieryrket er et av Norges viktigste helseyrker, med over 82 000 autoriserte sykepleiere i arbeid. Lønnen varierer betydelig avhengig av sektor, spesialitet, ansiennitet og geografi – og mange er overrasket over at private arbeidsgivere ofte betaler merkbart mer enn kommuner og helseforetak.</p>
-    <p>I denne artikkelen gir vi deg en komplett oversikt: lønn per sektor, spesialitet, erfaring og by – pluss en kalkulator som beregner din forventede bruttolønn og hva tillegg utgjør.</p>
-    <p>Tallene er basert på SSBs lønnsstatistikk (2024), NSF-tariffer, Spekter-avtaler og lønnssøk fra FINN.no og Jobbnorge.</p>
+  <!-- INTRO -->
+  <div class="intro-box">
+    <p>Med over 115 000 sykepleiere i Norge er dette ett av de aller vanligste yrkesvalgene – og ett av de mest etterspurte. Sykepleieryrket spenner fra kommunehelsetjeneste og sykehjem til akutte sykehusavdelinger, spesialistklinikker og internasjonalt arbeid.</p>
+    <p>Lønnen bestemmes av tariffavtale (KS for kommuner, Spekter for helseforetak og private), ansiennitet, spesialisering og arbeidstid. Nattevakter, helger og røde dager gir betydelige tillegg som kan utgjøre 50 000–100 000 kr per år.</p>
   </div>
 
-  <!-- Statistikk-kort -->
-  <div class="card-grid">
-    <div class="stat-card">
-      <span class="stat-card-val">510 000</span>
-      <span class="stat-card-lbl">Nyutdannet sykepleier</span>
-      <span class="stat-card-sub">0–2 år erfaring, kommunal sektor</span>
+  <!-- QUICK FACTS -->
+  <h2>Rask oversikt – sykepleierlønn 2025</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <div class="ic-val">510 000 kr</div>
+      <div class="ic-label">Nyutdannet sykepleier (årslønn)</div>
     </div>
-    <div class="stat-card">
-      <span class="stat-card-val">620 000</span>
-      <span class="stat-card-lbl">Erfaren sykepleier</span>
-      <span class="stat-card-sub">8–12 år, sykehus</span>
+    <div class="info-card">
+      <div class="ic-val">640 000 kr</div>
+      <div class="ic-label">Erfaren sykepleier 10 år</div>
     </div>
-    <div class="stat-card">
-      <span class="stat-card-val">780 000</span>
-      <span class="stat-card-lbl">Spesialsykepleier</span>
-      <span class="stat-card-sub">Intensiv/anestesi, sykehus</span>
+    <div class="info-card">
+      <div class="ic-val">750 000 kr</div>
+      <div class="ic-label">Spesialsykepleier (gjennomsnitt)</div>
     </div>
-    <div class="stat-card">
-      <span class="stat-card-val">680 000</span>
-      <span class="stat-card-lbl">Privat sektor</span>
-      <span class="stat-card-sub">Gjennomsnitt, 5+ år erfaring</span>
+    <div class="info-card">
+      <div class="ic-val">780 000 kr</div>
+      <div class="ic-label">Avdelingssykepleier</div>
+    </div>
+    <div class="info-card">
+      <div class="ic-val">42 500 kr</div>
+      <div class="ic-label">Månedslønn nyutdannet</div>
+    </div>
+    <div class="info-card">
+      <div class="ic-val">+75 000 kr</div>
+      <div class="ic-label">Turnustillegg (fullt turnus)</div>
     </div>
   </div>
 
-  <!-- Sektortabell -->
-  <div class="section">
-    <h2 class="section-title">Lønn per sektor 2025</h2>
-    <p>Sykepleiere jobber i mange ulike sektorer, og lønnsforskjellene er betydelige. Offentlig sykehus (helseforetak under Spekter) og private sykehus lønner generelt bedre enn kommunehelsetjeneste, men kommunalt ansatte kan ha mer forutsigbare vakter.</p>
-
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>Sektor</th>
-            <th>Eksempel</th>
-            <th class="td-num">Nyutdannet</th>
-            <th class="td-num">5 år</th>
-            <th class="td-num">10+ år</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Offentlig sykehus</strong></td>
-            <td>Oslo universitetssykehus</td>
-            <td class="td-num">530 000</td>
-            <td class="td-num">590 000</td>
-            <td class="td-num td-green">640 000</td>
-          </tr>
-          <tr>
-            <td><strong>Kommunehelsetjeneste</strong></td>
-            <td>Hjemmesykepleie, sykehjem</td>
-            <td class="td-num">490 000</td>
-            <td class="td-num">550 000</td>
-            <td class="td-num">600 000</td>
-          </tr>
-          <tr>
-            <td><strong>Privat sykehus/klinikk</strong></td>
-            <td>Aleris, Volvat, Capio</td>
-            <td class="td-num">550 000</td>
-            <td class="td-num">620 000</td>
-            <td class="td-num td-green">690 000</td>
-          </tr>
-          <tr>
-            <td><strong>Privat omsorg (NHO)</strong></td>
-            <td>Stendi, DomusVi</td>
-            <td class="td-num">500 000</td>
-            <td class="td-num">560 000</td>
-            <td class="td-num">615 000</td>
-          </tr>
-          <tr>
-            <td><strong>Statlig (NAV, Helsedir.)</strong></td>
-            <td>Forvaltningsoppgaver</td>
-            <td class="td-num">540 000</td>
-            <td class="td-num">600 000</td>
-            <td class="td-num">660 000</td>
-          </tr>
-          <tr>
-            <td><strong>Industriell sykepleier</strong></td>
-            <td>Plattform, offshore</td>
-            <td class="td-num">600 000</td>
-            <td class="td-num">700 000</td>
-            <td class="td-num td-green">800 000+</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <p>Alle tall er bruttoårslønn ekskl. turnustillegg. Industriell/offshore-sykepleie topper statistikken pga. risikotillegg og lengre arbeidsperioder på rad.</p>
+  <!-- TABELL 1: Stillingsnivå -->
+  <h2>Lønn etter stillingsnivå (2025)</h2>
+  <p>Tabellen viser typisk årslønn per stillingsnivå, inkludert grunnlønn men eksklusive variable tillegg for natt/helg. Tallene er basert på KS og Spekter tariffavtaler.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Stilling</th>
+          <th>0 år</th>
+          <th>5 år</th>
+          <th>10 år</th>
+          <th>16+ år</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Sykepleier (KS/kommune)</td>
+          <td>495 000 kr</td>
+          <td>555 000 kr</td>
+          <td>610 000 kr</td>
+          <td>645 000 kr</td>
+        </tr>
+        <tr class="highlight">
+          <td>Sykepleier (Spekter/sykehus)</td>
+          <td>510 000 kr</td>
+          <td>575 000 kr</td>
+          <td>635 000 kr</td>
+          <td>675 000 kr</td>
+        </tr>
+        <tr>
+          <td>Spesialsykepleier</td>
+          <td>580 000 kr</td>
+          <td>650 000 kr</td>
+          <td>720 000 kr</td>
+          <td>780 000 kr</td>
+        </tr>
+        <tr>
+          <td>Intensiv-/anestesisykepleier</td>
+          <td>610 000 kr</td>
+          <td>680 000 kr</td>
+          <td>750 000 kr</td>
+          <td>810 000 kr</td>
+        </tr>
+        <tr>
+          <td>Jordmor</td>
+          <td>580 000 kr</td>
+          <td>640 000 kr</td>
+          <td>700 000 kr</td>
+          <td>730 000 kr</td>
+        </tr>
+        <tr>
+          <td>Avdelingssykepleier</td>
+          <td>650 000 kr</td>
+          <td>720 000 kr</td>
+          <td>780 000 kr</td>
+          <td>840 000 kr</td>
+        </tr>
+        <tr>
+          <td>Oversykepleier / seksjonsleder</td>
+          <td>730 000 kr</td>
+          <td>790 000 kr</td>
+          <td>855 000 kr</td>
+          <td>910 000 kr</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
 
-  <!-- Spesialisering -->
-  <div class="section">
-    <h2 class="section-title">Lønn per spesialitet</h2>
-    <p>Videreutdanning som spesialsykepleier tar vanligvis 1,5–2 år og gir betydelig lønnshopp. Mange arbeidsgivere betaler for utdanningen mot at du binder deg til å jobbe der i 2–3 år etterpå.</p>
-
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>Spesialitet</th>
-            <th>Utdanningslengde</th>
-            <th class="td-num">Lønn (sykehus)</th>
-            <th class="td-num">Lønnshopp vs. generell</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Anestesisykepleier</strong></td>
-            <td>2 år videreutd.</td>
-            <td class="td-num td-green">750 000–850 000</td>
-            <td class="td-num td-blue">+150 000</td>
-          </tr>
-          <tr>
-            <td><strong>Intensivsykepleier</strong></td>
-            <td>2 år videreutd.</td>
-            <td class="td-num td-green">720 000–820 000</td>
-            <td class="td-num td-blue">+120 000</td>
-          </tr>
-          <tr>
-            <td><strong>Operasjonssykepleier</strong></td>
-            <td>2 år videreutd.</td>
-            <td class="td-num td-green">700 000–800 000</td>
-            <td class="td-num td-blue">+110 000</td>
-          </tr>
-          <tr>
-            <td><strong>Kreftsykepleier</strong></td>
-            <td>1,5 år videreutd.</td>
-            <td class="td-num">660 000–740 000</td>
-            <td class="td-num td-blue">+70 000</td>
-          </tr>
-          <tr>
-            <td><strong>Helsesykepleier</strong></td>
-            <td>1 år videreutd.</td>
-            <td class="td-num">640 000–720 000</td>
-            <td class="td-num td-blue">+60 000</td>
-          </tr>
-          <tr>
-            <td><strong>Jordmor</strong></td>
-            <td>1,5 år videreutd.</td>
-            <td class="td-num">650 000–750 000</td>
-            <td class="td-num td-blue">+70 000</td>
-          </tr>
-          <tr>
-            <td><strong>Avdelingssykepleier</strong></td>
-            <td>Ledererfaring</td>
-            <td class="td-num td-green">750 000–900 000</td>
-            <td class="td-num td-blue">+150 000+</td>
-          </tr>
-          <tr>
-            <td><strong>Generell sykepleier</strong></td>
-            <td>Bachelorutdanning</td>
-            <td class="td-num">560 000–650 000</td>
-            <td class="td-num">–</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="info-box">
-      <strong>Tips:</strong> Anestesi- og intensivsykepleiere er de sykehusansatte som tjener mest i helsevesenet etter leger. Disse spesialitetene er etterspurt og mange sykehus betaler studielån og kursavgifter dersom du forplikter deg til 3 år.
-    </div>
+  <!-- TABELL 2: Spesialiteter -->
+  <h2>Lønn per spesialitet (spesialsykepleier 2025)</h2>
+  <p>Spesialsykepleiere med videreutdanning (60–90 studiepoeng) plasseres høyere i lønnsstigen og får spesialisttillegg. Her er typisk årslønn for de vanligste spesialitetene:</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Spesialitet</th>
+          <th>Typisk årslønn</th>
+          <th>Spesialisttillegg</th>
+          <th>Etterspørsel</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="highlight">
+          <td>Intensivsykepleier</td>
+          <td>690 000–780 000 kr</td>
+          <td>+60 000–80 000 kr</td>
+          <td>Svært høy</td>
+        </tr>
+        <tr>
+          <td>Anestesisykepleier</td>
+          <td>700 000–800 000 kr</td>
+          <td>+70 000–90 000 kr</td>
+          <td>Svært høy</td>
+        </tr>
+        <tr>
+          <td>Operasjonssykepleier</td>
+          <td>680 000–770 000 kr</td>
+          <td>+65 000–85 000 kr</td>
+          <td>Høy</td>
+        </tr>
+        <tr>
+          <td>Kreftsykepleier</td>
+          <td>640 000–720 000 kr</td>
+          <td>+50 000–70 000 kr</td>
+          <td>Høy</td>
+        </tr>
+        <tr>
+          <td>Psykiatrisk sykepleier</td>
+          <td>620 000–700 000 kr</td>
+          <td>+45 000–65 000 kr</td>
+          <td>Høy</td>
+        </tr>
+        <tr>
+          <td>Jordmor</td>
+          <td>620 000–720 000 kr</td>
+          <td>+55 000–70 000 kr</td>
+          <td>Høy</td>
+        </tr>
+        <tr>
+          <td>Helsesykepleier</td>
+          <td>590 000–660 000 kr</td>
+          <td>+45 000–60 000 kr</td>
+          <td>Middels</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
 
-  <!-- Turnustillegg -->
-  <div class="section">
-    <h2 class="section-title">Turnustillegg – hva betyr det for lønnen din?</h2>
-    <p>Mange sykepleiere jobber turnus med kvelds-, natt- og helgevakter. Tilleggene kan utgjøre en stor del av den totale lønnen – for aktive turnusarbeidere ofte 60 000–130 000 kr ekstra per år.</p>
+  <!-- TABELL 3: Turnustillegg -->
+  <h2>Turnustillegg og ubekvemstillegg 2025</h2>
+  <p>Sykepleiere i turnus får tillegg for arbeid utenfor ordinær arbeidstid. Satsene følger tariffavtalen (KS og Spekter) og justeres normalt i forbindelse med lønnsoppgjørene.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Tilleggstype</th>
+          <th>KS-sats (kr/t)</th>
+          <th>Spekter-sats (kr/t)</th>
+          <th>Årseffekt (60% turnus)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Kveldstillegg (kl. 17–21)</td>
+          <td>35–45 kr</td>
+          <td>40–50 kr</td>
+          <td>+15 000–20 000 kr</td>
+        </tr>
+        <tr class="highlight">
+          <td>Nattillegg (kl. 21–06)</td>
+          <td>55–65 kr</td>
+          <td>60–70 kr</td>
+          <td>+30 000–45 000 kr</td>
+        </tr>
+        <tr>
+          <td>Lørdagstillegg</td>
+          <td>45–55 kr</td>
+          <td>50–65 kr</td>
+          <td>+10 000–18 000 kr</td>
+        </tr>
+        <tr>
+          <td>Søndags-/helligdagstillegg</td>
+          <td>65–75 kr</td>
+          <td>70–85 kr</td>
+          <td>+15 000–25 000 kr</td>
+        </tr>
+        <tr>
+          <td>Helligdager (jul, påske, etc.)</td>
+          <td>90–110 kr</td>
+          <td>100–120 kr</td>
+          <td>+8 000–15 000 kr</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Eksempel:</strong> En sykepleier med 10 års ansiennitet i Spekter og fullt 3-skiftsturnus kan totalt tjene rundt <strong>720 000–750 000 kr</strong> per år inkludert alle tillegg.</p>
 
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>Tilleggstype</th>
-            <th>Tidspunkt</th>
-            <th class="td-num">Offentlig (kr/t)</th>
-            <th class="td-num">Privat (kr/t)</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Kveldsarbeid</strong></td>
-            <td>17:00–21:00</td>
-            <td class="td-num">26–35</td>
-            <td class="td-num">30–42</td>
-          </tr>
-          <tr>
-            <td><strong>Nattarbeid</strong></td>
-            <td>21:00–06:00</td>
-            <td class="td-num">45–60</td>
-            <td class="td-num">50–70</td>
-          </tr>
-          <tr>
-            <td><strong>Lørdag/søndag</strong></td>
-            <td>Hele helgedag</td>
-            <td class="td-num">25–45</td>
-            <td class="td-num">30–55</td>
-          </tr>
-          <tr>
-            <td><strong>Helligdag</strong></td>
-            <td>Helligdager</td>
-            <td class="td-num td-green">60–90</td>
-            <td class="td-num td-green">70–100</td>
-          </tr>
-          <tr>
-            <td><strong>Natt + helg</strong></td>
-            <td>Helgenatt</td>
-            <td class="td-num td-green">75–110</td>
-            <td class="td-num td-green">85–120</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <p>Eksempel: En sykepleier som jobber 2 netter i uken og annenhver helg kan forvente 80 000–110 000 kr ekstra i tillegg per år, i tillegg til grunnlønnen.</p>
+  <!-- TABELL 4: Sektor -->
+  <h2>Lønn per sektor og arbeidsgiver</h2>
+  <p>Hvilken sektor du jobber i påvirker lønnen din, pensjonsordningen og arbeidstidsbestemmelsene. Her er et sammendrag:</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Sektor</th>
+          <th>Tariffavtale</th>
+          <th>Årslønn (5 år)</th>
+          <th>Pensjon</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Kommunal sykehjem / hjemmetjeneste</td>
+          <td>KS</td>
+          <td>555 000–610 000 kr</td>
+          <td>KLP (god)</td>
+        </tr>
+        <tr class="highlight">
+          <td>Helseforetak (sykehus – Spekter)</td>
+          <td>Spekter</td>
+          <td>575 000–640 000 kr</td>
+          <td>OFP (god)</td>
+        </tr>
+        <tr>
+          <td>Privat klinikk / sykehus</td>
+          <td>Varierende</td>
+          <td>580 000–700 000 kr</td>
+          <td>Lavere</td>
+        </tr>
+        <tr>
+          <td>Vikarbyrå</td>
+          <td>Ingen/NHO</td>
+          <td>620 000–800 000 kr</td>
+          <td>Minimal</td>
+        </tr>
+        <tr>
+          <td>Statlig (f.eks. Forsvarets sanitet)</td>
+          <td>Statens lønnsregulativ</td>
+          <td>560 000–630 000 kr</td>
+          <td>SPK (utmerket)</td>
+        </tr>
+        <tr>
+          <td>Privat hjemmesykepleie</td>
+          <td>Varierende</td>
+          <td>540 000–640 000 kr</td>
+          <td>Lavere</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
 
-  <!-- Kalkulator -->
+  <!-- TABELL 5: Geografi -->
+  <h2>Lønn per region i Norge</h2>
+  <p>Det er lønnsforskjeller mellom regioner, særlig grunnet Oslo-tillegg og rekrutteringstillegg i pressområder. Tallene nedenfor er for erfaren sykepleier (5–10 år) i Spekter:</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Region</th>
+          <th>Årslønn (grunnlønn)</th>
+          <th>Årslønn m/turnus</th>
+          <th>Merknad</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="highlight">
+          <td>Oslo og Akershus</td>
+          <td>620 000–660 000 kr</td>
+          <td>700 000–760 000 kr</td>
+          <td>Oslo-tillegg + høy etterspørsel</td>
+        </tr>
+        <tr>
+          <td>Bergen / Hordaland</td>
+          <td>600 000–640 000 kr</td>
+          <td>675 000–730 000 kr</td>
+          <td>Høy lønn pga. oljerelatert sektor</td>
+        </tr>
+        <tr>
+          <td>Trondheim / Trøndelag</td>
+          <td>590 000–625 000 kr</td>
+          <td>660 000–710 000 kr</td>
+          <td>St. Olavs hospital – høy standard</td>
+        </tr>
+        <tr>
+          <td>Stavanger / Rogaland</td>
+          <td>595 000–635 000 kr</td>
+          <td>665 000–720 000 kr</td>
+          <td>Oljebyen – høyt lønnsnivå generelt</td>
+        </tr>
+        <tr>
+          <td>Innlandet / Hedmark</td>
+          <td>570 000–610 000 kr</td>
+          <td>640 000–690 000 kr</td>
+          <td>Lavere kostnadsnivå</td>
+        </tr>
+        <tr>
+          <td>Nord-Norge</td>
+          <td>580 000–625 000 kr</td>
+          <td>650 000–710 000 kr</td>
+          <td>Nordnorsk tillegg i noen kommuner</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- TABELL 6: Lønnsutvikling -->
+  <h2>Lønnsutvikling for sykepleiere 2019–2025</h2>
+  <p>Sykepleierlønnen har økt jevnt de siste årene, men reallønnsveksten har vært lav i perioder med høy inflasjon (2022–2023).</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>År</th>
+          <th>Årslønn nyutdannet</th>
+          <th>Årslønn 10 år</th>
+          <th>Lønnsøkning</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>2019</td>
+          <td>417 000 kr</td>
+          <td>502 000 kr</td>
+          <td>–</td>
+        </tr>
+        <tr>
+          <td>2020</td>
+          <td>430 000 kr</td>
+          <td>518 000 kr</td>
+          <td>+3,1 %</td>
+        </tr>
+        <tr>
+          <td>2021</td>
+          <td>445 000 kr</td>
+          <td>535 000 kr</td>
+          <td>+3,3 %</td>
+        </tr>
+        <tr>
+          <td>2022</td>
+          <td>462 000 kr</td>
+          <td>555 000 kr</td>
+          <td>+3,8 %</td>
+        </tr>
+        <tr>
+          <td>2023</td>
+          <td>480 000 kr</td>
+          <td>578 000 kr</td>
+          <td>+4,0 %</td>
+        </tr>
+        <tr>
+          <td>2024</td>
+          <td>498 000 kr</td>
+          <td>598 000 kr</td>
+          <td>+3,8 %</td>
+        </tr>
+        <tr class="highlight">
+          <td>2025</td>
+          <td>510 000 kr</td>
+          <td>610 000 kr</td>
+          <td>+3,5 %</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CALCULATOR -->
   <div class="calc-box">
-    <h3>🧮 Beregn din sykepleierlønn</h3>
+    <h2>🏥 Sykepleier lønnskalkulator 2025</h2>
+    <p style="color:rgba(255,255,255,0.8); margin-bottom:16px;">Velg stilling, ansiennitet, sektor og arbeidstid for å beregne estimert lønn.</p>
     <div class="calc-grid">
-      <div class="calc-field">
+      <div class="calc-group">
+        <label>Stillingsnivå</label>
+        <select id="sp-level">
+          <option value="510000">Sykepleier nyutdannet</option>
+          <option value="560000">Sykepleier (3–5 år)</option>
+          <option value="620000" selected>Sykepleier (10 år)</option>
+          <option value="650000">Spesialsykepleier</option>
+          <option value="700000">Intensiv-/anestesisykepleier</option>
+          <option value="650000">Jordmor</option>
+          <option value="740000">Avdelingssykepleier</option>
+          <option value="830000">Oversykepleier / seksjonsleder</option>
+        </select>
+      </div>
+      <div class="calc-group">
         <label>Sektor</label>
-        <select id="c-sector">
-          <option value="kommunal">Kommunal (sykehjem/hjemmetjeneste)</option>
-          <option value="sykehus" selected>Offentlig sykehus (Spekter)</option>
-          <option value="privat-sykehus">Privat sykehus/klinikk</option>
-          <option value="offshore">Offshore/industri</option>
+        <select id="sp-sector">
+          <option value="1.00">Kommune (KS)</option>
+          <option value="1.04" selected>Sykehus (Spekter)</option>
+          <option value="1.10">Privat klinikk</option>
+          <option value="1.20">Vikarbyrå</option>
         </select>
       </div>
-      <div class="calc-field">
-        <label>Spesialitet</label>
-        <select id="c-spec">
-          <option value="generell" selected>Generell sykepleier</option>
-          <option value="intensiv">Intensivsykepleier</option>
-          <option value="anestesi">Anestesisykepleier</option>
-          <option value="operasjon">Operasjonssykepleier</option>
-          <option value="kreft">Kreftsykepleier</option>
-          <option value="helsesykepleier">Helsesykepleier</option>
-          <option value="leder">Avdelingssykepleier</option>
+      <div class="calc-group">
+        <label>Turnusbelastning</label>
+        <select id="sp-shift">
+          <option value="1.00">Dagstilling (ingen turnus)</option>
+          <option value="1.07">Lett turnus (kvelder)</option>
+          <option value="1.13" selected>Moderat turnus (natt/helg)</option>
+          <option value="1.18">Fullt 3-skiftsturnus</option>
         </select>
       </div>
-      <div class="calc-field">
-        <label>Erfaring (år)</label>
-        <select id="c-exp">
-          <option value="0">0–2 år (nyutdannet)</option>
-          <option value="3" selected>3–5 år</option>
-          <option value="8">6–10 år</option>
-          <option value="15">Over 10 år</option>
-        </select>
-      </div>
-      <div class="calc-field">
-        <label>Turnusvakter (per mnd)</label>
-        <select id="c-turnus">
-          <option value="0">Ingen turnus (dagvakter)</option>
-          <option value="4">2–4 kvelds/helgevakter</option>
-          <option value="8" selected>4–8 kvelds/natt/helg</option>
-          <option value="16">8–12 natt- og helgevakter</option>
+      <div class="calc-group">
+        <label>Region</label>
+        <select id="sp-region">
+          <option value="1.00">Gjennomsnitt Norge</option>
+          <option value="1.07">Oslo / Akershus</option>
+          <option value="1.03">Bergen / Stavanger</option>
+          <option value="1.02">Trondheim</option>
+          <option value="0.97">Innlandet / distrikt</option>
         </select>
       </div>
     </div>
-    <div class="calc-result" id="c-result">
-      <div class="calc-res-item">
-        <span class="calc-res-val" id="res-brutto">620 000</span>
-        <span class="calc-res-lbl">Bruttolønn/år</span>
-      </div>
-      <div class="calc-res-item">
-        <span class="calc-res-val" id="res-tillegg">72 000</span>
-        <span class="calc-res-lbl">Turnustillegg/år</span>
-      </div>
-      <div class="calc-res-item">
-        <span class="calc-res-val" id="res-total">692 000</span>
-        <span class="calc-res-lbl">Total (inkl. tillegg)</span>
-      </div>
-      <div class="calc-res-item">
-        <span class="calc-res-val" id="res-mnd">57 667</span>
-        <span class="calc-res-lbl">Per måned (brutto)</span>
-      </div>
+    <button class="calc-btn" onclick="calcSP()">Beregn lønn</button>
+    <div class="calc-result" id="sp-result">
+      <div class="res-row"><span>Årslønn</span><span class="res-val" id="sp-res-year">–</span></div>
+      <div class="res-row"><span>Månedslønn</span><span class="res-val" id="sp-res-month">–</span></div>
+      <div class="res-row"><span>Timelønn (37,5t/uke)</span><span class="res-val" id="sp-res-hour">–</span></div>
     </div>
   </div>
 
-  <!-- Geografisk fordeling -->
-  <div class="section">
-    <h2 class="section-title">Lønnsforskjeller etter geografi</h2>
-    <p>Bosted og arbeidssted påvirker lønnen betydelig. Oslo-regionen betaler mest, men kostnadene er høyere. Nord-Norge tilbyr rekrutteringstillegg og andre fordeler for å tiltrekke personell.</p>
-
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>Region</th>
-            <th class="td-num">Gjennomsnitt (erfaren spl.)</th>
-            <th class="td-num">Evt. særtillegg</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Oslo/Akershus</strong></td>
-            <td class="td-num td-green">640 000–700 000</td>
-            <td class="td-num">Storbytillegg noen steder</td>
-          </tr>
-          <tr>
-            <td><strong>Bergen/Hordaland</strong></td>
-            <td class="td-num">610 000–660 000</td>
-            <td class="td-num">–</td>
-          </tr>
-          <tr>
-            <td><strong>Trondheim/Midt-Norge</strong></td>
-            <td class="td-num">600 000–650 000</td>
-            <td class="td-num">–</td>
-          </tr>
-          <tr>
-            <td><strong>Stavanger-regionen</strong></td>
-            <td class="td-num">615 000–665 000</td>
-            <td class="td-num">Evt. oljerelatert tillegg</td>
-          </tr>
-          <tr>
-            <td><strong>Nord-Norge</strong></td>
-            <td class="td-num td-green">630 000–690 000</td>
-            <td class="td-num">Rekrutteringstillegg 20–50k</td>
-          </tr>
-          <tr>
-            <td><strong>Innlandet/distrikt</strong></td>
-            <td class="td-num">570 000–620 000</td>
-            <td class="td-num">Noen steder rekrutteringstillegg</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="info-box">
-      <strong>Nordnorsk rekruttering:</strong> Mange kommuner i Troms, Nordland og Finnmark tilbyr rekrutteringstillegg på 20 000–50 000 kr per år, gratis barnehageplass, leilighetstilbud og utbetaling av studiegjeld for å tiltrekke helsepersonell. Totalpakken kan overgå Oslo-nivå.
-    </div>
-  </div>
-
-  <!-- Offentlig vs privat -->
-  <div class="section">
-    <h2 class="section-title">Offentlig vs. privat – hva lønner seg?</h2>
-    <p>Mange sykepleiere opplever et dilemma: privat sektor betaler mer i grunnlønn, mens offentlig sektor gir bedre pensjonsordninger og tryggere arbeidsvilkår. Hva lønner seg over tid?</p>
-
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>Faktor</th>
-            <th>Offentlig (Spekter/KS)</th>
-            <th>Privat (NHO)</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Grunnlønn</strong></td>
-            <td>530 000–640 000</td>
-            <td class="td-green">550 000–700 000</td>
-          </tr>
-          <tr>
-            <td><strong>Pensjon</strong></td>
-            <td class="td-green">Statens pensjonskasse (2% av lønn)</td>
-            <td>Typisk 2–4% innskudd</td>
-          </tr>
-          <tr>
-            <td><strong>Vaktfleksibilitet</strong></td>
-            <td class="td-green">Sterkere rettigheter (HA)</td>
-            <td>Varierer mye</td>
-          </tr>
-          <tr>
-            <td><strong>Kompetanseutvikling</strong></td>
-            <td class="td-green">Sterkere rettigheter, kurs</td>
-            <td>Varierer</td>
-          </tr>
-          <tr>
-            <td><strong>Tariffavtale</strong></td>
-            <td class="td-green">NSF/KS eller Spekter</td>
-            <td>NHO-avtale (lavere beskyttelse)</td>
-          </tr>
-          <tr>
-            <td><strong>Frihet &amp; miljø</strong></td>
-            <td>Stor organisasjon</td>
-            <td class="td-green">Ofte mindre og mer fleksibelt</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <p>Konklusjonen er individuell: Er pensjon og trygghet viktig, lønner offentlig sektor seg. Er du opptatt av høyest mulig lønn nå, gir privat sektor – særlig private sykehus og klinikker – ofte mer.</p>
-  </div>
-
-  <!-- Karriereveier -->
-  <div class="section">
-    <h2 class="section-title">Karriereveier og lønnshopp</h2>
-    <p>Det finnes flere veier til høyere lønn som sykepleier. Her er de mest effektive stegene:</p>
-
-    <ol class="step-list">
-      <li>
-        <strong>Bytt til sykehus (fra kommune)</strong>
-        <p>Sykehusansettelse gir typisk 40 000–80 000 kr mer i grunnlønn enn kommunal sykehjem-/hjemmesykepleie.</p>
-      </li>
-      <li>
-        <strong>Ta en videreutdanning</strong>
-        <p>Anestesi, intensiv eller operasjon gir 100 000–150 000 kr ekstra per år. Arbeidsgiver betaler ofte for utdanningen.</p>
-      </li>
-      <li>
-        <strong>Flytt til privat sektor</strong>
-        <p>Private sykehus og klinikker lønner 10–20% over offentlig, men vurder pensjon og trygghetsaspektet nøye.</p>
-      </li>
-      <li>
-        <strong>Prøv offshore/industri</strong>
-        <p>Industriell sykepleier på plattform tjener gjerne 700 000–900 000 kr og mer, inkl. risikotillegg og fri-perioder.</p>
-      </li>
-      <li>
-        <strong>Ta lederstilling</strong>
-        <p>Avdelingssykepleier og oversykepleier tjener 750 000–950 000 kr, men krever ledererfaring og ansvar for personell.</p>
-      </li>
-    </ol>
-  </div>
-
-  <!-- Lønnsutvikling -->
-  <div class="section">
-    <h2 class="section-title">Lønnsutvikling over karrieren</h2>
-    <p>Tabellen under viser typisk lønnsutvikling for en sykepleier på offentlig sykehus fra nyutdannet til leder. Tallene inkluderer ikke turnustillegg.</p>
-
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>Karrieresteg</th>
-            <th>Typisk alder</th>
-            <th class="td-num">Årslønn</th>
-            <th class="td-num">Mnd-lønn</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Nyutdannet sykepleier</td>
-            <td>24–26 år</td>
-            <td class="td-num">510 000–540 000</td>
-            <td class="td-num">42 500</td>
-          </tr>
-          <tr>
-            <td>Sykepleier 3–5 år</td>
-            <td>27–30 år</td>
-            <td class="td-num">560 000–590 000</td>
-            <td class="td-num">47 500</td>
-          </tr>
-          <tr>
-            <td>Spesialsykepleier (etter videreutd.)</td>
-            <td>29–32 år</td>
-            <td class="td-num td-green">680 000–780 000</td>
-            <td class="td-num td-green">60 000+</td>
-          </tr>
-          <tr>
-            <td>Erfaren sykepleier 10+ år</td>
-            <td>34–38 år</td>
-            <td class="td-num">620 000–680 000</td>
-            <td class="td-num">54 000</td>
-          </tr>
-          <tr>
-            <td>Avdelingssykepleier</td>
-            <td>35–45 år</td>
-            <td class="td-num td-green">750 000–900 000</td>
-            <td class="td-num td-green">67 500+</td>
-          </tr>
-          <tr>
-            <td>Oversykepleier/fagsjef</td>
-            <td>40–55 år</td>
-            <td class="td-num td-green">850 000–1 100 000</td>
-            <td class="td-num td-green">80 000+</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-
-  <!-- Relaterte lenker -->
-  <div class="related-links">
-    <h3>Se også</h3>
-    <ul>
-      <li><a href="/artikler/laege-lonn">Lege lønn</a></li>
-      <li><a href="/artikler/ingeniør-lonn">Ingeniør lønn</a></li>
-      <li><a href="/artikler/revisor-lonn">Revisor lønn</a></li>
-      <li><a href="/artikler/sivilokonom-lonn">Siviløkonom lønn</a></li>
-      <li><a href="/lønnskalkulator">Lønnskalkulator</a></li>
-      <li><a href="/kpi-kalkulator">KPI-kalkulator</a></li>
-      <li><a href="/artikler/">Alle artikler</a></li>
-    </ul>
+  <!-- UTDANNING -->
+  <h2>Utdanning og karrierevei for sykepleiere</h2>
+  <p>Sykepleierutdanningen er en 3-årig bachelor (180 studiepoeng) ved høyskole eller universitet. Etter endt utdanning kan man ta videreutdanning innen en rekke spesialiteter.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Utdanning</th>
+          <th>Varighet</th>
+          <th>Årslønn ved ansettelse</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Bachelor i sykepleie</td>
+          <td>3 år</td>
+          <td>495 000–520 000 kr</td>
+        </tr>
+        <tr class="highlight">
+          <td>Videreutdanning spesialsykepleie</td>
+          <td>1–1,5 år (60–90 sp.)</td>
+          <td>580 000–640 000 kr</td>
+        </tr>
+        <tr>
+          <td>Master i sykepleie / avansert klinisk sykepleie</td>
+          <td>2 år (120 sp.)</td>
+          <td>620 000–700 000 kr</td>
+        </tr>
+        <tr>
+          <td>Jordmorutdanning</td>
+          <td>1,5 år (90 sp.)</td>
+          <td>580 000–640 000 kr</td>
+        </tr>
+        <tr>
+          <td>Lederutdanning / MBA</td>
+          <td>Varierende</td>
+          <td>700 000–900 000 kr</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
 
   <!-- FAQ -->
-  <div class="section">
-    <h2 class="section-title">Vanlige spørsmål om sykepleierlønn</h2>
-    <div class="faq-list">
-
-      <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          Hva tjener en sykepleier i 2025?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-a">
-          En nyutdannet sykepleier tjener typisk 490 000–530 000 kr i året. Med 5–10 års erfaring kan man forvente 560 000–640 000 kr. Spesialsykepleiere, ledere og de med lang erfaring kan tjene godt over 700 000 kr.
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          Tjener sykepleiere mer i privat enn offentlig sektor?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-a">
-          Privat sektor betaler ofte 5–15% høyere grunnlønn enn offentlig, men offentlig ansatte har bedre pensjonsordninger (Statens pensjonskasse), mer forutsigbare vakter og sterkere fagforeningsstøtte via NSF. Over en hel karriere med pensjon inkludert er det ikke opplagt at privat alltid lønner seg best.
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          Hvilke tillegg kan sykepleiere forvente?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-a">
-          Sykepleiere på turnus kan forvente kvelds- og nattillegg (25–70 kr/t), helgetillegg (25–65 kr/t) og tillegg for spesifikke avdelinger. Totalt kan tillegg utgjøre 50 000–130 000 kr ekstra per år for aktive turnusarbeidere med mange natt- og helgevakter.
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          Hva er lønnsforskjellen mellom sykehus og kommunehelsetjeneste?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-a">
-          Sykehus (helseforetak) betaler typisk 30 000–60 000 kr mer per år i grunnlønn enn kommunehelsetjeneste. Spesialavdelinger på sykehus (intensiv, anestesi, operasjon) betaler ytterligere 80 000–150 000 kr over generelle sykehusavdelinger.
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          Lønner det seg å ta spesialisering som sykepleier?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-a">
-          Absolutt. En anestesi- eller intensivsykepleier tjener typisk 100 000–150 000 kr mer per år enn en generell sykepleier. Videreutdanning er vanligvis 2 år og arbeidsgiver dekker ofte studiekostnadene om man binder seg til en periode. ROI er meget god.
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          Hvilke byer betaler mest for sykepleiere?
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-a">
-          Oslo og Akershus betaler gjerne 40 000–80 000 kr mer per år enn distrikter, delvis grunnet kommunens lønnspolitikk og delvis grunnet rekrutteringstillegg. Nord-norske kommuner tilbyr også relativt høye totalpakker med rekrutteringstillegg, billig barnehage og boligstøtte som til dels jevner ut Oslo-fordelen.
-        </div>
-      </div>
-
+  <h2>Ofte stilte spørsmål om sykepleierlønn</h2>
+  <div class="faq-wrap">
+    <div class="faq-item">
+      <div class="faq-q">Hva tjener en nyutdannet sykepleier?</div>
+      <div class="faq-a">En nyutdannet sykepleier tjener typisk mellom 490 000 og 530 000 kr i årslønn (2025). Månedslønnen er rundt 41 000–44 000 kr, avhengig av arbeidsgiver (kommune, helseforetak eller privat) og eventuell ansiennitet fra studietiden.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Hva tjener en spesialsykepleier?</div>
+      <div class="faq-a">En spesialsykepleier (f.eks. intensivsykepleier, anestesisykepleier eller operasjonssykepleier) tjener typisk 620 000–780 000 kr per år. De mest erfarne spesialsykepleierne i Oslo og store sykehus kan komme opp i 800 000–850 000 kr.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Hva tjener en avdelingssykepleier?</div>
+      <div class="faq-a">En avdelingssykepleier (mellomleder) tjener typisk 680 000–780 000 kr per år, avhengig av helseforetak, avdelingens størrelse og erfaring. Enhetsledere og oversykepleiere kan tjene 750 000–900 000 kr.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Får sykepleiere tillegg for natt og helg?</div>
+      <div class="faq-a">Ja. Sykepleiere i turnus får ubekvemstillegg etter tariffavtalen (Spekter eller KS). Natt gir tillegg på 55–65 kr/t, helg 65–75 kr/t, og helligdager 90–110 kr/t ekstra. For en sykepleier i fullt turnus kan dette utgjøre 50 000–100 000 kr i tillegg per år.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Tjener sykepleiere mer i privat sektor?</div>
+      <div class="faq-a">Det varierer. Privat klinikk og vikarbyrå kan gi 10–20 % høyere timesats enn offentlig sektor. Til gjengjeld er pensjonsordningene i offentlig sektor (OFP/KLP) ofte bedre. Mange velger det offentlige for trygghet og pensjon.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Hva er lønnen for en jordmor?</div>
+      <div class="faq-a">En jordmor tjener typisk 580 000–720 000 kr per år. Jordmødre er sykepleiere med videreutdanning og får spesialisttillegg. I privat fødeklinikk kan lønnen være 10–15 % høyere enn i det offentlige.</div>
     </div>
   </div>
 
-</div><!-- /content-wrap -->
-
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-cols">
-      <div>
-        <div class="footer-col-title">Kalkulatorer</div>
-        <a href="/">Inflasjonskalkulator</a>
-        <a href="/kpi-kalkulator">KPI-kalkulator</a>
-        <a href="/husleiekalkulator">Husleiekalkulator</a>
-        <a href="/lønnskalkulator">Lønnskalkulator</a>
-        <a href="/kalkulatorer.html">Alle kalkulatorer</a>
-      </div>
-      <div>
-        <div class="footer-col-title">Lønnsartikler</div>
-        <a href="/artikler/sykepleier-lonn">Sykepleier lønn</a>
-        <a href="/artikler/laege-lonn">Lege lønn</a>
-        <a href="/artikler/ingeniør-lonn">Ingeniør lønn</a>
-        <a href="/artikler/revisor-lonn">Revisor lønn</a>
-        <a href="/artikler/sivilokonom-lonn">Siviløkonom lønn</a>
-      </div>
-      <div>
-        <div class="footer-col-title">Om oss</div>
-        <a href="/artikler/">Alle artikler</a>
-        <a href="/om-oss">Om Inflasjonskalkulator.no</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2025 Inflasjonskalkulator.no</span>
-      <span>Tall er veiledende. Kilde: SSB, NSF, NHO, Spekter.</span>
-    </div>
+  <!-- RELATED LINKS -->
+  <div class="related-links">
+    <h3>🔗 Relaterte guider og kalkulatorer</h3>
+    <ul>
+      <li><a href="/artikler/lege-lonn">Legelønn 2025 – hva tjener en lege i Norge?</a></li>
+      <li><a href="/artikler/psykolog-lonn">Psykologlønn 2025 – hva tjener en psykolog?</a></li>
+      <li><a href="/artikler/laerer-lonn">Lærerlønn 2025 – komplett lønnsguide</a></li>
+      <li><a href="/artikler/politibetjent-lonn">Politibetjent lønn 2025 – turnustillegg og kalkulator</a></li>
+      <li><a href="/kalkulatorer/lonnskalkulator">Lønnskalkulator – beregn netto lønn</a></li>
+      <li><a href="/kalkulatorer/skattekalkulator">Skattekalkulator 2025</a></li>
+      <li><a href="/">Inflasjonskalkulator – sjekk kjøpekraften din</a></li>
+    </ul>
   </div>
+
+  <!-- CTA -->
+  <div class="cta-box">
+    <h3>Vil du vite mer om kjøpekraften din?</h3>
+    <p>Bruk inflasjonskalkulator.no til å se hva lønnen din er verdt i dag sammenlignet med tidligere år.</p>
+    <a href="/" class="cta-btn">📊 Åpne inflasjonskalkulator</a>
+  </div>
+
+</div><!-- /container -->
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Inflasjonskalkulator.no &nbsp;|&nbsp; <a href="/om-oss">Om oss</a> &nbsp;|&nbsp; <a href="/personvern">Personvern</a></p>
+  <p style="margin-top:8px; font-size:0.8rem;">Lønnsdata er estimater basert på tariffavtaler (KS og Spekter) og SSB-statistikk. Kontakt din fagforening for nøyaktige tall.</p>
 </footer>
 
 <script>
+function calcSP() {
+  const base = parseFloat(document.getElementById('sp-level').value);
+  const sector = parseFloat(document.getElementById('sp-sector').value);
+  const shift = parseFloat(document.getElementById('sp-shift').value);
+  const region = parseFloat(document.getElementById('sp-region').value);
+  const annual = Math.round((base * sector * shift * region) / 1000) * 1000;
+  const monthly = Math.round(annual / 12 / 100) * 100;
+  const hourly = Math.round(annual / 1687);
+  const fmt = n => n.toLocaleString('nb-NO') + ' kr';
+  document.getElementById('sp-res-year').textContent = fmt(annual);
+  document.getElementById('sp-res-month').textContent = fmt(monthly);
+  document.getElementById('sp-res-hour').textContent = fmt(hourly);
+  document.getElementById('sp-result').classList.add('show');
+}
+
 // FAQ accordion
-document.querySelectorAll('.faq-q').forEach(btn => {
-  btn.addEventListener('click', () => {
-    const a = btn.nextElementSibling;
+document.querySelectorAll('.faq-q').forEach(q => {
+  q.addEventListener('click', function() {
+    const a = this.nextElementSibling;
     const open = a.classList.contains('open');
-    document.querySelectorAll('.faq-a.open').forEach(el => { el.classList.remove('open'); el.previousElementSibling.classList.remove('open'); el.previousElementSibling.setAttribute('aria-expanded','false'); });
-    if (!open) { a.classList.add('open'); btn.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
+    document.querySelectorAll('.faq-q').forEach(x => { x.classList.remove('open'); x.nextElementSibling.classList.remove('open'); });
+    if (!open) { this.classList.add('open'); a.classList.add('open'); }
   });
 });
 
-// Hamburger
-const burger = document.getElementById('nav-burger');
-const mob = document.getElementById('nav-mobile');
-if (burger && mob) {
-  burger.addEventListener('click', () => {
-    burger.classList.toggle('open');
-    mob.classList.toggle('open');
-  });
+// Search
+const NAV_PAGES=[
+  {icon:'📊',name:'Inflasjonskalkulator',url:'/',type:'Kalkulator'},
+  {icon:'💰',name:'Lønnskalkulator',url:'/kalkulatorer/lonnskalkulator',type:'Kalkulator'},
+  {icon:'📈',name:'Reallønn kalkulator',url:'/kalkulatorer/reallonnskalkulator',type:'Kalkulator'},
+  {icon:'🏠',name:'Boligpris kalkulator',url:'/kalkulatorer/boligpriskalkulator',type:'Kalkulator'},
+  {icon:'🏦',name:'Pensjonskalkulator',url:'/kalkulatorer/pensjonskalkulator',type:'Kalkulator'},
+  {icon:'💼',name:'Skattekalkulator',url:'/kalkulatorer/skattekalkulator',type:'Kalkulator'},
+  {icon:'📉',name:'Kjøpekraft kalkulator',url:'/kalkulatorer/kjopekraft',type:'Kalkulator'},
+  {icon:'🔢',name:'Alle kalkulatorer',url:'/kalkulatorer',type:'Kalkulator'},
+  {icon:'🩺',name:'Lege lønn 2025',url:'/artikler/lege-lonn',type:'Artikkel'},
+  {icon:'🧠',name:'Psykolog lønn 2025',url:'/artikler/psykolog-lonn',type:'Artikkel'},
+  {icon:'⚖️',name:'Advokat lønn 2025',url:'/artikler/advokat-lonn',type:'Artikkel'},
+  {icon:'📚',name:'Lærer lønn 2025',url:'/artikler/laerer-lonn',type:'Artikkel'},
+  {icon:'👮',name:'Politibetjent lønn 2025',url:'/artikler/politibetjent-lonn',type:'Artikkel'},
+  {icon:'🏥',name:'Sykepleier lønn 2025',url:'/artikler/sykepleier-lonn',type:'Artikkel'},
+  {icon:'📰',name:'Alle artikler',url:'/artikler',type:'Artikkel'}
+];
+let navSelIdx=-1;
+function openSearch(){
+  document.getElementById('searchOverlay').classList.add('open');
+  document.getElementById('searchInput').focus();
+  doSearch('');
+  navSelIdx=-1;
 }
-
-// Kalkulator
-function calcSpl() {
-  const sector = document.getElementById('c-sector').value;
-  const spec = document.getElementById('c-spec').value;
-  const exp = parseInt(document.getElementById('c-exp').value);
-  const turnus = parseInt(document.getElementById('c-turnus').value);
-
-  // Grunnlønn per sektor
-  const sectorBase = { kommunal: 490000, sykehus: 530000, 'privat-sykehus': 550000, offshore: 650000 };
-
-  // Erfaringstillegg
-  const expBonus = { 0: 0, 3: 60000, 8: 110000, 15: 155000 };
-
-  // Spesialisttillegg
-  const specBonus = { generell: 0, intensiv: 130000, anestesi: 155000, operasjon: 115000, kreft: 65000, helsesykepleier: 60000, leder: 160000 };
-
-  const brutto = sectorBase[sector] + expBonus[exp] + specBonus[spec];
-
-  // Turnustillegg (grov estimering per mnd, t/mnd)
-  const turnusAnnual = turnus === 0 ? 0 : turnus === 4 ? 36000 : turnus === 8 ? 72000 : 120000;
-
-  const total = brutto + turnusAnnual;
-  const mnd = Math.round(total / 12);
-
-  const fmt = n => n.toLocaleString('no-NO');
-  document.getElementById('res-brutto').textContent = fmt(brutto);
-  document.getElementById('res-tillegg').textContent = fmt(turnusAnnual);
-  document.getElementById('res-total').textContent = fmt(total);
-  document.getElementById('res-mnd').textContent = fmt(mnd);
+function closeSearch(){
+  document.getElementById('searchOverlay').classList.remove('open');
+  document.getElementById('searchInput').value='';
+  document.getElementById('searchResults').innerHTML='';
+  navSelIdx=-1;
 }
-
-['c-sector','c-spec','c-exp','c-turnus'].forEach(id => {
-  document.getElementById(id).addEventListener('change', calcSpl);
+function closeSearchOnBg(e){if(e.target===document.getElementById('searchOverlay'))closeSearch();}
+function doSearch(q){
+  const r=document.getElementById('searchResults');
+  const t=q.toLowerCase().trim();
+  const hits=t?NAV_PAGES.filter(p=>p.name.toLowerCase().includes(t)||p.type.toLowerCase().includes(t)):NAV_PAGES;
+  if(!hits.length){r.innerHTML='<div class="nav-search-empty">Ingen treff for «'+q+'»</div>';return;}
+  const kalk=hits.filter(p=>p.type==='Kalkulator');
+  const art=hits.filter(p=>p.type==='Artikkel');
+  let html='';
+  if(kalk.length)html+='<div class="nav-search-section">Kalkulatorer</div>'+kalk.map(navRender).join('');
+  if(art.length)html+='<div class="nav-search-section">Artikler</div>'+art.map(navRender).join('');
+  r.innerHTML=html;
+  navSelIdx=-1;
+}
+function navRender(p){return`<a href="${p.url}" class="nav-search-item"><span class="nav-search-icon">${p.icon}</span><span class="nav-search-name">${p.name}</span></a>`;}
+function searchKey(e){
+  const items=document.querySelectorAll('.nav-search-item');
+  if(!items.length)return;
+  if(e.key==='ArrowDown'){e.preventDefault();navSelIdx=Math.min(navSelIdx+1,items.length-1);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));}
+  else if(e.key==='ArrowUp'){e.preventDefault();navSelIdx=Math.max(navSelIdx-1,0);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));}
+  else if(e.key==='Enter'&&navSelIdx>=0){items[navSelIdx].click();}
+  else if(e.key==='Escape'){closeSearch();}
+}
+document.addEventListener('keydown',function(e){
+  if(e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA'){e.preventDefault();openSearch();}
+  if(e.key==='Escape')closeSearch();
 });
-calcSpl();
 </script>
+
 </body>
 </html>
