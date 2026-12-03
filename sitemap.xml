@@ -1363,6 +1363,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://inflasjonskalkulator.no/artikler/lege-lonn</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://inflasjonskalkulator.no/artikler/ingenior-lonn</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>yearly</changefreq>
