@@ -240,14 +240,18 @@
       <li><a href="/kalkulatorer">Kalkulatorer</a></li>
       <li><a href="/artikler">Artikler</a></li>
     </ul>
-    <button class="nav-burger" aria-label="Meny">&#9776;</button>
+    <button class="nav-burger" id="navBurger" aria-label="Åpne meny" aria-expanded="false" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </button>
   </div>
-  <ul class="nav-mobile">
-    <li><a href="/">Hjem</a></li>
-    <li><a href="/kalkulatorer">Kalkulatorer</a></li>
-    <li><a href="/artikler">Artikler</a></li>
-  </ul>
 </nav>
+<div class="nav-mobile" id="nav-mobile">
+  <div class="nav-section">Navigasjon</div>
+  <a href="/">🏠 Hjem</a>
+  <a href="/kalkulatorer">🔢 Kalkulatorer</a>
+  <a href="/artikler">📰 Artikler</a>
+  <a href="/artikler/advokat-lonn" class="nav-mobile-alle">⚖️ Advokat lønn</a>
+</div>
 
 <!-- Hero -->
 <section class="hero">
@@ -570,12 +574,23 @@
 </footer>
 
 <script>
-  // Nav burger
-  const burger = document.querySelector('.nav-burger');
-  const mobile = document.querySelector('.nav-mobile');
-  if (burger && mobile) {
-    burger.addEventListener('click', () => mobile.classList.toggle('open'));
+  // Nav mobilmeny
+  function toggleMobileNav() {
+    const m = document.getElementById('nav-mobile');
+    const b = document.getElementById('navBurger');
+    if (!m || !b) return;
+    const open = m.classList.toggle('open');
+    b.classList.toggle('open', open);
+    b.setAttribute('aria-expanded', open);
   }
+  document.addEventListener('click', function(e) {
+    const m = document.getElementById('nav-mobile');
+    const b = document.getElementById('navBurger');
+    if (!m || !m.classList.contains('open')) return;
+    if (!m.contains(e.target) && !b.contains(e.target)) {
+      m.classList.remove('open'); b.classList.remove('open'); b.setAttribute('aria-expanded','false');
+    }
+  });
 
   // FAQ accordion
   document.querySelectorAll('.faq-q').forEach(btn => {

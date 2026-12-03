@@ -447,7 +447,7 @@
       <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
       <li><a href="/artikler/">Artikler</a></li>
     </ul>
-    <button class="nav-burger" id="nav-burger" aria-label="Åpne meny">
+    <button class="nav-burger" id="navBurger" aria-label="Åpne meny" aria-expanded="false" onclick="toggleMobileNav()">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -1034,15 +1034,23 @@ document.querySelectorAll('.faq-q').forEach(btn => {
   });
 });
 
-// Hamburger
-const burger = document.getElementById('nav-burger');
-const mob = document.getElementById('nav-mobile');
-if (burger && mob) {
-  burger.addEventListener('click', () => {
-    burger.classList.toggle('open');
-    mob.classList.toggle('open');
-  });
+// Nav mobilmeny
+function toggleMobileNav() {
+  const m = document.getElementById('nav-mobile');
+  const b = document.getElementById('navBurger');
+  if (!m || !b) return;
+  const open = m.classList.toggle('open');
+  b.classList.toggle('open', open);
+  b.setAttribute('aria-expanded', open);
 }
+document.addEventListener('click', function(e) {
+  const m = document.getElementById('nav-mobile');
+  const b = document.getElementById('navBurger');
+  if (!m || !m.classList.contains('open')) return;
+  if (!m.contains(e.target) && !b.contains(e.target)) {
+    m.classList.remove('open'); b.classList.remove('open'); b.setAttribute('aria-expanded','false');
+  }
+});
 
 // Kalkulator
 function calcLege() {
