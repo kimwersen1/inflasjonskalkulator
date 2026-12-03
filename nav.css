@@ -311,14 +311,35 @@ nav > ul.nav-links {
 }
 
 /* =====================
-   Site footer
+   Site footer – gjelder både .site-footer og enkel <footer>
    ===================== */
+footer,
+.site-footer {
+  background: #0d3d22 !important;
+  color: rgba(255,255,255,0.65) !important;
+  padding: 2rem 1.5rem !important;
+  margin-top: 4rem !important;
+  font-size: 0.85rem !important;
+  text-align: center !important;
+}
+
+footer p,
+footer a {
+  color: rgba(255,255,255,0.65) !important;
+  line-height: 1.8 !important;
+}
+
+footer a:hover {
+  color: #fff !important;
+}
+
 .site-footer {
   background: #0d3d22 !important;
   color: rgba(255,255,255,0.65) !important;
   padding: 3rem 1.5rem 2rem !important;
   margin-top: 4rem !important;
   font-size: 0.85rem !important;
+  text-align: left !important;
 }
 
 .site-footer .footer-inner {
