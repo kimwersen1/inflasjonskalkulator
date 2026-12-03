@@ -164,6 +164,10 @@ footer a{color:rgba(255,255,255,0.6);text-decoration:none}
       <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
       <li><a href="/artikler/">Artikler</a></li>
     </ul>
+    <button class="nav-search-btn" onclick="openSearch()" aria-label="Søk">
+      <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <span class="nav-search-label">Søk</span>
+    </button>
     <button class="nav-burger" id="navBurger" aria-label="Meny" onclick="toggleMobileNav()">
       <span></span><span></span><span></span>
     </button>
@@ -457,6 +461,61 @@ footer a{color:rgba(255,255,255,0.6);text-decoration:none}
 </footer>
 
 <script>
+const NAV_PAGES=[
+  {icon:'📊',name:'Inflasjonskalkulator',url:'/',type:'Kalkulator'},
+  {icon:'💰',name:'Lønnskalkulator',url:'/kalkulatorer/lonnskalkulator',type:'Kalkulator'},
+  {icon:'📈',name:'Reallønn kalkulator',url:'/kalkulatorer/reallonnskalkulator',type:'Kalkulator'},
+  {icon:'🏠',name:'Boligpris kalkulator',url:'/kalkulatorer/boligpriskalkulator',type:'Kalkulator'},
+  {icon:'🏦',name:'Pensjonskalkulator',url:'/kalkulatorer/pensjonskalkulator',type:'Kalkulator'},
+  {icon:'💼',name:'Skattekalkulator',url:'/kalkulatorer/skattekalkulator',type:'Kalkulator'},
+  {icon:'📉',name:'Kjøpekraft kalkulator',url:'/kalkulatorer/kjopekraft',type:'Kalkulator'},
+  {icon:'🔢',name:'Alle kalkulatorer',url:'/kalkulatorer',type:'Kalkulator'},
+  {icon:'🩺',name:'Lege lønn 2025',url:'/artikler/lege-lonn',type:'Artikkel'},
+  {icon:'🧠',name:'Psykolog lønn 2025',url:'/artikler/psykolog-lonn',type:'Artikkel'},
+  {icon:'⚖️',name:'Advokat lønn 2025',url:'/artikler/advokat-lonn',type:'Artikkel'},
+  {icon:'📚',name:'Lærer lønn 2025',url:'/artikler/laerer-lonn',type:'Artikkel'},
+  {icon:'👮',name:'Politibetjent lønn 2025',url:'/artikler/politibetjent-lonn',type:'Artikkel'},
+  {icon:'🏥',name:'Sykepleier lønn 2025',url:'/artikler/sykepleier-lonn',type:'Artikkel'},
+  {icon:'⚙️',name:'Ingeniør lønn 2026',url:'/artikler/ingenior-lonn',type:'Artikkel'},
+  {icon:'📰',name:'Alle artikler',url:'/artikler',type:'Artikkel'}
+];
+let navSelIdx=-1;
+function openSearch(){
+  document.getElementById('searchOverlay').classList.add('open');
+  document.getElementById('searchInput').focus();
+  doSearch('');navSelIdx=-1;
+}
+function closeSearch(){
+  document.getElementById('searchOverlay').classList.remove('open');
+  document.getElementById('searchInput').value='';
+  document.getElementById('searchResults').innerHTML='';navSelIdx=-1;
+}
+function closeSearchOnBg(e){if(e.target===document.getElementById('searchOverlay'))closeSearch();}
+function doSearch(q){
+  const r=document.getElementById('searchResults');
+  const t=q.toLowerCase().trim();
+  const hits=t?NAV_PAGES.filter(p=>p.name.toLowerCase().includes(t)||p.type.toLowerCase().includes(t)):NAV_PAGES;
+  if(!hits.length){r.innerHTML='<div class="nav-search-empty">Ingen treff for «'+q+'»</div>';return;}
+  const kalk=hits.filter(p=>p.type==='Kalkulator');
+  const art=hits.filter(p=>p.type==='Artikkel');
+  let html='';
+  if(kalk.length)html+='<div class="nav-search-section">Kalkulatorer</div>'+kalk.map(p=>`<a href="${p.url}" class="nav-search-item"><span class="nav-search-icon">${p.icon}</span><span class="nav-search-name">${p.name}</span></a>`).join('');
+  if(art.length)html+='<div class="nav-search-section">Artikler</div>'+art.map(p=>`<a href="${p.url}" class="nav-search-item"><span class="nav-search-icon">${p.icon}</span><span class="nav-search-name">${p.name}</span></a>`).join('');
+  r.innerHTML=html;navSelIdx=-1;
+}
+function searchKey(e){
+  const items=document.querySelectorAll('.nav-search-item');
+  if(!items.length)return;
+  if(e.key==='ArrowDown'){e.preventDefault();navSelIdx=Math.min(navSelIdx+1,items.length-1);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));}
+  else if(e.key==='ArrowUp'){e.preventDefault();navSelIdx=Math.max(navSelIdx-1,0);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));}
+  else if(e.key==='Enter'&&navSelIdx>=0){items[navSelIdx].click();}
+  else if(e.key==='Escape'){closeSearch();}
+}
+document.addEventListener('keydown',function(e){
+  if(e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA'){e.preventDefault();openSearch();}
+  if(e.key==='Escape')closeSearch();
+});
+
 document.querySelectorAll('.faq-q').forEach(q=>{
   q.addEventListener('click',()=>{
     const item=q.closest('.faq-item');
