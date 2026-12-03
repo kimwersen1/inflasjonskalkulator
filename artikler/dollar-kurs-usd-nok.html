@@ -179,6 +179,11 @@
       <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
       <li><a href="/artikler/">Artikler</a></li>
     </ul>
+    <button class="nav-search-btn" onclick="openSearch()" aria-label="Søk">
+      <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <span class="nav-search-label">Søk</span>
+    </button>
+
     <button class="nav-burger" id="navBurger" aria-label="Meny" onclick="toggleMobileNav()">
       <span></span><span></span><span></span>
     </button>
@@ -509,5 +514,69 @@ function regnUSD(){
 document.addEventListener('keydown', function(e){if(e.key==='Enter'){regnUSD();}});
 </script>
 
+<script>
+// Nav søkefunksjon
+const NAV_PAGES=[
+  {icon:'📊',name:'Inflasjonskalkulator',url:'/',type:'Kalkulator'},
+  {icon:'💰',name:'Lønnskalkulator',url:'/kalkulatorer/lonnskalkulator',type:'Kalkulator'},
+  {icon:'📈',name:'Reallønn kalkulator',url:'/kalkulatorer/reallonnskalkulator',type:'Kalkulator'},
+  {icon:'🏠',name:'Boligpris kalkulator',url:'/kalkulatorer/boligpriskalkulator',type:'Kalkulator'},
+  {icon:'🏦',name:'Pensjonskalkulator',url:'/kalkulatorer/pensjonskalkulator',type:'Kalkulator'},
+  {icon:'💼',name:'Skattekalkulator',url:'/kalkulatorer/skattekalkulator',type:'Kalkulator'},
+  {icon:'📉',name:'Kjøpekraft kalkulator',url:'/kalkulatorer/kjopekraft',type:'Kalkulator'},
+  {icon:'🔢',name:'Alle kalkulatorer',url:'/kalkulatorer',type:'Kalkulator'},
+  {icon:'🩺',name:'Lege lønn 2025',url:'/artikler/lege-lonn',type:'Artikkel'},
+  {icon:'🧠',name:'Psykolog lønn 2025',url:'/artikler/psykolog-lonn',type:'Artikkel'},
+  {icon:'⚖️',name:'Advokat lønn 2025',url:'/artikler/advokat-lonn',type:'Artikkel'},
+  {icon:'📚',name:'Lærer lønn 2025',url:'/artikler/laerer-lonn',type:'Artikkel'},
+  {icon:'👮',name:'Politibetjent lønn 2025',url:'/artikler/politibetjent-lonn',type:'Artikkel'},
+  {icon:'🏥',name:'Sykepleier lønn 2025',url:'/artikler/sykepleier-lonn',type:'Artikkel'},
+  {icon:'⚙️',name:'Ingeniør lønn 2026',url:'/artikler/ingenior-lonn',type:'Artikkel'},
+  {icon:'💻',name:'IT-lønn 2025',url:'/artikler/it-lonn',type:'Artikkel'},
+  {icon:'📋',name:'Revisor lønn 2025',url:'/artikler/revisor-lonn',type:'Artikkel'},
+  {icon:'📊',name:'Økonom lønn 2025',url:'/artikler/okonom-lonn',type:'Artikkel'},
+  {icon:'📰',name:'Alle artikler',url:'/artikler',type:'Artikkel'}
+];
+let navSelIdx=-1;
+function toggleMobileNav(){
+  const m=document.getElementById('nav-mobile');
+  const b=document.getElementById('navBurger');
+  if(!m||!b)return;
+  const open=m.classList.toggle('open');
+  b.classList.toggle('open',open);
+  b.setAttribute('aria-expanded',open);
+}
+document.addEventListener('click',function(e){
+  const m=document.getElementById('nav-mobile');
+  const b=document.getElementById('navBurger');
+  if(!m||!m.classList.contains('open'))return;
+  if(!m.contains(e.target)&&!b.contains(e.target)){
+    m.classList.remove('open');b.classList.remove('open');b.setAttribute('aria-expanded','false');
+  }
+});
+function openSearch(){document.getElementById('searchOverlay').classList.add('open');setTimeout(()=>document.getElementById('searchInput').focus(),50);doSearch('');}
+function closeSearch(){document.getElementById('searchOverlay').classList.remove('open');document.getElementById('searchInput').value='';navSelIdx=-1;}
+function closeSearchOnBg(e){if(e.target===document.getElementById('searchOverlay'))closeSearch();}
+function doSearch(q){
+  const r=document.getElementById('searchResults');if(!r)return;navSelIdx=-1;
+  if(!q.trim()){r.innerHTML='<div class="nav-search-section">Populære</div>'+NAV_PAGES.slice(0,8).map(navRender).join('');return;}
+  const low=q.toLowerCase();const hits=NAV_PAGES.filter(p=>p.name.toLowerCase().includes(low));
+  if(!hits.length){r.innerHTML='<div class="nav-search-empty">Ingen treff for «'+q+'»</div>';return;}
+  const calcs=hits.filter(p=>p.type==='Kalkulator');const arts=hits.filter(p=>p.type==='Artikkel');
+  let html='';
+  if(calcs.length)html+='<div class="nav-search-section">Kalkulatorer</div>'+calcs.map(navRender).join('');
+  if(arts.length)html+='<div class="nav-search-section">Artikler</div>'+arts.map(navRender).join('');
+  r.innerHTML=html;
+}
+function navRender(p){return`<a href="${p.url}" class="nav-search-item"><span class="nav-search-item-icon">${p.icon}</span><span class="nav-search-item-label">${p.name}</span><span class="nav-search-item-type">${p.type}</span></a>`;}
+function searchKey(e){
+  const items=document.querySelectorAll('.nav-search-item');
+  if(e.key==='ArrowDown'){navSelIdx=Math.min(navSelIdx+1,items.length-1);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));e.preventDefault();}
+  if(e.key==='ArrowUp'){navSelIdx=Math.max(navSelIdx-1,0);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));e.preventDefault();}
+  if(e.key==='Enter'&&navSelIdx>=0)items[navSelIdx].click();
+  if(e.key==='Escape')closeSearch();
+}
+document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA'){e.preventDefault();openSearch();}if(e.key==='Escape')closeSearch();});
+</script>
 </body>
 </html>
