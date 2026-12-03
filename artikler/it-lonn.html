@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT-lønn 2025 – hva tjener utviklere og IT-ansatte i Norge?</title>
+  <meta name="description" content="Hva tjener en IT-utvikler i Norge? Frontend 720 000 kr, backend 760 000 kr, fullstack 780 000 kr, tech lead 950 000+ kr. Full lønnsguide med kalkulator for IT-bransjen.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/it-lonn">
+  <link rel="stylesheet" href="/nav.css">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="IT-lønn 2025 – hva tjener utviklere og IT-ansatte i Norge?">
+  <meta property="og:description" content="Komplett oversikt over IT-lønn i Norge – fra junior utvikler til tech lead og CTO, med tabeller og interaktiv kalkulator.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://inflasjonskalkulator.no/artikler/it-lonn">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- LD+JSON: Article -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "IT-lønn 2025 – hva tjener utviklere og IT-ansatte i Norge?",
+    "description": "Komplett lønnsguide for IT-bransjen i Norge. Oversikt over lønn for frontend, backend, fullstack, data scientist og tech lead.",
+    "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+    "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+    "datePublished": "2025-01-20",
+    "dateModified": "2025-10-01",
+    "mainEntityOfPage": "https://inflasjonskalkulator.no/artikler/it-lonn"
+  }
+  </script>
+
+  <!-- LD+JSON: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Hva tjener en junior IT-utvikler i Norge?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En junior IT-utvikler (0–2 år erfaring) tjener typisk mellom 580 000 og 680 000 kr per år i 2025. I konsulentselskaper og startups kan lønnen være høyere, mens det offentlige og NGO-er ofte betaler noe lavere."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hva tjener en senior utvikler i Norge?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En senior utvikler (5+ år erfaring) tjener typisk 850 000–1 100 000 kr per år. Tech leads og seniorarkitekter i finanssektoren og store konsulentselskaper kan komme opp i 1,2–1,5 mill."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Tjener IT-konsulenter mer enn ansatte?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ja. IT-konsulenter fakturerer typisk 1 100–2 000 kr per time og kan ha en effektiv årslønn på 1,2–2,2 mill. kr, avhengig av beleggsgrad og selskapets overhead. Til gjengjeld mangler de fast ansettelse og forutsigbarhet."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hva tjener en data scientist i Norge?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En data scientist tjener typisk 750 000–950 000 kr per år. ML-ingeniører og AI-spesialister er blant de best betalte i IT-bransjen, særlig i finans og store tech-selskaper."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er lønnen for en CTO i Norge?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En CTO (teknisk direktør) tjener typisk 1 100 000–1 800 000 kr per år, pluss eventuell bonus og aksjer. I startups kan lønnen være lavere mot eierandel. I store selskaper kan pakken overstige 2 mill."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hvilke programmeringsspråk gir høyest lønn i Norge?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "I 2025 er Rust, Go, Scala og Python (AI/ML) blant de best betalte språkene. Utviklere med spesialkompetanse i Kubernetes, AWS/Azure og distribuerte systemer tjener typisk 10–20 % mer enn gjennomsnittet."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'DM Sans', sans-serif; background: #f8fafc; color: #1e293b; line-height: 1.7; }
+
+    .breadcrumb { max-width: 860px; margin: 0 auto; padding: 14px 20px 0; font-size: 0.82rem; color: #64748b; }
+    .breadcrumb a { color: #0f8f5f; text-decoration: none; }
+    .breadcrumb a:hover { text-decoration: underline; }
+
+    .hero {
+      background: linear-gradient(135deg, #0a0a1a 0%, #0f172a 55%, #1e3a8a 100%);
+      color: #fff; text-align: center; padding: 64px 20px 56px;
+    }
+    .hero-badge { display: inline-block; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); border-radius: 20px; padding: 4px 14px; font-size: 0.78rem; letter-spacing: .05em; margin-bottom: 18px; }
+    .hero h1 { font-family: 'Syne', sans-serif; font-size: clamp(1.6rem, 4vw, 2.6rem); font-weight: 800; max-width: 740px; margin: 0 auto 16px; line-height: 1.2; }
+    .hero-lead { font-size: 1.08rem; color: rgba(255,255,255,0.85); max-width: 620px; margin: 0 auto 32px; }
+    .hero-stats { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .stat-pill { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); border-radius: 24px; padding: 10px 20px; font-size: 0.9rem; }
+    .stat-pill strong { display: block; font-size: 1.15rem; color: #93c5fd; }
+
+    .hero-img { max-width: 860px; margin: -24px auto 0; padding: 0 20px; }
+    .hero-img img { width: 100%; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.18); display: block; }
+    .hero-img figcaption { font-size: 0.75rem; color: #94a3b8; text-align: center; margin-top: 6px; }
+
+    .container { max-width: 860px; margin: 0 auto; padding: 40px 20px 60px; }
+
+    .intro-box { background: #fff; border-radius: 12px; border-left: 4px solid #1e3a8a; padding: 24px 28px; margin-bottom: 36px; box-shadow: 0 1px 6px rgba(0,0,0,0.06); }
+    .intro-box p { margin-bottom: 10px; }
+    .intro-box p:last-child { margin-bottom: 0; }
+
+    h2 { font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 700; color: #1e3a8a; margin: 40px 0 14px; }
+    h3 { font-family: 'Syne', sans-serif; font-size: 1.1rem; font-weight: 700; color: #1d4ed8; margin: 28px 0 10px; }
+    p { margin-bottom: 16px; }
+
+    .table-wrap { overflow-x: auto; margin: 20px 0 32px; border-radius: 10px; box-shadow: 0 1px 6px rgba(0,0,0,0.07); }
+    table { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.93rem; }
+    thead th { background: #1e3a8a; color: #fff; padding: 11px 14px; text-align: left; font-weight: 600; }
+    tbody tr:nth-child(even) { background: #eff6ff; }
+    tbody td { padding: 10px 14px; border-bottom: 1px solid #e2e8f0; }
+    tbody tr:last-child td { border-bottom: none; }
+    .highlight { background: #dbeafe !important; font-weight: 600; }
+
+    .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap: 16px; margin: 20px 0 32px; }
+    .info-card { background: #fff; border-radius: 10px; padding: 20px; border-top: 3px solid #1d4ed8; box-shadow: 0 1px 6px rgba(0,0,0,0.06); text-align: center; }
+    .info-card .ic-val { font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800; color: #1d4ed8; }
+    .info-card .ic-label { font-size: 0.82rem; color: #64748b; margin-top: 4px; }
+
+    .calc-box { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); border-radius: 16px; padding: 32px; margin: 36px 0; color: #fff; }
+    .calc-box h2 { color: #fff; margin-top: 0; }
+    .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap: 16px; margin: 20px 0; }
+    .calc-group label { display: block; font-size: 0.82rem; margin-bottom: 6px; color: rgba(255,255,255,0.8); }
+    .calc-group select { width: 100%; padding: 10px 12px; border-radius: 8px; border: none; font-size: 0.95rem; background: rgba(255,255,255,0.15); color: #fff; cursor: pointer; }
+    .calc-group select option { background: #1e3a8a; color: #fff; }
+    .calc-btn { background: #fff; color: #1e3a8a; border: none; border-radius: 10px; padding: 12px 28px; font-size: 1rem; font-weight: 600; cursor: pointer; transition: transform .15s; margin-top: 8px; }
+    .calc-btn:hover { transform: scale(1.03); }
+    .calc-result { background: rgba(255,255,255,0.12); border-radius: 12px; padding: 24px; margin-top: 20px; display: none; }
+    .calc-result.show { display: block; }
+    .res-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.15); font-size: 0.95rem; }
+    .res-row:last-child { border-bottom: none; }
+    .res-val { font-weight: 700; font-size: 1.1rem; color: #93c5fd; }
+
+    .faq-wrap { margin: 24px 0; }
+    .faq-item { background: #fff; border-radius: 10px; margin-bottom: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); overflow: hidden; }
+    .faq-q { padding: 16px 20px; cursor: pointer; font-weight: 600; display: flex; justify-content: space-between; align-items: center; color: #1e3a8a; }
+    .faq-q::after { content: '+'; font-size: 1.3rem; transition: transform .2s; }
+    .faq-q.open::after { transform: rotate(45deg); }
+    .faq-a { padding: 0 20px; max-height: 0; overflow: hidden; transition: max-height .3s ease, padding .2s; color: #475569; font-size: 0.95rem; }
+    .faq-a.open { max-height: 300px; padding: 0 20px 16px; }
+
+    .related-links { background: #eff6ff; border-radius: 10px; padding: 20px 24px; margin: 32px 0; }
+    .related-links h3 { margin-top: 0; color: #1e3a8a; }
+    .related-links ul { list-style: none; }
+    .related-links li { padding: 4px 0; }
+    .related-links a { color: #1d4ed8; text-decoration: none; font-weight: 500; }
+    .related-links a:hover { text-decoration: underline; }
+
+    .cta-box { background: #1e3a8a; color: #fff; border-radius: 14px; padding: 28px 32px; text-align: center; margin: 36px 0; }
+    .cta-box h3 { color: #93c5fd; font-family: 'Syne', sans-serif; font-size: 1.3rem; margin-bottom: 10px; }
+    .cta-box p { color: rgba(255,255,255,0.85); margin-bottom: 18px; }
+    .cta-btn { display: inline-block; background: #fff; color: #1e3a8a; border-radius: 8px; padding: 12px 28px; font-weight: 700; text-decoration: none; transition: transform .15s; }
+    .cta-btn:hover { transform: scale(1.03); }
+
+    footer { background: #0a0a1a; color: rgba(255,255,255,0.7); text-align: center; padding: 24px 20px; font-size: 0.85rem; }
+    footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">💰 Inflasjonskalkulator</a>
+    <ul class="nav-links">
+      <li><a href="/">Hjem</a></li>
+      <li><a href="/kalkulatorer">Kalkulatorer</a></li>
+      <li><a href="/artikler">Artikler</a></li>
+    </ul>
+    <button class="nav-search-btn" onclick="openSearch()" aria-label="Søk">
+      <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <span class="nav-search-label">Søk</span>
+    </button>
+    <button class="nav-burger" id="navBurger" aria-label="Åpne meny" aria-expanded="false" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
+  <div class="nav-search-box">
+    <div class="nav-search-input-wrap">
+      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input class="nav-search-input" id="searchInput" placeholder="Søk etter kalkulator eller artikkel..." autocomplete="off" oninput="doSearch(this.value)" onkeydown="searchKey(event)">
+      <button class="nav-search-close" onclick="closeSearch()">ESC</button>
+    </div>
+    <div class="nav-search-results" id="searchResults"></div>
+  </div>
+</div>
+<div class="nav-mobile" id="nav-mobile">
+  <div class="nav-section">Navigasjon</div>
+  <a href="/">🏠 Hjem</a>
+  <a href="/kalkulatorer">🔢 Kalkulatorer</a>
+  <a href="/artikler">📰 Artikler</a>
+  <a href="/artikler/it-lonn" class="nav-mobile-alle">💻 IT-lønn</a>
+</div>
+
+<script>
+function toggleMobileNav() {
+  const m = document.getElementById('nav-mobile');
+  const b = document.getElementById('navBurger');
+  if (!m || !b) return;
+  const open = m.classList.toggle('open');
+  b.classList.toggle('open', open);
+  b.setAttribute('aria-expanded', open);
+}
+document.addEventListener('click', function(e) {
+  const m = document.getElementById('nav-mobile');
+  const b = document.getElementById('navBurger');
+  if (!m || !m.classList.contains('open')) return;
+  if (!m.contains(e.target) && !b.contains(e.target)) {
+    m.classList.remove('open'); b.classList.remove('open'); b.setAttribute('aria-expanded','false');
+  }
+});
+</script>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+  <a href="/">Hjem</a> › <a href="/artikler">Artikler</a> › IT-lønn 2025
+</div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-badge">Lønn &amp; karriere · Oppdatert 2025</div>
+  <h1>IT-lønn 2025 – hva tjener utviklere og IT-ansatte i Norge?</h1>
+  <p class="hero-lead">Fra junior frontend til CTO og IT-konsulent – komplett lønnsguide for norsk IT-bransje med tabeller, teknologioversikt og interaktiv kalkulator.</p>
+  <div class="hero-stats">
+    <div class="stat-pill"><strong>~650 000 kr</strong> Junior utvikler (2 år)</div>
+    <div class="stat-pill"><strong>~790 000 kr</strong> Midlevel utvikler (5 år)</div>
+    <div class="stat-pill"><strong>~970 000 kr</strong> Senior utvikler (10 år)</div>
+    <div class="stat-pill"><strong>1,2–1,5 mill</strong> Tech lead / arkitekt</div>
+  </div>
+</header>
+
+<!-- HERO IMAGE -->
+<figure class="hero-img">
+  <img
+    src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1200&auto=format&fit=crop&q=80"
+    alt="IT-utvikler med kode på skjerm – lønnsguide for IT-bransjen 2025"
+    width="1200" height="500"
+    loading="eager"
+  >
+  <figcaption>Foto: Unsplash – Illustrasjon av utvikler i arbeid</figcaption>
+</figure>
+
+<!-- MAIN -->
+<div class="container">
+
+  <!-- INTRO -->
+  <div class="intro-box">
+    <p>IT-bransjen er blant de aller best betalte i Norge, og mangelen på dyktige utviklere gjør lønningene blant de høyeste i arbeidsmarkedet. I 2025 tjener en gjennomsnittlig midlevel-utvikler nær 790 000 kr – betraktelig mer enn landsgjennomsnittet for norske heltidsansatte.</p>
+    <p>Lønnen varierer mye etter erfaring, teknologivalg, bransje og ansettelsesform. IT-konsulenter kan tjene 50–100 % mer enn ansatte, men uten fast ansettelse. Fintech, olje/gass og store tech-selskaper betaler som regel mest.</p>
+  </div>
+
+  <!-- QUICK FACTS -->
+  <h2>Rask oversikt – IT-lønn 2025</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <div class="ic-val">650 000 kr</div>
+      <div class="ic-label">Junior utvikler (0–2 år)</div>
+    </div>
+    <div class="info-card">
+      <div class="ic-val">790 000 kr</div>
+      <div class="ic-label">Midlevel (3–6 år)</div>
+    </div>
+    <div class="info-card">
+      <div class="ic-val">970 000 kr</div>
+      <div class="ic-label">Senior (7–12 år)</div>
+    </div>
+    <div class="info-card">
+      <div class="ic-val">1 250 000 kr</div>
+      <div class="ic-label">Tech lead / arkitekt</div>
+    </div>
+    <div class="info-card">
+      <div class="ic-val">1 500 000+ kr</div>
+      <div class="ic-label">CTO / VP Engineering</div>
+    </div>
+    <div class="info-card">
+      <div class="ic-val">1 500 kr/t</div>
+      <div class="ic-label">IT-konsulent (timepris)</div>
+    </div>
+  </div>
+
+  <!-- TABELL 1: Roller -->
+  <h2>Lønn per rolle og erfaring (2025)</h2>
+  <p>Tabellen viser typisk årslønn for vanlige IT-roller i Norge, basert på data fra fagforeninger (Tekna, NITO), bransjerapporter og lønnsdatabaser.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Rolle</th>
+          <th>Junior (0–2 år)</th>
+          <th>Midlevel (3–6 år)</th>
+          <th>Senior (7+ år)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Frontend-utvikler</td>
+          <td>620 000 kr</td>
+          <td>760 000 kr</td>
+          <td>930 000 kr</td>
+        </tr>
+        <tr class="highlight">
+          <td>Backend-utvikler</td>
+          <td>640 000 kr</td>
+          <td>790 000 kr</td>
+          <td>960 000 kr</td>
+        </tr>
+        <tr>
+          <td>Fullstack-utvikler</td>
+          <td>650 000 kr</td>
+          <td>800 000 kr</td>
+          <td>975 000 kr</td>
+        </tr>
+        <tr>
+          <td>Mobilutvikler (iOS/Android)</td>
+          <td>640 000 kr</td>
+          <td>790 000 kr</td>
+          <td>960 000 kr</td>
+        </tr>
+        <tr class="highlight">
+          <td>Data scientist / ML-ingeniør</td>
+          <td>680 000 kr</td>
+          <td>840 000 kr</td>
+          <td>1 040 000 kr</td>
+        </tr>
+        <tr>
+          <td>DevOps / Cloud-ingeniør</td>
+          <td>660 000 kr</td>
+          <td>810 000 kr</td>
+          <td>990 000 kr</td>
+        </tr>
+        <tr>
+          <td>Sikkerhetsingeniør / penetrasjonstester</td>
+          <td>680 000 kr</td>
+          <td>850 000 kr</td>
+          <td>1 060 000 kr</td>
+        </tr>
+        <tr>
+          <td>IT-arkitekt / løsningsarkitekt</td>
+          <td>–</td>
+          <td>950 000 kr</td>
+          <td>1 200 000 kr</td>
+        </tr>
+        <tr class="highlight">
+          <td>Tech lead / engineering manager</td>
+          <td>–</td>
+          <td>1 050 000 kr</td>
+          <td>1 300 000 kr</td>
+        </tr>
+        <tr>
+          <td>CTO / VP Engineering</td>
+          <td>–</td>
+          <td>–</td>
+          <td>1 400 000–1 800 000 kr</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- TABELL 2: Teknologier -->
+  <h2>Lønn per programmeringsspråk og teknologi</h2>
+  <p>Valg av teknologi har stor innvirkning på lønnen. Her er typisk årslønn for seniorutviklere med spesialkompetanse i 2025:</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Teknologi / språk</th>
+          <th>Årslønn senior</th>
+          <th>Etterspørsel</th>
+          <th>Trend</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="highlight">
+          <td>Python (AI/ML/Data)</td>
+          <td>950 000–1 100 000 kr</td>
+          <td>Svært høy</td>
+          <td>📈 Vekst</td>
+        </tr>
+        <tr>
+          <td>Rust</td>
+          <td>960 000–1 100 000 kr</td>
+          <td>Høy</td>
+          <td>📈 Vekst</td>
+        </tr>
+        <tr>
+          <td>Go (Golang)</td>
+          <td>940 000–1 070 000 kr</td>
+          <td>Høy</td>
+          <td>📈 Vekst</td>
+        </tr>
+        <tr>
+          <td>Kotlin / Java (backend)</td>
+          <td>900 000–1 040 000 kr</td>
+          <td>Høy</td>
+          <td>➡️ Stabil</td>
+        </tr>
+        <tr class="highlight">
+          <td>TypeScript / Node.js</td>
+          <td>880 000–1 020 000 kr</td>
+          <td>Svært høy</td>
+          <td>📈 Vekst</td>
+        </tr>
+        <tr>
+          <td>React / Vue / Angular</td>
+          <td>860 000–990 000 kr</td>
+          <td>Svært høy</td>
+          <td>➡️ Stabil</td>
+        </tr>
+        <tr>
+          <td>C# / .NET</td>
+          <td>870 000–990 000 kr</td>
+          <td>Høy</td>
+          <td>➡️ Stabil</td>
+        </tr>
+        <tr>
+          <td>PHP / Laravel</td>
+          <td>780 000–890 000 kr</td>
+          <td>Middels</td>
+          <td>📉 Synkende</td>
+        </tr>
+        <tr>
+          <td>Scala</td>
+          <td>950 000–1 080 000 kr</td>
+          <td>Middels</td>
+          <td>➡️ Stabil</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- TABELL 3: Bransje -->
+  <h2>IT-lønn per bransje</h2>
+  <p>Hvilken bransje du jobber i er kanskje den enkeltfaktoren som påvirker lønn mest. Her er snittlønn for senior utvikler (5–8 år):</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Bransje</th>
+          <th>Årslønn (senior)</th>
+          <th>Bonus / aksjer</th>
+          <th>Fleksibilitet</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="highlight">
+          <td>Fintech / bank / forsikring</td>
+          <td>960 000–1 200 000 kr</td>
+          <td>Ja (10–30 %)</td>
+          <td>Middels</td>
+        </tr>
+        <tr>
+          <td>Olje, gass og energi</td>
+          <td>940 000–1 150 000 kr</td>
+          <td>Ja (5–20 %)</td>
+          <td>Lav</td>
+        </tr>
+        <tr>
+          <td>IT-konsulentselskaper (Capgemini, Accenture, etc.)</td>
+          <td>900 000–1 100 000 kr</td>
+          <td>Ja (5–15 %)</td>
+          <td>Varierende</td>
+        </tr>
+        <tr>
+          <td>Produkt-/SaaS-selskaper</td>
+          <td>850 000–1 050 000 kr</td>
+          <td>Aksjer + bonus</td>
+          <td>Høy</td>
+        </tr>
+        <tr>
+          <td>Startup</td>
+          <td>700 000–950 000 kr</td>
+          <td>Aksjer</td>
+          <td>Svært høy</td>
+        </tr>
+        <tr>
+          <td>Offentlig sektor</td>
+          <td>720 000–880 000 kr</td>
+          <td>Nei</td>
+          <td>Høy</td>
+        </tr>
+        <tr>
+          <td>Handel/e-handel</td>
+          <td>800 000–950 000 kr</td>
+          <td>Varierende</td>
+          <td>Høy</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- TABELL 4: Konsulent vs ansatt -->
+  <h2>IT-konsulent vs. fast ansatt – lønnssammenligning</h2>
+  <p>Mange IT-profesjonelle velger selvstendig næringsdrivende/konsulentmodellen for høyere inntekt. Her er typiske tall:</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Modell</th>
+          <th>Timepris / årslønn</th>
+          <th>Effektiv årslønn</th>
+          <th>Fordeler</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Fast ansatt (junior)</td>
+          <td>620 000–680 000 kr</td>
+          <td>620 000–680 000 kr</td>
+          <td>Forutsigbarhet, pensjon</td>
+        </tr>
+        <tr class="highlight">
+          <td>Fast ansatt (senior)</td>
+          <td>900 000–1 000 000 kr</td>
+          <td>900 000–1 000 000 kr</td>
+          <td>Pensjon, ferie, trygghet</td>
+        </tr>
+        <tr>
+          <td>Innleid konsulent (via byrå)</td>
+          <td>1 100–1 500 kr/t</td>
+          <td>1 100 000–1 450 000 kr</td>
+          <td>Variasjon, høy inntekt</td>
+        </tr>
+        <tr class="highlight">
+          <td>Selvstendig næringsdrivende</td>
+          <td>1 300–2 000 kr/t</td>
+          <td>1 300 000–2 000 000 kr</td>
+          <td>Full frihet, skatteoptimering</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p><em>*Effektiv årslønn for konsulenter er basert på 85 % beleggsgrad (1 450 faktureringsdager per år).</em></p>
+
+  <!-- TABELL 5: Geografi -->
+  <h2>IT-lønn per by og region</h2>
+  <p>Oslo er klart den best betalte regionen for IT-profesjonelle, men Bergen, Trondheim og Stavanger følger etter:</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>By / region</th>
+          <th>Senior utvikler</th>
+          <th>Midlevel</th>
+          <th>Merknad</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="highlight">
+          <td>Oslo / Akershus</td>
+          <td>960 000–1 100 000 kr</td>
+          <td>810 000–900 000 kr</td>
+          <td>Flest jobber, høyest lønn</td>
+        </tr>
+        <tr>
+          <td>Bergen</td>
+          <td>890 000–990 000 kr</td>
+          <td>750 000–840 000 kr</td>
+          <td>Sterkt maritime og energi-IT</td>
+        </tr>
+        <tr>
+          <td>Trondheim</td>
+          <td>870 000–970 000 kr</td>
+          <td>730 000–820 000 kr</td>
+          <td>NTNU-klynge, gaming, tech</td>
+        </tr>
+        <tr>
+          <td>Stavanger / Rogaland</td>
+          <td>880 000–980 000 kr</td>
+          <td>740 000–830 000 kr</td>
+          <td>Olje/gass IT, energiovergang</td>
+        </tr>
+        <tr>
+          <td>Kristiansand / Sørlandet</td>
+          <td>830 000–920 000 kr</td>
+          <td>700 000–790 000 kr</td>
+          <td>Voksende tech-miljø</td>
+        </tr>
+        <tr>
+          <td>Resten av landet</td>
+          <td>780 000–900 000 kr</td>
+          <td>660 000–760 000 kr</td>
+          <td>Remote/hybrid mulig</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- TABELL 6: Lønnsutvikling -->
+  <h2>Lønnsutvikling for IT-bransjen 2019–2025</h2>
+  <p>IT-lønnene har steget vesentlig raskere enn de fleste andre bransjer de siste seks årene, drevet av mangel på kompetanse og økt digitalisering.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>År</th>
+          <th>Junior</th>
+          <th>Senior</th>
+          <th>Lønnsøkning (senior)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>2019</td>
+          <td>490 000 kr</td>
+          <td>720 000 kr</td>
+          <td>–</td>
+        </tr>
+        <tr>
+          <td>2020</td>
+          <td>515 000 kr</td>
+          <td>760 000 kr</td>
+          <td>+5,6 %</td>
+        </tr>
+        <tr>
+          <td>2021</td>
+          <td>545 000 kr</td>
+          <td>810 000 kr</td>
+          <td>+6,6 %</td>
+        </tr>
+        <tr>
+          <td>2022</td>
+          <td>580 000 kr</td>
+          <td>860 000 kr</td>
+          <td>+6,2 %</td>
+        </tr>
+        <tr>
+          <td>2023</td>
+          <td>610 000 kr</td>
+          <td>900 000 kr</td>
+          <td>+4,7 %</td>
+        </tr>
+        <tr>
+          <td>2024</td>
+          <td>635 000 kr</td>
+          <td>940 000 kr</td>
+          <td>+4,4 %</td>
+        </tr>
+        <tr class="highlight">
+          <td>2025</td>
+          <td>650 000 kr</td>
+          <td>975 000 kr</td>
+          <td>+3,7 %</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CALCULATOR -->
+  <div class="calc-box">
+    <h2>💻 IT-lønnskalkulator 2025</h2>
+    <p style="color:rgba(255,255,255,0.8); margin-bottom:16px;">Velg rolle, erfaring, bransje og ansettelsesform for å estimere din IT-lønn.</p>
+    <div class="calc-grid">
+      <div class="calc-group">
+        <label>Rolle</label>
+        <select id="it-role">
+          <option value="640000">Frontend-utvikler</option>
+          <option value="650000" selected>Fullstack-utvikler</option>
+          <option value="650000">Backend-utvikler</option>
+          <option value="690000">Data scientist / ML</option>
+          <option value="670000">DevOps / Cloud</option>
+          <option value="690000">Sikkerhetsingeniør</option>
+          <option value="800000">Arkitekt / Tech lead</option>
+        </select>
+      </div>
+      <div class="calc-group">
+        <label>Erfaring</label>
+        <select id="it-exp">
+          <option value="1.00">Junior (0–2 år)</option>
+          <option value="1.22" selected>Midlevel (3–6 år)</option>
+          <option value="1.50">Senior (7–12 år)</option>
+          <option value="1.80">Principal / Staff</option>
+        </select>
+      </div>
+      <div class="calc-group">
+        <label>Bransje</label>
+        <select id="it-industry">
+          <option value="1.00">Gjennomsnitt</option>
+          <option value="1.18">Fintech / bank</option>
+          <option value="1.15">Olje / gass / energi</option>
+          <option value="1.10">Konsulentselskap</option>
+          <option value="1.05">SaaS / produkt</option>
+          <option value="0.90">Offentlig sektor</option>
+          <option value="0.95">Startup</option>
+        </select>
+      </div>
+      <div class="calc-group">
+        <label>By</label>
+        <select id="it-city">
+          <option value="1.00">Gjennomsnitt Norge</option>
+          <option value="1.10">Oslo</option>
+          <option value="1.03">Bergen / Stavanger</option>
+          <option value="1.02">Trondheim</option>
+          <option value="0.93">Resten av landet</option>
+        </select>
+      </div>
+    </div>
+    <button class="calc-btn" onclick="calcIT()">Beregn lønn</button>
+    <div class="calc-result" id="it-result">
+      <div class="res-row"><span>Årslønn</span><span class="res-val" id="it-res-year">–</span></div>
+      <div class="res-row"><span>Månedslønn</span><span class="res-val" id="it-res-month">–</span></div>
+      <div class="res-row"><span>Timelønn (37,5t/uke)</span><span class="res-val" id="it-res-hour">–</span></div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <h2>Ofte stilte spørsmål om IT-lønn</h2>
+  <div class="faq-wrap">
+    <div class="faq-item">
+      <div class="faq-q">Hva tjener en junior IT-utvikler i Norge?</div>
+      <div class="faq-a">En junior IT-utvikler (0–2 år erfaring) tjener typisk mellom 580 000 og 680 000 kr per år i 2025. I konsulentselskaper og startups kan lønnen være høyere, mens det offentlige og NGO-er ofte betaler noe lavere.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Hva tjener en senior utvikler i Norge?</div>
+      <div class="faq-a">En senior utvikler (5+ år erfaring) tjener typisk 850 000–1 100 000 kr per år. Tech leads og seniorarkitekter i finanssektoren og store konsulentselskaper kan komme opp i 1,2–1,5 mill.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Tjener IT-konsulenter mer enn ansatte?</div>
+      <div class="faq-a">Ja. IT-konsulenter fakturerer typisk 1 100–2 000 kr per time og kan ha en effektiv årslønn på 1,2–2,2 mill. kr, avhengig av beleggsgrad og selskapets overhead. Til gjengjeld mangler de fast ansettelse og forutsigbarhet.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Hva tjener en data scientist i Norge?</div>
+      <div class="faq-a">En data scientist tjener typisk 750 000–950 000 kr per år. ML-ingeniører og AI-spesialister er blant de best betalte i IT-bransjen, særlig i finans og store tech-selskaper.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Hva er lønnen for en CTO i Norge?</div>
+      <div class="faq-a">En CTO (teknisk direktør) tjener typisk 1 100 000–1 800 000 kr per år, pluss eventuell bonus og aksjer. I startups kan lønnen være lavere mot eierandel. I store selskaper kan pakken overstige 2 mill.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Hvilke programmeringsspråk gir høyest lønn i Norge?</div>
+      <div class="faq-a">I 2025 er Rust, Go, Scala og Python (AI/ML) blant de best betalte språkene. Utviklere med spesialkompetanse i Kubernetes, AWS/Azure og distribuerte systemer tjener typisk 10–20 % mer enn gjennomsnittet.</div>
+    </div>
+  </div>
+
+  <!-- RELATED LINKS -->
+  <div class="related-links">
+    <h3>🔗 Relaterte guider og kalkulatorer</h3>
+    <ul>
+      <li><a href="/artikler/ingenior-lonn">Ingeniørlønn 2025 – gjennomsnitt, sektor og kalkulator</a></li>
+      <li><a href="/artikler/lege-lonn">Legelønn 2025 – hva tjener en lege i Norge?</a></li>
+      <li><a href="/artikler/advokat-lonn">Advokatlønn 2025 – hva tjener advokater?</a></li>
+      <li><a href="/artikler/sykepleier-lonn">Sykepleierlønn 2025 – komplett guide</a></li>
+      <li><a href="/kalkulatorer/lonnskalkulator">Lønnskalkulator – beregn netto lønn</a></li>
+      <li><a href="/kalkulatorer/skattekalkulator">Skattekalkulator 2025</a></li>
+      <li><a href="/">Inflasjonskalkulator – sjekk kjøpekraften din</a></li>
+    </ul>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-box">
+    <h3>Har lønnen holdt tritt med inflasjonen?</h3>
+    <p>Bruk inflasjonskalkulator.no til å se hva lønnen din er verdt i reelle termer sammenlignet med tidligere år.</p>
+    <a href="/" class="cta-btn">📊 Åpne inflasjonskalkulator</a>
+  </div>
+
+</div><!-- /container -->
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Inflasjonskalkulator.no &nbsp;|&nbsp; <a href="/om-oss">Om oss</a> &nbsp;|&nbsp; <a href="/personvern">Personvern</a></p>
+  <p style="margin-top:8px; font-size:0.8rem;">Lønnsdata er estimater basert på Tekna, NITO, SSB og bransjeundersøkelser. Tallene er veiledende og kan variere.</p>
+</footer>
+
+<script>
+function calcIT() {
+  const base = parseFloat(document.getElementById('it-role').value);
+  const exp = parseFloat(document.getElementById('it-exp').value);
+  const ind = parseFloat(document.getElementById('it-industry').value);
+  const city = parseFloat(document.getElementById('it-city').value);
+  const annual = Math.round((base * exp * ind * city) / 1000) * 1000;
+  const monthly = Math.round(annual / 12 / 100) * 100;
+  const hourly = Math.round(annual / 1687);
+  const fmt = n => n.toLocaleString('nb-NO') + ' kr';
+  document.getElementById('it-res-year').textContent = fmt(annual);
+  document.getElementById('it-res-month').textContent = fmt(monthly);
+  document.getElementById('it-res-hour').textContent = fmt(hourly);
+  document.getElementById('it-result').classList.add('show');
+}
+
+document.querySelectorAll('.faq-q').forEach(q => {
+  q.addEventListener('click', function() {
+    const a = this.nextElementSibling;
+    const open = a.classList.contains('open');
+    document.querySelectorAll('.faq-q').forEach(x => { x.classList.remove('open'); x.nextElementSibling.classList.remove('open'); });
+    if (!open) { this.classList.add('open'); a.classList.add('open'); }
+  });
+});
+
+const NAV_PAGES=[
+  {icon:'📊',name:'Inflasjonskalkulator',url:'/',type:'Kalkulator'},
+  {icon:'💰',name:'Lønnskalkulator',url:'/kalkulatorer/lonnskalkulator',type:'Kalkulator'},
+  {icon:'📈',name:'Reallønn kalkulator',url:'/kalkulatorer/reallonnskalkulator',type:'Kalkulator'},
+  {icon:'🏠',name:'Boligpris kalkulator',url:'/kalkulatorer/boligpriskalkulator',type:'Kalkulator'},
+  {icon:'🏦',name:'Pensjonskalkulator',url:'/kalkulatorer/pensjonskalkulator',type:'Kalkulator'},
+  {icon:'💼',name:'Skattekalkulator',url:'/kalkulatorer/skattekalkulator',type:'Kalkulator'},
+  {icon:'📉',name:'Kjøpekraft kalkulator',url:'/kalkulatorer/kjopekraft',type:'Kalkulator'},
+  {icon:'🔢',name:'Alle kalkulatorer',url:'/kalkulatorer',type:'Kalkulator'},
+  {icon:'🩺',name:'Lege lønn 2025',url:'/artikler/lege-lonn',type:'Artikkel'},
+  {icon:'🧠',name:'Psykolog lønn 2025',url:'/artikler/psykolog-lonn',type:'Artikkel'},
+  {icon:'⚖️',name:'Advokat lønn 2025',url:'/artikler/advokat-lonn',type:'Artikkel'},
+  {icon:'📚',name:'Lærer lønn 2025',url:'/artikler/laerer-lonn',type:'Artikkel'},
+  {icon:'👮',name:'Politibetjent lønn 2025',url:'/artikler/politibetjent-lonn',type:'Artikkel'},
+  {icon:'🏥',name:'Sykepleier lønn 2025',url:'/artikler/sykepleier-lonn',type:'Artikkel'},
+  {icon:'⚙️',name:'Ingeniør lønn 2026',url:'/artikler/ingenior-lonn',type:'Artikkel'},
+  {icon:'💻',name:'IT-lønn 2025',url:'/artikler/it-lonn',type:'Artikkel'},
+  {icon:'📰',name:'Alle artikler',url:'/artikler',type:'Artikkel'}
+];
+let navSelIdx=-1;
+function openSearch(){
+  document.getElementById('searchOverlay').classList.add('open');
+  document.getElementById('searchInput').focus();
+  doSearch('');navSelIdx=-1;
+}
+function closeSearch(){
+  document.getElementById('searchOverlay').classList.remove('open');
+  document.getElementById('searchInput').value='';
+  document.getElementById('searchResults').innerHTML='';navSelIdx=-1;
+}
+function closeSearchOnBg(e){if(e.target===document.getElementById('searchOverlay'))closeSearch();}
+function doSearch(q){
+  const r=document.getElementById('searchResults');
+  const t=q.toLowerCase().trim();
+  const hits=t?NAV_PAGES.filter(p=>p.name.toLowerCase().includes(t)||p.type.toLowerCase().includes(t)):NAV_PAGES;
+  if(!hits.length){r.innerHTML='<div class="nav-search-empty">Ingen treff for «'+q+'»</div>';return;}
+  const kalk=hits.filter(p=>p.type==='Kalkulator');
+  const art=hits.filter(p=>p.type==='Artikkel');
+  let html='';
+  if(kalk.length)html+='<div class="nav-search-section">Kalkulatorer</div>'+kalk.map(p=>`<a href="${p.url}" class="nav-search-item"><span class="nav-search-icon">${p.icon}</span><span class="nav-search-name">${p.name}</span></a>`).join('');
+  if(art.length)html+='<div class="nav-search-section">Artikler</div>'+art.map(p=>`<a href="${p.url}" class="nav-search-item"><span class="nav-search-icon">${p.icon}</span><span class="nav-search-name">${p.name}</span></a>`).join('');
+  r.innerHTML=html;navSelIdx=-1;
+}
+function searchKey(e){
+  const items=document.querySelectorAll('.nav-search-item');
+  if(!items.length)return;
+  if(e.key==='ArrowDown'){e.preventDefault();navSelIdx=Math.min(navSelIdx+1,items.length-1);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));}
+  else if(e.key==='ArrowUp'){e.preventDefault();navSelIdx=Math.max(navSelIdx-1,0);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));}
+  else if(e.key==='Enter'&&navSelIdx>=0){items[navSelIdx].click();}
+  else if(e.key==='Escape'){closeSearch();}
+}
+document.addEventListener('keydown',function(e){
+  if(e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA'){e.preventDefault();openSearch();}
+  if(e.key==='Escape')closeSearch();
+});
+</script>
+
+</body>
+</html>
