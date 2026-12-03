@@ -159,9 +159,30 @@
     footer{background:var(--primary-dark);color:rgba(255,255,255,.65);text-align:center;padding:1.5rem 1rem;font-size:.85rem}
     footer a{color:rgba(255,255,255,.75)}
     @media(max-width:600px){.hero{padding:2rem 1rem 2.5rem}.hero h1{font-size:1.6rem}.stat-row{grid-template-columns:1fr 1fr}.fritak-grid{grid-template-columns:1fr}}
-  </style>
+  
+nav{background:#1a1a2e;padding:0 1.5rem}
+.nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:54px}
+.nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;color:#fff;text-decoration:none}
+.nav-links{display:flex;gap:1.5rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.88rem;font-weight:500}
+.nav-links a:hover{color:#fff}
+footer{background:#1a1a2e;color:rgba(255,255,255,0.5);text-align:center;padding:2rem 1rem;font-size:0.82rem;margin-top:3rem}
+footer a{color:rgba(255,255,255,0.6);text-decoration:none}
+@media(max-width:600px){.nav-links{display:none}}
+</style>
 </head>
 <body>
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
+    <ul class="nav-links">
+      <li><a href="/">Hjem</a></li>
+      <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
+      <li><a href="/artikler/">Artikler</a></li>
+    </ul>
+  </div>
+</nav>
+
 <header>
   <a href="/">💹 Inflasjonskalkulator.no</a>
 </header>
