@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psykologlønn 2026 – Hva tjener en psykolog i Norge? Kalkulator og oversikt</title>
+<meta name="description" content="Psykologlønn Norge 2026: psykolog 700 000 kr, spesialist 850 000 kr, privatpraktiserende 1 100 000 kr. Offentlig vs privat, kalkulator og lønn per sektor.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/artikler/psykolog-lonn">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Psykologlønn 2026 – Hva tjener en psykolog i Norge?">
+<meta property="og:description" content="Psykolog 700 000 kr, spesialist 850 000 kr, privatpraktiserende 1 100 000 kr. Se lønn per sektor og bruk interaktiv psykologkalkulator.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/artikler/psykolog-lonn">
+<meta property="og:image" content="https://inflasjonskalkulator.no/og-artikler.svg">
+<meta property="og:locale" content="nb_NO">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --primary:#7c3aed;
+  --primary-dark:#2e1065;
+  --primary-light:#f5f3ff;
+  --primary-border:#ddd6fe;
+  --accent:#8b5cf6;
+  --text:#1a1a1a;
+  --text-muted:#5a6472;
+  --bg:#faf8ff;
+  --white:#ffffff;
+  --border:#ede9fe;
+  --fh:'Syne',sans-serif;
+  --fb:'DM Sans',sans-serif;
+  --r:12px
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.75}
+nav{background:#0f172a;padding:0 1.5rem}
+.nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:54px}
+.nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;color:#fff;text-decoration:none}
+.nav-links{display:flex;gap:1.5rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.88rem;font-weight:500}
+.nav-links a:hover{color:#fff}
+@media(max-width:600px){.nav-links{display:none}}
+
+.hero{background:linear-gradient(135deg,#0d0520 0%,#2e1065 55%,#7c3aed 100%);padding:3.5rem 1.5rem 4rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-40%;right:-10%;width:600px;height:600px;background:radial-gradient(circle,rgba(139,92,246,0.12) 0%,transparent 70%);pointer-events:none}
+.wrap{max-width:860px;margin:0 auto}
+.bc{font-size:0.8rem;color:rgba(255,255,255,0.45);margin-bottom:1.2rem}
+.bc a{color:rgba(255,255,255,0.55);text-decoration:none}
+.bc a:hover{color:#fff}
+.bc span{margin:0 5px}
+.hero-label{display:inline-block;background:rgba(139,92,246,0.2);border:1px solid rgba(139,92,246,0.4);color:#c4b5fd;font-size:0.75rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:0.3rem 0.8rem;border-radius:50px;margin-bottom:1rem}
+.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(2rem,5vw,3rem);color:#fff;letter-spacing:-0.03em;line-height:1.1;margin-bottom:1rem}
+.hero-sub{color:rgba(255,255,255,0.7);font-size:1.08rem;max-width:580px;margin-bottom:2rem}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media(max-width:680px){.stat-row{grid-template-columns:repeat(2,1fr)}}
+.stat-box{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:var(--r);padding:1rem 1.1rem}
+.stat-num{font-family:var(--fh);font-weight:800;font-size:1.5rem;color:#fff;line-height:1}
+.stat-lbl{color:rgba(255,255,255,0.55);font-size:0.78rem;margin-top:0.3rem}
+
+.hero-svg{margin:2rem 0 0;max-width:580px}
+
+.body{padding:2.5rem 1.5rem 4rem}
+.section{max-width:860px;margin:0 auto 3rem}
+h2{font-family:var(--fh);font-weight:800;font-size:1.5rem;color:var(--primary-dark);letter-spacing:-0.02em;margin-bottom:1rem;padding-bottom:0.5rem;border-bottom:2px solid var(--primary-border)}
+h3{font-family:var(--fh);font-weight:700;font-size:1.15rem;color:var(--primary-dark);margin:1.5rem 0 0.6rem}
+p{margin-bottom:1rem;color:#2d3748}
+ul,ol{padding-left:1.4rem;margin-bottom:1rem}
+li{margin-bottom:0.4rem;color:#2d3748}
+strong{color:var(--primary-dark)}
+
+/* Bar chart */
+.bar-chart{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.5rem;margin:1.5rem 0}
+.bar-chart h3{margin-top:0;margin-bottom:1rem}
+.bar-row{display:flex;align-items:center;gap:0.75rem;margin-bottom:0.7rem}
+.bar-label{width:195px;font-size:0.85rem;color:#374151;flex-shrink:0}
+@media(max-width:500px){.bar-label{width:120px}}
+.bar-track{flex:1;background:#f1f5f9;border-radius:4px;height:28px;overflow:hidden}
+.bar-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,var(--primary-dark),var(--primary));display:flex;align-items:center;padding-left:8px;transition:width 0.3s}
+.bar-val{font-size:0.8rem;font-weight:600;color:#fff;white-space:nowrap}
+.bar-row.highlight .bar-fill{background:linear-gradient(90deg,#4c1d95,#a78bfa)}
+
+/* Tables */
+.tbl-wrap{overflow-x:auto;margin:1.2rem 0}
+table{width:100%;border-collapse:collapse;font-size:0.93rem}
+th{background:var(--primary-dark);color:#fff;padding:0.6rem 0.9rem;text-align:left;font-weight:600;font-size:0.85rem}
+td{padding:0.55rem 0.9rem;border-bottom:1px solid var(--border)}
+tr:last-child td{border-bottom:none}
+tr:nth-child(even) td{background:var(--primary-light)}
+.td-green{color:#059669;font-weight:600}
+.td-purple{color:var(--primary);font-weight:600}
+.td-top{color:var(--primary-dark);font-weight:700}
+
+/* Sector comparison boxes */
+.sektor-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0}
+@media(max-width:580px){.sektor-grid{grid-template-columns:1fr}}
+.sektor-box{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.3rem}
+.sektor-box h3{margin-top:0;font-size:1rem}
+.sektor-box ul{font-size:0.9rem}
+
+/* Calculator */
+.calc-box{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:2rem;margin:2rem 0;box-shadow:0 2px 12px rgba(124,58,237,0.07)}
+.calc-box h3{margin-top:0;color:var(--primary-dark)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+@media(max-width:580px){.form-row{grid-template-columns:1fr}}
+label{display:block;font-size:0.85rem;font-weight:600;color:#374151;margin-bottom:0.3rem}
+select{width:100%;padding:0.65rem 0.9rem;border:1.5px solid var(--border);border-radius:8px;font-size:0.95rem;background:#fff;color:#1a1a1a;font-family:var(--fb);cursor:pointer}
+select:focus{outline:none;border-color:var(--accent)}
+.calc-result{background:linear-gradient(135deg,#2e1065,#7c3aed);border-radius:var(--r);padding:1.5rem;color:#fff;margin-top:1.5rem}
+.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+@media(max-width:500px){.result-grid{grid-template-columns:1fr 1fr}}
+.r-box{background:rgba(255,255,255,0.1);border-radius:8px;padding:0.9rem;text-align:center}
+.r-num{font-family:var(--fh);font-weight:800;font-size:1.3rem;color:#fff}
+.r-lbl{font-size:0.75rem;color:rgba(255,255,255,0.65);margin-top:0.2rem}
+.btn-calc{width:100%;padding:0.9rem;background:var(--accent);border:none;border-radius:8px;color:#fff;font-size:1rem;font-weight:700;cursor:pointer;margin-top:1rem;font-family:var(--fb)}
+.btn-calc:hover{background:var(--primary)}
+#calc-note{font-size:0.8rem;color:rgba(255,255,255,0.65);margin-top:0.75rem;text-align:center}
+
+/* CTA */
+.cta-box{background:#0f172a;border-radius:var(--r);padding:2rem;margin:3rem 0;text-align:center}
+.cta-box h3{font-family:var(--fh);font-weight:800;color:#fff;font-size:1.3rem;margin-bottom:0.5rem}
+.cta-box p{color:rgba(255,255,255,0.65);margin-bottom:1.2rem;font-size:0.95rem}
+.cta-btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:0.75rem 2rem;border-radius:8px;font-weight:700;font-size:0.95rem}
+.cta-btn:hover{background:var(--primary)}
+
+/* Relatert */
+.rl{margin-top:2rem}
+.rl h3{font-size:1rem;color:var(--text-muted);margin-bottom:0.75rem;border:none;padding:0}
+.rl-links{display:flex;flex-wrap:wrap;gap:0.5rem}
+.rl-links a{display:inline-block;background:#fff;border:1px solid var(--border);border-radius:50px;padding:0.35rem 0.9rem;font-size:0.82rem;color:var(--primary-dark);text-decoration:none;font-weight:500}
+.rl-links a:hover{background:var(--primary-light);border-color:var(--accent)}
+
+/* FAQ */
+.faq-list{margin-top:1.2rem}
+.faq-item{border:1px solid var(--border);border-radius:var(--r);margin-bottom:0.75rem;overflow:hidden;background:#fff}
+.faq-q{padding:1rem 1.2rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;color:var(--primary-dark);font-size:0.97rem}
+.faq-q::after{content:'+';font-size:1.3rem;color:var(--accent);font-weight:300;flex-shrink:0;margin-left:1rem}
+.faq-item.open .faq-q::after{content:'−'}
+.faq-a{display:none;padding:0 1.2rem 1rem;color:#374151;font-size:0.93rem;line-height:1.65}
+.faq-item.open .faq-a{display:block}
+
+footer{background:#0f172a;color:rgba(255,255,255,0.5);text-align:center;padding:2rem 1rem;font-size:0.82rem;margin-top:3rem}
+footer a{color:rgba(255,255,255,0.6);text-decoration:none}
+footer a:hover{color:#fff}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
+    <ul class="nav-links">
+      <li><a href="/">Hjem</a></li>
+      <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
+      <li><a href="/artikler/">Artikler</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="bc"><a href="/">Hjem</a><span>›</span><a href="/artikler/">Artikler</a><span>›</span>Psykologlønn 2026</div>
+    <div class="hero-label">Lønn &amp; karriere</div>
+    <h1>Psykologlønn 2026 – Hva tjener en psykolog i Norge?</h1>
+    <p class="hero-sub">Fra psykolog i DPS til privatpraktiserende spesialist – komplett oversikt over psykologlønn i Norge 2026 med interaktiv kalkulator og lønn per sektor.</p>
+
+    <div class="stat-row">
+      <div class="stat-box">
+        <div class="stat-num">1,1 mill</div>
+        <div class="stat-lbl">Privatpraktiserende spesialist</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">850 000</div>
+        <div class="stat-lbl">Psykologspesialist (offentlig)</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">700 000</div>
+        <div class="stat-lbl">Psykolog uten spesialisering</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">2 300 kr</div>
+        <div class="stat-lbl">Timepris privat klinikk</div>
+      </div>
+    </div>
+
+    <div class="hero-svg">
+      <svg viewBox="0 0 580 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrasjon av psykologkarriere med stigende lønn fra psykolog til spesialist" style="width:100%;max-width:580px">
+        <rect width="580" height="160" fill="rgba(255,255,255,0.05)" rx="12"/>
+        <!-- Mind/brain icon left -->
+        <circle cx="55" cy="65" r="30" fill="rgba(139,92,246,0.25)" stroke="#c4b5fd" stroke-width="1.5"/>
+        <path d="M42 55 Q55 40 68 55 Q72 70 55 78 Q38 70 42 55 Z" fill="rgba(139,92,246,0.4)"/>
+        <!-- Neural connections -->
+        <circle cx="50" cy="58" r="3" fill="#c4b5fd"/>
+        <circle cx="62" cy="52" r="3" fill="#c4b5fd"/>
+        <circle cx="58" cy="68" r="3" fill="#c4b5fd"/>
+        <line x1="50" y1="58" x2="62" y2="52" stroke="#c4b5fd" stroke-width="1.5"/>
+        <line x1="62" y1="52" x2="58" y2="68" stroke="#c4b5fd" stroke-width="1.5"/>
+        <line x1="50" y1="58" x2="58" y2="68" stroke="#c4b5fd" stroke-width="1.5"/>
+        <!-- Growth bars -->
+        <rect x="130" y="110" width="25" height="40" rx="4" fill="rgba(139,92,246,0.3)" stroke="#c4b5fd" stroke-width="1"/>
+        <rect x="165" y="90" width="25" height="60" rx="4" fill="rgba(139,92,246,0.5)" stroke="#c4b5fd" stroke-width="1"/>
+        <rect x="200" y="65" width="25" height="85" rx="4" fill="rgba(139,92,246,0.7)" stroke="#c4b5fd" stroke-width="1"/>
+        <rect x="235" y="45" width="25" height="105" rx="4" fill="#8b5cf6" stroke="#c4b5fd" stroke-width="1"/>
+        <!-- Labels under bars -->
+        <text x="142" y="158" fill="rgba(255,255,255,0.5)" font-size="8" text-anchor="middle" font-family="DM Sans,sans-serif">Psyk.</text>
+        <text x="177" y="158" fill="rgba(255,255,255,0.5)" font-size="8" text-anchor="middle" font-family="DM Sans,sans-serif">Offentlig</text>
+        <text x="212" y="158" fill="rgba(255,255,255,0.6)" font-size="8" text-anchor="middle" font-family="DM Sans,sans-serif">Spesialist</text>
+        <text x="248" y="158" fill="#c4b5fd" font-size="8" text-anchor="middle" font-family="DM Sans,sans-serif">Privat</text>
+        <!-- Values on bars -->
+        <text x="142" y="107" fill="#fff" font-size="7" text-anchor="middle" font-family="Syne,sans-serif" font-weight="700">700k</text>
+        <text x="177" y="87" fill="#fff" font-size="7" text-anchor="middle" font-family="Syne,sans-serif" font-weight="700">750k</text>
+        <text x="212" y="62" fill="#fff" font-size="7" text-anchor="middle" font-family="Syne,sans-serif" font-weight="700">850k</text>
+        <text x="248" y="42" fill="#fff" font-size="7" text-anchor="middle" font-family="Syne,sans-serif" font-weight="700">1,1M</text>
+        <!-- Right side: couch icon -->
+        <rect x="380" y="95" width="120" height="12" rx="4" fill="rgba(139,92,246,0.4)" stroke="#c4b5fd" stroke-width="1"/>
+        <rect x="490" y="75" width="15" height="32" rx="3" fill="rgba(139,92,246,0.5)" stroke="#c4b5fd" stroke-width="1"/>
+        <!-- Person lying on couch -->
+        <circle cx="440" cy="82" r="10" fill="rgba(255,255,255,0.3)" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+        <path d="M425 90 Q440 88 455 90" stroke="rgba(255,255,255,0.4)" stroke-width="2" fill="none"/>
+        <!-- Therapist chair -->
+        <rect x="340" y="85" width="30" height="22" rx="4" fill="rgba(139,92,246,0.3)" stroke="#c4b5fd" stroke-width="1"/>
+        <circle cx="355" cy="75" r="8" fill="rgba(255,255,255,0.3)" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+        <!-- SSB tag -->
+        <rect x="310" y="10" width="200" height="22" rx="6" fill="rgba(255,255,255,0.08)"/>
+        <text x="410" y="25" fill="rgba(255,255,255,0.55)" font-size="9" text-anchor="middle" font-family="DM Sans,sans-serif">Kilde: SSB, Psykologforeningen 2026</text>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<div class="body">
+  <div class="section">
+    <h2>Psykologlønn i Norge 2026 – Oversikt</h2>
+    <p>Psykologer i Norge er autorisert helsepersonell, og lønnsnivået varierer betydelig etter spesialisering, sektor og erfaring. I 2026 tjener en fersk psykolog uten spesialisering rundt <strong>680 000–720 000 kr</strong> i offentlig sektor, mens en psykologspesialist med avtaleplass og privat praksis kan tjene over <strong>1 100 000 kr</strong>.</p>
+    <p>Psykologforbundet melder om økt rekrutteringspress i offentlig psykisk helsevern, og lønnskampen har presset satsene oppover de siste årene. Mangel på psykologspesialister gjør at privatpraktiserende spesialister kan sette høye timepriser.</p>
+
+    <div class="bar-chart">
+      <h3>Gjennomsnittlig årslønn per stillingsnivå (2026)</h3>
+      <div class="bar-row highlight">
+        <div class="bar-label">Privat spesialist (full liste)</div>
+        <div class="bar-track"><div class="bar-fill" style="width:100%"><span class="bar-val">~1 100 000–1 400 000 kr</span></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Psykologspesialist (offentlig, avd.leder)</div>
+        <div class="bar-track"><div class="bar-fill" style="width:72%"><span class="bar-val">~950 000 kr</span></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Psykologspesialist (offentlig)</div>
+        <div class="bar-track"><div class="bar-fill" style="width:62%"><span class="bar-val">~830 000–870 000 kr</span></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Kommunepsykolog (spesialist)</div>
+        <div class="bar-track"><div class="bar-fill" style="width:55%"><span class="bar-val">~780 000 kr</span></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Psykolog (offentlig, ny)</div>
+        <div class="bar-track"><div class="bar-fill" style="width:50%"><span class="bar-val">~700 000 kr</span></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">PP-tjenesten (PPT)</div>
+        <div class="bar-track"><div class="bar-fill" style="width:46%"><span class="bar-val">~660 000–720 000 kr</span></div></div>
+      </div>
+    </div>
+
+    <h2>Offentlig vs privat psykologpraksis</h2>
+    <p>Valget mellom offentlig og privat sektor er den største enkeltfaktoren for psykologers inntekt. Offentlig ansatte psykologer følger tariffavtaler, mens privatpraktiserende spesialister med avtaleplass (refusjonsrett fra Helfo) kan oppnå langt høyere inntekter.</p>
+
+    <div class="sektor-grid">
+      <div class="sektor-box">
+        <h3>🏥 Offentlig sektor</h3>
+        <ul>
+          <li>Tariffregulert lønn (KS / Spekter)</li>
+          <li>Offentlig tjenestepensjon</li>
+          <li>Forutsigbare arbeidstider</li>
+          <li>Kollegafellesskap og veiledning</li>
+          <li>Psykolog ny: <strong>680 000 kr</strong></li>
+          <li>Spesialist: <strong>830 000–870 000 kr</strong></li>
+          <li>Avd.leder spesialist: <strong>950 000+ kr</strong></li>
+        </ul>
+      </div>
+      <div class="sektor-box">
+        <h3>🏢 Privat praksis (avtaleplass)</h3>
+        <ul>
+          <li>Takstinntekter + Helfo-refusjon</li>
+          <li>Høyere inntektspotensial</li>
+          <li>Eget ansvar for drift og pensjon</li>
+          <li>Fleksible arbeidstider</li>
+          <li>Spesialist med full liste: <strong>1 100 000+ kr</strong></li>
+          <li>Uten avtaleplass: <strong>900 000–1 000 000 kr</strong></li>
+          <li>Timepris privat: <strong>2 000–3 000 kr</strong></li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Lønn per sektor og arbeidsplass</h2>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Arbeidsplass/sektor</th><th>Psykolog</th><th>Psykologspesialist</th><th>Merknad</th></tr></thead>
+        <tbody>
+          <tr><td>DPS / BUP (spesialisthelsetjeneste)</td><td class="td-purple">700 000 kr</td><td class="td-green">860 000 kr</td><td>Tariff Spekter/HF</td></tr>
+          <tr><td>Sykehus (psykiatrisk avdeling)</td><td class="td-purple">710 000 kr</td><td class="td-green">870 000 kr</td><td>Inkl. noen vakter</td></tr>
+          <tr><td>Kommunepsykolog</td><td class="td-purple">680 000 kr</td><td class="td-green">780 000 kr</td><td>KS-tariff</td></tr>
+          <tr><td>PP-tjenesten (PPT)</td><td>665 000 kr</td><td>740 000 kr</td><td>KS-tariff, kommunalt</td></tr>
+          <tr><td>NAV (rådgivende psykolog)</td><td>680 000 kr</td><td>770 000 kr</td><td>Statlig tariff</td></tr>
+          <tr><td>Fengsel (kriminalomsorgen)</td><td>700 000 kr</td><td>790 000 kr</td><td>Statlig tariff</td></tr>
+          <tr><td>Privat klinikk (avtaleplass)</td><td>–</td><td class="td-top">1 100 000–1 400 000 kr</td><td>Takster + Helfo</td></tr>
+          <tr><td>Privat klinikk (uten avtaleplass)</td><td>700 000 kr</td><td>900 000–1 000 000 kr</td><td>Fullt selvbetalt</td></tr>
+          <tr><td>Bedriftshelse / HR</td><td>720 000 kr</td><td>820 000 kr</td><td>Privat næringsliv</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Psykologspesialisering – veien til høyere lønn</h2>
+    <p>Spesialisering i psykologi krever minimum <strong>5 år</strong> som godkjent psykolog under veiledning, samt godkjent spesialistprogrammet fra Norsk Psykologforening. Psykologspesialister kan oppnå avtaleplass (driftstilskudd + Helfo-refusjon) gjennom kommunens helsetilbud.</p>
+    <p>Spesialiteter med høyest etterspørsel og inntektspotensial:</p>
+    <ul>
+      <li><strong>Klinisk voksenpsykologi</strong> – flest avtaleplasser, brede behandlingsmuligheter</li>
+      <li><strong>Klinisk barne- og ungdomspsykologi</strong> – høy etterspørsel i BUP, kommunale tilbud</li>
+      <li><strong>Nevropsykologi</strong> – spesialisert, høy timepris privat</li>
+      <li><strong>Arbeids- og organisasjonspsykologi</strong> – bedriftsklientell, god betaling</li>
+      <li><strong>Samfunnspsykologi</strong> – offentlig sektor, litt lavere</li>
+    </ul>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Spesialitet</th><th>Offentlig spesialist</th><th>Privat (avtaleplass)</th><th>Trend</th></tr></thead>
+        <tbody>
+          <tr><td>Nevropsykologi</td><td class="td-green">870 000 kr</td><td class="td-top">1 200 000 kr</td><td>↑↑</td></tr>
+          <tr><td>Klinisk voksenpsykologi</td><td class="td-green">850 000 kr</td><td class="td-top">1 100 000 kr</td><td>↑</td></tr>
+          <tr><td>Arbeids- og org.psykologi</td><td class="td-purple">820 000 kr</td><td class="td-top">1 000 000+ kr</td><td>↑↑</td></tr>
+          <tr><td>Klinisk barne/ungdomspsyk.</td><td class="td-green">860 000 kr</td><td class="td-purple">950 000 kr</td><td>↑</td></tr>
+          <tr><td>Samfunnspsykologi</td><td>790 000 kr</td><td>–</td><td>→</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Psykologlønn – Interaktiv kalkulator</h2>
+
+    <div class="calc-box">
+      <h3>🧠 Estimer psykologlønn 2026</h3>
+      <div class="form-row">
+        <div>
+          <label for="c-stilling">Stilling</label>
+          <select id="c-stilling">
+            <option value="psykolog">Psykolog (uten spesialisering)</option>
+            <option value="spesialist" selected>Psykologspesialist</option>
+            <option value="avdleder">Avdelingsleder / sjefpsykolog</option>
+            <option value="privat">Privatpraktiserende spesialist</option>
+          </select>
+        </div>
+        <div>
+          <label for="c-sektor">Sektor / arbeidsplass</label>
+          <select id="c-sektor">
+            <option value="hf" selected>Spesialisthelsetjeneste (DPS/BUP)</option>
+            <option value="kommune">Kommune / PPT</option>
+            <option value="stat">Stat (NAV, fengsel)</option>
+            <option value="privat-avt">Privat klinikk (avtaleplass)</option>
+            <option value="privat-uten">Privat klinikk (uten avtaleplass)</option>
+            <option value="bedrift">Bedriftshelse / næringsliv</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div>
+          <label for="c-erfaring">Erfaring</label>
+          <select id="c-erfaring">
+            <option value="ny">Ny (0–3 år)</option>
+            <option value="mid" selected>Middels (4–10 år)</option>
+            <option value="senior">Senior (10+ år)</option>
+          </select>
+        </div>
+        <div>
+          <label for="c-spesialisering">Spesialisering</label>
+          <select id="c-spesialisering">
+            <option value="voksen">Klinisk voksenpsykologi</option>
+            <option value="barn">Klinisk barne/ungdomspsyk.</option>
+            <option value="nevro">Nevropsykologi</option>
+            <option value="arbeid">Arbeids- og org.psykologi</option>
+            <option value="samfunn">Samfunnspsykologi</option>
+          </select>
+        </div>
+      </div>
+      <button class="btn-calc" onclick="calcPsykolog()">Beregn psykologlønn</button>
+      <div class="calc-result" id="calc-result" style="display:none">
+        <div style="font-weight:600;font-size:1.1rem;margin-bottom:0.5rem">Estimert psykologlønn 2026</div>
+        <div class="result-grid">
+          <div class="r-box"><div class="r-num" id="r-aarlig">–</div><div class="r-lbl">Årslønn brutto</div></div>
+          <div class="r-box"><div class="r-num" id="r-maned">–</div><div class="r-lbl">Per måned brutto</div></div>
+          <div class="r-box"><div class="r-num" id="r-netto">–</div><div class="r-lbl">Netto/mnd (est.)</div></div>
+        </div>
+        <p id="calc-note"></p>
+      </div>
+    </div>
+
+    <div class="cta-box">
+      <h3>Hva sitter du igjen med etter skatt?</h3>
+      <p>Bruk vår nettolønnskalkulator for å finne din faktiske utbetalte lønn som psykolog.</p>
+      <a href="/artikler/nettolonn-kalkulator" class="cta-btn">Beregn nettolønnen din →</a>
+    </div>
+
+    <h2>Ofte stilte spørsmål om psykologlønn</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">Hva tjener en nyutdannet psykolog i Norge?</div>
+        <div class="faq-a">En nyutdannet psykolog med cand.psychol.-grad starter i 2026 typisk på <strong>650 000–690 000 kr</strong> i offentlig sektor. I kommunen og PPT kan startlønnen ligge noe lavere, rundt 630 000–660 000 kr, mens spesialisthelsetjenesten (DPS, BUP) betaler 680 000–720 000 kr for psykologer uten spesialisering.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Hva tjener en psykologspesialist?</div>
+        <div class="faq-a">En psykologspesialist i offentlig spesialisthelsetjeneste (DPS, sykehus) tjener i 2026 typisk <strong>830 000–900 000 kr</strong>. Med lederansvar eller mer erfaring kan lønnen komme opp i 950 000–1 000 000 kr. Privatpraktiserende psykologspesialister med kommunal avtaleplass og Helfo-refusjon kan tjene <strong>1 100 000–1 400 000 kr</strong> eller mer, avhengig av pasientvolum og driftsmodell.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Hva er timeprisen hos en privatpraktiserende psykolog?</div>
+        <div class="faq-a">Timeprisen (egenandel) for psykologen varierer. Hos psykologer med avtaleplass (refusjonsrett) betaler pasienten en egenandel på ca. <strong>340–500 kr per time</strong>, mens Helfo dekker resten av taksten. Uten avtaleplass betaler pasienten <strong>1 500–3 000 kr per time</strong>, og det er ingen Helfo-refusjon. Avtaleplass er derfor svært ettertraktet, og ventelister for å overta eksisterende avtaler er lange.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Lønnes psykologer bedre enn sykepleiere?</div>
+        <div class="faq-a">Ja, psykologer tjener klart mer enn sykepleiere i gjennomsnitt. En erfaren spesialsykepleier tjener rundt 650 000–720 000 kr, mens en fersk psykolog starter på omtrent samme nivå. Med spesialisering og erfaring tjener psykologer typisk 150 000–300 000 kr mer enn sykepleiere på tilsvarende erfaringsnivå. Psykologutdanningen er 6-årig (cand.psychol.) mot sykepleiers 3 år.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Kan psykologer tjene mer enn leger?</div>
+        <div class="faq-a">Generelt tjener psykologer noe mindre enn de fleste legestillinger, men inntekten overlapper. En psykologspesialist privat (1,1–1,4 mill) kan tjene mer enn en fastlege (900 000–1 000 000 kr) og omtrent på linje med en psykiater i offentlig sektor. Privatpraktiserende psykologer uten avtaleplass (og høy timepris) kan ha inntekter som overstiger mange overleger.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Hvor mange psykologer er det i Norge?</div>
+        <div class="faq-a">Det er i 2026 rundt <strong>12 000–13 000 autoriserte psykologer</strong> i Norge, hvorav ca. 4 000–5 000 er godkjente psykologspesialister. De fleste jobber i offentlig spesialisthelsetjeneste (DPS, BUP, sykehus). Etterspørselen er høy, og det er ventetid på mange psykologtjenester, noe som bidrar til lønnspress oppover.</div>
+      </div>
+    </div>
+
+    <div class="rl">
+      <h3>Relaterte artikler og kalkulatorer</h3>
+      <div class="rl-links">
+        <a href="/artikler/nettolonn-kalkulator">Nettolønnskalkulator</a>
+        <a href="/artikler/lege-lonn">Legelønn 2026</a>
+        <a href="/artikler/sykepleier-lonn">Sykepleierlønn 2026</a>
+        <a href="/artikler/laerer-lonn">Lærerlønn 2026</a>
+        <a href="/artikler/advokat-lonn">Advokatlønn 2026</a>
+        <a href="/artikler/gjennomsnittslonn-norge">Gjennomsnittslønn Norge</a>
+        <a href="/artikler/tjenestepensjon-regler">Tjenestepensjon regler</a>
+        <a href="/artikler/skattemelding-guide-2026">Skattemelding 2026</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 inflasjonskalkulator.no · <a href="/personvern.html">Personvern</a> · Tall fra SSB, Norsk Psykologforening og Helse- og omsorgsdepartementet. Ikke helsefaglig rådgivning.</p>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(function(q){
+  q.addEventListener('click',function(){
+    var item=this.parentElement;
+    item.classList.toggle('open');
+  });
+});
+
+function calcPsykolog(){
+  var stilling=document.getElementById('c-stilling').value;
+  var sektor=document.getElementById('c-sektor').value;
+  var erfaring=document.getElementById('c-erfaring').value;
+  var spesialisering=document.getElementById('c-spesialisering').value;
+
+  // Base by stilling
+  var base={
+    psykolog:695000,
+    spesialist:850000,
+    avdleder:950000,
+    privat:1100000
+  }[stilling]||800000;
+
+  // Sektor multiplier
+  var sektMult={
+    hf:1.0,
+    kommune:0.95,
+    stat:0.97,
+    'privat-avt':1.25,
+    'privat-uten':1.08,
+    bedrift:1.05
+  }[sektor]||1.0;
+
+  // Erfaring multiplier
+  var erfMult={
+    ny:0.93,
+    mid:1.0,
+    senior:1.10
+  }[erfaring]||1.0;
+
+  // Specialization bonus
+  var specBonus={
+    nevro:30000,
+    arbeid:20000,
+    voksen:0,
+    barn:5000,
+    samfunn:-20000
+  }[spesialisering]||0;
+
+  var brutto=Math.round((base*sektMult*erfMult+specBonus)/1000)*1000;
+
+  // Progressive tax
+  var skatteprosent;
+  if(brutto<750000) skatteprosent=0.37;
+  else if(brutto<1000000) skatteprosent=0.40;
+  else skatteprosent=0.44;
+
+  var netto=Math.round(brutto*(1-skatteprosent));
+  var manedBrutto=Math.round(brutto/12);
+  var manedNetto=Math.round(netto/12);
+
+  document.getElementById('r-aarlig').textContent=brutto.toLocaleString('nb-NO')+' kr';
+  document.getElementById('r-maned').textContent=manedBrutto.toLocaleString('nb-NO')+' kr';
+  document.getElementById('r-netto').textContent=manedNetto.toLocaleString('nb-NO')+' kr';
+  document.getElementById('calc-note').textContent='Estimat basert på tariff og snittsatser 2026. Privat inntekt avhenger av pasientvolum og avtaleplassstatus.';
+  document.getElementById('calc-result').style.display='block';
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Article",
+  "headline":"Psykologlønn 2026 – Hva tjener en psykolog i Norge?",
+  "description":"Psykolog 700 000 kr, spesialist 850 000 kr, privatpraktiserende 1 100 000 kr. Komplett oversikt over psykologlønn per sektor med interaktiv kalkulator.",
+  "url":"https://inflasjonskalkulator.no/artikler/psykolog-lonn",
+  "datePublished":"2026-12-03",
+  "dateModified":"2026-12-03",
+  "author":{"@type":"Organization","name":"Inflasjonskalkulator.no"},
+  "publisher":{"@type":"Organization","name":"Inflasjonskalkulator.no","logo":{"@type":"ImageObject","url":"https://inflasjonskalkulator.no/favicon.ico"}}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Hva tjener en nyutdannet psykolog i Norge?","acceptedAnswer":{"@type":"Answer","text":"En nyutdannet psykolog starter i 2026 typisk på 650 000–690 000 kr i offentlig sektor. Spesialisthelsetjenesten (DPS, BUP) betaler 680 000–720 000 kr for psykologer uten spesialisering."}},
+    {"@type":"Question","name":"Hva tjener en psykologspesialist?","acceptedAnswer":{"@type":"Answer","text":"En psykologspesialist i offentlig spesialisthelsetjeneste tjener typisk 830 000–900 000 kr. Privatpraktiserende psykologspesialister med avtaleplass kan tjene 1 100 000–1 400 000 kr eller mer."}},
+    {"@type":"Question","name":"Hva er timeprisen hos en privatpraktiserende psykolog?","acceptedAnswer":{"@type":"Answer","text":"Hos psykologer med avtaleplass betaler pasienten egenandel på ca. 340–500 kr per time, mens Helfo dekker resten. Uten avtaleplass betaler pasienten 1 500–3 000 kr per time uten Helfo-refusjon."}},
+    {"@type":"Question","name":"Lønnes psykologer bedre enn sykepleiere?","acceptedAnswer":{"@type":"Answer","text":"Ja, psykologer tjener klart mer enn sykepleiere. Med spesialisering og erfaring tjener psykologer typisk 150 000–300 000 kr mer enn sykepleiere på tilsvarende erfaringsnivå."}},
+    {"@type":"Question","name":"Kan psykologer tjene mer enn leger?","acceptedAnswer":{"@type":"Answer","text":"En psykologspesialist privat (1,1–1,4 mill) kan tjene mer enn en fastlege og omtrent på linje med en psykiater i offentlig sektor. Generelt tjener psykologer noe mindre enn de fleste legestillinger."}},
+    {"@type":"Question","name":"Hvor mange psykologer er det i Norge?","acceptedAnswer":{"@type":"Answer","text":"Det er i 2026 rundt 12 000–13 000 autoriserte psykologer i Norge, hvorav ca. 4 000–5 000 er godkjente psykologspesialister. Etterspørselen er høy med lange ventelister."}}
+  ]
+}
+</script>
+
+</body>
+</html>
