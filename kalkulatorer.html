@@ -89,6 +89,13 @@
       <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
       <li><a href="/artikler/">Artikler</a></li>
     </ul>
+    <button class="nav-search-btn" onclick="openSearch()" aria-label="Søk">
+      <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <span class="nav-search-label">Søk</span>
+    </button>
+    <button class="nav-burger" id="nav-burger" onclick="toggleMenu()" aria-label="Åpne meny" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
 <div class="nav-mobile" id="nav-mobile">
@@ -392,6 +399,7 @@ const PAGES = [
   {icon:'🧠', name:'Psykolog lønn 2025 – hva tjener psykologer i Norge?', url:'/artikler/psykolog-lonn', type:'Artikkel'},
   {icon:'⚖️', name:'Advokat lønn 2025 – hva tjener advokater i Norge?', url:'/artikler/advokat-lonn', type:'Artikkel'},
   {icon:'📚', name:'Lærer lønn 2025 – hva tjener lærere i Norge?', url:'/artikler/laerer-lonn', type:'Artikkel'},
+  {icon:'👮', name:'Politibetjent lønn 2025 – hva tjener politiet i Norge?', url:'/artikler/politibetjent-lonn', type:'Artikkel'},
   {icon:'📈', name:'Lønnsvekst 2026 – Historikk, Reallønn og Prognose', url:'/artikler/lonnsvekst', type:'Artikkel'},
   {icon:'🏡', name:'Hvem Eier Eiendom? GNR/BNR Guide', url:'/artikler/hvem-eier-eiendom', type:'Artikkel'},
   {icon:'🏥', name:'Arbeidsavklaringspenger AAP 2026', url:'/artikler/arbeidsavklaringspenger', type:'Artikkel'},
