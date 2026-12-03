@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Revisorlønn 2026 – Hva tjener en revisor i Norge? Kalkulator og oversikt</title>
+<meta name="description" content="Revisorlønn Norge 2026: juniorrevisor 580 000 kr, statsautorisert revisor 950 000 kr, partner 1,8 mill+. Lønn per firma, stilling og erfaring – med interaktiv kalkulator.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/artikler/revisor-lonn">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Revisorlønn 2026 – Hva tjener en revisor i Norge?">
+<meta property="og:description" content="Juniorrevisor 580k, statsautorisert 950k, partner 1,8 mill+. Se lønn per firma og stilling med kalkulator.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/artikler/revisor-lonn">
+<meta property="og:image" content="https://inflasjonskalkulator.no/og-artikler.svg">
+<meta property="og:locale" content="nb_NO">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --primary:#0e7490;
+  --primary-dark:#082f49;
+  --primary-light:#ecfeff;
+  --primary-border:#a5f3fc;
+  --accent:#06b6d4;
+  --text:#1a1a1a;
+  --text-muted:#5a6472;
+  --bg:#f0fbff;
+  --white:#ffffff;
+  --border:#cffafe;
+  --fh:'Syne',sans-serif;
+  --fb:'DM Sans',sans-serif;
+  --r:12px
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.75}
+nav{background:#0f172a;padding:0 1.5rem}
+.nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:54px}
+.nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;color:#fff;text-decoration:none}
+.nav-links{display:flex;gap:1.5rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.88rem;font-weight:500}
+.nav-links a:hover{color:#fff}
+@media(max-width:600px){.nav-links{display:none}}
+
+.hero{background:linear-gradient(135deg,#010d12 0%,#082f49 55%,#0e7490 100%);padding:3.5rem 1.5rem 4rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-40%;right:-10%;width:600px;height:600px;background:radial-gradient(circle,rgba(6,182,212,0.1) 0%,transparent 70%);pointer-events:none}
+.wrap{max-width:860px;margin:0 auto}
+.bc{font-size:0.8rem;color:rgba(255,255,255,0.45);margin-bottom:1.2rem}
+.bc a{color:rgba(255,255,255,0.55);text-decoration:none}
+.bc a:hover{color:#fff}
+.bc span{margin:0 5px}
+.hero-label{display:inline-block;background:rgba(6,182,212,0.15);border:1px solid rgba(6,182,212,0.4);color:#a5f3fc;font-size:0.75rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:0.3rem 0.8rem;border-radius:50px;margin-bottom:1rem}
+.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(2rem,5vw,3rem);color:#fff;letter-spacing:-0.03em;line-height:1.1;margin-bottom:1rem}
+.hero-sub{color:rgba(255,255,255,0.7);font-size:1.08rem;max-width:580px;margin-bottom:2rem}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media(max-width:680px){.stat-row{grid-template-columns:repeat(2,1fr)}}
+.stat-box{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:var(--r);padding:1rem 1.1rem}
+.stat-num{font-family:var(--fh);font-weight:800;font-size:1.5rem;color:#fff;line-height:1}
+.stat-lbl{color:rgba(255,255,255,0.55);font-size:0.78rem;margin-top:0.3rem}
+
+.hero-svg{margin:2rem 0 0;max-width:580px}
+
+.body{padding:2.5rem 1.5rem 4rem}
+.section{max-width:860px;margin:0 auto 3rem}
+h2{font-family:var(--fh);font-weight:800;font-size:1.5rem;color:var(--primary-dark);letter-spacing:-0.02em;margin-bottom:1rem;padding-bottom:0.5rem;border-bottom:2px solid var(--primary-border)}
+h3{font-family:var(--fh);font-weight:700;font-size:1.15rem;color:var(--primary-dark);margin:1.5rem 0 0.6rem}
+p{margin-bottom:1rem;color:#2d3748}
+ul,ol{padding-left:1.4rem;margin-bottom:1rem}
+li{margin-bottom:0.4rem;color:#2d3748}
+strong{color:var(--primary-dark)}
+
+/* Bar chart */
+.bar-chart{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.5rem;margin:1.5rem 0}
+.bar-chart h3{margin-top:0;margin-bottom:1rem}
+.bar-row{display:flex;align-items:center;gap:0.75rem;margin-bottom:0.7rem}
+.bar-label{width:195px;font-size:0.85rem;color:#374151;flex-shrink:0}
+@media(max-width:500px){.bar-label{width:120px}}
+.bar-track{flex:1;background:#f1f5f9;border-radius:4px;height:28px;overflow:hidden}
+.bar-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,var(--primary-dark),var(--primary));display:flex;align-items:center;padding-left:8px}
+.bar-val{font-size:0.8rem;font-weight:600;color:#fff;white-space:nowrap}
+.bar-row.highlight .bar-fill{background:linear-gradient(90deg,#0c4a6e,#22d3ee)}
+
+/* Tables */
+.tbl-wrap{overflow-x:auto;margin:1.2rem 0}
+table{width:100%;border-collapse:collapse;font-size:0.93rem}
+th{background:var(--primary-dark);color:#fff;padding:0.6rem 0.9rem;text-align:left;font-weight:600;font-size:0.85rem}
+td{padding:0.55rem 0.9rem;border-bottom:1px solid var(--border)}
+tr:last-child td{border-bottom:none}
+tr:nth-child(even) td{background:var(--primary-light)}
+.td-green{color:#059669;font-weight:600}
+.td-cyan{color:var(--primary);font-weight:600}
+.td-top{color:var(--primary-dark);font-weight:700}
+
+/* firma grid */
+.firma-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0}
+@media(max-width:580px){.firma-grid{grid-template-columns:1fr}}
+.firma-box{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.3rem}
+.firma-box h3{margin-top:0;font-size:1rem}
+.firma-box ul{font-size:0.9rem}
+
+/* Calculator */
+.calc-box{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:2rem;margin:2rem 0;box-shadow:0 2px 12px rgba(14,116,144,0.07)}
+.calc-box h3{margin-top:0;color:var(--primary-dark)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+@media(max-width:580px){.form-row{grid-template-columns:1fr}}
+label{display:block;font-size:0.85rem;font-weight:600;color:#374151;margin-bottom:0.3rem}
+select{width:100%;padding:0.65rem 0.9rem;border:1.5px solid var(--border);border-radius:8px;font-size:0.95rem;background:#fff;color:#1a1a1a;font-family:var(--fb);cursor:pointer}
+select:focus{outline:none;border-color:var(--accent)}
+.calc-result{background:linear-gradient(135deg,#082f49,#0e7490);border-radius:var(--r);padding:1.5rem;color:#fff;margin-top:1.5rem}
+.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+@media(max-width:500px){.result-grid{grid-template-columns:1fr 1fr}}
+.r-box{background:rgba(255,255,255,0.1);border-radius:8px;padding:0.9rem;text-align:center}
+.r-num{font-family:var(--fh);font-weight:800;font-size:1.3rem;color:#fff}
+.r-lbl{font-size:0.75rem;color:rgba(255,255,255,0.65);margin-top:0.2rem}
+.btn-calc{width:100%;padding:0.9rem;background:var(--accent);border:none;border-radius:8px;color:#fff;font-size:1rem;font-weight:700;cursor:pointer;margin-top:1rem;font-family:var(--fb)}
+.btn-calc:hover{background:var(--primary)}
+#calc-note{font-size:0.8rem;color:rgba(255,255,255,0.65);margin-top:0.75rem;text-align:center}
+
+/* CTA */
+.cta-box{background:#0f172a;border-radius:var(--r);padding:2rem;margin:3rem 0;text-align:center}
+.cta-box h3{font-family:var(--fh);font-weight:800;color:#fff;font-size:1.3rem;margin-bottom:0.5rem}
+.cta-box p{color:rgba(255,255,255,0.65);margin-bottom:1.2rem;font-size:0.95rem}
+.cta-btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:0.75rem 2rem;border-radius:8px;font-weight:700;font-size:0.95rem}
+.cta-btn:hover{background:var(--primary)}
+
+/* Relatert */
+.rl{margin-top:2rem}
+.rl h3{font-size:1rem;color:var(--text-muted);margin-bottom:0.75rem;border:none;padding:0}
+.rl-links{display:flex;flex-wrap:wrap;gap:0.5rem}
+.rl-links a{display:inline-block;background:#fff;border:1px solid var(--border);border-radius:50px;padding:0.35rem 0.9rem;font-size:0.82rem;color:var(--primary-dark);text-decoration:none;font-weight:500}
+.rl-links a:hover{background:var(--primary-light);border-color:var(--accent)}
+
+/* FAQ */
+.faq-list{margin-top:1.2rem}
+.faq-item{border:1px solid var(--border);border-radius:var(--r);margin-bottom:0.75rem;overflow:hidden;background:#fff}
+.faq-q{padding:1rem 1.2rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;color:var(--primary-dark);font-size:0.97rem}
+.faq-q::after{content:'+';font-size:1.3rem;color:var(--accent);font-weight:300;flex-shrink:0;margin-left:1rem}
+.faq-item.open .faq-q::after{content:'−'}
+.faq-a{display:none;padding:0 1.2rem 1rem;color:#374151;font-size:0.93rem;line-height:1.65}
+.faq-item.open .faq-a{display:block}
+
+footer{background:#0f172a;color:rgba(255,255,255,0.5);text-align:center;padding:2rem 1rem;font-size:0.82rem;margin-top:3rem}
+footer a{color:rgba(255,255,255,0.6);text-decoration:none}
+footer a:hover{color:#fff}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
+    <ul class="nav-links">
+      <li><a href="/">Hjem</a></li>
+      <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
+      <li><a href="/artikler/">Artikler</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="bc"><a href="/">Hjem</a><span>›</span><a href="/artikler/">Artikler</a><span>›</span>Revisorlønn 2026</div>
+    <div class="hero-label">Lønn &amp; karriere</div>
+    <h1>Revisorlønn 2026 – Hva tjener en revisor i Norge?</h1>
+    <p class="hero-sub">Fra juniorrevisors 580 000 kr til Big Four-partners 2 millioner+. Komplett lønnoversikt for revisorer med kalkulator, lønn per firma og karrierevei.</p>
+
+    <div class="stat-row">
+      <div class="stat-box">
+        <div class="stat-num">1,8 mill+</div>
+        <div class="stat-lbl">Partner, stor revisjonsfirma</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">950 000</div>
+        <div class="stat-lbl">Statsautorisert revisor (erfaren)</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">720 000</div>
+        <div class="stat-lbl">Revisor, 3–7 år erfaring</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">580 000</div>
+        <div class="stat-lbl">Juniorrevisor (nyutdannet)</div>
+      </div>
+    </div>
+
+    <div class="hero-svg">
+      <svg viewBox="0 0 580 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrasjon av revisorkarierre med lønnsvekst fra junior til partner" style="width:100%;max-width:580px">
+        <rect width="580" height="160" fill="rgba(255,255,255,0.05)" rx="12"/>
+        <!-- Document/audit icon left -->
+        <rect x="30" y="30" width="55" height="70" rx="4" fill="rgba(6,182,212,0.15)" stroke="#a5f3fc" stroke-width="1.5"/>
+        <line x1="40" y1="50" x2="75" y2="50" stroke="#a5f3fc" stroke-width="1.5"/>
+        <line x1="40" y1="60" x2="75" y2="60" stroke="#a5f3fc" stroke-width="1.5"/>
+        <line x1="40" y1="70" x2="65" y2="70" stroke="#a5f3fc" stroke-width="1.5"/>
+        <!-- Checkmark -->
+        <circle cx="70" cy="88" r="12" fill="rgba(6,182,212,0.3)" stroke="#a5f3fc" stroke-width="1.5"/>
+        <polyline points="63,88 68,93 77,83" fill="none" stroke="#a5f3fc" stroke-width="2" stroke-linecap="round"/>
+        <!-- Career bars -->
+        <rect x="130" y="115" width="28" height="35" rx="3" fill="rgba(6,182,212,0.3)" stroke="#a5f3fc" stroke-width="1"/>
+        <rect x="168" y="95" width="28" height="55" rx="3" fill="rgba(6,182,212,0.45)" stroke="#a5f3fc" stroke-width="1"/>
+        <rect x="206" y="70" width="28" height="80" rx="3" fill="rgba(6,182,212,0.6)" stroke="#a5f3fc" stroke-width="1"/>
+        <rect x="244" y="50" width="28" height="100" rx="3" fill="rgba(6,182,212,0.8)" stroke="#a5f3fc" stroke-width="1"/>
+        <rect x="282" y="30" width="28" height="120" rx="3" fill="#06b6d4" stroke="#a5f3fc" stroke-width="1"/>
+        <!-- Labels -->
+        <text x="144" y="156" fill="rgba(255,255,255,0.5)" font-size="7.5" text-anchor="middle" font-family="DM Sans,sans-serif">Junior</text>
+        <text x="182" y="156" fill="rgba(255,255,255,0.5)" font-size="7.5" text-anchor="middle" font-family="DM Sans,sans-serif">Revisor</text>
+        <text x="220" y="156" fill="rgba(255,255,255,0.6)" font-size="7.5" text-anchor="middle" font-family="DM Sans,sans-serif">Sr. rev.</text>
+        <text x="258" y="156" fill="rgba(255,255,255,0.65)" font-size="7.5" text-anchor="middle" font-family="DM Sans,sans-serif">Manager</text>
+        <text x="296" y="156" fill="#a5f3fc" font-size="7.5" text-anchor="middle" font-family="DM Sans,sans-serif">Partner</text>
+        <!-- Values -->
+        <text x="144" y="112" fill="#fff" font-size="7" text-anchor="middle" font-family="Syne,sans-serif" font-weight="700">580k</text>
+        <text x="182" y="92" fill="#fff" font-size="7" text-anchor="middle" font-family="Syne,sans-serif" font-weight="700">720k</text>
+        <text x="220" y="67" fill="#fff" font-size="7" text-anchor="middle" font-family="Syne,sans-serif" font-weight="700">850k</text>
+        <text x="258" y="47" fill="#fff" font-size="7" text-anchor="middle" font-family="Syne,sans-serif" font-weight="700">1,2M</text>
+        <text x="296" y="27" fill="#fff" font-size="7" text-anchor="middle" font-family="Syne,sans-serif" font-weight="700">1,8M+</text>
+        <!-- Big 4 logos placeholders -->
+        <rect x="380" y="20" width="170" height="90" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+        <text x="395" y="40" fill="rgba(255,255,255,0.4)" font-size="8" font-family="DM Sans,sans-serif">Big Four i Norge:</text>
+        <text x="395" y="56" fill="rgba(255,255,255,0.65)" font-size="9" font-family="Syne,sans-serif" font-weight="700">PwC · KPMG · EY · Deloitte</text>
+        <text x="395" y="74" fill="rgba(255,255,255,0.4)" font-size="8" font-family="DM Sans,sans-serif">Partner: 1,5–2,5 mill kr</text>
+        <text x="395" y="90" fill="rgba(255,255,255,0.4)" font-size="8" font-family="DM Sans,sans-serif">Senior manager: 1,0–1,3 mill kr</text>
+        <!-- SSB tag -->
+        <rect x="380" y="125" width="170" height="20" rx="6" fill="rgba(255,255,255,0.06)"/>
+        <text x="465" y="138" fill="rgba(255,255,255,0.45)" font-size="8.5" text-anchor="middle" font-family="DM Sans,sans-serif">Kilde: SSB, Revisorforeningen 2026</text>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<div class="body">
+  <div class="section">
+    <h2>Revisorlønn i Norge 2026 – Oversikt</h2>
+    <p>Revisjon er et lukrativt fagfelt i Norge, spesielt ved de store revisjonsfirmaene (Big Four: PwC, KPMG, EY og Deloitte). I 2026 starter nyutdannede revisorer på <strong>560 000–600 000 kr</strong>, mens statsautoriserte revisorer med erfaring tjener <strong>900 000–1 000 000 kr</strong>. Partnere i de store firmane kan tjene <strong>1,5–2,5 millioner kroner</strong> eller mer.</p>
+    <p>Norge har i overkant av 11 000 registrerte revisorer og statsautoriserte revisorer. Etterspørselen er stabil, og kravene til revisjonsplikt gjør at markedet er stort. I tillegg til lønn tilbyr Big Four-firmane bonuser, pensjonsordninger og aksjeprogrammer for ansatte.</p>
+
+    <div class="bar-chart">
+      <h3>Revisorlønn per stillingsnivå (2026)</h3>
+      <div class="bar-row highlight">
+        <div class="bar-label">Partner (Big Four)</div>
+        <div class="bar-track"><div class="bar-fill" style="width:100%"><span class="bar-val">1 500 000–2 500 000 kr</span></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Senior manager / direktør</div>
+        <div class="bar-track"><div class="bar-fill" style="width:62%"><span class="bar-val">~1 100 000–1 350 000 kr</span></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Manager</div>
+        <div class="bar-track"><div class="bar-fill" style="width:50%"><span class="bar-val">~900 000–1 100 000 kr</span></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Senior revisor / statsaut.</div>
+        <div class="bar-track"><div class="bar-fill" style="width:40%"><span class="bar-val">~780 000–950 000 kr</span></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Revisor (3–7 år)</div>
+        <div class="bar-track"><div class="bar-fill" style="width:33%"><span class="bar-val">~660 000–780 000 kr</span></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Juniorrevisor</div>
+        <div class="bar-track"><div class="bar-fill" style="width:27%"><span class="bar-val">~560 000–620 000 kr</span></div></div>
+      </div>
+    </div>
+
+    <h2>Revisorlønn per firma og type</h2>
+    <p>Firmastørrelse og firmatype er den viktigste faktoren for lønn. Big Four-firmaene betaler klart høyest, men regionale og mellomstore firmaer er ikke langt etter for de midterste karrierenivåene.</p>
+
+    <div class="firma-grid">
+      <div class="firma-box">
+        <h3>🏢 Big Four (PwC, KPMG, EY, Deloitte)</h3>
+        <ul>
+          <li>Høyest lønn i bransjen</li>
+          <li>Strukturerte karrierestiger</li>
+          <li>Bonus + aksjeprogram (senior+)</li>
+          <li>Junior: <strong>580 000–620 000 kr</strong></li>
+          <li>Manager: <strong>950 000–1 100 000 kr</strong></li>
+          <li>Partner: <strong>1,5–2,5 mill kr</strong></li>
+        </ul>
+      </div>
+      <div class="firma-box">
+        <h3>🏘️ Mellomstore firma (BDO, Grant Thornton, RSM)</h3>
+        <ul>
+          <li>Konkurransedyktig lønn</li>
+          <li>Raskere karrierevei mulig</li>
+          <li>Junior: <strong>555 000–600 000 kr</strong></li>
+          <li>Manager: <strong>850 000–1 000 000 kr</strong></li>
+          <li>Partner: <strong>1,2–1,8 mill kr</strong></li>
+        </ul>
+      </div>
+      <div class="firma-box">
+        <h3>🏡 Regionale og lokale revisjonsfirmaer</h3>
+        <ul>
+          <li>Lavere lønn, bedre work-life balance</li>
+          <li>Junior: <strong>520 000–560 000 kr</strong></li>
+          <li>Senior: <strong>680 000–820 000 kr</strong></li>
+          <li>Partner/eier: <strong>900 000–1,4 mill kr</strong></li>
+        </ul>
+      </div>
+      <div class="firma-box">
+        <h3>🏦 Internt (bank, finans, offentlig)</h3>
+        <ul>
+          <li>Intern revisjon i store selskaper</li>
+          <li>Offentlig sektor: tariffregulert</li>
+          <li>Intern revisor: <strong>650 000–850 000 kr</strong></li>
+          <li>Revisjonsleder: <strong>850 000–1 100 000 kr</strong></li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Lønn per erfaring og stilling</h2>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Stillingsnivå</th><th>Big Four</th><th>Mellomstort firma</th><th>Regionalt firma</th></tr></thead>
+        <tbody>
+          <tr><td>Juniorrevisor (0–2 år)</td><td class="td-cyan">580 000–620 000 kr</td><td>555 000–595 000 kr</td><td>520 000–560 000 kr</td></tr>
+          <tr><td>Revisor (3–5 år)</td><td class="td-cyan">680 000–780 000 kr</td><td>640 000–740 000 kr</td><td>600 000–700 000 kr</td></tr>
+          <tr><td>Senior revisor / statsaut. (5–8 år)</td><td class="td-green">820 000–950 000 kr</td><td class="td-green">780 000–900 000 kr</td><td>700 000–820 000 kr</td></tr>
+          <tr><td>Manager (8–12 år)</td><td class="td-green">950 000–1 100 000 kr</td><td class="td-green">850 000–1 000 000 kr</td><td>750 000–900 000 kr</td></tr>
+          <tr><td>Senior manager / direktør</td><td class="td-top">1 100 000–1 350 000 kr</td><td class="td-top">950 000–1 150 000 kr</td><td>850 000–1 000 000 kr</td></tr>
+          <tr><td>Partner</td><td class="td-top">1 500 000–2 500 000 kr</td><td class="td-top">1 200 000–1 800 000 kr</td><td class="td-green">900 000–1 400 000 kr</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Statsautorisert revisor – ekstra lønn for godkjenning</h2>
+    <p>Statsautorisert revisor (SAR) er en lovbeskyttet tittel i Norge, regulert av Revisorloven. For å bli SAR kreves mastergrad i regnskap og revisjon, tre års praksis under registrert revisor, og bestått statsautorisasjonseksamen. Godkjenningen gir typisk <strong>80 000–150 000 kr høyere lønn</strong> enn kollegaer uten tittelen på samme erfaringsnivå.</p>
+    <p>En statsautorisert revisor med 5–8 års erfaring i Big Four kan forvente <strong>850 000–980 000 kr</strong>, mens tilsvarende uten SAR-godkjenning typisk tjener <strong>730 000–820 000 kr</strong>.</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Faktor</th><th>Uten SAR-tittel</th><th>Med SAR-tittel</th><th>Differanse</th></tr></thead>
+        <tbody>
+          <tr><td>Junior (0–3 år)</td><td>560 000–600 000 kr</td><td>–</td><td>–</td></tr>
+          <tr><td>Revisor (3–5 år)</td><td>660 000–730 000 kr</td><td>720 000–820 000 kr</td><td class="td-green">+60 000–90 000 kr</td></tr>
+          <tr><td>Senior (5–8 år)</td><td>730 000–820 000 kr</td><td class="td-cyan">850 000–980 000 kr</td><td class="td-green">+100 000–160 000 kr</td></tr>
+          <tr><td>Manager (8–12 år)</td><td>850 000–950 000 kr</td><td class="td-cyan">950 000–1 100 000 kr</td><td class="td-green">+100 000–150 000 kr</td></tr>
+          <tr><td>Partner (12+ år)</td><td>1 200 000–1 800 000 kr</td><td class="td-top">1 500 000–2 500 000 kr</td><td class="td-green">+300 000–700 000 kr</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Revisorlønn – Interaktiv kalkulator</h2>
+
+    <div class="calc-box">
+      <h3>📊 Estimer revisorlønn 2026</h3>
+      <div class="form-row">
+        <div>
+          <label for="c-stilling">Stillingsnivå</label>
+          <select id="c-stilling">
+            <option value="junior">Juniorrevisor (0–2 år)</option>
+            <option value="revisor" selected>Revisor (3–5 år)</option>
+            <option value="senior">Senior revisor (5–8 år)</option>
+            <option value="manager">Manager (8–12 år)</option>
+            <option value="senman">Senior manager / direktør</option>
+            <option value="partner">Partner</option>
+          </select>
+        </div>
+        <div>
+          <label for="c-firma">Firmastørrelse</label>
+          <select id="c-firma">
+            <option value="bigfour" selected>Big Four (PwC/KPMG/EY/Deloitte)</option>
+            <option value="middle">Mellomstort firma (BDO, RSM m.fl.)</option>
+            <option value="regional">Regionalt / lokalt firma</option>
+            <option value="intern">Intern revisjon / offentlig</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div>
+          <label for="c-sar">Statsautorisert revisor?</label>
+          <select id="c-sar">
+            <option value="nei">Nei / under godkjenning</option>
+            <option value="ja" selected>Ja, SAR-godkjent</option>
+          </select>
+        </div>
+        <div>
+          <label for="c-fagomrade">Fagområde / spesialisering</label>
+          <select id="c-fagomrade">
+            <option value="standard">Generell revisjon</option>
+            <option value="finans">Finansiell revisjon (bank)</option>
+            <option value="skatt">Skatterådgivning</option>
+            <option value="forensic">Forensic / granskning</option>
+            <option value="it">IT-revisjon</option>
+          </select>
+        </div>
+      </div>
+      <button class="btn-calc" onclick="calcRevisor()">Beregn revisorlønn</button>
+      <div class="calc-result" id="calc-result" style="display:none">
+        <div style="font-weight:600;font-size:1.1rem;margin-bottom:0.5rem">Estimert revisorlønn 2026</div>
+        <div class="result-grid">
+          <div class="r-box"><div class="r-num" id="r-aarlig">–</div><div class="r-lbl">Årslønn brutto</div></div>
+          <div class="r-box"><div class="r-num" id="r-maned">–</div><div class="r-lbl">Per måned brutto</div></div>
+          <div class="r-box"><div class="r-num" id="r-netto">–</div><div class="r-lbl">Netto/mnd (est.)</div></div>
+        </div>
+        <p id="calc-note"></p>
+      </div>
+    </div>
+
+    <div class="cta-box">
+      <h3>Hva sitter du igjen med etter skatt?</h3>
+      <p>Bruk vår nettolønnskalkulator for å finne din faktiske utbetalte lønn som revisor.</p>
+      <a href="/artikler/nettolonn-kalkulator" class="cta-btn">Beregn nettolønnen din →</a>
+    </div>
+
+    <h2>Ofte stilte spørsmål om revisorlønn</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">Hva tjener en nyutdannet revisor i Norge?</div>
+        <div class="faq-a">En nyutdannet juniorreivisor i 2026 tjener typisk <strong>560 000–620 000 kr</strong> i årslønn. Big Four-firmane (PwC, KPMG, EY, Deloitte) betaler best og starter på 580 000–620 000 kr for kandidater med mastergrad i regnskap og revisjon. Regionale firma starter noe lavere, typisk 520 000–560 000 kr.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Hva tjener en statsautorisert revisor?</div>
+        <div class="faq-a">En statsautorisert revisor (SAR) med 5–8 års erfaring tjener typisk <strong>820 000–980 000 kr</strong> i Big Four. Med SAR-tittelen alene får du gjerne 80 000–150 000 kr mer enn kollegaer uten tittelen på samme nivå. Statsautoriserte revisorer på managernivå tjener 950 000–1 100 000 kr, og partnere i de store firmane 1,5–2,5 millioner kr.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Lønnes revisorer bedre i Big Four eller regionale firma?</div>
+        <div class="faq-a">Big Four betaler klart best på alle nivåer, spesielt på senior- og partnernivå. En partner i Big Four tjener 1,5–2,5 mill, mot 900 000–1,4 mill i regionale firma. For juniorrevisor er forskjellen mindre – ca. 50 000–80 000 kr i Big Fours favør. Regionale firma gir ofte bedre arbeidsbetingelser og raskere partnervei, men lavere absoluttlønn.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Hva er karriereveien fra revisor til partner?</div>
+        <div class="faq-a">Typisk karrierevei i Big Four: Juniorrevisor (0–2 år) → Revisor (3–5 år) → Senior revisor/SAR (5–8 år) → Manager (8–12 år) → Senior manager (12–15 år) → Partner (15+ år). Partneroppnåelse tar normalt <strong>12–18 år</strong> i Big Four. I mindre firma kan man bli partner/medeier på 8–12 år.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Hva er bonusen til revisorer?</div>
+        <div class="faq-a">Bonus er vanlig i de store revisjonsfirmane. Juniorer og revisorer får gjerne <strong>5 000–30 000 kr</strong> i bonus. Managere kan motta <strong>50 000–150 000 kr</strong>. Partnere har i tillegg andel i overskuddet, som kan utgjøre <strong>200 000–500 000 kr+</strong> på toppen av fastlønnen. I regionale firma er bonus sjeldnere og lavere.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Er revisor et godt karrierevalg lønnsmessig?</div>
+        <div class="faq-a">Ja, revisjon er et av de bedre karrierevalgene lønnsmessig i Norge. Kombinasjonen av fast etterspørsel (revisjonsplikten), strukturerte karriereveier og muligheten for høye inntekter som partner gjør det attraktivt. I tillegg er kompetansen svært overførbar til finans, regnskap og ledelse. Mange eksrevisorer med Big Four-bakgrunn havner i CFO- og direktørstillinger i næringslivet med tilsvarende høye lønninger.</div>
+      </div>
+    </div>
+
+    <div class="rl">
+      <h3>Relaterte artikler og kalkulatorer</h3>
+      <div class="rl-links">
+        <a href="/artikler/nettolonn-kalkulator">Nettolønnskalkulator</a>
+        <a href="/artikler/advokat-lonn">Advokatlønn 2026</a>
+        <a href="/artikler/ingenior-lonn">Ingeniørlønn 2026</a>
+        <a href="/artikler/lege-lonn">Legelønn 2026</a>
+        <a href="/artikler/psykolog-lonn">Psykologlønn 2026</a>
+        <a href="/artikler/gjennomsnittslonn-norge">Gjennomsnittslønn Norge</a>
+        <a href="/artikler/skattemelding-guide-2026">Skattemelding 2026</a>
+        <a href="/artikler/tjenestepensjon-regler">Tjenestepensjon regler</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 inflasjonskalkulator.no · <a href="/personvern.html">Personvern</a> · Tall fra SSB, Revisorforeningen og Finanstilsynet. Ikke finansiell rådgivning.</p>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(function(q){
+  q.addEventListener('click',function(){
+    var item=this.parentElement;
+    item.classList.toggle('open');
+  });
+});
+
+function calcRevisor(){
+  var stilling=document.getElementById('c-stilling').value;
+  var firma=document.getElementById('c-firma').value;
+  var sar=document.getElementById('c-sar').value;
+  var fag=document.getElementById('c-fagomrade').value;
+
+  // Base by stilling
+  var base={
+    junior:590000,
+    revisor:720000,
+    senior:860000,
+    manager:1020000,
+    senman:1180000,
+    partner:1800000
+  }[stilling]||700000;
+
+  // Firma multiplier
+  var firmaMult={
+    bigfour:1.0,
+    middle:0.92,
+    regional:0.83,
+    intern:0.88
+  }[firma]||1.0;
+
+  // SAR bonus
+  var sarBonus=(sar==='ja' && stilling!=='junior')?90000:0;
+
+  // Specialization bonus
+  var fagBonus={
+    standard:0,
+    finans:40000,
+    forensic:50000,
+    it:35000,
+    skatt:30000
+  }[fag]||0;
+
+  var brutto=Math.round((base*firmaMult+sarBonus+fagBonus)/1000)*1000;
+
+  // Progressive tax
+  var skatteprosent;
+  if(brutto<750000) skatteprosent=0.37;
+  else if(brutto<1200000) skatteprosent=0.41;
+  else skatteprosent=0.47;
+
+  var netto=Math.round(brutto*(1-skatteprosent));
+  var manedBrutto=Math.round(brutto/12);
+  var manedNetto=Math.round(netto/12);
+
+  document.getElementById('r-aarlig').textContent=brutto.toLocaleString('nb-NO')+' kr';
+  document.getElementById('r-maned').textContent=manedBrutto.toLocaleString('nb-NO')+' kr';
+  document.getElementById('r-netto').textContent=manedNetto.toLocaleString('nb-NO')+' kr';
+  document.getElementById('calc-note').textContent='Estimat basert på bransjegjennomsnitt 2026. Partner-lønn inkluderer ikke overskuddsandel/bonus.';
+  document.getElementById('calc-result').style.display='block';
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Article",
+  "headline":"Revisorlønn 2026 – Hva tjener en revisor i Norge?",
+  "description":"Juniorrevisor 580 000 kr, statsautorisert revisor 950 000 kr, partner 1,8 mill+. Komplett lønnoversikt med kalkulator og lønn per firma.",
+  "url":"https://inflasjonskalkulator.no/artikler/revisor-lonn",
+  "datePublished":"2026-12-03",
+  "dateModified":"2026-12-03",
+  "author":{"@type":"Organization","name":"Inflasjonskalkulator.no"},
+  "publisher":{"@type":"Organization","name":"Inflasjonskalkulator.no","logo":{"@type":"ImageObject","url":"https://inflasjonskalkulator.no/favicon.ico"}}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Hva tjener en nyutdannet revisor i Norge?","acceptedAnswer":{"@type":"Answer","text":"En nyutdannet juniorrevisor tjener typisk 560 000–620 000 kr. Big Four-firmane betaler 580 000–620 000 kr, regionale firma 520 000–560 000 kr."}},
+    {"@type":"Question","name":"Hva tjener en statsautorisert revisor?","acceptedAnswer":{"@type":"Answer","text":"En statsautorisert revisor med 5–8 års erfaring tjener typisk 820 000–980 000 kr. SAR-tittelen gir 80 000–150 000 kr mer enn kollegaer uten tittelen på samme nivå."}},
+    {"@type":"Question","name":"Lønnes revisorer bedre i Big Four eller regionale firma?","acceptedAnswer":{"@type":"Answer","text":"Big Four betaler klart best. En partner i Big Four tjener 1,5–2,5 mill, mot 900 000–1,4 mill i regionale firma. For juniorrevisor er forskjellen 50 000–80 000 kr."}},
+    {"@type":"Question","name":"Hva er karriereveien fra revisor til partner?","acceptedAnswer":{"@type":"Answer","text":"Typisk: Juniorreivisor (0–2 år) → Revisor (3–5 år) → Senior revisor (5–8 år) → Manager (8–12 år) → Senior manager (12–15 år) → Partner (15+ år). Partneroppnåelse tar 12–18 år i Big Four."}},
+    {"@type":"Question","name":"Hva er bonusen til revisorer?","acceptedAnswer":{"@type":"Answer","text":"Juniorer får 5 000–30 000 kr i bonus. Managere 50 000–150 000 kr. Partnere har i tillegg overskuddsandel på 200 000–500 000 kr+."}},
+    {"@type":"Question","name":"Er revisor et godt karrierevalg lønnsmessig?","acceptedAnswer":{"@type":"Answer","text":"Ja, revisjon er et av de bedre karrierevalgene. Kombinasjonen av fast etterspørsel, strukturerte karriereveier og høye partner-inntekter gjør det attraktivt. Mange eksrevisorer havner i CFO- og direktørstillinger."}}
+  ]
+}
+</script>
+
+</body>
+</html>
