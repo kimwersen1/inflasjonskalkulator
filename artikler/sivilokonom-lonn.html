@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Siviløkonomlønn 2026 – Hva tjener en siviløkonom? Kalkulator og oversikt</title>
+<meta name="description" content="Siviløkonomlønn Norge 2026: nyutdannet 620 000 kr, controller 750 000 kr, CFO/økonomisjef 1,5 mill+. Full lønnoversikt for økonomer med interaktiv kalkulator.">
+<link rel="canonical" href="https://inflasjonskalkulator.no/artikler/sivilokonom-lonn">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Siviløkonomlønn 2026 – Hva tjener en siviløkonom i Norge?">
+<meta property="og:description" content="Nyutdannet 620k, controller 750k, CFO 1,5 mill+. Se lønn per stilling og bransje med kalkulator.">
+<meta property="og:url" content="https://inflasjonskalkulator.no/artikler/sivilokonom-lonn">
+<meta property="og:image" content="https://inflasjonskalkulator.no/og-artikler.svg">
+<meta property="og:locale" content="nb_NO">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --primary:#6b21a8;
+  --primary-dark:#3b0764;
+  --primary-light:#faf5ff;
+  --primary-border:#d8b4fe;
+  --accent:#8b5cf6;
+  --text:#1a1a1a;
+  --text-muted:#5a6472;
+  --bg:#fdf4ff;
+  --white:#ffffff;
+  --border:#e9d5ff;
+  --fh:'Syne',sans-serif;
+  --fb:'DM Sans',sans-serif;
+  --r:12px
+}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.75}
+
+.hero{background:linear-gradient(135deg,#0d001a 0%,#3b0764 55%,#6b21a8 100%);padding:3.5rem 1.5rem 4rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-40%;right:-10%;width:600px;height:600px;background:radial-gradient(circle,rgba(139,92,246,0.12) 0%,transparent 70%);pointer-events:none}
+.wrap{max-width:860px;margin:0 auto}
+.bc{font-size:0.8rem;color:rgba(255,255,255,0.45);margin-bottom:1.2rem}
+.bc a{color:rgba(255,255,255,0.55);text-decoration:none}
+.bc a:hover{color:#fff}
+.bc span{margin:0 5px}
+.hero-label{display:inline-block;background:rgba(139,92,246,0.15);border:1px solid rgba(139,92,246,0.4);color:#d8b4fe;font-size:0.75rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:0.3rem 0.8rem;border-radius:50px;margin-bottom:1rem}
+.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(2rem,5vw,3rem);color:#fff;letter-spacing:-0.03em;line-height:1.1;margin-bottom:1rem}
+.hero-sub{color:rgba(255,255,255,0.7);font-size:1.08rem;max-width:580px;margin-bottom:2rem}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media(max-width:680px){.stat-row{grid-template-columns:repeat(2,1fr)}}
+.stat-box{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:var(--r);padding:1rem 1.1rem}
+.stat-num{font-family:var(--fh);font-weight:800;font-size:1.5rem;color:#fff;line-height:1}
+.stat-lbl{color:rgba(255,255,255,0.55);font-size:0.78rem;margin-top:0.3rem}
+
+.hero-svg{margin:2rem 0 0;max-width:580px}
+
+.body{padding:2.5rem 1.5rem 4rem}
+.section{max-width:860px;margin:0 auto 3rem}
+h2{font-family:var(--fh);font-weight:800;font-size:1.5rem;color:var(--primary-dark);letter-spacing:-0.02em;margin-bottom:1rem;padding-bottom:0.5rem;border-bottom:2px solid var(--primary-border)}
+h3{font-family:var(--fh);font-weight:700;font-size:1.15rem;color:var(--primary-dark);margin:1.5rem 0 0.6rem}
+p{margin-bottom:1rem;color:#2d3748}
+ul,ol{padding-left:1.4rem;margin-bottom:1rem}
+li{margin-bottom:0.4rem;color:#2d3748}
+strong{color:var(--primary-dark)}
+
+/* Bar chart */
+.bar-chart{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.5rem;margin:1.5rem 0}
+.bar-chart h3{margin-top:0;margin-bottom:1rem}
+.bar-row{display:flex;align-items:center;gap:0.75rem;margin-bottom:0.7rem}
+.bar-label{width:195px;font-size:0.85rem;color:#374151;flex-shrink:0}
+@media(max-width:500px){.bar-label{width:120px}}
+.bar-track{flex:1;background:#f1f5f9;border-radius:4px;height:28px;overflow:hidden}
+.bar-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,var(--primary-dark),var(--primary));display:flex;align-items:center;padding-left:8px}
+.bar-val{font-size:0.8rem;font-weight:600;color:#fff;white-space:nowrap}
+.bar-row.highlight .bar-fill{background:linear-gradient(90deg,#4c1d95,#a78bfa)}
+
+/* Tables */
+.tbl-wrap{overflow-x:auto;margin:1.2rem 0}
+table{width:100%;border-collapse:collapse;font-size:0.93rem}
+th{background:var(--primary-dark);color:#fff;padding:0.6rem 0.9rem;text-align:left;font-weight:600;font-size:0.85rem}
+td{padding:0.55rem 0.9rem;border-bottom:1px solid var(--border)}
+tr:last-child td{border-bottom:none}
+tr:nth-child(even) td{background:var(--primary-light)}
+.td-green{color:#059669;font-weight:600}
+.td-purple{color:var(--primary);font-weight:600}
+.td-top{color:var(--primary-dark);font-weight:700}
+
+/* Sektor grid */
+.sektor-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0}
+@media(max-width:580px){.sektor-grid{grid-template-columns:1fr}}
+.sektor-box{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.3rem}
+.sektor-box h3{margin-top:0;font-size:1rem}
+.sektor-box ul{font-size:0.9rem}
+
+/* Calculator */
+.calc-box{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:2rem;margin:2rem 0;box-shadow:0 2px 12px rgba(107,33,168,0.07)}
+.calc-box h3{margin-top:0;color:var(--primary-dark)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+@media(max-width:580px){.form-row{grid-template-columns:1fr}}
+label{display:block;font-size:0.85rem;font-weight:600;color:#374151;margin-bottom:0.3rem}
+select{width:100%;padding:0.65rem 0.9rem;border:1.5px solid var(--border);border-radius:8px;font-size:0.95rem;background:#fff;color:#1a1a1a;font-family:var(--fb);cursor:pointer}
+select:focus{outline:none;border-color:var(--accent)}
+.calc-result{background:linear-gradient(135deg,#3b0764,#6b21a8);border-radius:var(--r);padding:1.5rem;color:#fff;margin-top:1.5rem}
+.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+@media(max-width:500px){.result-grid{grid-template-columns:1fr 1fr}}
+.r-box{background:rgba(255,255,255,0.1);border-radius:8px;padding:0.9rem;text-align:center}
+.r-num{font-family:var(--fh);font-weight:800;font-size:1.3rem;color:#fff}
+.r-lbl{font-size:0.75rem;color:rgba(255,255,255,0.65);margin-top:0.2rem}
+.btn-calc{width:100%;padding:0.9rem;background:var(--accent);border:none;border-radius:8px;color:#fff;font-size:1rem;font-weight:700;cursor:pointer;margin-top:1rem;font-family:var(--fb)}
+.btn-calc:hover{background:var(--primary)}
+#calc-note{font-size:0.8rem;color:rgba(255,255,255,0.65);margin-top:0.75rem;text-align:center}
+
+/* CTA */
+.cta-box{background:#0f172a;border-radius:var(--r);padding:2rem;margin:3rem 0;text-align:center}
+.cta-box h3{font-family:var(--fh);font-weight:800;color:#fff;font-size:1.3rem;margin-bottom:0.5rem}
+.cta-box p{color:rgba(255,255,255,0.65);margin-bottom:1.2rem;font-size:0.95rem}
+.cta-btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:0.75rem 2rem;border-radius:8px;font-weight:700;font-size:0.95rem}
+.cta-btn:hover{background:var(--primary)}
+
+/* Relatert */
+.rl{margin-top:2rem}
+.rl h3{font-size:1rem;color:var(--text-muted);margin-bottom:0.75rem;border:none;padding:0}
+.rl-links{display:flex;flex-wrap:wrap;gap:0.5rem}
+.rl-links a{display:inline-block;background:#fff;border:1px solid var(--border);border-radius:50px;padding:0.35rem 0.9rem;font-size:0.82rem;color:var(--primary-dark);text-decoration:none;font-weight:500}
+.rl-links a:hover{background:var(--primary-light);border-color:var(--accent)}
+
+/* FAQ */
+.faq-list{margin-top:1.2rem}
+.faq-item{border:1px solid var(--border);border-radius:var(--r);margin-bottom:0.75rem;overflow:hidden;background:#fff}
+.faq-q{padding:1rem 1.2rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;color:var(--primary-dark);font-size:0.97rem}
+.faq-q::after{content:'+';font-size:1.3rem;color:var(--accent);font-weight:300;flex-shrink:0;margin-left:1rem}
+.faq-item.open .faq-q::after{content:'−'}
+.faq-a{display:none;padding:0 1.2rem 1rem;color:#374151;font-size:0.93rem;line-height:1.65}
+.faq-item.open .faq-a{display:block}
+
+footer{background:#0f172a;color:rgba(255,255,255,0.5);text-align:center;padding:2rem 1rem;font-size:0.82rem;margin-top:3rem}
+footer a{color:rgba(255,255,255,0.6);text-decoration:none}
+footer a:hover{color:#fff}
+</style>
+<link rel="stylesheet" href="/nav.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
+    <ul class="nav-links">
+      <li><a href="/">Hjem</a></li>
+      <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
+      <li><a href="/artikler/">Artikler</a></li>
+    </ul>
+    <button class="nav-burger" id="navBurger" aria-label="Meny" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="nav-mobile" id="nav-mobile">
+  <div class="nav-section">Kalkulatorer</div>
+  <a href="/">📊 Inflasjonskalkulator</a>
+  <a href="/kpi-kalkulator">📈 KPI Kalkulator</a>
+  <a href="/husleiekalkulator">🏠 Husleiekalkulator</a>
+  <a href="/lonnskalkulator">💼 Lønnskalkulator</a>
+  <a href="/boliglanskalkulator">🏡 Boliglånskalkulator</a>
+  <a href="/renters-rente-kalkulator">📈 Renters rente</a>
+  <a href="/nettolonn-kalkulator">💰 Nettolønnskalkulator</a>
+  <a href="/pensjonskalkulator">🏦 Pensjonskalkulator</a>
+  <a href="/kalkulatorer.html" class="nav-mobile-alle">→ Se alle kalkulatorer</a>
+  <div class="nav-section">Artikler &amp; mer</div>
+  <a href="/artikler/">📰 Artikler</a>
+</div>
+<div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
+  <div class="nav-search-box">
+    <div class="nav-search-input-wrap">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input class="nav-search-input" id="searchInput" placeholder="Søk etter kalkulator eller artikkel..." autocomplete="off" oninput="doSearch(this.value)" onkeydown="searchKey(event)">
+      <button class="nav-search-close" onclick="closeSearch()">ESC</button>
+    </div>
+    <div class="nav-search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="bc"><a href="/">Hjem</a><span>›</span><a href="/artikler/">Artikler</a><span>›</span>Siviløkonomlønn 2026</div>
+    <div class="hero-label">Lønn &amp; karriere</div>
+    <h1>Siviløkonomlønn 2026 – Hva tjener en siviløkonom?</h1>
+    <p class="hero-sub">Fra nyutdannets 620 000 kr til finansdirektørens 1,5 millioner+. Komplett lønnoversikt for siviløkonomer og økonomer – med kalkulator, lønn per stilling og karrierevei.</p>
+
+    <div class="stat-row">
+      <div class="stat-box">
+        <div class="stat-num">1,5 mill+</div>
+        <div class="stat-lbl">CFO / finansdirektør</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">900 000</div>
+        <div class="stat-lbl">Finance manager / controller erfaren</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">730 000</div>
+        <div class="stat-lbl">Controller / analytiker 3–7 år</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">620 000</div>
+        <div class="stat-lbl">Nyutdannet siviløkonom</div>
+      </div>
+    </div>
+
+    <div class="hero-svg">
+      <svg viewBox="0 0 580 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrasjon av siviløkonomkarriere med lønnsvekst fra nyutdannet til CFO" style="width:100%;max-width:580px">
+        <rect width="580" height="160" fill="rgba(255,255,255,0.05)" rx="12"/>
+        <!-- Graph/chart icon left -->
+        <rect x="22" y="25" width="70" height="80" rx="6" fill="rgba(139,92,246,0.12)" stroke="#d8b4fe" stroke-width="1.5"/>
+        <polyline points="32,85 47,65 60,72 72,50 82,55" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="82" cy="55" r="4" fill="#a78bfa"/>
+        <line x1="32" y1="90" x2="82" y2="90" stroke="#d8b4fe" stroke-width="1"/>
+        <!-- Currency symbol -->
+        <circle cx="57" cy="118" r="14" fill="rgba(139,92,246,0.2)" stroke="#d8b4fe" stroke-width="1.5"/>
+        <text x="57" y="123" fill="#d8b4fe" font-size="14" text-anchor="middle" font-family="Syne,sans-serif" font-weight="800">kr</text>
+        <!-- Career progression bars -->
+        <rect x="130" y="118" width="30" height="30" rx="3" fill="rgba(139,92,246,0.3)" stroke="#d8b4fe" stroke-width="1"/>
+        <rect x="170" y="98" width="30" height="50" rx="3" fill="rgba(139,92,246,0.45)" stroke="#d8b4fe" stroke-width="1"/>
+        <rect x="210" y="73" width="30" height="75" rx="3" fill="rgba(139,92,246,0.6)" stroke="#d8b4fe" stroke-width="1"/>
+        <rect x="250" y="50" width="30" height="98" rx="3" fill="rgba(139,92,246,0.78)" stroke="#d8b4fe" stroke-width="1"/>
+        <rect x="290" y="28" width="30" height="120" rx="3" fill="#8b5cf6" stroke="#d8b4fe" stroke-width="1"/>
+        <!-- Labels -->
+        <text x="145" y="157" fill="rgba(255,255,255,0.5)" font-size="7.5" text-anchor="middle" font-family="DM Sans,sans-serif">Junior</text>
+        <text x="185" y="157" fill="rgba(255,255,255,0.5)" font-size="7.5" text-anchor="middle" font-family="DM Sans,sans-serif">Analytiker</text>
+        <text x="225" y="157" fill="rgba(255,255,255,0.6)" font-size="7.5" text-anchor="middle" font-family="DM Sans,sans-serif">Controller</text>
+        <text x="265" y="157" fill="rgba(255,255,255,0.7)" font-size="7.5" text-anchor="middle" font-family="DM Sans,sans-serif">Fin.mgr</text>
+        <text x="305" y="157" fill="rgba(255,255,255,0.9)" font-size="7.5" text-anchor="middle" font-family="DM Sans,sans-serif">CFO</text>
+        <!-- Right side: education schools -->
+        <rect x="380" y="20" width="180" height="120" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(216,180,254,0.2)" stroke-width="1"/>
+        <text x="470" y="42" fill="rgba(255,255,255,0.7)" font-size="9" text-anchor="middle" font-family="Syne,sans-serif" font-weight="700">TOPP ØKONOMIUTDANNING</text>
+        <text x="400" y="62" fill="#d8b4fe" font-size="8.5" font-family="DM Sans,sans-serif">🎓 BI (siviløkonom/master)</text>
+        <text x="400" y="78" fill="#d8b4fe" font-size="8.5" font-family="DM Sans,sans-serif">🎓 NHH (siviløkonom)</text>
+        <text x="400" y="94" fill="#d8b4fe" font-size="8.5" font-family="DM Sans,sans-serif">🎓 UiO/UiB (økonomi/finans)</text>
+        <text x="400" y="110" fill="#d8b4fe" font-size="8.5" font-family="DM Sans,sans-serif">🎓 NTNU (industriell økonomi)</text>
+        <text x="400" y="126" fill="rgba(216,180,254,0.5)" font-size="8" font-family="DM Sans,sans-serif">NHH-kandidater tjener gjerne 5–10% mer</text>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<div class="body">
+  <div class="section">
+
+    <h2>Hva tjener en siviløkonom i 2026?</h2>
+    <p>Siviløkonomer er en av de mest etterspurte yrkesgruppene i norsk næringsliv. Med en mastergrad i økonomi, finans eller bedriftsøkonomi kan du forvente en startlønn på rundt <strong>620 000 kr</strong>, og med erfaring og riktig karrierevalg kan lønnen vokse raskt til 800 000–1 000 000 kr etter 5–8 år.</p>
+    <p>Lønnen varierer mye etter bransje, arbeidssted og stilling. De som jobber i finans, investering og management consulting tjener gjerne 15–30 % mer enn de som jobber i offentlig sektor eller tradisjonell industri. CFO-rollen i store selskaper kan gi totallønn (inkl. bonus) på 2–3 millioner kr per år.</p>
+
+    <div class="bar-chart">
+      <h3>📊 Lønn etter karrierenivå (2026)</h3>
+      <div class="bar-row highlight">
+        <span class="bar-label">CFO / økonomisjef</span>
+        <div class="bar-track"><div class="bar-fill" style="width:100%"><span class="bar-val">1 500 000+</span></div></div>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">Finance manager</span>
+        <div class="bar-track"><div class="bar-fill" style="width:63%"><span class="bar-val">950 000</span></div></div>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">Controller (senior)</span>
+        <div class="bar-track"><div class="bar-fill" style="width:54%"><span class="bar-val">810 000</span></div></div>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">Finansanalytiker</span>
+        <div class="bar-track"><div class="bar-fill" style="width:49%"><span class="bar-val">735 000</span></div></div>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">Controller (3–5 år)</span>
+        <div class="bar-track"><div class="bar-fill" style="width:46%"><span class="bar-val">690 000</span></div></div>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">Nyutdannet siviløkonom</span>
+        <div class="bar-track"><div class="bar-fill" style="width:41%"><span class="bar-val">620 000</span></div></div>
+      </div>
+    </div>
+
+    <h2>Lønnstabell etter stilling og bransje</h2>
+    <p>Tabellen nedenfor viser typisk årslønn (grunnlønn, ekskl. bonus) for ulike siviløkonomstillinger i privat og offentlig sektor i 2026:</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Stilling</th>
+            <th>Privat sektor</th>
+            <th>Offentlig sektor</th>
+            <th>Finans/bank</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Nyutdannet (0–2 år)</td><td class="td-purple">600 000–650 000</td><td>540 000–580 000</td><td class="td-top">650 000–720 000</td></tr>
+          <tr><td>Analytiker / rådgiver (3–5 år)</td><td>680 000–750 000</td><td>600 000–660 000</td><td class="td-top">750 000–900 000</td></tr>
+          <tr><td>Controller (3–7 år)</td><td>700 000–800 000</td><td>620 000–680 000</td><td class="td-top">750 000–850 000</td></tr>
+          <tr><td>Senior controller / manager</td><td>820 000–960 000</td><td>700 000–800 000</td><td class="td-top">900 000–1 100 000</td></tr>
+          <tr><td>Finance manager / VP Finance</td><td>920 000–1 100 000</td><td>780 000–900 000</td><td class="td-top">1 000 000–1 300 000</td></tr>
+          <tr><td>CFO / økonomisjef</td><td class="td-top">1 300 000–2 000 000+</td><td>900 000–1 200 000</td><td class="td-top">1 500 000–3 000 000+</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><em>*Tallene inkluderer ikke bonus, opsjoner eller andre variable ytelser. Med bonus kan totalpakken øke med 10–50 %.</em></p>
+
+    <h2>Lønn per bransje og arbeidsgiver</h2>
+    <div class="sektor-grid">
+      <div class="sektor-box">
+        <h3>💹 Finans og investering</h3>
+        <ul>
+          <li>Høyest lønn av alle sektorer</li>
+          <li>Investment banking: 800k–1,5M+ (nyutdannet 700–800k)</li>
+          <li>Fondsforvaltning / PE: 900k–2M+</li>
+          <li>Forsikring og bank: 650k–1,1M</li>
+          <li>Store bonuser (20–100 % av grunnlønn)</li>
+        </ul>
+      </div>
+      <div class="sektor-box">
+        <h3>🏢 Konsulentbransjen</h3>
+        <ul>
+          <li>McKinsey, BCG, Bain: 750k–1M (nyutdannet)</li>
+          <li>Store konsulenthus (Deloitte, PwC Advisory): 650–850k</li>
+          <li>Partner-nivå: 2–5M+</li>
+          <li>Rask lønnsvekst, sterk merittbasert kultur</li>
+        </ul>
+      </div>
+      <div class="sektor-box">
+        <h3>🏭 Næringslivet for øvrig</h3>
+        <ul>
+          <li>Controller / finansanalytiker: 680k–850k</li>
+          <li>CFO i mellomstor bedrift: 1,1–1,8M</li>
+          <li>Olje og energi: 10–20 % høyere enn snitt</li>
+          <li>Tech-selskaper: opsjoner kan gi stor gevinst</li>
+        </ul>
+      </div>
+      <div class="sektor-box">
+        <h3>🏛️ Offentlig sektor</h3>
+        <ul>
+          <li>Staten (departementer, direktorater): 580–900k</li>
+          <li>Kommune: 540–780k</li>
+          <li>Lavere lønn, men bedre pensjon (SPK/KLP)</li>
+          <li>Mer forutsigbar arbeidshverdag, god work-life balance</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>NHH vs. BI – betyr utdanningsstedet noe?</h2>
+    <p>I Norge er <strong>NHH (Norges Handelshøyskole)</strong> og <strong>BI (Handelshøyskolen BI)</strong> de to dominerende siviløkonomutdanningene. Spørsmålet om lønnsgapet mellom NHH og BI dukker opp jevnlig – og svaret er: <em>litt ja, men ikke dramatisk</em>.</p>
+    <ul>
+      <li><strong>NHH-kandidater</strong> scorer gjennomgående litt høyere i startlønnsundersøkelser: typisk 5–10 % over BI for de mest attraktive finansjobbene</li>
+      <li>I investment banking og PE er NHH-stempelet noe sterkere i Oslo-markedet</li>
+      <li>Etter 5–10 år i karrieren betyr resultater, nettverk og erfaring langt mer enn studiested</li>
+      <li>NTNU Industriell økonomi (Indøk) er også meget godt lønnet, særlig inn mot teknologi og olje/energi</li>
+    </ul>
+
+    <h2>Lønnsvekst og karrierevei</h2>
+    <p>En typisk karriereløp for en siviløkonom i privat sektor ser slik ut:</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Steg</th>
+            <th>År i karriere</th>
+            <th>Typisk stilling</th>
+            <th>Årslønn</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>0–2 år</td><td>Trainee / junior analytiker</td><td>600 000–660 000</td></tr>
+          <tr><td>2</td><td>2–4 år</td><td>Analytiker / controller junior</td><td>680 000–750 000</td></tr>
+          <tr><td>3</td><td>4–7 år</td><td>Controller / senior analytiker</td><td>750 000–850 000</td></tr>
+          <tr><td>4</td><td>7–12 år</td><td>Finance manager / VP Finance</td><td>900 000–1 100 000</td></tr>
+          <tr><td>5</td><td>12+ år</td><td>CFO / direktør / partner</td><td class="td-top">1 300 000–2 500 000+</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Bonus og totallønn</h2>
+    <p>Siviløkonomer – særlig de i finans, consulting og seniorroller – mottar ofte betydelig bonus i tillegg til grunnlønnen:</p>
+    <ul>
+      <li><strong>Consulting (junior/mellomnivå):</strong> 10–30 % av årslønn i bonus</li>
+      <li><strong>Investment banking:</strong> 30–100 % bonus (kan overstige grunnlønnen)</li>
+      <li><strong>Finance manager / controller:</strong> 5–20 % bonus</li>
+      <li><strong>CFO i børsnotert selskap:</strong> Total pakke kan inkludere aksjeopsjoner verdt millioner</li>
+      <li><strong>Offentlig sektor:</strong> Sjelden bonus, men bedre AFP-pensjon</li>
+    </ul>
+
+    <h2>Interaktiv lønnskalkulator – siviløkonom</h2>
+    <div class="calc-box">
+      <h3>🧮 Beregn din forventede lønn</h3>
+      <div class="form-row">
+        <div>
+          <label for="c-stilling">Stilling / nivå</label>
+          <select id="c-stilling">
+            <option value="ny">Nyutdannet (0–2 år)</option>
+            <option value="analytiker">Analytiker / rådgiver (2–4 år)</option>
+            <option value="controller">Controller (4–7 år)</option>
+            <option value="senior">Senior controller / manager (7–12 år)</option>
+            <option value="cfo">CFO / økonomisjef (12+ år)</option>
+          </select>
+        </div>
+        <div>
+          <label for="c-bransje">Bransje / sektor</label>
+          <select id="c-bransje">
+            <option value="finans">Finans / investering / bank</option>
+            <option value="consulting">Management consulting</option>
+            <option value="privat">Privat næringsliv (generelt)</option>
+            <option value="olje">Olje / energi / maritim</option>
+            <option value="tech">Tech / IT-selskap</option>
+            <option value="offentlig">Offentlig sektor</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div>
+          <label for="c-utd">Utdanning</label>
+          <select id="c-utd">
+            <option value="nhh">NHH siviløkonom</option>
+            <option value="bi">BI siviløkonom / master</option>
+            <option value="ntnu">NTNU Indøk / master</option>
+            <option value="annen">Annen økonom/master</option>
+          </select>
+        </div>
+        <div>
+          <label for="c-sted">Arbeidssted</label>
+          <select id="c-sted">
+            <option value="oslo">Oslo / Akershus</option>
+            <option value="bergen">Bergen / Stavanger</option>
+            <option value="trondheim">Trondheim</option>
+            <option value="annet">Annet fylke</option>
+          </select>
+        </div>
+      </div>
+      <button class="btn-calc" onclick="calcLonn()">Beregn lønn</button>
+      <div class="calc-result" id="calc-result" style="display:none">
+        <div style="font-family:var(--fh);font-weight:800;font-size:1.1rem;margin-bottom:0.3rem">Din estimerte siviløkonomlønn</div>
+        <div class="result-grid">
+          <div class="r-box"><div class="r-num" id="r-ars">-</div><div class="r-lbl">Årslønn (brutto)</div></div>
+          <div class="r-box"><div class="r-num" id="r-mnd">-</div><div class="r-lbl">Månedslønn</div></div>
+          <div class="r-box"><div class="r-num" id="r-netto">-</div><div class="r-lbl">Ca. netto/mnd</div></div>
+        </div>
+        <div class="result-grid" style="margin-top:0.75rem">
+          <div class="r-box"><div class="r-num" id="r-bonus">-</div><div class="r-lbl">Typisk bonus</div></div>
+          <div class="r-box"><div class="r-num" id="r-total">-</div><div class="r-lbl">Total m/bonus</div></div>
+          <div class="r-box"><div class="r-num" id="r-range">-</div><div class="r-lbl">Lønnsrange</div></div>
+        </div>
+        <div id="calc-note">Estimat basert på markedsdata 2026. Individuell lønn avhenger av forhandlingsevne, erfaring og prestasjon.</div>
+      </div>
+    </div>
+
+    <h2>Siviløkonom vs. økonom – lønnsforskjell</h2>
+    <p>Mange bruker begrepene "siviløkonom" og "økonom" om hverandre, men det finnes en viktig distinksjon:</p>
+    <ul>
+      <li><strong>Siviløkonom:</strong> Mastergrad (5 år) fra akkreditert handelshøyskole. Gir tilgang til toppjobber innen consulting, investment banking og CFO-rollen i store selskaper.</li>
+      <li><strong>Bachelor i økonomi:</strong> 3-årig utdanning. Gir god tilgang til controllerstillinger og regnskap, men glasstaket kan komme tidligere. Typisk startlønn 500 000–570 000 kr.</li>
+      <li><strong>Lønnsforskjell:</strong> Siviløkonomer tjener gjennomsnittlig 50 000–100 000 kr mer enn bachelorøkonomer i tilsvarende startposisjon, og gapet kan øke med erfaring.</li>
+    </ul>
+
+    <h2>Lønn for controller og finansanalytiker</h2>
+    <p>To av de vanligste stillingene for siviløkonomer er <strong>controller</strong> og <strong>finansanalytiker</strong>. Her er hva du kan forvente:</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Stilling</th>
+            <th>Erfaring</th>
+            <th>Oslo</th>
+            <th>Resten av landet</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Controller</td><td>0–2 år</td><td>620 000–680 000</td><td>570 000–630 000</td></tr>
+          <tr><td>Controller</td><td>3–5 år</td><td>710 000–790 000</td><td>650 000–730 000</td></tr>
+          <tr><td>Senior controller</td><td>5–10 år</td><td>820 000–960 000</td><td>750 000–880 000</td></tr>
+          <tr><td>Finansanalytiker</td><td>0–2 år</td><td>640 000–720 000</td><td>590 000–660 000</td></tr>
+          <tr><td>Finansanalytiker</td><td>3–6 år</td><td>750 000–880 000</td><td>690 000–800 000</td></tr>
+          <tr><td>Finance manager</td><td>8–15 år</td><td class="td-top">950 000–1 200 000</td><td class="td-top">860 000–1 050 000</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cta-box">
+      <h3>💰 Hva sitter du igjen med etter skatt?</h3>
+      <p>Bruk vår nettolønnskalkulator for å beregne hva du faktisk tar hjem av siviløkonomlønnen din, inkludert skatt, trygdeavgift og eventuell toppskatt.</p>
+      <a href="/nettolonn-kalkulator" class="cta-btn">Beregn nettolønnen din →</a>
+    </div>
+
+    <h2>Vanlige spørsmål om siviløkonomlønn</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">Hva er startlønnen som nyutdannet siviløkonom?</div>
+        <div class="faq-a">En nyutdannet siviløkonom kan i 2026 forvente en startlønn på 580 000–680 000 kr, avhengig av bransje og arbeidsgiver. Finans og management consulting ligger øverst (650–750k), mens offentlig sektor og mer tradisjonell industri gir noe lavere startlønn (560–620k). NHH-kandidater scorer typisk 5–10 % høyere enn gjennomsnittet i de mest attraktive jobbene.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Hva tjener en CFO i Norge?</div>
+        <div class="faq-a">En CFO (finansdirektør) i et mellomstor norsk selskap tjener typisk 1,2–1,8 millioner kr i grunnlønn. I store børsnoterte selskaper og finansinstitusjoner kan totalpakken (inkl. bonus og opsjoner) overstige 3–5 millioner kr. I offentlig sektor er lønnsnivået lavere, typisk 900 000–1 200 000 kr.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Er det stor lønnsforskjell mellom NHH og BI?</div>
+        <div class="faq-a">I absolutte tall er gapet ikke dramatisk i de første jobbene. NHH-kandidater har typisk 5–10 % høyere startlønn i de mest attraktive finansstillingene i Oslo. Men etter 5–10 år i karrieren er det erfaringen, prestasjonene og nettverket ditt som teller mest — ikke studiested. Begge gir solid tilgang til det norske arbeidsmarkedet for økonomer.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Hva er lønnen i management consulting for siviløkonomer?</div>
+        <div class="faq-a">De store strategikonsulentfirmaene (McKinsey, BCG, Bain) betaler nyutdannede siviløkonomer 750 000–850 000 kr i grunnlønn, pluss bonus. Store revisjons- og konsulentfirmaer (Deloitte Advisory, PwC Consulting, KPMG Advisory) betaler 630 000–780 000 kr som startlønn. Partnernivå i de store firmaene: 2–5 millioner kr+.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Lønner det seg å ta mastergrad kontra bare bachelor?</div>
+        <div class="faq-a">Ja, generelt lønner det seg. Siviløkonomer (5 år) tjener typisk 50 000–100 000 kr mer enn bachelorøkonomer i startjobben. Over en 30-årig karriere kan gapet akkumulere til betydelige summer. I tillegg åpner mastergraden dører til stillinger i investment banking, management consulting og topplederrollen som normalt er lukket for bachelorkandidater.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Hvilke bransjer gir høyest lønn for siviløkonomer?</div>
+        <div class="faq-a">Rangert etter lønsnivå (høyest til lavest): 1) Private equity og hedge fund 2) Investment banking 3) Management consulting (Tier 1) 4) Fondsforvaltning / asset management 5) Olje og energi 6) Tech-selskaper 7) Generelt næringsliv 8) Offentlig sektor. PE og hedge fund har potensial for svært høye totalpakker (carry, bonuser), men konkursen om plassene er ekstremt hard.</div>
+      </div>
+    </div>
+
+    <div class="rl">
+      <h3>Se også:</h3>
+      <div class="rl-links">
+        <a href="/artikler/revisor-lonn">Revisorlønn</a>
+        <a href="/artikler/advokat-lonn">Advokat lønn</a>
+        <a href="/artikler/lege-lonn">Legelønn</a>
+        <a href="/artikler/psykolog-lonn">Psykologlønn</a>
+        <a href="/artikler/ingenior-lonn">Ingeniørlønn</a>
+        <a href="/nettolonn-kalkulator">Nettolønnskalkulator</a>
+        <a href="/artikler/bonus-skatt">Bonus og skatt</a>
+        <a href="/artikler/skatteoppgjor-2026">Skatteoppgjøret 2026</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Inflasjonskalkulator.no · <a href="/personvern">Personvern</a> · <a href="/om-oss">Om oss</a></p>
+  <p style="margin-top:0.5rem">Tallene er basert på offentlig tilgjengelig lønnsstatistikk og markedsdata 2026. Individuelle resultater vil variere.</p>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Siviløkonomlønn 2026 – Hva tjener en siviløkonom i Norge?",
+  "description": "Komplett lønnoversikt for siviløkonomer og økonomer i Norge 2026, inkludert kalkulator, lønn per stilling og bransje.",
+  "url": "https://inflasjonskalkulator.no/artikler/sivilokonom-lonn",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+  "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no", "url": "https://inflasjonskalkulator.no"},
+  "mainEntityOfPage": "https://inflasjonskalkulator.no/artikler/sivilokonom-lonn"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Hva er startlønnen som nyutdannet siviløkonom?", "acceptedAnswer": {"@type": "Answer", "text": "En nyutdannet siviløkonom kan i 2026 forvente en startlønn på 580 000–680 000 kr, avhengig av bransje og arbeidsgiver. Finans og management consulting ligger øverst (650–750k), mens offentlig sektor gir 560–620k."}},
+    {"@type": "Question", "name": "Hva tjener en CFO i Norge?", "acceptedAnswer": {"@type": "Answer", "text": "En CFO i et mellomstor norsk selskap tjener typisk 1,2–1,8 millioner kr i grunnlønn. I store selskaper kan totalpakken inkl. bonus og opsjoner overstige 3–5 millioner kr."}},
+    {"@type": "Question", "name": "Er det stor lønnsforskjell mellom NHH og BI?", "acceptedAnswer": {"@type": "Answer", "text": "NHH-kandidater har typisk 5–10 % høyere startlønn i attraktive finansstillinger. Etter 5–10 år betyr erfaring og prestasjoner mer enn studiested."}},
+    {"@type": "Question", "name": "Hvilke bransjer gir høyest lønn for siviløkonomer?", "acceptedAnswer": {"@type": "Answer", "text": "Rangert: Private equity og hedge fund, investment banking, management consulting (Tier 1), fondsforvaltning, olje og energi, tech, generelt næringsliv, offentlig sektor."}},
+    {"@type": "Question", "name": "Lønner det seg å ta mastergrad kontra bare bachelor i økonomi?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Siviløkonomer tjener typisk 50 000–100 000 kr mer enn bachelorøkonomer i startjobben. Mastergraden åpner også dører til investment banking, consulting og topplederrollen."}},
+    {"@type": "Question", "name": "Hva er lønnen i management consulting for siviløkonomer?", "acceptedAnswer": {"@type": "Answer", "text": "McKinsey/BCG/Bain betaler nyutdannede 750 000–850 000 kr i grunnlønn pluss bonus. Store konsulenthus betaler 630 000–780 000 kr som startlønn."}}
+  ]
+}
+</script>
+
+<script>
+function toggleMobileNav(){
+  var m=document.getElementById('nav-mobile');
+  var b=document.getElementById('navBurger');
+  if(m){m.classList.toggle('open');}
+  if(b){b.classList.toggle('open');}
+}
+function closeSearch(){
+  var o=document.getElementById('searchOverlay');
+  if(o){o.classList.remove('open');}
+}
+function closeSearchOnBg(e){
+  if(e.target===document.getElementById('searchOverlay'))closeSearch();
+}
+function doSearch(v){
+  var r=document.getElementById('searchResults');
+  if(!r)return;
+  if(!v||v.length<2){r.innerHTML='';return;}
+  r.innerHTML='<div class="nav-search-empty">Søker...</div>';
+}
+function searchKey(e){if(e.key==='Escape')closeSearch();}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSearch();});
+
+document.querySelectorAll('.faq-q').forEach(function(q){
+  q.addEventListener('click',function(){
+    this.parentElement.classList.toggle('open');
+  });
+});
+
+function calcLonn(){
+  var stilling=document.getElementById('c-stilling').value;
+  var bransje=document.getElementById('c-bransje').value;
+  var utd=document.getElementById('c-utd').value;
+  var sted=document.getElementById('c-sted').value;
+
+  // Base salary by level
+  var base={
+    'ny':     {min:600000, max:650000, bonus:0.08, bonusHigh:0.20},
+    'analytiker': {min:680000, max:760000, bonus:0.10, bonusHigh:0.30},
+    'controller': {min:720000, max:830000, bonus:0.12, bonusHigh:0.25},
+    'senior': {min:850000, max:1000000, bonus:0.15, bonusHigh:0.35},
+    'cfo':    {min:1300000, max:2000000, bonus:0.20, bonusHigh:0.60}
+  };
+
+  var bransjeFaktor={
+    'finans':1.18,
+    'consulting':1.14,
+    'privat':1.0,
+    'olje':1.10,
+    'tech':1.05,
+    'offentlig':0.88
+  };
+
+  var utdFaktor={'nhh':1.06,'bi':1.0,'ntnu':1.03,'annen':0.96};
+  var stedFaktor={'oslo':1.07,'bergen':1.0,'trondheim':0.97,'annet':0.94};
+
+  var b=base[stilling];
+  var bf=bransjeFaktor[bransje]||1;
+  var uf=utdFaktor[utd]||1;
+  var sf=stedFaktor[sted]||1;
+
+  var midArs=Math.round(((b.min+b.max)/2)*bf*uf*sf/1000)*1000;
+  var minArs=Math.round(b.min*bf*uf*sf/1000)*1000;
+  var maxArs=Math.round(b.max*bf*uf*sf/1000)*1000;
+  var mnd=Math.round(midArs/12/500)*500;
+
+  // Skatt (forenklet progressiv)
+  var skatt;
+  if(midArs<=750000){skatt=midArs*0.37;}
+  else if(midArs<=1200000){skatt=750000*0.37+(midArs-750000)*0.41;}
+  else{skatt=750000*0.37+450000*0.41+(midArs-1200000)*0.47;}
+  var nettoMnd=Math.round((midArs-skatt)/12/500)*500;
+
+  // Bonus
+  var bonusPst = bransje==='finans'?b.bonusHigh : (bransje==='consulting'?b.bonusHigh : b.bonus);
+  var bonusKr=Math.round(midArs*bonusPst/1000)*1000;
+  var totalMedBonus=midArs+bonusKr;
+
+  document.getElementById('r-ars').textContent=midArs.toLocaleString('nb-NO')+' kr';
+  document.getElementById('r-mnd').textContent=mnd.toLocaleString('nb-NO')+' kr';
+  document.getElementById('r-netto').textContent=nettoMnd.toLocaleString('nb-NO')+' kr';
+  document.getElementById('r-bonus').textContent=Math.round(bonusPst*100)+'% ('+bonusKr.toLocaleString('nb-NO')+' kr)';
+  document.getElementById('r-total').textContent=totalMedBonus.toLocaleString('nb-NO')+' kr';
+  document.getElementById('r-range').textContent=minArs.toLocaleString('nb-NO')+'–'+maxArs.toLocaleString('nb-NO');
+
+  document.getElementById('calc-result').style.display='block';
+}
+</script>
+</body>
+</html>
