@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feriepengerkalkulator 2026 – beregn feriepenger og skatt</title>
+  <meta name="description" content="Beregn feriepengene dine for 2026. Sats 10,2% av lønn (12% over 60 år). Se opptjeningsår vs. ferieår, skattlegging og slik leser du lønnsslippen din.">
+  <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/feriepenger-kalkulator">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Feriepengerkalkulator 2026 – beregn feriepenger og skatt",
+    "description": "Beregn feriepengene dine for 2026. Sats 10,2% (12% over 60 år). Opptjeningsår vs. ferieår, skattlegging og slik leser du lønnsslippen.",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+    "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no", "logo": {"@type": "ImageObject", "url": "https://inflasjonskalkulator.no/favicon.ico"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://inflasjonskalkulator.no/artikler/feriepenger-kalkulator"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Hva er feriepengeprosenten i 2026?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Den lovpålagte feriepengeprosenten er 10,2% for ansatte under 60 år, og 12,5% for ansatte som fyller 60 år i ferieåret (pga. ekstra ferieuke). Mange tariffavtaler gir høyere sats – for eksempel 12% for LO/NHO-ansatte. Sjekk din arbeidskontrakt eller tariffavtale for din sats."}
+      },
+      {
+        "@type": "Question",
+        "name": "Når utbetales feriepenger?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Feriepenger utbetales normalt i juni, men nøyaktig dato avhenger av arbeidsgiver og tariffavtale. Feriepengene opptjenes i opptjeningsåret (kalenderåret før) og utbetales i ferieåret. Loven sier de skal utbetales siste lønningsdag før ferien, men mange bedrifter betaler ut alt samlet i juni."}
+      },
+      {
+        "@type": "Question",
+        "name": "Betaler man skatt av feriepenger?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Ja – feriepenger er skattepliktig inntekt. Men i juni-måneden trekkes normalt ikke forskuddsskatt av feriepengene (du bruker et skattetrekk-fritak-kort), noe som gjør at utbetalingen i juni er høyere enn vanlig lønn. Feriepengene inngår likevel i årets samlede skattepliktige inntekt og avregnes i skatteoppgjøret."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva er opptjeningsår og ferieår?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Opptjeningsåret er kalenderåret du jobber og tjener opp feriepenger (f.eks. 2025). Ferieåret er det påfølgende året (f.eks. 2026) da du tar ut ferien og får utbetalt feriepengene. Feriepengene du får i juni 2026 er altså basert på lønn du tjente i 2025."}
+      },
+      {
+        "@type": "Question",
+        "name": "Hva skjer med feriepenger hvis jeg slutter i jobben?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Hvis du slutter, har du krav på å få utbetalt alle opptjente feriepenger ved siste lønning. Arbeidsgiver kan ikke holde tilbake feriepenger. Feriedager du ikke har tatt ut i ferieåret kompenseres med feriepenger. Feriedager du tar ut som du ikke har opptjent enda, trekkes fra sluttpakken."}
+      },
+      {
+        "@type": "Question",
+        "name": "Kan arbeidsgiver nekte deg å ta ferie?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Nei – du har lovfestet rett til 25 virkedager (5 uker) ferie per år. Arbeidsgiver bestemmer imidlertid tidspunktet for ferien, men skal varsle 2 måneder i forveien. Du har rett til 3 uker sammenhengende ferie i perioden 1. juni–30. september, og minst én uke i resten av ferieåret."}
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --primary:#b45309;
+      --primary-dark:#451a03;
+      --primary-light:#fffbeb;
+      --primary-border:#fde68a;
+      --accent:#d97706;
+      --accent-light:#fef3c7;
+      --text:#1a1a1a;
+      --text-secondary:#4b5563;
+      --bg:#f8fafd;
+      --white:#fff;
+      --border:#e5e7eb;
+      --radius:12px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;font-size:17px}
+    a{color:var(--primary);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    nav{background:var(--white);border-bottom:1px solid var(--border);padding:0 20px}
+    .nav-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
+    .logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.15rem;color:var(--primary-dark);text-decoration:none}
+    .nav-links{display:flex;gap:24px;list-style:none}
+    .nav-links a{font-size:.92rem;font-weight:500;color:var(--text-secondary)}
+    .nav-links a:hover{color:var(--primary)}
+
+    .hero{background:linear-gradient(135deg,#1c0800 0%,#451a03 55%,#b45309 100%);color:#fff;padding:56px 20px 48px}
+    .hero-inner{max-width:960px;margin:0 auto}
+    .bc{font-size:.82rem;opacity:.75;margin-bottom:14px}
+    .bc a{color:#fff;opacity:.8}
+    .bc span{opacity:.5;margin:0 6px}
+    h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.75rem,4vw,2.6rem);line-height:1.18;margin-bottom:14px}
+    .hero-sub{font-size:1.05rem;opacity:.88;max-width:650px;margin-bottom:28px}
+    .stat-row{display:flex;flex-wrap:wrap;gap:12px}
+    .stat{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:12px 18px;min-width:130px}
+    .stat-val{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;line-height:1}
+    .stat-lbl{font-size:.78rem;opacity:.8;margin-top:4px}
+
+    .wrap{max-width:960px;margin:0 auto;padding:40px 20px 64px}
+
+    /* Article image */
+    .article-img{width:100%;border-radius:14px;margin:0 0 32px;overflow:hidden;background:linear-gradient(135deg,#fffbeb,#fef3c7);display:flex;align-items:center;justify-content:center;min-height:220px}
+    .article-img svg{width:100%;max-width:700px;height:auto}
+
+    h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.35rem;color:var(--primary-dark);margin:38px 0 14px;padding-top:8px;border-top:2px solid var(--primary-border)}
+    h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;color:var(--primary-dark);margin:22px 0 10px}
+    p{margin-bottom:14px;color:#222}
+    ul,ol{margin:10px 0 16px 22px}
+    li{margin-bottom:8px;color:#222}
+    strong{color:#111}
+
+    .alert{border-radius:10px;padding:16px 20px;margin:20px 0;border-left:4px solid}
+    .alert-title{font-weight:600;margin-bottom:4px}
+    .alert-warn{background:#fffbeb;border-color:#f59e0b;color:#78350f}
+    .alert-blue{background:#eff6ff;border-color:#3b82f6;color:#1e3a5f}
+    .alert-green{background:#f0fdf4;border-color:#22c55e;color:#14532d}
+    .alert-amber{background:var(--primary-light);border-color:var(--primary);color:var(--primary-dark)}
+
+    .tbl-wrap{overflow-x:auto;margin:16px 0 24px}
+    table{width:100%;border-collapse:collapse;font-size:.95rem}
+    th{background:var(--primary-dark);color:#fff;padding:11px 14px;text-align:left;font-weight:600}
+    td{padding:11px 14px;border-bottom:1px solid var(--border)}
+    tr:nth-child(even) td{background:#fafafa}
+    tr:last-child td{border-bottom:none}
+    td:last-child,th:last-child{text-align:right}
+    td:first-child,th:first-child{text-align:left}
+
+    /* Kalkulator */
+    .kalkulator{background:var(--white);border:2px solid var(--primary-border);border-radius:16px;padding:28px 32px;margin:28px 0 32px}
+    .kalkulator h3{margin-top:0;margin-bottom:6px;font-size:1.2rem;color:var(--primary-dark)}
+    .kalkulator p.sub{font-size:.93rem;color:var(--text-secondary);margin-bottom:20px}
+    .kalk-fields{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:20px}
+    .kalk-field label{display:block;font-size:.88rem;font-weight:600;color:var(--text-secondary);margin-bottom:6px;text-transform:uppercase;letter-spacing:.04em}
+    .kalk-field input,
+    .kalk-field select{width:100%;padding:11px 14px;border:1px solid var(--border);border-radius:8px;font-size:1.05rem;font-family:'DM Sans',sans-serif;background:var(--bg)}
+    .kalk-field input:focus,
+    .kalk-field select:focus{outline:none;border-color:var(--primary);background:#fff}
+    .kalk-btn{background:var(--primary);color:#fff;border:none;border-radius:8px;padding:13px 28px;font-size:1.05rem;font-family:'DM Sans',sans-serif;font-weight:600;cursor:pointer;width:100%;margin-top:4px;letter-spacing:.02em}
+    .kalk-btn:hover{background:var(--primary-dark)}
+    .kalk-result{margin-top:22px;background:var(--primary-light);border:1px solid var(--primary-border);border-radius:12px;padding:20px 24px;display:none}
+    .kalk-result.show{display:block}
+    .kalk-result-row{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid var(--primary-border);font-size:.97rem}
+    .kalk-result-row:last-child{border-bottom:none;font-weight:700;padding-top:12px;font-size:1.05rem;color:var(--primary-dark)}
+    .kalk-result-label{color:var(--text-secondary)}
+    .kalk-result-val{font-weight:600;color:var(--primary-dark)}
+
+    /* Tidslinje */
+    .timeline{margin:20px 0 28px}
+    .tl-item{display:flex;gap:16px;position:relative}
+    .tl-item:not(:last-child)::after{content:'';position:absolute;left:18px;top:38px;bottom:0;width:2px;background:var(--primary-border)}
+    .tl-dot{flex-shrink:0;width:38px;height:38px;background:var(--primary);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:700;font-size:.82rem;margin-top:2px;position:relative;z-index:1}
+    .tl-body{padding-bottom:24px}
+    .tl-body h4{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--primary-dark);margin-bottom:5px}
+    .tl-body p{margin-bottom:0;font-size:.95rem;color:#333}
+
+    /* Compare grid */
+    .compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+    .cg-box{background:var(--white);border:1px solid var(--border);border-radius:12px;padding:20px 22px}
+    .cg-box h4{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--primary-dark);margin-bottom:12px;padding-bottom:8px;border-bottom:2px solid var(--primary-border)}
+    .cg-box ul{margin:0;padding-left:18px}
+    .cg-box li{font-size:.92rem;margin-bottom:6px;color:#333}
+
+    /* FAQ */
+    .faq-list{margin:16px 0}
+    .faq-item{border:1px solid var(--border);border-radius:10px;margin-bottom:10px;overflow:hidden}
+    .faq-q{padding:16px 20px;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;background:var(--white);font-size:.97rem;line-height:1.4}
+    .faq-q:hover{background:var(--primary-light)}
+    .faq-q::after{content:'＋';font-size:1.1rem;color:var(--primary);flex-shrink:0;margin-left:12px}
+    .faq-item.open .faq-q::after{content:'－'}
+    .faq-a{display:none;padding:4px 20px 18px;font-size:.94rem;color:var(--text-secondary);line-height:1.68}
+    .faq-item.open .faq-a{display:block}
+
+    /* CTA */
+    .cta-box{background:linear-gradient(135deg,#1c0800,#451a03);color:#fff;border-radius:16px;padding:32px 36px;margin:40px 0;text-align:center}
+    .cta-box h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;margin-bottom:10px;border:none;padding:0}
+    .cta-box p{opacity:.88;margin-bottom:20px;font-size:.97rem}
+    .cta-btn{display:inline-block;background:#fff;color:var(--primary-dark);font-weight:700;padding:13px 28px;border-radius:8px;font-size:1rem;text-decoration:none}
+    .cta-btn:hover{background:var(--accent-light)}
+
+    /* Related */
+    .rl{margin:36px 0 0}
+    .rl-title{font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--text-secondary);margin-bottom:12px}
+    .rl-links{display:flex;flex-wrap:wrap;gap:8px}
+    .rl-links a{background:var(--white);border:1px solid var(--border);border-radius:20px;padding:7px 16px;font-size:.88rem;color:var(--text);transition:border-color .18s,color .18s}
+    .rl-links a:hover{border-color:var(--primary);color:var(--primary);text-decoration:none}
+
+    @media(max-width:640px){
+      .stat-row{gap:8px}
+      .stat{min-width:110px}
+      h1{font-size:1.65rem}
+      .kalk-fields{grid-template-columns:1fr}
+      .kalkulator{padding:20px}
+      .compare-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="logo" href="/">Inflasjonskalkulator.no</a>
+    <ul class="nav-links">
+      <li><a href="/kalkulatorer">Kalkulatorer</a></li>
+      <li><a href="/artikler">Artikler</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="bc"><a href="/">Hjem</a><span>›</span><a href="/artikler">Artikler</a><span>›</span> Feriepenger 2026</div>
+    <h1>Feriepengerkalkulator 2026 – beregn feriepenger og skatt</h1>
+    <p class="hero-sub">Beregn nøyaktig hvor mye feriepenger du har krav på i 2026. Se sats, opptjening, skattlegging og vanlige feil folk gjør med feriepengene.</p>
+    <div class="stat-row">
+      <div class="stat"><div class="stat-val">10,2 %</div><div class="stat-lbl">Lovpålagt sats</div></div>
+      <div class="stat"><div class="stat-val">12 %</div><div class="stat-lbl">Over 60 år</div></div>
+      <div class="stat"><div class="stat-val">25 dager</div><div class="stat-lbl">Lovfestet ferie</div></div>
+      <div class="stat"><div class="stat-val">Juni</div><div class="stat-lbl">Utbetaling</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <!-- Illustrasjonsbilde – SVG inline -->
+  <figure class="article-img" role="img" aria-label="Illustrasjon av feriepenger: en strand med sol og penger som flyr">
+    <svg viewBox="0 0 700 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- Himmel -->
+      <rect width="700" height="220" fill="#fffbeb"/>
+      <!-- Hav -->
+      <ellipse cx="350" cy="260" rx="420" ry="120" fill="#fde68a" opacity=".4"/>
+      <!-- Sol -->
+      <circle cx="560" cy="60" r="38" fill="#f59e0b" opacity=".9"/>
+      <line x1="560" y1="10" x2="560" y2="2" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="560" y1="118" x2="560" y2="110" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="510" y1="60" x2="502" y2="60" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="618" y1="60" x2="610" y2="60" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="524" y1="24" x2="518" y2="18" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <line x1="602" y1="96" x2="596" y2="102" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+      <!-- Kalender-ikon -->
+      <rect x="90" y="60" width="120" height="110" rx="10" fill="#fff" stroke="#b45309" stroke-width="2"/>
+      <rect x="90" y="60" width="120" height="28" rx="10" fill="#b45309"/>
+      <rect x="90" y="78" width="120" height="10" fill="#b45309"/>
+      <text x="150" y="80" font-family="sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">JUNI</text>
+      <text x="118" y="115" font-family="sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">Ma</text>
+      <text x="142" y="115" font-family="sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">Ti</text>
+      <text x="166" y="115" font-family="sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">On</text>
+      <text x="118" y="135" font-family="sans-serif" font-size="14" fill="#451a03" text-anchor="middle" font-weight="bold">12</text>
+      <text x="142" y="135" font-family="sans-serif" font-size="14" fill="#451a03" text-anchor="middle" font-weight="bold">13</text>
+      <text x="166" y="135" font-family="sans-serif" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">14</text>
+      <circle cx="166" cy="130" r="12" fill="#fde68a" opacity=".6"/>
+      <text x="166" y="135" font-family="sans-serif" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">14</text>
+      <!-- Penge-symboler -->
+      <text x="300" y="100" font-family="sans-serif" font-size="36" fill="#b45309" opacity=".8">kr</text>
+      <text x="390" y="80" font-family="sans-serif" font-size="22" fill="#d97706" opacity=".6">10,2%</text>
+      <text x="380" y="115" font-family="sans-serif" font-size="14" fill="#6b7280">av årslønn</text>
+      <!-- Pil opp -->
+      <line x1="470" y1="140" x2="470" y2="90" stroke="#22c55e" stroke-width="3" stroke-linecap="round"/>
+      <polygon points="470,76 462,96 478,96" fill="#22c55e"/>
+    </svg>
+  </figure>
+
+  <p>Feriepenger er ikke en bonus – de er din <strong>opptjente lønn for ferietiden</strong>. Loven sikrer at du har penger til ferien, og satsene er klare: 10,2 % av all lønn du tjente i <em>opptjeningsåret</em>. Allikevel er mange usikre på nøyaktig hva de skal få. Her er alt du trenger å vite.</p>
+
+  <h2>Feriepengerkalkulator 2026</h2>
+
+  <div class="kalkulator">
+    <h3>🌞 Beregn dine feriepenger</h3>
+    <p class="sub">Legg inn lønn fra opptjeningsåret (2025) og velg din situasjon – kalkulatoren beregner feriepengene du får utbetalt i 2026.</p>
+    <div class="kalk-fields">
+      <div class="kalk-field">
+        <label>Årslønn opptjeningsår (2025)</label>
+        <input type="number" id="k-lonn" placeholder="600 000" value="600000" min="0" step="1000">
+      </div>
+      <div class="kalk-field">
+        <label>Din feriepengeprosent</label>
+        <select id="k-prosent">
+          <option value="10.2">10,2 % – lovpålagt (under 60 år)</option>
+          <option value="12">12 % – tariff LO/NHO og mange andre</option>
+          <option value="12.5">12,5 % – 60 år eller eldre</option>
+          <option value="14.3">14,3 % – tariff + over 60 år</option>
+        </select>
+      </div>
+      <div class="kalk-field">
+        <label>Måneder jobbet i 2025</label>
+        <select id="k-mnd">
+          <option value="12">12 måneder (hele året)</option>
+          <option value="11">11 måneder</option>
+          <option value="10">10 måneder</option>
+          <option value="9">9 måneder</option>
+          <option value="8">8 måneder</option>
+          <option value="6">6 måneder</option>
+          <option value="3">3 måneder</option>
+        </select>
+      </div>
+      <div class="kalk-field">
+        <label>Skattesats (omtrent)</label>
+        <select id="k-skatt">
+          <option value="0">0 % – ikke trekk i juni (vanlig)</option>
+          <option value="22">22 % – normalt trekk</option>
+          <option value="30">30 % – høyere inntekt</option>
+          <option value="38">38 % – toppskatteintervall</option>
+        </select>
+      </div>
+    </div>
+    <button class="kalk-btn" onclick="beregnFerie()">Beregn feriepenger</button>
+    <div class="kalk-result" id="kalk-result">
+      <div class="kalk-result-row">
+        <span class="kalk-result-label">Feriepengegrunnlag</span>
+        <span class="kalk-result-val" id="r-grunnlag">—</span>
+      </div>
+      <div class="kalk-result-row">
+        <span class="kalk-result-label">Brutto feriepenger</span>
+        <span class="kalk-result-val" id="r-brutto">—</span>
+      </div>
+      <div class="kalk-result-row">
+        <span class="kalk-result-label">Skatt (valgt sats)</span>
+        <span class="kalk-result-val" id="r-skatt">—</span>
+      </div>
+      <div class="kalk-result-row">
+        <span class="kalk-result-label">Netto utbetalt</span>
+        <span class="kalk-result-val" id="r-netto">—</span>
+      </div>
+      <div class="kalk-result-row">
+        <span>Månedlig feriepengeopptjening</span>
+        <span id="r-mnd">—</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="alert alert-amber">
+    <div class="alert-title">ℹ️ Husk: feriepenger i 2026 er basert på lønn fra 2025</div>
+    Feriepengene du får utbetalt i 2026 beregnes av lønn du <strong>tjente i 2025</strong> (opptjeningsåret). Byttet du jobb, hadde permisjon eller fikk lønnsøkning i 2025 – alt dette påvirker årets feriepengebeløp.
+  </div>
+
+  <h2>Hva er feriepengeprosenten i 2026?</h2>
+  <p>Feriepengesatsen avhenger av alder og eventuelle tariffavtaler. Loven (ferieloven) setter minimumssatsen, men mange ansatte får mer gjennom tariffavtaler.</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Gruppe</th>
+          <th>Feriepengeprosent</th>
+          <th>Feriedager</th>
+          <th>Årsak</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Under 60 år (lovpålagt minimum)</td>
+          <td><strong>10,2 %</strong></td>
+          <td>25 virkedager</td>
+          <td>Ferieloven § 10</td>
+        </tr>
+        <tr>
+          <td>Under 60 år (LO/NHO-tariff)</td>
+          <td><strong>12 %</strong></td>
+          <td>25 virkedager</td>
+          <td>Tariffavtale (5. ferieuke)</td>
+        </tr>
+        <tr>
+          <td>60 år eller eldre (lovpålagt)</td>
+          <td><strong>12,5 %</strong></td>
+          <td>31 virkedager</td>
+          <td>Ekstra ferieuke (§ 5)</td>
+        </tr>
+        <tr>
+          <td>60 år + tariff (LO/NHO)</td>
+          <td><strong>14,3 %</strong></td>
+          <td>31 virkedager</td>
+          <td>Tariff + ekstra uke</td>
+        </tr>
+        <tr>
+          <td>Statlig ansatt (tariff)</td>
+          <td><strong>12 %</strong></td>
+          <td>25 virkedager (+5)</td>
+          <td>Statens lønnsavtale</td>
+        </tr>
+        <tr>
+          <td>Kommunalt ansatt (Spekter)</td>
+          <td><strong>12 %</strong></td>
+          <td>25 virkedager (+5)</td>
+          <td>Kommunal tariff</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>De fleste ansatte i Norge jobber under en tariffavtale som gir <strong>12 %</strong>. Usikker? Sjekk arbeidskontrakten din eller spør HR. Er du ikke tariffbundet, er minimumssatsen 10,2 %.</p>
+
+  <h2>Regneksempler – hva får du utbetalt?</h2>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Årslønn 2025</th>
+          <th>Sats 10,2 %</th>
+          <th>Sats 12 %</th>
+          <th>Sats 12,5 % (60+)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>400 000 kr</td><td>40 800 kr</td><td>48 000 kr</td><td>50 000 kr</td></tr>
+        <tr><td>500 000 kr</td><td>51 000 kr</td><td>60 000 kr</td><td>62 500 kr</td></tr>
+        <tr><td>600 000 kr</td><td>61 200 kr</td><td>72 000 kr</td><td>75 000 kr</td></tr>
+        <tr><td>700 000 kr</td><td>71 400 kr</td><td>84 000 kr</td><td>87 500 kr</td></tr>
+        <tr><td>800 000 kr</td><td>81 600 kr</td><td>96 000 kr</td><td>100 000 kr</td></tr>
+        <tr><td>1 000 000 kr</td><td>102 000 kr</td><td>120 000 kr</td><td>125 000 kr</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Opptjeningsår og ferieår – hva betyr det?</h2>
+
+  <figure style="margin:20px 0;padding:0">
+    <svg viewBox="0 0 680 110" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tidslinje som viser opptjeningsår 2025 og ferieår 2026" style="width:100%;border-radius:12px;background:#fffbeb;padding:16px 0">
+      <!-- 2025-blokk -->
+      <rect x="40" y="30" width="260" height="50" rx="8" fill="#fde68a"/>
+      <text x="170" y="52" font-family="sans-serif" font-size="14" font-weight="bold" fill="#451a03" text-anchor="middle">2025 – Opptjeningsår</text>
+      <text x="170" y="69" font-family="sans-serif" font-size="11" fill="#78350f" text-anchor="middle">Du jobber og tjener opp feriepenger</text>
+      <!-- Pil -->
+      <line x1="300" y1="55" x2="360" y2="55" stroke="#b45309" stroke-width="2.5"/>
+      <polygon points="360,55 348,49 348,61" fill="#b45309"/>
+      <!-- 2026-blokk -->
+      <rect x="360" y="30" width="280" height="50" rx="8" fill="#b45309"/>
+      <text x="500" y="52" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">2026 – Ferieår</text>
+      <text x="500" y="69" font-family="sans-serif" font-size="11" fill="#fde68a" text-anchor="middle">Du tar ferie og får feriepengene utbetalt</text>
+    </svg>
+    <figcaption style="font-size:.82rem;color:#6b7280;text-align:center;margin-top:8px">Figur: Feriepenger opptjenes i ett år og utbetales det neste</figcaption>
+  </figure>
+
+  <p>Dette er et prinsipp mange misforstår: <strong>feriepengene du får i juni 2026 er beregnet av lønn fra 2025</strong>, ikke 2026. Du opptjener altså feriepenger hele 2025, og får dem utbetalt neste sommer.</p>
+
+  <p>Konsekvensen er viktig å forstå: Starter du i ny jobb i januar 2026 uten å ha jobbet i 2025 (f.eks. rett fra studier), har du ingen opptjente feriepenger og kan ikke kreve utbetaling i juni 2026. Mange er ikke klar over dette og kan bli tatt på sengen.</p>
+
+  <div class="alert alert-warn">
+    <div class="alert-title">⚠️ Ny jobb uten opptjening – dette skjer i juni</div>
+    Starter du i jobb for første gang i 2026 uten feriepenger fra 2025, har du ikke krav på feriepenger fra arbeidsgiver i juni 2026. Du kan imidlertid <em>avtale</em> å ta ferie uten lønn, eller arbeidsgiver kan velge å utbetale noe. Fra 2027 har du full opptjening.
+  </div>
+
+  <h2>Hva inngår i feriepengegrunnlaget?</h2>
+  <p>Ikke all inntekt gir feriepenger. Ferieloven er tydelig på hva som <em>er</em> og hva som <em>ikke er</em> feriepengegrunnlag.</p>
+
+  <div class="compare-grid">
+    <div class="cg-box">
+      <h4>✅ Inngår i grunnlaget</h4>
+      <ul>
+        <li>Fast måneds- eller timelønn</li>
+        <li>Overtidstillegg</li>
+        <li>Skifttillegg og ulempeytelser</li>
+        <li>Provisjon (av lønn)</li>
+        <li>Bonus utbetalt som lønn</li>
+        <li>Sykepenger fra arbeidsgiver (arbeidsgiverperioden)</li>
+        <li>Fødselspermisjon med lønn fra arbeidsgiver</li>
+      </ul>
+    </div>
+    <div class="cg-box">
+      <h4>❌ Inngår IKKE i grunnlaget</h4>
+      <ul>
+        <li>Sykepenger fra NAV (etter dag 16)</li>
+        <li>Foreldrepenger fra NAV</li>
+        <li>Feriepenger fra forrige år</li>
+        <li>Utgiftsgodtgjørelse (kost, losji)</li>
+        <li>Bilgodtgjørelse (skattefri del)</li>
+        <li>Pensjonsinnskudd (arbeidsgiver)</li>
+        <li>Engangsutbetalinger som ikke er lønn</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Når utbetales feriepenger?</h2>
+
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot">Jan</div>
+      <div class="tl-body">
+        <h4>Januar–desember 2025: Opptjening</h4>
+        <p>Du jobber og tjener opp feriepenger. Arbeidsgiver setter av feriepengegrunnlag av all lønn du mottar gjennom hele kalenderåret.</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot">Jun</div>
+      <div class="tl-body">
+        <h4>Juni 2026: Utbetaling (vanligst)</h4>
+        <p>De fleste bedrifter betaler ut feriepengene samlet i juni, gjerne rundt den 10.–15. i måneden. I juni-måneden trekkes normalt ikke forskuddsskatt av feriepengene (men dette avhenger av ditt skattekort). Mange opplever derfor at juni-lønnen er høyere enn vanlig.</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot">Når?</div>
+      <div class="tl-body">
+        <h4>Alternativt: Siste lønningsdag før ferien</h4>
+        <p>Ferieloven sier egentlig at feriepengene skal utbetales senest siste ordinære lønningsdag <em>før ferien begynner</em>. Mange bedrifter velger å betale alt i juni for enkelhets skyld, men du kan ha krav på å få det utbetalt i forkant av sommerferien.</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot">31/12</div>
+      <div class="tl-body">
+        <h4>31. desember: Ubrukte feriedager</h4>
+        <p>Feriedager du ikke har tatt ut innen 31. desember, kan ikke overføres til neste år uten skriftlig avtale (maks 2 uker kan avtales overført). Resten faller bort – men du beholder feriepengene for disse dagene, og de utbetales senest ved slutten av arbeidsforholdet.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>Skatt på feriepenger – slik fungerer det</h2>
+  <p>Feriepenger er skattepliktig inntekt på lik linje med lønn. Men skattetrekket i juni er annerledes enn resten av året:</p>
+
+  <ul>
+    <li>I <strong>juni</strong> trekker normalt arbeidsgiver ikke forskuddsskatt av feriepengene (du bruker et «fritt» skattetrekk-fritak). Dette er grunnen til at junilønnen virker stor.</li>
+    <li>Feriepengene er likevel <strong>skattepliktige</strong> og inngår i årets samlede inntekt. Skatten tas opp i det ordinære skatteoppgjøret.</li>
+    <li>Dersom du har for lite skatt trukket gjennom året (f.eks. fordi du ikke betalte skatt i juni), kan du få <strong>restskatt</strong> ved skatteoppgjøret i mai/juni neste år.</li>
+    <li>Du kan be arbeidsgiver trekke skatt av feriepengene i juni hvis du vil unngå restskatt.</li>
+  </ul>
+
+  <div class="alert alert-blue">
+    <div class="alert-title">ℹ️ Skattetrekk i juni – slik sier loven</div>
+    Skatteetaten gir arbeidsgiver anledning til å unnlate skattetrekk i én måned per år (vanligvis juni) for å dekke inn feriepenger. Det er dette «frikortet» for juni som gjelder. Arbeidsgiver er ikke <em>tvunget</em> til å la være å trekke skatt – det er bare et system Skatteetaten tillater. Noen arbeidsgivere trekker skatt også i juni.
+  </div>
+
+  <h2>Feriepenger og sykdom</h2>
+  <p>Sykdom kan påvirke feriepengeopptjeningen din. Her er de viktigste reglene:</p>
+
+  <ul>
+    <li><strong>Sykepenger fra arbeidsgiver</strong> (de første 16 dagene) gir feriepenger på normal måte.</li>
+    <li><strong>Sykepenger fra NAV</strong> (fra dag 17) gir <em>ikke</em> vanlige feriepenger. NAV betaler imidlertid feriepenger av de sykepengene du mottar, men kun for de <em>første 48 dagene</em> av hvert sykdomsår (tilsvarer ca. 10,2 % av NAV-sykepengene for 48 dager).</li>
+    <li>Er du syk ved feriestart, kan du <em>utsette</em> ferien. Du må gi beskjed til arbeidsgiver umiddelbart og fremlegge sykemelding.</li>
+    <li>Feriepenger som ikke blir brukt pga. sykdom, utbetales ved ferieslutt.</li>
+  </ul>
+
+  <p>Les mer om regler for <a href="/artikler/feriepenger-sykepenger">feriepenger under sykdom og permisjon →</a></p>
+
+  <h2>Feriepenger ved jobbskifte og oppsigelse</h2>
+  <p>Mange bytter jobb i løpet av et år. Da gjelder følgende:</p>
+
+  <ul>
+    <li>Du har krav på å få alle opptjente feriepenger utbetalt ved siste lønning hos gammel arbeidsgiver – <strong>uansett grunn til avgang</strong>.</li>
+    <li>Hos ny arbeidsgiver starter du opptjening fra første lønnskrone, men du har ingen feriepenger å ta ut det første ferieåret (med mindre du har med opptjening fra forrige arbeidsgiver).</li>
+    <li>Du kan avtale med ny arbeidsgiver å ta betalt ferie selv om du ikke har opptjent det ennå – da trekkes det fra lønn ved eventuell ny oppsigelse.</li>
+    <li>Feriedager du ikke har tatt ut, men har opptjent penger for, utbetales ved fratreden – du kan <em>ikke</em> tvinges til å ta ut ferie i oppsigelsestiden mot din vilje.</li>
+  </ul>
+
+  <div class="cta-box">
+    <h3>💼 Se hva du tjener netto etter skatt</h3>
+    <p>Bruk nettolønn-kalkulatoren til å beregne hva lønnen din gir i netto etter alle trekk – inkludert skatt og feriepenger.</p>
+    <a href="/nettolonn-kalkulator" class="cta-btn">Nettolønn-kalkulator →</a>
+  </div>
+
+  <h2>Vanlige feil og misforståelser om feriepenger</h2>
+
+  <ul>
+    <li><strong>«Feriepenger er lønn for ferien»</strong> – Delvis sant, men mer presist: de er opptjent lønn fra året <em>før</em> ferien.</li>
+    <li><strong>«Feriepenger er skattefrie»</strong> – Feil. De er skattepliktige, men skattetrekket kan utsettes til skatteoppgjøret.</li>
+    <li><strong>«Jeg kan spare opp feriedager»</strong> – Kun begrenset: maks 2 uker kan overføres skriftlig. Resten bortfaller 31. desember.</li>
+    <li><strong>«Arbeidsgiver bestemmer når jeg tar ferie»</strong> – Ja, men med viktige unntak: du har krav på 3 uker sammenhengende sommer og minst 1 uke utenom sommerperioden.</li>
+    <li><strong>«Bonus gir alltid feriepenger»</strong> – Kun hvis bonusen er lønn. Rene resultatbonuser eller engangsbetalinger kan falle utenfor.</li>
+  </ul>
+
+  <h2>Ofte stilte spørsmål om feriepenger</h2>
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q">Hva er feriepengeprosenten i 2026?</div>
+      <div class="faq-a">Den lovpålagte feriepengeprosenten er 10,2% for ansatte under 60 år, og 12,5% for ansatte som fyller 60 år i ferieåret. Mange tariffavtaler gir høyere sats – for eksempel 12% for LO/NHO-ansatte. Sjekk din arbeidskontrakt eller tariffavtale for din sats.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Når utbetales feriepenger?</div>
+      <div class="faq-a">Feriepenger utbetales normalt i juni, men nøyaktig dato avhenger av arbeidsgiver og tariffavtale. Loven sier de skal utbetales siste lønningsdag før ferien, men mange bedrifter betaler ut alt samlet i juni.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Betaler man skatt av feriepenger?</div>
+      <div class="faq-a">Ja – feriepenger er skattepliktig inntekt. Men i juni-måneden trekkes normalt ikke forskuddsskatt av feriepengene (du bruker et skattetrekk-fritak-kort), noe som gjør at utbetalingen i juni er høyere enn vanlig lønn. Feriepengene inngår likevel i årets samlede skattepliktige inntekt og avregnes i skatteoppgjøret.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Hva er opptjeningsår og ferieår?</div>
+      <div class="faq-a">Opptjeningsåret er kalenderåret du jobber og tjener opp feriepenger (f.eks. 2025). Ferieåret er det påfølgende året (f.eks. 2026) da du tar ut ferien og får utbetalt feriepengene. Feriepengene du får i juni 2026 er altså basert på lønn du tjente i 2025.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Hva skjer med feriepenger hvis jeg slutter i jobben?</div>
+      <div class="faq-a">Hvis du slutter, har du krav på å få utbetalt alle opptjente feriepenger ved siste lønning. Arbeidsgiver kan ikke holde tilbake feriepenger. Feriedager du ikke har tatt ut kompenseres med feriepenger.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Kan arbeidsgiver nekte deg å ta ferie?</div>
+      <div class="faq-a">Nei – du har lovfestet rett til 25 virkedager (5 uker) ferie per år. Arbeidsgiver bestemmer imidlertid tidspunktet for ferien, men skal varsle 2 måneder i forveien. Du har rett til 3 uker sammenhengende ferie i perioden 1. juni–30. september.</div>
+    </div>
+  </div>
+
+  <div class="rl">
+    <div class="rl-title">Relaterte artikler og kalkulatorer</div>
+    <div class="rl-links">
+      <a href="/artikler/feriepenger-prosent">Feriepengeprosent 2026</a>
+      <a href="/artikler/feriepenger-sykepenger">Feriepenger og sykdom</a>
+      <a href="/artikler/nettolonn-kalkulator">Nettolønn-kalkulator</a>
+      <a href="/artikler/skattemelding-guide-2026">Skattemelding 2026</a>
+      <a href="/artikler/skatteoppgjor-2026">Skatteoppgjør 2026</a>
+      <a href="/artikler/minstefradrag">Minstefradrag 2026</a>
+      <a href="/artikler/lonnsoppgjor-2026">Lønnsoppgjør 2026</a>
+      <a href="/artikler/sykepenger-satser">Sykepenger 2026</a>
+      <a href="/nettolonn-kalkulator">Nettolønn-kalkulator</a>
+      <a href="/lønnskalkulator">Lønnskalkulator</a>
+    </div>
+  </div>
+
+</div>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(q => {
+  q.addEventListener('click', () => {
+    q.parentElement.classList.toggle('open');
+  });
+});
+
+function fmt(n) {
+  return Math.round(n).toLocaleString('no-NO') + ' kr';
+}
+
+function beregnFerie() {
+  const lonn = parseFloat(document.getElementById('k-lonn').value) || 0;
+  const prosent = parseFloat(document.getElementById('k-prosent').value) / 100;
+  const mnd = parseFloat(document.getElementById('k-mnd').value) / 12;
+  const skatt = parseFloat(document.getElementById('k-skatt').value) / 100;
+
+  const grunnlag = lonn * mnd;
+  const brutto = grunnlag * prosent;
+  const skattBelop = brutto * skatt;
+  const netto = brutto - skattBelop;
+  const perMnd = brutto / 12;
+
+  document.getElementById('r-grunnlag').textContent = fmt(grunnlag);
+  document.getElementById('r-brutto').textContent = fmt(brutto);
+  document.getElementById('r-skatt').textContent = skatt > 0 ? '− ' + fmt(skattBelop) : '0 kr (trekkes ikke i juni)';
+  document.getElementById('r-netto').textContent = fmt(netto);
+  document.getElementById('r-mnd').textContent = fmt(perMnd) + '/mnd';
+
+  document.getElementById('kalk-result').classList.add('show');
+}
+</script>
+</body>
+</html>
