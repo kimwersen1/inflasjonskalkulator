@@ -3,147 +3,439 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Legelønn 2026 – Hva tjener en lege i Norge? Gjennomsnitt og kalkulator</title>
-<meta name="description" content="Legelønn i Norge 2026: turnuslege 630 000 kr, LIS-lege 750 000 kr, overlege 1 100 000 kr. Se lønn per spesialitet, sektor og erfaring. Interaktiv legekalkulator.">
+<title>Lege lønn 2025 – hva tjener leger i Norge?</title>
+<meta name="description" content="Komplett guide til legelønn i 2025. Se lønn per spesialitet, sektor og erfaring. Turnuslege, fastlege, spesialist og overlege – alle tall med kalkulator.">
+<meta name="robots" content="index, follow">
 <link rel="canonical" href="https://inflasjonskalkulator.no/artikler/lege-lonn">
-<link rel="icon" type="image/x-icon" href="/favicon.ico">
-<meta property="og:type" content="article">
-<meta property="og:title" content="Legelønn 2026 – Hva tjener en lege i Norge?">
-<meta property="og:description" content="Turnuslege 630 000 kr, LIS-lege 750 000 kr, overlege 1 100 000 kr. Komplett lønnsoversikt per spesialitet og sektor.">
-<meta property="og:url" content="https://inflasjonskalkulator.no/artikler/lege-lonn">
-<meta property="og:image" content="https://inflasjonskalkulator.no/og-artikler.svg">
-<meta property="og:locale" content="nb_NO">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --primary:#0f766e;
-  --primary-dark:#042f2e;
-  --primary-light:#f0fdfa;
-  --primary-border:#99f6e4;
-  --accent:#14b8a6;
-  --text:#1a1a1a;
-  --text-muted:#5a6472;
-  --bg:#f7fffe;
-  --white:#ffffff;
-  --border:#ccfbf1;
-  --fh:'Syne',sans-serif;
-  --fb:'DM Sans',sans-serif;
-  --r:12px
-}
-body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.75}
-
-@media(max-width:600px){}
-
-.hero{background:linear-gradient(135deg,#010d0c 0%,#042f2e 55%,#0f766e 100%);padding:3.5rem 1.5rem 4rem;position:relative;overflow:hidden}
-.hero::before{content:'';position:absolute;top:-40%;right:-10%;width:600px;height:600px;background:radial-gradient(circle,rgba(20,184,166,0.12) 0%,transparent 70%);pointer-events:none}
-.wrap{max-width:860px;margin:0 auto}
-.bc{font-size:0.8rem;color:rgba(255,255,255,0.45);margin-bottom:1.2rem}
-.bc a{color:rgba(255,255,255,0.55);text-decoration:none}
-.bc a:hover{color:#fff}
-.bc span{margin:0 5px}
-.hero-label{display:inline-block;background:rgba(20,184,166,0.2);border:1px solid rgba(20,184,166,0.4);color:#5eead4;font-size:0.75rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:0.3rem 0.8rem;border-radius:50px;margin-bottom:1rem}
-.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(2rem,5vw,3rem);color:#fff;letter-spacing:-0.03em;line-height:1.1;margin-bottom:1rem}
-.hero-sub{color:rgba(255,255,255,0.7);font-size:1.08rem;max-width:580px;margin-bottom:2rem}
-.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
-@media(max-width:680px){.stat-row{grid-template-columns:repeat(2,1fr)}}
-.stat-box{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:var(--r);padding:1rem 1.1rem}
-.stat-num{font-family:var(--fh);font-weight:800;font-size:1.5rem;color:#fff;line-height:1}
-.stat-lbl{color:rgba(255,255,255,0.55);font-size:0.78rem;margin-top:0.3rem}
-
-/* SVG illustration */
-.hero-svg{margin:2rem 0 0;max-width:580px}
-
-/* Body */
-.body{padding:2.5rem 1.5rem 4rem}
-.section{max-width:860px;margin:0 auto 3rem}
-h2{font-family:var(--fh);font-weight:800;font-size:1.5rem;color:var(--primary-dark);letter-spacing:-0.02em;margin-bottom:1rem;padding-bottom:0.5rem;border-bottom:2px solid var(--primary-border)}
-h3{font-family:var(--fh);font-weight:700;font-size:1.15rem;color:var(--primary-dark);margin:1.5rem 0 0.6rem}
-p{margin-bottom:1rem;color:#2d3748}
-ul,ol{padding-left:1.4rem;margin-bottom:1rem}
-li{margin-bottom:0.4rem;color:#2d3748}
-strong{color:var(--primary-dark)}
-
-/* Bar chart */
-.bar-chart{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.5rem;margin:1.5rem 0}
-.bar-chart h3{margin-top:0;margin-bottom:1rem}
-.bar-row{display:flex;align-items:center;gap:0.75rem;margin-bottom:0.7rem}
-.bar-label{width:160px;font-size:0.85rem;color:#374151;flex-shrink:0}
-@media(max-width:500px){.bar-label{width:110px}}
-.bar-track{flex:1;background:#f1f5f9;border-radius:4px;height:28px;overflow:hidden}
-.bar-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,var(--primary-dark),var(--primary));display:flex;align-items:center;padding-left:8px;transition:width 0.3s}
-.bar-val{font-size:0.8rem;font-weight:600;color:#fff;white-space:nowrap}
-.bar-row.highlight .bar-fill{background:linear-gradient(90deg,#0c4a6e,#0ea5e9)}
-
-/* Tables */
-.tbl-wrap{overflow-x:auto;margin:1.2rem 0}
-table{width:100%;border-collapse:collapse;font-size:0.93rem}
-th{background:var(--primary-dark);color:#fff;padding:0.6rem 0.9rem;text-align:left;font-weight:600;font-size:0.85rem}
-td{padding:0.55rem 0.9rem;border-bottom:1px solid var(--border)}
-tr:last-child td{border-bottom:none}
-tr:nth-child(even) td{background:var(--primary-light)}
-.td-green{color:#059669;font-weight:600}
-.td-blue{color:#0369a1;font-weight:600}
-.td-top{color:var(--primary);font-weight:700}
-
-/* Career path */
-.career-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem;margin:1.5rem 0}
-.career-step{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.2rem;text-align:center;position:relative}
-.career-step::after{content:'→';position:absolute;right:-0.7rem;top:50%;transform:translateY(-50%);color:var(--accent);font-size:1.2rem;font-weight:700}
-.career-step:last-child::after{display:none}
-@media(max-width:600px){.career-step::after{display:none}}
-.cs-title{font-weight:700;font-size:0.88rem;color:var(--primary-dark);margin-bottom:0.3rem}
-.cs-years{font-size:0.75rem;color:var(--text-muted);margin-bottom:0.5rem}
-.cs-salary{font-family:var(--fh);font-weight:800;font-size:1.1rem;color:var(--primary)}
-
-/* Calculator */
-.calc-box{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:2rem;margin:2rem 0;box-shadow:0 2px 12px rgba(15,118,110,0.07)}
-.calc-box h3{margin-top:0;color:var(--primary-dark)}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
-@media(max-width:580px){.form-row{grid-template-columns:1fr}}
-label{display:block;font-size:0.85rem;font-weight:600;color:#374151;margin-bottom:0.3rem}
-select{width:100%;padding:0.65rem 0.9rem;border:1.5px solid var(--border);border-radius:8px;font-size:0.95rem;background:#fff;color:#1a1a1a;font-family:var(--fb);cursor:pointer}
-select:focus{outline:none;border-color:var(--accent)}
-.calc-result{background:linear-gradient(135deg,#042f2e,#0f766e);border-radius:var(--r);padding:1.5rem;color:#fff;margin-top:1.5rem}
-.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
-@media(max-width:500px){.result-grid{grid-template-columns:1fr 1fr}}
-.r-box{background:rgba(255,255,255,0.1);border-radius:8px;padding:0.9rem;text-align:center}
-.r-num{font-family:var(--fh);font-weight:800;font-size:1.3rem;color:#fff}
-.r-lbl{font-size:0.75rem;color:rgba(255,255,255,0.65);margin-top:0.2rem}
-.btn-calc{width:100%;padding:0.9rem;background:var(--accent);border:none;border-radius:8px;color:#fff;font-size:1rem;font-weight:700;cursor:pointer;margin-top:1rem;font-family:var(--fb)}
-.btn-calc:hover{background:#0d9488}
-#calc-note{font-size:0.8rem;color:rgba(255,255,255,0.65);margin-top:0.75rem;text-align:center}
-
-/* CTA */
-.cta-box{background:#0f172a;border-radius:var(--r);padding:2rem;margin:3rem 0;text-align:center}
-.cta-box h3{font-family:var(--fh);font-weight:800;color:#fff;font-size:1.3rem;margin-bottom:0.5rem}
-.cta-box p{color:rgba(255,255,255,0.65);margin-bottom:1.2rem;font-size:0.95rem}
-.cta-btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:0.75rem 2rem;border-radius:8px;font-weight:700;font-size:0.95rem}
-.cta-btn:hover{background:#0d9488}
-
-/* Relatert */
-.rl{margin-top:2rem}
-.rl h3{font-size:1rem;color:var(--text-muted);margin-bottom:0.75rem;border:none;padding:0}
-.rl-links{display:flex;flex-wrap:wrap;gap:0.5rem}
-.rl-links a{display:inline-block;background:#fff;border:1px solid var(--border);border-radius:50px;padding:0.35rem 0.9rem;font-size:0.82rem;color:var(--primary-dark);text-decoration:none;font-weight:500}
-.rl-links a:hover{background:var(--primary-light);border-color:var(--accent)}
-
-/* FAQ */
-.faq-list{margin-top:1.2rem}
-.faq-item{border:1px solid var(--border);border-radius:var(--r);margin-bottom:0.75rem;overflow:hidden;background:#fff}
-.faq-q{padding:1rem 1.2rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;color:var(--primary-dark);font-size:0.97rem}
-.faq-q::after{content:'+';font-size:1.3rem;color:var(--accent);font-weight:300;flex-shrink:0;margin-left:1rem}
-.faq-item.open .faq-q::after{content:'−'}
-.faq-a{display:none;padding:0 1.2rem 1rem;color:#374151;font-size:0.93rem;line-height:1.65}
-.faq-item.open .faq-a{display:block}
-
-footer{background:#0f172a;color:rgba(255,255,255,0.5);text-align:center;padding:2rem 1rem;font-size:0.82rem;margin-top:3rem}
-footer a{color:rgba(255,255,255,0.6);text-decoration:none}
-footer a:hover{color:#fff}
-</style>
 <link rel="stylesheet" href="/nav.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Lege lønn 2025 – hva tjener leger i Norge?",
+  "description": "Komplett guide til legelønn i 2025. Se lønn per spesialitet, sektor og erfaring.",
+  "datePublished": "2025-01-10",
+  "dateModified": "2025-01-10",
+  "author": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+  "publisher": {"@type": "Organization", "name": "Inflasjonskalkulator.no"},
+  "mainEntityOfPage": {"@type": "WebPage", "@id": "https://inflasjonskalkulator.no/artikler/lege-lonn"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hva tjener en lege i Norge i 2025?",
+      "acceptedAnswer": {"@type": "Answer", "text": "En turnuslege tjener typisk 650 000–720 000 kr, en LIS-lege (lege i spesialisering) 720 000–850 000 kr, og en overlege 1 000 000–1 400 000 kr. Fastleger kan tjene 1 000 000–2 500 000 kr avhengig av listestørrelse og driftsmodell."}
+    },
+    {
+      "@type": "Question",
+      "name": "Hvilken legespesialitet gir høyest lønn?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Kirurgiske spesialiteter (ortopedi, nevrokirurgi, karkirurgi) lønner best på sykehus med 1,2–1,8 mill+. Privatpraktiserende spesialister innen kosmetisk kirurgi og fertilitet kan tjene 2–5 mill+."}
+    },
+    {
+      "@type": "Question",
+      "name": "Hva tjener en fastlege?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Fastleger er selvstendig næringsdrivende og inntekten avhenger av listestørrelse. Med 1000 pasienter tjener man typisk 900 000–1,2 mill kr. Med 1500+ pasienter kan man tjene 1,4–2,0 mill kr. Fra listen komme det basistilskudd (810 kr/pasient/år) pluss egenandeler og takster."}
+    },
+    {
+      "@type": "Question",
+      "name": "Er legeutdanning lønnsomt?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Ja, over en 30-årskarriere er medisin et av de beste utdanningsinvesteringene. Men legestudiet er 6 år + 1,5 år turnustjeneste + 5–8 år spesialisering, så det tar lang tid før man tjener overlege-lønn. Gjennomsnittlig legeinntekt gjennom karrieren er blant de høyeste av alle yrker."}
+    },
+    {
+      "@type": "Question",
+      "name": "Hva tjener privatpraktiserende leger?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Privatpraktiserende spesialister med avtaleplass (refusjonsberettiget) tjener typisk 1,2–2,0 mill kr. Uten avtale (kun private pasienter) varierer det enormt – fra 1 mill til 5 mill+ for populære og dyre inngrep."}
+    },
+    {
+      "@type": "Question",
+      "name": "Hva er lønnsforskjellen mellom turnuslege og overlege?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Turnuslegen tjener ca. 680 000 kr, mens overlegene typisk tjener 1 000 000–1 400 000 kr. Det er 15–20 år og 6–8 år spesialisering som skiller dem – men karriereveksten er jevn og forutsigbar i norsk medisin."}
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --accent: #b45309;
+    --accent-light: #d97706;
+    --accent-pale: #fef3c7;
+    --bg: #fff;
+    --text: #1a1a1a;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --hero-grad: linear-gradient(135deg, #1c0f00 0%, #5c2d00 55%, #b45309 100%);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.65;
+  }
+
+  .hero {
+    background: var(--hero-grad);
+    color: #fff;
+    padding: 4rem 1.5rem 3.5rem;
+    text-align: center;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 100px;
+    padding: 5px 14px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(1.9rem, 5vw, 3rem);
+    font-weight: 800;
+    line-height: 1.15;
+    max-width: 740px;
+    margin: 0 auto 1rem;
+  }
+
+  .hero-lead {
+    font-size: 1.1rem;
+    opacity: 0.85;
+    max-width: 580px;
+    margin: 0 auto 2rem;
+    line-height: 1.6;
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+  }
+
+  .hero-stat {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 12px;
+    padding: 1rem 1.5rem;
+    min-width: 140px;
+    text-align: center;
+  }
+
+  .hero-stat-val {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 800;
+    display: block;
+    line-height: 1.1;
+  }
+
+  .hero-stat-lbl {
+    font-size: 0.75rem;
+    opacity: 0.7;
+    margin-top: 4px;
+    display: block;
+  }
+
+  .content-wrap {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 4rem;
+  }
+
+  .section { margin-bottom: 3rem; }
+
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: var(--accent);
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid var(--accent-pale);
+  }
+
+  .section p { margin-bottom: 1rem; color: #374151; font-size: 1rem; }
+
+  .table-wrap { overflow-x: auto; margin: 1.5rem 0; border-radius: 12px; border: 1px solid var(--border); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+  thead { background: var(--accent); color: #fff; }
+  thead th { padding: 0.85rem 1rem; text-align: left; font-weight: 600; white-space: nowrap; }
+  tbody tr:nth-child(even) { background: #fffbeb; }
+  tbody td { padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); vertical-align: middle; }
+  tbody tr:last-child td { border-bottom: none; }
+  .td-num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 500; }
+  .td-green { color: #15803d; font-weight: 600; }
+  .td-blue { color: #1d4ed8; font-weight: 500; }
+
+  .calc-box {
+    background: linear-gradient(135deg, #1c0f00, #5c2d00);
+    color: #fff;
+    border-radius: 20px;
+    padding: 2rem;
+    margin: 2rem 0;
+  }
+
+  .calc-box h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+  }
+
+  .calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  @media (max-width: 540px) { .calc-grid { grid-template-columns: 1fr; } }
+
+  .calc-field label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 6px;
+  }
+
+  .calc-field select, .calc-field input {
+    width: 100%;
+    padding: 0.65rem 0.9rem;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    font-size: 0.95rem;
+    font-family: 'DM Sans', sans-serif;
+    appearance: none;
+  }
+
+  .calc-field select option { background: #3b1800; color: #fff; }
+
+  .calc-result {
+    margin-top: 1.5rem;
+    background: rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 1.25rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem;
+  }
+
+  .calc-res-item { text-align: center; }
+  .calc-res-val {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #fcd34d;
+    display: block;
+  }
+  .calc-res-lbl {
+    font-size: 0.72rem;
+    color: rgba(255,255,255,0.55);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .info-box {
+    border-left: 4px solid var(--accent);
+    background: var(--accent-pale);
+    border-radius: 0 10px 10px 0;
+    padding: 1rem 1.25rem;
+    margin: 1.5rem 0;
+    font-size: 0.95rem;
+  }
+  .info-box strong { color: var(--accent); }
+
+  .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+
+  .stat-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem;
+    border-top: 4px solid var(--accent);
+  }
+
+  .stat-card-val {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--accent);
+    display: block;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .stat-card-lbl { font-size: 0.82rem; color: var(--muted); }
+  .stat-card-sub { font-size: 0.78rem; color: #9ca3af; margin-top: 4px; }
+
+  .article-img {
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+    margin: 2rem 0;
+    aspect-ratio: 16/7;
+    background: var(--hero-grad);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .article-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .faq-list { margin-top: 1.5rem; }
+
+  .faq-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 0.75rem;
+    overflow: hidden;
+  }
+
+  .faq-q {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 1rem 1.25rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+  }
+
+  .faq-q:hover { background: var(--accent-pale); }
+  .faq-q .faq-icon { font-size: 1.1rem; transition: transform 0.25s; flex-shrink: 0; color: var(--accent); }
+  .faq-q.open .faq-icon { transform: rotate(45deg); }
+
+  .faq-a {
+    display: none;
+    padding: 0 1.25rem 1rem;
+    color: #374151;
+    font-size: 0.95rem;
+    line-height: 1.65;
+    border-top: 1px solid var(--border);
+  }
+  .faq-a.open { display: block; }
+
+  .related-links {
+    background: #f9fafb;
+    border-radius: 14px;
+    padding: 1.5rem;
+    margin: 2.5rem 0;
+  }
+
+  .related-links h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .related-links ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+  .related-links a {
+    display: inline-block;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.4rem 0.9rem;
+    font-size: 0.88rem;
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .related-links a:hover { background: var(--accent-pale); border-color: var(--accent); }
+
+  .career-timeline {
+    position: relative;
+    padding-left: 2rem;
+    margin: 1.5rem 0;
+  }
+
+  .career-timeline::before {
+    content: '';
+    position: absolute;
+    left: 8px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--accent-pale);
+  }
+
+  .timeline-item {
+    position: relative;
+    margin-bottom: 1.5rem;
+    padding: 1rem 1.25rem;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+  }
+
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -1.6rem;
+    top: 1.25rem;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 2px var(--accent);
+  }
+
+  .timeline-title {
+    font-weight: 700;
+    color: var(--accent);
+    font-size: 0.95rem;
+  }
+
+  .timeline-years {
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+
+  .timeline-salary {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--text);
+  }
+
+  .timeline-desc { font-size: 0.88rem; color: #374151; margin-top: 4px; }
+</style>
 </head>
 <body>
 
@@ -155,443 +447,638 @@ footer a:hover{color:#fff}
       <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
       <li><a href="/artikler/">Artikler</a></li>
     </ul>
-    <button class="nav-burger" id="navBurger" aria-label="Meny" onclick="toggleMobileNav()">
+    <button class="nav-burger" id="nav-burger" aria-label="Åpne meny">
       <span></span><span></span><span></span>
     </button>
   </div>
 </nav>
+
 <div class="nav-mobile" id="nav-mobile">
   <div class="nav-section">Kalkulatorer</div>
   <a href="/">📊 Inflasjonskalkulator</a>
   <a href="/kpi-kalkulator">📈 KPI Kalkulator</a>
   <a href="/husleiekalkulator">🏠 Husleiekalkulator</a>
-  <a href="/lonnskalkulator">💼 Lønnskalkulator</a>
-  <a href="/boliglanskalkulator">🏡 Boliglånskalkulator</a>
-  <a href="/renters-rente-kalkulator">📈 Renters rente</a>
-  <a href="/nettolonn-kalkulator">💰 Nettolønnskalkulator</a>
-  <a href="/pensjonskalkulator">🏦 Pensjonskalkulator</a>
-  <a href="/kalkulatorer.html" class="nav-mobile-alle">→ Se alle kalkulatorer</a>
-  <div class="nav-section">Artikler &amp; mer</div>
-  <a href="/artikler/">📰 Artikler</a>
-</div>
-<div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
-  <div class="nav-search-box">
-    <div class="nav-search-input-wrap">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-      <input class="nav-search-input" id="searchInput" placeholder="Søk etter kalkulator eller artikkel..." autocomplete="off" oninput="doSearch(this.value)" onkeydown="searchKey(event)">
-      <button class="nav-search-close" onclick="closeSearch()">ESC</button>
-    </div>
-    <div class="nav-search-results" id="searchResults"></div>
-  </div>
+  <a href="/lønnskalkulator">💼 Lønnskalkulator</a>
+  <div class="nav-section">Artikler</div>
+  <a href="/artikler/lege-lonn" class="nav-mobile-alle">👨‍⚕️ Lege lønn</a>
+  <a href="/artikler/sykepleier-lonn">🏥 Sykepleier lønn</a>
+  <a href="/artikler/ingeniør-lonn">⚙️ Ingeniør lønn</a>
+  <a href="/artikler/" class="nav-mobile-alle">→ Alle artikler</a>
 </div>
 
-<div class="hero">
-  <div class="wrap">
-    <div class="bc"><a href="/">Hjem</a><span>›</span><a href="/artikler/">Artikler</a><span>›</span>Legelønn 2026</div>
-    <div class="hero-label">Lønn &amp; karriere</div>
-    <h1>Legelønn 2026 – Hva tjener en lege i Norge?</h1>
-    <p class="hero-sub">Fra turnuslege til overlege og privatpraktiserende spesialist – komplett lønnsoversikt med kalkulator for alle legestillinger og spesialiteter.</p>
+<section class="hero">
+  <div class="hero-badge">👨‍⚕️ Medisin &amp; lønn 2025</div>
+  <h1>Lege lønn 2025 – hva tjener leger i Norge?</h1>
+  <p class="hero-lead">Fullstendig oversikt over legelønn fordelt på karrieresteg, spesialitet og sektor. Fra turnuslege til privatpraktiserende spesialist – med interaktiv kalkulator.</p>
 
-    <div class="stat-row">
-      <div class="stat-box">
-        <div class="stat-num">1,1 mill</div>
-        <div class="stat-lbl">Overlege snittlønn</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-num">750 000</div>
-        <div class="stat-lbl">LIS-lege (under spesialisering)</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-num">630 000</div>
-        <div class="stat-lbl">Turnuslege startlønn</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-num">2+ mill</div>
-        <div class="stat-lbl">Privatpraktiserende kirurg</div>
-      </div>
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <span class="hero-stat-val">680 000</span>
+      <span class="hero-stat-lbl">Turnuslege (kr/år)</span>
     </div>
-
-    <div class="hero-svg">
-      <svg viewBox="0 0 580 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrasjon av legekarriere fra turnuslege til overlege med stigende lønn" style="width:100%;max-width:580px">
-        <!-- Background -->
-        <rect width="580" height="180" fill="rgba(255,255,255,0.05)" rx="12"/>
-        <!-- Doctor silhouette left -->
-        <circle cx="50" cy="55" r="18" fill="rgba(20,184,166,0.5)"/>
-        <rect x="34" y="75" width="32" height="45" rx="8" fill="rgba(20,184,166,0.4)"/>
-        <!-- Stethoscope -->
-        <path d="M42 85 Q38 100 44 110 Q50 120 56 110 Q62 100 58 85" stroke="#5eead4" stroke-width="2.5" fill="none"/>
-        <circle cx="56" cy="112" r="5" fill="none" stroke="#5eead4" stroke-width="2"/>
-        <!-- Doctor silhouette right (overlege) -->
-        <circle cx="530" cy="45" r="22" fill="rgba(20,184,166,0.7)"/>
-        <rect x="510" y="69" width="40" height="55" rx="8" fill="rgba(20,184,166,0.6)"/>
-        <!-- Lab coat detail -->
-        <rect x="525" y="75" width="10" height="30" rx="3" fill="rgba(255,255,255,0.3)"/>
-        <!-- Stethoscope on right doctor -->
-        <path d="M518 82 Q514 98 520 108 Q526 118 532 108 Q538 98 534 82" stroke="#5eead4" stroke-width="2.5" fill="none"/>
-        <circle cx="532" cy="110" r="5" fill="none" stroke="#5eead4" stroke-width="2"/>
-        <!-- Career arrow / growth curve -->
-        <path d="M80 150 Q200 140 290 110 Q380 80 500 50" stroke="#5eead4" stroke-width="3" fill="none" stroke-dasharray="6,3"/>
-        <polygon points="500,42 510,56 492,52" fill="#5eead4"/>
-        <!-- Career stage labels -->
-        <text x="80" y="170" fill="rgba(255,255,255,0.6)" font-size="10" text-anchor="middle" font-family="DM Sans,sans-serif">Turnuslege</text>
-        <text x="80" y="182" fill="rgba(255,255,255,0.4)" font-size="9" text-anchor="middle" font-family="DM Sans,sans-serif">630 000 kr</text>
-        <text x="210" y="140" fill="rgba(255,255,255,0.6)" font-size="10" text-anchor="middle" font-family="DM Sans,sans-serif">LIS-lege</text>
-        <text x="210" y="152" fill="rgba(255,255,255,0.4)" font-size="9" text-anchor="middle" font-family="DM Sans,sans-serif">750 000 kr</text>
-        <text x="360" y="105" fill="rgba(255,255,255,0.7)" font-size="10" text-anchor="middle" font-family="DM Sans,sans-serif">Spesialist</text>
-        <text x="360" y="117" fill="rgba(255,255,255,0.5)" font-size="9" text-anchor="middle" font-family="DM Sans,sans-serif">950 000 kr</text>
-        <text x="490" y="45" fill="#5eead4" font-size="11" text-anchor="middle" font-family="Syne,sans-serif" font-weight="700">Overlege</text>
-        <text x="490" y="58" fill="rgba(255,255,255,0.6)" font-size="9" text-anchor="middle" font-family="DM Sans,sans-serif">1,1 mill+</text>
-        <!-- SSB tag -->
-        <rect x="210" y="10" width="160" height="22" rx="6" fill="rgba(255,255,255,0.1)"/>
-        <text x="290" y="25" fill="rgba(255,255,255,0.6)" font-size="9" text-anchor="middle" font-family="DM Sans,sans-serif">Kilde: SSB, Legeforeningen 2026</text>
-      </svg>
+    <div class="hero-stat">
+      <span class="hero-stat-val">1 100 000</span>
+      <span class="hero-stat-lbl">Overlege (kr/år)</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-val">1 500 000</span>
+      <span class="hero-stat-lbl">Fastlege m/stor liste</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-val">28 000</span>
+      <span class="hero-stat-lbl">Aktive leger i Norge</span>
     </div>
   </div>
-</div>
+</section>
 
-<div class="body">
+<div class="content-wrap">
+
+  <div class="article-img">
+    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=1200&q=80&auto=format&fit=crop"
+         alt="Lege på jobb ved norsk sykehus"
+         loading="lazy" width="1200" height="525">
+  </div>
+
   <div class="section">
-    <h2>Legelønn i Norge 2026 – Oversikt</h2>
-    <p>Legeyrket er blant de best betalte i Norge, og lønnsnivået varierer betydelig avhengig av stilling, spesialitet, sektor og erfaring. I 2026 tjener en gjennomsnittlig overlege ved et norsk sykehus rundt <strong>1 100 000 kr</strong> i brutto årslønn inkludert vakter, mens en turnuslege starter på rundt <strong>630 000 kr</strong>.</p>
-    <p>Privatpraktiserende spesialister – særlig kirurger, øyeleger og hudleger – kan tjene langt mer, med inntekter på 1,5–3 millioner kroner avhengig av pasientvolum og driftsmodell.</p>
+    <h2 class="section-title">Legelønn i Norge – den store oversikten</h2>
+    <p>Leger er blant de best betalte yrkesgruppene i Norge, men lønnen varierer kraftig etter karrieresteg, spesialitet og arbeidssektor. En turnuslege tjener i underkant av 700 000 kr, mens en erfaren privatpraktiserende kirurg kan tjene 2–5 millioner kroner i året.</p>
+    <p>Legeutdanningen i Norge er 6 år, etterfulgt av 1,5 år obligatorisk turnustjeneste (LIS1) og deretter 5–8 år som lege i spesialisering (LIS2/LIS3). Det tar altså 13–17 år fra bachelor til ferdig spesialist – men lønnen øker jevnt hele veien.</p>
+    <p>Tallene i denne artikkelen er basert på SSBs lønnsstatistikk, Legeforeningens lønnsstatistikk, Spekter-avtaler og offentlig tilgjengelige stillingsannonser.</p>
+  </div>
 
-    <div class="bar-chart">
-      <h3>Gjennomsnittlig årslønn per legestilling (2026)</h3>
-      <div class="bar-row highlight">
-        <div class="bar-label">Privatpraktiserende</div>
-        <div class="bar-track"><div class="bar-fill" style="width:100%"><span class="bar-val">~1 800 000 kr</span></div></div>
-      </div>
-      <div class="bar-row">
-        <div class="bar-label">Avdelingsoverlege</div>
-        <div class="bar-track"><div class="bar-fill" style="width:78%"><span class="bar-val">~1 400 000 kr</span></div></div>
-      </div>
-      <div class="bar-row">
-        <div class="bar-label">Overlege</div>
-        <div class="bar-track"><div class="bar-fill" style="width:62%"><span class="bar-val">~1 110 000 kr</span></div></div>
-      </div>
-      <div class="bar-row">
-        <div class="bar-label">Spesialist (LIS3)</div>
-        <div class="bar-track"><div class="bar-fill" style="width:54%"><span class="bar-val">~970 000 kr</span></div></div>
-      </div>
-      <div class="bar-row">
-        <div class="bar-label">Fastlege (senter)</div>
-        <div class="bar-track"><div class="bar-fill" style="width:50%"><span class="bar-val">~900 000 kr</span></div></div>
-      </div>
-      <div class="bar-row">
-        <div class="bar-label">LIS2-lege</div>
-        <div class="bar-track"><div class="bar-fill" style="width:44%"><span class="bar-val">~790 000 kr</span></div></div>
-      </div>
-      <div class="bar-row">
-        <div class="bar-label">LIS1 / turnus</div>
-        <div class="bar-track"><div class="bar-fill" style="width:35%"><span class="bar-val">~630 000 kr</span></div></div>
-      </div>
+  <div class="card-grid">
+    <div class="stat-card">
+      <span class="stat-card-val">680 000</span>
+      <span class="stat-card-lbl">Turnuslege / LIS1</span>
+      <span class="stat-card-sub">Første jobb etter studiet</span>
     </div>
-
-    <h2>Legekarrieren trinn for trinn</h2>
-    <p>En norsk legekarriere følger et strukturert løp fra studiet til eventuelt overlege- eller spesialiststatus. Lønn øker markant ved hvert trinn.</p>
-
-    <div class="career-steps">
-      <div class="career-step">
-        <div class="cs-title">Medisinstudent</div>
-        <div class="cs-years">6 år studie</div>
-        <div class="cs-salary">Lån/stipend</div>
-      </div>
-      <div class="career-step">
-        <div class="cs-title">LIS1 / Turnus</div>
-        <div class="cs-years">12 mnd</div>
-        <div class="cs-salary">630 000 kr</div>
-      </div>
-      <div class="career-step">
-        <div class="cs-title">LIS2–LIS3</div>
-        <div class="cs-years">3–5 år</div>
-        <div class="cs-salary">750–950 000 kr</div>
-      </div>
-      <div class="career-step">
-        <div class="cs-title">Overlege</div>
-        <div class="cs-years">Spesialist</div>
-        <div class="cs-salary">1 100 000 kr</div>
-      </div>
+    <div class="stat-card">
+      <span class="stat-card-val">820 000</span>
+      <span class="stat-card-lbl">LIS-lege (spesialisering)</span>
+      <span class="stat-card-sub">3–5 år inn i karrieren</span>
     </div>
-
-    <h2>Lønn per legespesialitet</h2>
-    <p>Spesialiteten er en av de viktigste faktorene for legelønn. Kirurgiske og prosedyretunge spesialiteter betaler gjennomgående mer enn psykiatri og samfunnsmedisin, særlig i privat sektor.</p>
-
-    <div class="tbl-wrap">
-      <table>
-        <thead><tr><th>Spesialitet</th><th>Offentlig sykehus</th><th>Privat klinikk</th><th>Trend</th></tr></thead>
-        <tbody>
-          <tr><td>Karkirurgi / nevrokirurgi</td><td class="td-green">1 150 000 kr</td><td class="td-top">1 800 000+ kr</td><td>↑↑</td></tr>
-          <tr><td>Ortopedisk kirurgi</td><td class="td-green">1 100 000 kr</td><td class="td-top">1 600 000+ kr</td><td>↑↑</td></tr>
-          <tr><td>Øyelege (oftalmologi)</td><td class="td-green">1 050 000 kr</td><td class="td-top">1 500 000+ kr</td><td>↑↑</td></tr>
-          <tr><td>Radiologi</td><td class="td-green">1 150 000 kr</td><td class="td-blue">1 300 000 kr</td><td>↑↑</td></tr>
-          <tr><td>Anestesiologi</td><td class="td-green">1 100 000 kr</td><td class="td-blue">1 300 000 kr</td><td>↑</td></tr>
-          <tr><td>Gastroenterologi</td><td class="td-green">1 050 000 kr</td><td class="td-blue">1 200 000 kr</td><td>↑</td></tr>
-          <tr><td>Kardiologi</td><td class="td-green">1 080 000 kr</td><td class="td-blue">1 400 000 kr</td><td>↑</td></tr>
-          <tr><td>Hudlege (dermatologi)</td><td>930 000 kr</td><td class="td-top">1 500 000+ kr</td><td>↑↑</td></tr>
-          <tr><td>Fastlege (allmennmedisin)</td><td>–</td><td class="td-blue">900 000 kr</td><td>↑</td></tr>
-          <tr><td>Pediatri (barnelege)</td><td>980 000 kr</td><td>900 000 kr</td><td>→</td></tr>
-          <tr><td>Psykiatri</td><td>920 000 kr</td><td>950 000 kr</td><td>→</td></tr>
-          <tr><td>Samfunnsmedisin</td><td>850 000 kr</td><td>–</td><td>→</td></tr>
-        </tbody>
-      </table>
+    <div class="stat-card">
+      <span class="stat-card-val">1 100 000</span>
+      <span class="stat-card-lbl">Overlege (sykehus)</span>
+      <span class="stat-card-sub">Ferdig spesialist</span>
     </div>
-
-    <h2>Offentlig vs privat – stor lønnsforskjell</h2>
-    <p>Leger i privat sektor tjener ofte <strong>20–60 % mer</strong> enn kolleger i det offentlige helsevesenet. Dette skyldes at inntekten i privat sektor er mer direkte koblet til pasientvolum og takster, mens offentlige sykehus følger tariffavtaler med Legeforeningen (Spekter-overenskomsten).</p>
-    <p>Fastleger drifter normalt som selvstendig næringsdrivende med en kombinasjon av driftstilskudd fra kommunen og takstinntekter fra Helfo. En effektiv fastlege med full liste (1 000–1 200 pasienter) kan tjene 900 000–1 100 000 kr etter driftsutgifter.</p>
-
-    <div class="tbl-wrap">
-      <table>
-        <thead><tr><th>Faktor</th><th>Offentlig sykehus</th><th>Privat klinikk</th><th>Fastlege</th></tr></thead>
-        <tbody>
-          <tr><td>Lønnsmodell</td><td>Tariff + vakter</td><td>Inntektsdeling / lønn</td><td>Driftstilskudd + takster</td></tr>
-          <tr><td>Pensjon</td><td class="td-green">Offentlig tjenestepensjon</td><td>Variabel</td><td>Eget ansvar (IPS/AS)</td></tr>
-          <tr><td>Vaktinntekt</td><td class="td-green">Ja, regulert</td><td>Variabel</td><td>Legevakt separat</td></tr>
-          <tr><td>Typisk årslønn overlege</td><td>1 100 000 kr</td><td class="td-green">1 400 000+ kr</td><td>900 000 kr</td></tr>
-          <tr><td>Lønnsutvikling</td><td>Tariffoppgjør</td><td>Markedsavhengig</td><td>Takstforhandlinger</td></tr>
-        </tbody>
-      </table>
+    <div class="stat-card">
+      <span class="stat-card-val">1 600 000</span>
+      <span class="stat-card-lbl">Avtalefastlege m/stor liste</span>
+      <span class="stat-card-sub">1500+ pasienter</span>
     </div>
+  </div>
 
-    <h2>Vakter og overtid – stor del av totalinntekten</h2>
-    <p>Vaktarbeid utgjør en betydelig del av legeinntekten, særlig i de første yrkesårene og i akuttfagene. En LIS-lege på sykehus med regelmessige nattevakter og helgevakter kan legge til <strong>80 000–150 000 kr</strong> ekstra per år på toppen av grunnlønnen.</p>
-    <p>Overleger i anestesiologi og kirurgi med mye vakttjeneste kan samlet tjene godt over <strong>1 400 000 kr</strong> per år, inkludert tillegg.</p>
+  <!-- Karrieretidslinje -->
+  <div class="section">
+    <h2 class="section-title">Legekarriere og lønn – steg for steg</h2>
+    <p>Det norske medisinstudiet har en tydelig karrierestige med forutsigbare lønnshopp. Her er et typisk karriereforløp:</p>
 
-    <div class="tbl-wrap">
-      <table>
-        <thead><tr><th>Vakttype</th><th>Tillegg per time</th><th>Merknad</th></tr></thead>
-        <tbody>
-          <tr><td>Hverdagskveld (17–21)</td><td>+45 %</td><td>Regulert i tariff</td></tr>
-          <tr><td>Natt (21–06)</td><td>+65 %</td><td>Nattillegg</td></tr>
-          <tr><td>Lørdag</td><td>+50 %</td><td>Helgetillegg</td></tr>
-          <tr><td>Søndag/helligdag</td><td>+65 %</td><td>Høyest tillegg</td></tr>
-          <tr><td>Beredskapsvakt (hjemme)</td><td>1/3 av timesats</td><td>Passiv beredskap</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <h2>Legelønn 2026 – Interaktiv kalkulator</h2>
-
-    <div class="calc-box">
-      <h3>🩺 Estimer din legelønn</h3>
-      <div class="form-row">
-        <div>
-          <label for="c-stilling">Legestilling</label>
-          <select id="c-stilling">
-            <option value="lis1">LIS1 / Turnuslege</option>
-            <option value="lis2">LIS2-lege</option>
-            <option value="lis3">LIS3 / Ferdig spesialist</option>
-            <option value="overlege" selected>Overlege</option>
-            <option value="avdoverlege">Avdelingsoverlege</option>
-            <option value="fastlege">Fastlege</option>
-          </select>
-        </div>
-        <div>
-          <label for="c-spesialitet">Spesialitet/fagfelt</label>
-          <select id="c-spesialitet">
-            <option value="kirurgi">Kirurgi / ortopedi</option>
-            <option value="radiologi">Radiologi</option>
-            <option value="anestesi">Anestesiologi</option>
-            <option value="indremedisin">Indremedisin / kardiologi</option>
-            <option value="psykiatri">Psykiatri</option>
-            <option value="barnemedisin">Barnemedisin / pediatri</option>
-            <option value="allmenn">Allmennmedisin</option>
-            <option value="hud">Dermatologi / hudlege</option>
-          </select>
-        </div>
+    <div class="career-timeline">
+      <div class="timeline-item">
+        <div class="timeline-years">År 1–6 fra studiestart</div>
+        <div class="timeline-title">Medisinstudent</div>
+        <div class="timeline-salary">0 kr (studielån)</div>
+        <div class="timeline-desc">6-årig profesjonsstudium ved NTNU, UiO, UiB, UiT eller privat (Polen, Ungarn etc.)</div>
       </div>
-      <div class="form-row">
-        <div>
-          <label for="c-sektor">Sektor</label>
-          <select id="c-sektor">
-            <option value="offentlig" selected>Offentlig sykehus (HF)</option>
-            <option value="privat">Privat klinikk / sykehus</option>
-            <option value="fastlege">Fastlegekontor (næringsdrivende)</option>
-          </select>
-        </div>
-        <div>
-          <label for="c-vakter">Vaktbelastning</label>
-          <select id="c-vakter">
-            <option value="ingen">Ingen/minimal vakt</option>
-            <option value="normal" selected>Normal (8–10 vakter/mnd)</option>
-            <option value="mye">Mye vakt (12–16 vakter/mnd)</option>
-          </select>
-        </div>
+      <div class="timeline-item">
+        <div class="timeline-years">År 7–8,5</div>
+        <div class="timeline-title">Turnuslege / LIS1</div>
+        <div class="timeline-salary">650 000–720 000 kr/år</div>
+        <div class="timeline-desc">18 mnd obligatorisk turnustjeneste (12 mnd sykehus + 6 mnd kommune)</div>
       </div>
-      <button class="btn-calc" onclick="calcLege()">Beregn legelønn</button>
-      <div class="calc-result" id="calc-result" style="display:none">
-        <div style="font-weight:600;font-size:1.1rem;margin-bottom:0.5rem">Estimert legelønn 2026</div>
-        <div class="result-grid">
-          <div class="r-box"><div class="r-num" id="r-aarlig">–</div><div class="r-lbl">Årslønn brutto</div></div>
-          <div class="r-box"><div class="r-num" id="r-maned">–</div><div class="r-lbl">Per måned brutto</div></div>
-          <div class="r-box"><div class="r-num" id="r-netto">–</div><div class="r-lbl">Netto/mnd (est.)</div></div>
-        </div>
-        <p id="calc-note"></p>
+      <div class="timeline-item">
+        <div class="timeline-years">År 9–14</div>
+        <div class="timeline-title">LIS2/LIS3 – Lege i spesialisering</div>
+        <div class="timeline-salary">750 000–900 000 kr/år</div>
+        <div class="timeline-desc">5–8 år avhengig av spesialitet. Gradvis lønnsøkning gjennom årene.</div>
       </div>
-    </div>
-
-    <h2>Tips for å øke legelønnen</h2>
-    <p>Det er flere strategier leger bruker for å maksimere sin inntekt:</p>
-    <ul>
-      <li><strong>Velg en prosedyretung spesialitet</strong> – Radiologi, kirurgi og anestesi er blant de best betalte i Norge.</li>
-      <li><strong>Ta på deg vakter</strong> – Vakttillegg kan utgjøre 100 000–200 000 kr ekstra per år.</li>
-      <li><strong>Gå inn i privat sektor eller bygg egen klinikk</strong> – Privatpraktiserende spesialister tjener typisk 30–80 % mer.</li>
-      <li><strong>Legevakt på siden</strong> – Mange leger tar legevakter i tillegg til hovedstillingen, med timebetaling på 500–900 kr/t.</li>
-      <li><strong>Spesialiseringsstilling i høykostnadsregion</strong> – Oslo og omegn betaler noe høyere grunnlønn enn distriktene.</li>
-      <li><strong>Forhandle aktivt</strong> – Selv innenfor tariff er det rom for individuelle tillegg basert på kompetanse og ansvar.</li>
-    </ul>
-
-    <div class="cta-box">
-      <h3>Hva sitter du igjen med etter skatt?</h3>
-      <p>Bruk vår nettolønnskalkulator for å finne din faktiske utbetalte lønn som lege.</p>
-      <a href="/artikler/nettolonn-kalkulator" class="cta-btn">Beregn nettolønnen din →</a>
-    </div>
-
-    <h2>Ofte stilte spørsmål om legelønn</h2>
-    <div class="faq-list">
-      <div class="faq-item">
-        <div class="faq-q">Hva tjener en nyutdannet lege i Norge?</div>
-        <div class="faq-a">En nyutdannet lege i LIS1-stilling (turnuslege) tjener i 2026 typisk rundt <strong>630 000 kr</strong> i brutto årslønn inkludert skifttillegg. Uten vakter er grunnlønnen rundt 540 000–570 000 kr. Etter ett år som LIS1 og godkjent turnus, begynner spesialiseringsløpet som LIS2 med lønn rundt 720 000–780 000 kr.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Hva tjener en overlege ved norsk sykehus?</div>
-        <div class="faq-a">En overlege ved et norsk helseforetak tjener gjennomsnittlig <strong>1 050 000–1 150 000 kr</strong> per år inkludert vaktillegg. Avdelingsoverleger og seksjonsoverleger med administrativt ansvar tjener typisk 1 300 000–1 500 000 kr. Lønnen følger Legeforeningens overenskomst med Spekter (HSF-området).</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Hva tjener en fastlege i Norge?</div>
-        <div class="faq-a">En fastlege med full liste (ca. 1 000–1 200 pasienter) tjener typisk <strong>800 000–1 100 000 kr</strong> netto etter driftskostnader. Inntekten består av basistilskudd fra kommunen, takstinntekter fra Helfo og eventuell egenandel fra pasienter. Driftskostnader til lokale, utstyr og personell trekkes fra omsetningen.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Hvilken legespesialitet gir høyest lønn i Norge?</div>
-        <div class="faq-a">I privat sektor er kirurgiske spesialiteter som ortopedi, karkirurgi og plastikkirurgi blant de høyest betalte, med inntekter på 1,5–3 millioner kroner for privatpraktiserende. I offentlig sektor er radiologer og anestesiologer typisk best betalt, delvis pga. høy etterspørsel og mye vakttjeneste. Øyeleger og hudleger kan tjene svært godt privat pga. høy betalingsvilje for elektive inngrep.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Kan leger tjene mer i privat enn offentlig sektor?</div>
-        <div class="faq-a">Ja, leger i privat sektor tjener normalt <strong>20–60 % mer</strong> enn i tilsvarende offentlig stilling. En overlege ortoped kan tjene 1,1 mill i HF og 1,6–2,0 mill som privatpraktiserende. Fordelen med offentlig er bedre pensjon (offentlig tjenestepensjon), mer forutsigbar inntekt og rettigheter etter arbeidsmiljøloven. Privat gir høyere inntektspotensial, men mer risiko og ansvar for drift og pensjonssparing.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Hva er lønnen til en psykiater i Norge?</div>
-        <div class="faq-a">En psykiater (overlege psykiatri) i offentlig psykisk helsevern tjener typisk <strong>900 000–1 000 000 kr</strong> per år. Psykiatri har historisk hatt noe lavere lønn enn kirurgiske fag, men rekrutteringsutfordringer har presset lønnen opp de siste årene. Privatpraktiserende psykiatere med avtaleplass tjener rundt 950 000–1 200 000 kr.</div>
-      </div>
-    </div>
-
-    <div class="rl">
-      <h3>Relaterte artikler og kalkulatorer</h3>
-      <div class="rl-links">
-        <a href="/artikler/nettolonn-kalkulator">Nettolønnskalkulator</a>
-        <a href="/artikler/ingenior-lonn">Ingeniørlønn 2026</a>
-        <a href="/artikler/laerer-lonn">Lærerlønn 2026</a>
-        <a href="/artikler/sykepleier-lonn">Sykepleierlønn 2026</a>
-        <a href="/artikler/gjennomsnittslonn-norge">Gjennomsnittslønn Norge</a>
-        <a href="/artikler/tjenestepensjon-regler">Tjenestepensjon regler</a>
-        <a href="/artikler/skattemelding-guide-2026">Skattemelding 2026</a>
-        <a href="/artikler/lonnsoppgjor-2026">Lønnsoppgjør 2026</a>
+      <div class="timeline-item">
+        <div class="timeline-years">År 15–45 (resten av karrieren)</div>
+        <div class="timeline-title">Overlege / Spesialist</div>
+        <div class="timeline-salary">1 000 000–1 500 000+ kr/år</div>
+        <div class="timeline-desc">Ferdig spesialist. Kan velge sykehus, fastlegepraksis eller privat spesialistpraksis.</div>
       </div>
     </div>
   </div>
+
+  <!-- Spesialiteter -->
+  <div class="section">
+    <h2 class="section-title">Lønn per medisinsk spesialitet</h2>
+    <p>Det er stor variasjon i lønn mellom medisinske spesialiteter. Kirurgiske fag lønner generelt best på sykehus, men inntekten fra privatpraksis kan overstige alt.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Spesialitet</th>
+            <th class="td-num">LIS-lege</th>
+            <th class="td-num">Overlege (sykehus)</th>
+            <th class="td-num">Privatpraksis</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Ortopedisk kirurgi</strong></td>
+            <td class="td-num">820 000</td>
+            <td class="td-num td-green">1 300 000–1 600 000</td>
+            <td class="td-num td-green">1 800 000–3 000 000+</td>
+          </tr>
+          <tr>
+            <td><strong>Nevrokirurgi</strong></td>
+            <td class="td-num">830 000</td>
+            <td class="td-num td-green">1 300 000–1 700 000</td>
+            <td class="td-num td-green">2 000 000+</td>
+          </tr>
+          <tr>
+            <td><strong>Karkirurgi</strong></td>
+            <td class="td-num">820 000</td>
+            <td class="td-num td-green">1 200 000–1 500 000</td>
+            <td class="td-num">1 500 000–2 500 000</td>
+          </tr>
+          <tr>
+            <td><strong>Radiologi</strong></td>
+            <td class="td-num">820 000</td>
+            <td class="td-num">1 100 000–1 400 000</td>
+            <td class="td-num">1 500 000–2 500 000</td>
+          </tr>
+          <tr>
+            <td><strong>Gastroenterologi</strong></td>
+            <td class="td-num">800 000</td>
+            <td class="td-num">1 100 000–1 350 000</td>
+            <td class="td-num">1 400 000–2 000 000</td>
+          </tr>
+          <tr>
+            <td><strong>Kardiologi</strong></td>
+            <td class="td-num">810 000</td>
+            <td class="td-num">1 100 000–1 350 000</td>
+            <td class="td-num">1 400 000–2 000 000</td>
+          </tr>
+          <tr>
+            <td><strong>Indremedisin</strong></td>
+            <td class="td-num">790 000</td>
+            <td class="td-num">1 050 000–1 300 000</td>
+            <td class="td-num">1 200 000–1 800 000</td>
+          </tr>
+          <tr>
+            <td><strong>Psykiatri</strong></td>
+            <td class="td-num">800 000</td>
+            <td class="td-num">1 050 000–1 300 000</td>
+            <td class="td-num">1 200 000–2 000 000</td>
+          </tr>
+          <tr>
+            <td><strong>Allmennmedisin (fastlege)</strong></td>
+            <td class="td-num">800 000</td>
+            <td class="td-num">–</td>
+            <td class="td-num td-green">1 000 000–2 000 000</td>
+          </tr>
+          <tr>
+            <td><strong>Pediatri (barnelege)</strong></td>
+            <td class="td-num">790 000</td>
+            <td class="td-num">1 050 000–1 250 000</td>
+            <td class="td-num">1 200 000+</td>
+          </tr>
+          <tr>
+            <td><strong>Gynekologi/fødselshjelp</strong></td>
+            <td class="td-num">810 000</td>
+            <td class="td-num">1 100 000–1 350 000</td>
+            <td class="td-num">1 400 000–2 500 000</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="info-box">
+      <strong>Privatpraksis:</strong> Tallene for privatpraksis er svært varierende. Kosmetisk kirurgi uten refusjonsavtale (bare private betalende pasienter) kan gi 3–8 millioner kr per år for de mest populære legene. Fertilitetsklinikker og laserklinikker er andre høylønnsnigsjer.
+    </div>
+  </div>
+
+  <!-- Fastleger -->
+  <div class="section">
+    <h2 class="section-title">Hva tjener fastleger?</h2>
+    <p>Fastleger er som regel selvstendig næringsdrivende som driver legesenter enten alene eller i gruppe. Inntekten består av tre deler:</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Inntektskilde</th>
+            <th>Beskrivelse</th>
+            <th class="td-num">Eksempel (1 000 pasienter)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Basistilskudd</strong></td>
+            <td>Ca. 810 kr per pasient per år fra HELFO</td>
+            <td class="td-num">810 000 kr</td>
+          </tr>
+          <tr>
+            <td><strong>Egenandeler</strong></td>
+            <td>Pasienten betaler per konsultasjon</td>
+            <td class="td-num">150 000–250 000 kr</td>
+          </tr>
+          <tr>
+            <td><strong>Trygdetakster</strong></td>
+            <td>Refusjon fra Helfo for ytelser</td>
+            <td class="td-num">400 000–600 000 kr</td>
+          </tr>
+          <tr>
+            <td><strong>– Driftskostnader</strong></td>
+            <td>Leie, ansatte, utstyr, forsikring</td>
+            <td class="td-num">– 500 000–700 000 kr</td>
+          </tr>
+          <tr>
+            <td><strong>= Nettoinntekt</strong></td>
+            <td>Avhenger av effektivitet og listestørrelse</td>
+            <td class="td-num td-green">860 000–960 000 kr</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Med en liste på 1500 pasienter og god utnyttelse av konsultasjonstid kan nettoinntekten komme over 1,5 millioner. Fastlegemangelen gjør at mange kommuner tilbyr gunstige driftstilskudd og garanti-inntekter for å rekruttere nye fastleger.</p>
+  </div>
+
+  <!-- Vakter og tillegg -->
+  <div class="section">
+    <h2 class="section-title">Vakttillegg og overtid</h2>
+    <p>Leger på sykehus jobber turnus med vakttillegg. For LIS-leger og overleger kan vakttillegg utgjøre 100 000–250 000 kr ekstra per år.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Vaktype</th>
+            <th>Tidspunkt</th>
+            <th class="td-num">LIS-lege (kr/t)</th>
+            <th class="td-num">Overlege (kr/t)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Passiv kveldsvakt</strong></td>
+            <td>17–22 (tilgjengelig)</td>
+            <td class="td-num">120–150</td>
+            <td class="td-num">200–250</td>
+          </tr>
+          <tr>
+            <td><strong>Aktiv nattevakt</strong></td>
+            <td>22–07 (tilstedevakt)</td>
+            <td class="td-num">td-green">300–400</td>
+            <td class="td-num td-green">450–600</td>
+          </tr>
+          <tr>
+            <td><strong>Helgevakt (dag)</strong></td>
+            <td>Lørdag/søndag dag</td>
+            <td class="td-num">200–280</td>
+            <td class="td-num">320–420</td>
+          </tr>
+          <tr>
+            <td><strong>Helligdagsvakt</strong></td>
+            <td>Røde dager, jul, påske</td>
+            <td class="td-num td-green">350–500</td>
+            <td class="td-num td-green">500–700</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Kalkulator -->
+  <div class="calc-box">
+    <h3>🧮 Beregn din legelønn</h3>
+    <div class="calc-grid">
+      <div class="calc-field">
+        <label>Karrieresteg</label>
+        <select id="c-stage">
+          <option value="lis1">Turnuslege / LIS1</option>
+          <option value="lis2" selected>LIS2/LIS3 (spesialisering)</option>
+          <option value="overlege">Overlege / Ferdig spesialist</option>
+          <option value="fastlege">Fastlege</option>
+          <option value="privat">Privatpraktiserende spesialist</option>
+        </select>
+      </div>
+      <div class="calc-field">
+        <label>Spesialitetstype</label>
+        <select id="c-spec">
+          <option value="generell" selected>Allmenn / indremedisin</option>
+          <option value="kirurgi">Kirurgisk fag</option>
+          <option value="psykiatri">Psykiatri</option>
+          <option value="radiologi">Radiologi</option>
+          <option value="gyn">Gynekologi / pediatri</option>
+        </select>
+      </div>
+      <div class="calc-field">
+        <label>Sektor</label>
+        <select id="c-sector">
+          <option value="offentlig" selected>Offentlig sykehus</option>
+          <option value="privat-sykehus">Privat sykehus/klinikk</option>
+          <option value="fastlege">Fastlegepraksis</option>
+          <option value="privat-spesialist">Privat spesialistpraksis</option>
+        </select>
+      </div>
+      <div class="calc-field">
+        <label>Vakter per mnd</label>
+        <select id="c-vakter">
+          <option value="0">Ingen ekstra vakter</option>
+          <option value="2" selected>2–4 vakter</option>
+          <option value="6">4–8 vakter</option>
+          <option value="10">8–12 vakter (intensivt)</option>
+        </select>
+      </div>
+    </div>
+    <div class="calc-result">
+      <div class="calc-res-item">
+        <span class="calc-res-val" id="res-brutto">850 000</span>
+        <span class="calc-res-lbl">Grunnlønn/år</span>
+      </div>
+      <div class="calc-res-item">
+        <span class="calc-res-val" id="res-vakter">120 000</span>
+        <span class="calc-res-lbl">Vakttillegg/år</span>
+      </div>
+      <div class="calc-res-item">
+        <span class="calc-res-val" id="res-total">970 000</span>
+        <span class="calc-res-lbl">Total (inkl. vakter)</span>
+      </div>
+      <div class="calc-res-item">
+        <span class="calc-res-val" id="res-mnd">80 833</span>
+        <span class="calc-res-lbl">Per måned (brutto)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Offentlig vs privat -->
+  <div class="section">
+    <h2 class="section-title">Offentlig sykehus vs. privatpraksis – hva lønner seg?</h2>
+    <p>Det store spørsmålet for mange leger: bli på sykehus som overlege, starte som fastlege, eller gå til privatpraksis?</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Faktor</th>
+            <th>Offentlig sykehus</th>
+            <th>Fastlegepraksis</th>
+            <th>Privatpraksis (spesialist)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Årslønn</strong></td>
+            <td>1,0–1,5 mill</td>
+            <td class="td-green">1,0–2,0 mill</td>
+            <td class="td-green">1,5–5,0 mill+</td>
+          </tr>
+          <tr>
+            <td><strong>Pensjon</strong></td>
+            <td class="td-green">Statens pensjonskasse</td>
+            <td>Eget ansvar</td>
+            <td>Eget ansvar</td>
+          </tr>
+          <tr>
+            <td><strong>Risiko</strong></td>
+            <td class="td-green">Lav (fast ansatt)</td>
+            <td>Middels</td>
+            <td>Høy (eget firma)</td>
+          </tr>
+          <tr>
+            <td><strong>Arbeidsbelastning</strong></td>
+            <td>Stabil, turnus</td>
+            <td>Høy, men selvbestemt</td>
+            <td>Svært høy potensielt</td>
+          </tr>
+          <tr>
+            <td><strong>Faglig utvikling</strong></td>
+            <td class="td-green">Høy (forskning, undervisning)</td>
+            <td>Moderat</td>
+            <td>Varierer</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Geografisk -->
+  <div class="section">
+    <h2 class="section-title">Lønnsforskjeller etter geografi</h2>
+    <p>Leger i Oslo og storbyene tjener gjennomgående noe mer enn i distriktene, men rekrutteringstillegg i Nord-Norge kan snu dette bildet.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Region</th>
+            <th class="td-num">Overlege (sykehus)</th>
+            <th class="td-num">Fastlege (1 200 pasienter)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Oslo universitetssykehus</strong></td>
+            <td class="td-num td-green">1 150 000–1 450 000</td>
+            <td class="td-num">1 200 000–1 600 000</td>
+          </tr>
+          <tr>
+            <td><strong>Bergen / Haukeland</strong></td>
+            <td class="td-num">1 100 000–1 400 000</td>
+            <td class="td-num">1 150 000–1 500 000</td>
+          </tr>
+          <tr>
+            <td><strong>Trondheim / St. Olavs</strong></td>
+            <td class="td-num">1 100 000–1 400 000</td>
+            <td class="td-num">1 100 000–1 450 000</td>
+          </tr>
+          <tr>
+            <td><strong>Nord-Norge (inkl. tillegg)</strong></td>
+            <td class="td-num td-green">1 150 000–1 500 000</td>
+            <td class="td-num td-green">1 200 000–1 700 000</td>
+          </tr>
+          <tr>
+            <td><strong>Innlandet / distrikt</strong></td>
+            <td class="td-num">1 050 000–1 300 000</td>
+            <td class="td-num">1 000 000–1 400 000</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="info-box">
+      <strong>Legemangel i Nord-Norge:</strong> Mange sykehus i Nordland, Troms og Finnmark tilbyr rekrutteringstillegg på 100 000–200 000 kr, gratis bolig, dekning av studielån og barnehagetilbud for å tiltrekke leger. For unge spesialister kan totalpakken overgå Oslo-lønn.
+    </div>
+  </div>
+
+  <div class="related-links">
+    <h3>Se også</h3>
+    <ul>
+      <li><a href="/artikler/sykepleier-lonn">Sykepleier lønn</a></li>
+      <li><a href="/artikler/ingeniør-lonn">Ingeniør lønn</a></li>
+      <li><a href="/artikler/revisor-lonn">Revisor lønn</a></li>
+      <li><a href="/artikler/sivilokonom-lonn">Siviløkonom lønn</a></li>
+      <li><a href="/lønnskalkulator">Lønnskalkulator</a></li>
+      <li><a href="/kpi-kalkulator">KPI-kalkulator</a></li>
+      <li><a href="/artikler/">Alle artikler</a></li>
+    </ul>
+  </div>
+
+  <!-- FAQ -->
+  <div class="section">
+    <h2 class="section-title">Vanlige spørsmål om legelønn</h2>
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          Hva tjener en lege i Norge i 2025?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          En turnuslege tjener typisk 650 000–720 000 kr, en LIS-lege (lege i spesialisering) 750 000–900 000 kr, og en overlege 1 000 000–1 500 000 kr. Fastleger kan tjene 1 000 000–2 000 000+ avhengig av listestørrelse og driftsmodell.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          Hvilken legespesialitet gir høyest lønn?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          Kirurgiske spesialiteter (ortopedi, nevrokirurgi, karkirurgi) lønner best på sykehus med 1,2–1,8 mill+. Privatpraktiserende spesialister innen kosmetisk kirurgi og fertilitet kan tjene 2–5 mill+ per år. Radiologi er også godt betalt og mye etterspurt.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          Hva tjener en fastlege?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          Fastleger er selvstendig næringsdrivende og inntekten avhenger sterkt av listestørrelse. Med 1000 pasienter tjener man typisk 900 000–1,2 mill kr. Med 1500+ pasienter kan man tjene 1,4–2,0 mill kr. Fra listen komme det basistilskudd (810 kr/pasient/år) pluss egenandeler og takster fra HELFO.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          Er legeutdanning lønnsomt?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          Ja, over en 30-årskarriere er medisin et av de beste utdanningsinvesteringene. Men legestudiet er 6 år + 1,5 år turnustjeneste + 5–8 år spesialisering, så det tar lang tid før man tjener overlege-lønn. Gjennomsnittlig legeinntekt gjennom karrieren er blant de høyeste av alle yrker i Norge.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          Hva er lønnsforskjellen mellom turnuslege og overlege?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          Turnuslegen tjener ca. 680 000 kr, mens overlegene typisk tjener 1 000 000–1 500 000 kr. Det er 15–20 år og 6–8 år spesialisering som skiller dem – men karriereveksten er jevn og forutsigbar i norsk medisin.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          Hva tjener privatpraktiserende leger?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          Privatpraktiserende spesialister med avtaleplass (refusjonsberettiget) tjener typisk 1,2–2,0 mill kr. Uten avtale (kun private pasienter) varierer det enormt – fra 1 mill til 5 mill+ for populære og dyre inngrep som kosmetisk kirurgi eller fertilitet.
+        </div>
+      </div>
+
+    </div>
+  </div>
+
 </div>
 
-<footer>
-  <p>© 2026 inflasjonskalkulator.no · <a href="/personvern.html">Personvern</a> · Tall fra SSB, Legeforeningen og Spekter. Ikke finansiell rådgivning.</p>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-col-title">Kalkulatorer</div>
+        <a href="/">Inflasjonskalkulator</a>
+        <a href="/kpi-kalkulator">KPI-kalkulator</a>
+        <a href="/husleiekalkulator">Husleiekalkulator</a>
+        <a href="/lønnskalkulator">Lønnskalkulator</a>
+        <a href="/kalkulatorer.html">Alle kalkulatorer</a>
+      </div>
+      <div>
+        <div class="footer-col-title">Lønnsartikler</div>
+        <a href="/artikler/lege-lonn">Lege lønn</a>
+        <a href="/artikler/sykepleier-lonn">Sykepleier lønn</a>
+        <a href="/artikler/ingeniør-lonn">Ingeniør lønn</a>
+        <a href="/artikler/revisor-lonn">Revisor lønn</a>
+        <a href="/artikler/sivilokonom-lonn">Siviløkonom lønn</a>
+      </div>
+      <div>
+        <div class="footer-col-title">Om oss</div>
+        <a href="/artikler/">Alle artikler</a>
+        <a href="/om-oss">Om oss</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Inflasjonskalkulator.no</span>
+      <span>Tall er veiledende. Kilde: SSB, Legeforeningen, Spekter.</span>
+    </div>
+  </div>
 </footer>
 
 <script>
-document.querySelectorAll('.faq-q').forEach(function(q){
-  q.addEventListener('click',function(){
-    var item=this.parentElement;
-    item.classList.toggle('open');
+// FAQ accordion
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const a = btn.nextElementSibling;
+    const open = a.classList.contains('open');
+    document.querySelectorAll('.faq-a.open').forEach(el => { el.classList.remove('open'); el.previousElementSibling.classList.remove('open'); el.previousElementSibling.setAttribute('aria-expanded','false'); });
+    if (!open) { a.classList.add('open'); btn.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
   });
 });
 
-function calcLege(){
-  var stilling=document.getElementById('c-stilling').value;
-  var spesialitet=document.getElementById('c-spesialitet').value;
-  var sektor=document.getElementById('c-sektor').value;
-  var vakter=document.getElementById('c-vakter').value;
-
-  // Base salary by stilling
-  var base={
-    lis1:555000,
-    lis2:720000,
-    lis3:880000,
-    overlege:1050000,
-    avdoverlege:1300000,
-    fastlege:850000
-  }[stilling]||900000;
-
-  // Specialty multiplier
-  var specMult={
-    kirurgi:1.08,
-    radiologi:1.07,
-    anestesi:1.05,
-    indremedisin:1.03,
-    psykiatri:0.95,
-    barnemedisin:0.98,
-    allmenn:0.92,
-    hud:1.0
-  }[spesialitet]||1.0;
-
-  // Sector multiplier
-  var sektMult={
-    offentlig:1.0,
-    privat:1.30,
-    fastlege:1.05
-  }[sektor]||1.0;
-
-  // Vakt addition
-  var vaktAdd={
-    ingen:0,
-    normal:90000,
-    mye:160000
-  }[vakter]||0;
-
-  var brutto=Math.round((base*specMult*sektMult+vaktAdd)/1000)*1000;
-
-  // Tax estimate (progressive)
-  var skatteprosent;
-  if(brutto<700000) skatteprosent=0.37;
-  else if(brutto<1000000) skatteprosent=0.40;
-  else skatteprosent=0.44;
-
-  var netto=Math.round(brutto*(1-skatteprosent));
-  var manedBrutto=Math.round(brutto/12);
-  var manedNetto=Math.round(netto/12);
-
-  document.getElementById('r-aarlig').textContent=brutto.toLocaleString('nb-NO')+' kr';
-  document.getElementById('r-maned').textContent=manedBrutto.toLocaleString('nb-NO')+' kr';
-  document.getElementById('r-netto').textContent=manedNetto.toLocaleString('nb-NO')+' kr';
-  document.getElementById('calc-note').textContent='Estimat basert på tariff og snittsatser 2026. Faktisk lønn avhenger av lokal avtale, spesifikke vakter og listelengde for fastleger.';
-  document.getElementById('calc-result').style.display='block';
+// Hamburger
+const burger = document.getElementById('nav-burger');
+const mob = document.getElementById('nav-mobile');
+if (burger && mob) {
+  burger.addEventListener('click', () => {
+    burger.classList.toggle('open');
+    mob.classList.toggle('open');
+  });
 }
-</script>
 
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"Article",
-  "headline":"Legelønn 2026 – Hva tjener en lege i Norge?",
-  "description":"Komplett oversikt over legelønn i Norge 2026: turnuslege 630 000 kr, overlege 1 100 000 kr, privatpraktiserende kirurg 1,8 mill+. Lønn per spesialitet, sektor og erfaring.",
-  "url":"https://inflasjonskalkulator.no/artikler/lege-lonn",
-  "datePublished":"2026-12-03",
-  "dateModified":"2026-12-03",
-  "author":{"@type":"Organization","name":"Inflasjonskalkulator.no"},
-  "publisher":{"@type":"Organization","name":"Inflasjonskalkulator.no","logo":{"@type":"ImageObject","url":"https://inflasjonskalkulator.no/favicon.ico"}}
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"FAQPage",
-  "mainEntity":[
-    {"@type":"Question","name":"Hva tjener en nyutdannet lege i Norge?","acceptedAnswer":{"@type":"Answer","text":"En nyutdannet lege i LIS1-stilling tjener i 2026 typisk rundt 630 000 kr i brutto årslønn inkludert skifttillegg. Uten vakter er grunnlønnen rundt 540 000–570 000 kr."}},
-    {"@type":"Question","name":"Hva tjener en overlege ved norsk sykehus?","acceptedAnswer":{"@type":"Answer","text":"En overlege ved et norsk helseforetak tjener gjennomsnittlig 1 050 000–1 150 000 kr per år inkludert vaktillegg. Avdelingsoverleger tjener typisk 1 300 000–1 500 000 kr."}},
-    {"@type":"Question","name":"Hva tjener en fastlege i Norge?","acceptedAnswer":{"@type":"Answer","text":"En fastlege med full liste (ca. 1 000–1 200 pasienter) tjener typisk 800 000–1 100 000 kr netto etter driftskostnader. Inntekten består av basistilskudd, takstinntekter og egenandeler."}},
-    {"@type":"Question","name":"Hvilken legespesialitet gir høyest lønn i Norge?","acceptedAnswer":{"@type":"Answer","text":"I privat sektor er kirurgiske spesialiteter som ortopedi og karkirurgi blant de høyest betalte, med inntekter på 1,5–3 millioner. Radiologer og anestesiologer er best betalt i offentlig sektor."}},
-    {"@type":"Question","name":"Kan leger tjene mer i privat enn offentlig sektor?","acceptedAnswer":{"@type":"Answer","text":"Ja, leger i privat sektor tjener normalt 20–60 % mer. En overlege ortoped kan tjene 1,1 mill i HF og 1,6–2,0 mill som privatpraktiserende."}},
-    {"@type":"Question","name":"Hva er lønnen til en psykiater i Norge?","acceptedAnswer":{"@type":"Answer","text":"En psykiater (overlege psykiatri) i offentlig psykisk helsevern tjener typisk 900 000–1 000 000 kr per år. Privatpraktiserende psykiatere med avtaleplass tjener rundt 950 000–1 200 000 kr."}}
-  ]
-}
-</script>
+// Kalkulator
+function calcLege() {
+  const stage = document.getElementById('c-stage').value;
+  const spec = document.getElementById('c-spec').value;
+  const sector = document.getElementById('c-sector').value;
+  const vakter = parseInt(document.getElementById('c-vakter').value);
 
+  // Grunnlønn per karrieresteg
+  const stageBase = { lis1: 680000, lis2: 820000, overlege: 1100000, fastlege: 1200000, privat: 1600000 };
+
+  // Spesialisttillegg
+  const specBonus = { generell: 0, kirurgi: 120000, psykiatri: 20000, radiologi: 100000, gyn: 50000 };
+
+  // Sektortillegg
+  const sectorBonus = { offentlig: 0, 'privat-sykehus': 80000, fastlege: 100000, 'privat-spesialist': 400000 };
+
+  const brutto = stageBase[stage] + specBonus[spec] + sectorBonus[sector];
+
+  // Vakttillegg
+  const vakterAnnual = vakter === 0 ? 0 : vakter === 2 ? 80000 : vakter === 6 ? 160000 : 240000;
+
+  const total = brutto + vakterAnnual;
+  const mnd = Math.round(total / 12);
+
+  const fmt = n => n.toLocaleString('no-NO');
+  document.getElementById('res-brutto').textContent = fmt(brutto);
+  document.getElementById('res-vakter').textContent = fmt(vakterAnnual);
+  document.getElementById('res-total').textContent = fmt(total);
+  document.getElementById('res-mnd').textContent = fmt(mnd);
+}
+
+['c-stage','c-spec','c-sector','c-vakter'].forEach(id => {
+  document.getElementById(id).addEventListener('change', calcLege);
+});
+calcLege();
+</script>
 </body>
 </html>
