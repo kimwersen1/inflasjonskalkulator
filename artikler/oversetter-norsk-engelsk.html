@@ -151,13 +151,22 @@ footer a:hover{color:#fff}
 <link rel="stylesheet" href="/nav.css">
 </head>
 <body>
-<nav class="nav">
+<nav>
   <div class="nav-inner">
-    <a class="nav-logo" href="/">Inflasjonskalkulator.no</a>
-    <div class="nav-links">
-      <a href="/kalkulatorer.html">Verktøy</a>
-      <a href="/artikler/">Artikler</a>
-    </div>
+    <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
+    <ul class="nav-links">
+      <li><a href="/">Hjem</a></li>
+      <li><a href="/kalkulatorer">Kalkulatorer</a></li>
+      <li><a href="/artikler/">Artikler</a></li>
+      <li><a href="/ressurser">Ressurser</a></li>
+    </ul>
+    <button class="nav-search-btn" onclick="openSearch()" aria-label="Søk">
+      <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <span class="nav-search-label">Søk</span>
+    </button>
+    <button class="nav-burger" id="navBurger" aria-label="Meny" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
 <div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
@@ -169,6 +178,12 @@ footer a:hover{color:#fff}
     </div>
     <div class="nav-search-results" id="searchResults"></div>
   </div>
+</div>
+<div class="nav-mobile" id="nav-mobile">
+  <a href="/">Hjem</a>
+  <a href="/kalkulatorer">Kalkulatorer</a>
+  <a href="/artikler/">Artikler</a>
+  <a href="/ressurser">Ressurser</a>
 </div>
 
 <div class="hero">
