@@ -29,13 +29,7 @@
   --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
   --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
 }
-body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
-nav.top
-nav.topnav a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.9rem;font-weight:500}
-nav.topnav a:hover{color:#fff}
-nav.topnav .logo{font-family:var(--fh);font-weight:800;color:#fff;font-size:1.05rem;margin-right:auto}
-@media(max-width:600px){nav.topnav .hide-sm{display:none}}
-.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}@media(max-width:600px){.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden}
 .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(46,160,90,0.25) 0%,transparent 70%);pointer-events:none}
 .hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
 .hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,4.5vw,2.6rem);color:#fff;letter-spacing:-0.03em;line-height:1.15;margin-bottom:0.75rem}
@@ -105,11 +99,40 @@ footer a{color:rgba(255,255,255,0.75);text-decoration:none}
 <link rel="stylesheet" href="/nav.css">
 </head>
 <body>
-<nav class="topnav">
-  <a href="/" class="logo">inflasjonskalkulator.no</a>
-  <a href="/kalkulatorer">Kalkulatorer</a>
-  <a href="/artikler" class="hide-sm">Artikler</a>
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
+    <ul class="nav-links">
+      <li><a href="/">Hjem</a></li>
+      <li><a href="/kalkulatorer">Kalkulatorer</a></li>
+      <li><a href="/artikler/">Artikler</a></li>
+      <li><a href="/ressurser">Ressurser</a></li>
+    </ul>
+    <button class="nav-search-btn" onclick="openSearch()" aria-label="Søk">
+      <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <span class="nav-search-label">Søk</span>
+    </button>
+    <button class="nav-burger" id="navBurger" aria-label="Meny" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </nav>
+<div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
+  <div class="nav-search-box">
+    <div class="nav-search-input-wrap">
+      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input class="nav-search-input" id="searchInput" placeholder="Søk etter kalkulator eller artikkel..." autocomplete="off" oninput="doSearch(this.value)" onkeydown="searchKey(event)">
+      <button class="nav-search-close" onclick="closeSearch()">ESC</button>
+    </div>
+    <div class="nav-search-results" id="searchResults"></div>
+  </div>
+</div>
+<div class="nav-mobile" id="nav-mobile">
+  <a href="/">Hjem</a>
+  <a href="/kalkulatorer">Kalkulatorer</a>
+  <a href="/artikler/">Artikler</a>
+  <a href="/ressurser">Ressurser</a>
+</div>
 
 <div class="hero">
   <div class="wrap">
@@ -374,6 +397,71 @@ function toggleAmort() {
 }
 
 beregn();
+</script>
+<script>
+// Nav søkefunksjon
+const NAV_PAGES=[
+  {icon:'📊',name:'Inflasjonskalkulator',url:'/',type:'Kalkulator'},
+  {icon:'💰',name:'Lønnskalkulator',url:'/kalkulatorer/lonnskalkulator',type:'Kalkulator'},
+  {icon:'📈',name:'Reallønn kalkulator',url:'/kalkulatorer/reallonnskalkulator',type:'Kalkulator'},
+  {icon:'🏠',name:'Boligpris kalkulator',url:'/kalkulatorer/boligpriskalkulator',type:'Kalkulator'},
+  {icon:'🏦',name:'Pensjonskalkulator',url:'/kalkulatorer/pensjonskalkulator',type:'Kalkulator'},
+  {icon:'💼',name:'Skattekalkulator',url:'/kalkulatorer/skattekalkulator',type:'Kalkulator'},
+  {icon:'📉',name:'Kjøpekraft kalkulator',url:'/kalkulatorer/kjopekraft',type:'Kalkulator'},
+  {icon:'🔢',name:'Alle kalkulatorer',url:'/kalkulatorer',type:'Kalkulator'},
+  {icon:'🩺',name:'Lege lønn 2025',url:'/artikler/lege-lonn',type:'Artikkel'},
+  {icon:'🧠',name:'Psykolog lønn 2025',url:'/artikler/psykolog-lonn',type:'Artikkel'},
+  {icon:'⚖️',name:'Advokat lønn 2025',url:'/artikler/advokat-lonn',type:'Artikkel'},
+  {icon:'📚',name:'Lærer lønn 2025',url:'/artikler/laerer-lonn',type:'Artikkel'},
+  {icon:'👮',name:'Politibetjent lønn 2025',url:'/artikler/politibetjent-lonn',type:'Artikkel'},
+  {icon:'🏥',name:'Sykepleier lønn 2025',url:'/artikler/sykepleier-lonn',type:'Artikkel'},
+  {icon:'⚙️',name:'Ingeniør lønn 2026',url:'/artikler/ingenior-lonn',type:'Artikkel'},
+  {icon:'💻',name:'IT-lønn 2025',url:'/artikler/it-lonn',type:'Artikkel'},
+  {icon:'📋',name:'Revisor lønn 2025',url:'/artikler/revisor-lonn',type:'Artikkel'},
+  {icon:'📊',name:'Økonom lønn 2025',url:'/artikler/okonom-lonn',type:'Artikkel'},
+  {icon:'🦴',name:'Fysioterapeut lønn 2025',url:'/artikler/fysioterapeut-lonn',type:'Artikkel'},
+  {icon:'📰',name:'Alle artikler',url:'/artikler',type:'Artikkel'}
+];
+let navSelIdx=-1;
+function toggleMobileNav(){
+  const m=document.getElementById('nav-mobile');
+  const b=document.getElementById('navBurger');
+  if(!m||!b)return;
+  const open=m.classList.toggle('open');
+  b.classList.toggle('open',open);
+  b.setAttribute('aria-expanded',open);
+}
+document.addEventListener('click',function(e){
+  const m=document.getElementById('nav-mobile');
+  const b=document.getElementById('navBurger');
+  if(!m||!m.classList.contains('open'))return;
+  if(!m.contains(e.target)&&!b.contains(e.target)){
+    m.classList.remove('open');b.classList.remove('open');b.setAttribute('aria-expanded','false');
+  }
+});
+function openSearch(){document.getElementById('searchOverlay').classList.add('open');setTimeout(()=>document.getElementById('searchInput').focus(),50);doSearch('');}
+function closeSearch(){document.getElementById('searchOverlay').classList.remove('open');document.getElementById('searchInput').value='';navSelIdx=-1;}
+function closeSearchOnBg(e){if(e.target===document.getElementById('searchOverlay'))closeSearch();}
+function doSearch(q){
+  const r=document.getElementById('searchResults');if(!r)return;navSelIdx=-1;
+  if(!q.trim()){r.innerHTML='<div class="nav-search-section">Populære</div>'+NAV_PAGES.slice(0,8).map(navRender).join('');return;}
+  const low=q.toLowerCase();const hits=NAV_PAGES.filter(p=>p.name.toLowerCase().includes(low));
+  if(!hits.length){r.innerHTML='<div class="nav-search-empty">Ingen treff for «'+q+'»</div>';return;}
+  const calcs=hits.filter(p=>p.type==='Kalkulator');const arts=hits.filter(p=>p.type==='Artikkel');
+  let html='';
+  if(calcs.length)html+='<div class="nav-search-section">Kalkulatorer</div>'+calcs.map(navRender).join('');
+  if(arts.length)html+='<div class="nav-search-section">Artikler</div>'+arts.map(navRender).join('');
+  r.innerHTML=html;
+}
+function navRender(p){return`<a href="${p.url}" class="nav-search-item"><span class="nav-search-item-icon">${p.icon}</span><span class="nav-search-item-label">${p.name}</span><span class="nav-search-item-type">${p.type}</span></a>`;}
+function searchKey(e){
+  const items=document.querySelectorAll('.nav-search-item');
+  if(e.key==='ArrowDown'){navSelIdx=Math.min(navSelIdx+1,items.length-1);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));e.preventDefault();}
+  if(e.key==='ArrowUp'){navSelIdx=Math.max(navSelIdx-1,0);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));e.preventDefault();}
+  if(e.key==='Enter'&&navSelIdx>=0)items[navSelIdx].click();
+  if(e.key==='Escape')closeSearch();
+}
+document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA'){e.preventDefault();openSearch();}if(e.key==='Escape')closeSearch();});
 </script>
 </body>
 </html>

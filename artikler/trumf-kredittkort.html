@@ -92,13 +92,7 @@ details .faq-body{padding:0 1.25rem 1rem;font-size:0.93rem;color:var(--text)}
 .rl a:hover{background:#d0ead9}
 /* FOOTER */
 footer{background:#0f172a;color:rgba(255,255,255,0.5);text-align:center;padding:2rem 1rem;font-size:0.82rem;margin-top:3rem}
-footer a{color:rgba(255,255,255,0.75);text-decoration:none}
-nav.top
-nav.topnav a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .15s}
-nav.topnav a:hover{color:#fff}
-nav.topnav .logo{font-family:var(--fh);font-weight:800;color:#fff;font-size:1.05rem;margin-right:auto}
-@media(max-width:600px){nav.topnav .hide-sm{display:none}}
-    
+footer a{color:rgba(255,255,255,0.75);text-decoration:none}@media(max-width:600px){    
     
     
     
@@ -109,11 +103,40 @@ nav.topnav .logo{font-family:var(--fh);font-weight:800;color:#fff;font-size:1.05
 <link rel="stylesheet" href="/nav.css">
 </head>
 <body>
-<nav class="topnav">
-  <a href="/" class="logo">inflasjonskalkulator.no</a>
-  <a href="/kalkulatorer">Kalkulatorer</a>
-  <a href="/artikler" class="hide-sm">Artikler</a>
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
+    <ul class="nav-links">
+      <li><a href="/">Hjem</a></li>
+      <li><a href="/kalkulatorer">Kalkulatorer</a></li>
+      <li><a href="/artikler/">Artikler</a></li>
+      <li><a href="/ressurser">Ressurser</a></li>
+    </ul>
+    <button class="nav-search-btn" onclick="openSearch()" aria-label="Søk">
+      <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <span class="nav-search-label">Søk</span>
+    </button>
+    <button class="nav-burger" id="navBurger" aria-label="Meny" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </nav>
+<div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
+  <div class="nav-search-box">
+    <div class="nav-search-input-wrap">
+      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input class="nav-search-input" id="searchInput" placeholder="Søk etter kalkulator eller artikkel..." autocomplete="off" oninput="doSearch(this.value)" onkeydown="searchKey(event)">
+      <button class="nav-search-close" onclick="closeSearch()">ESC</button>
+    </div>
+    <div class="nav-search-results" id="searchResults"></div>
+  </div>
+</div>
+<div class="nav-mobile" id="nav-mobile">
+  <a href="/">Hjem</a>
+  <a href="/kalkulatorer">Kalkulatorer</a>
+  <a href="/artikler/">Artikler</a>
+  <a href="/ressurser">Ressurser</a>
+</div>
 <div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
   <div class="nav-search-box">
     <div class="nav-search-input-wrap">
