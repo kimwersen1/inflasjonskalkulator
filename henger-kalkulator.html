@@ -29,7 +29,8 @@
   --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
   --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
 }
-body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}@media(max-width:600px){.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
+.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden}
 .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(46,160,90,0.25) 0%,transparent 70%);pointer-events:none}
 .hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
 .hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,4.5vw,2.6rem);color:#fff;letter-spacing:-0.03em;line-height:1.15;margin-bottom:0.75rem}
@@ -102,6 +103,13 @@ footer a{color:rgba(255,255,255,0.75);text-decoration:none}
       <span></span><span></span><span></span>
     </button>
   </div>
+</nav>
+<div class="nav-mobile" id="nav-mobile">
+  <a href="/">Hjem</a>
+  <a href="/kalkulatorer">Kalkulatorer</a>
+  <a href="/artikler/">Artikler</a>
+  <a href="/ressurser">Ressurser</a>
+</div>
 <div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
   <div class="nav-search-box">
     <div class="nav-search-input-wrap">
@@ -111,12 +119,6 @@ footer a{color:rgba(255,255,255,0.75);text-decoration:none}
     </div>
     <div class="nav-search-results" id="searchResults"></div>
   </div>
-</div>
-<div class="nav-mobile" id="nav-mobile">
-  <a href="/">Hjem</a>
-  <a href="/kalkulatorer">Kalkulatorer</a>
-  <a href="/artikler/">Artikler</a>
-  <a href="/ressurser">Ressurser</a>
 </div>
 
 <div class="hero">
