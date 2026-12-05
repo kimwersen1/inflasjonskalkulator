@@ -173,19 +173,15 @@ footer a{color:rgba(255,255,255,0.8);text-decoration:none}
   <a href="/artikler/">Artikler</a>
   <a href="/ressurser">Ressurser</a>
 </div>
-  <a href="/">📊 Inflasjonskalkulator</a>
-  <a href="/lønnskalkulator">💼 Lønnskalkulator</a>
-  <a href="/nettolønn-kalkulator">💰 Nettolønnskalkulator</a>
-  <a href="/timelonn-kalkulator">⏱️ Timelønnskalkulator</a>
-  <a href="/skattekalkulator">🧾 Skattekalkulator</a>
-  <a href="/kalkulatorer" class="nav-mobile-alle">→ Se alle kalkulatorer</a>
-  <div class="nav-section">Artikler</div>
-  <a href="/artikler/median-lonn-norge">📈 Median lønn Norge</a>
-  <a href="/artikler/laerer-lonn">🎓 Lærerlønn 2026</a>
-  <a href="/artikler">→ Se alle artikler</a>
-  <div class="nav-section">Annet</div>
-  <a href="/kpi-rapport">📰 KPI-rapport</a>
-  <a href="/ressurser">📚 Ressurser</a>
+<div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
+  <div class="nav-search-box">
+    <div class="nav-search-input-wrap">
+      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input class="nav-search-input" id="searchInput" placeholder="Søk etter kalkulator eller artikkel..." autocomplete="off" oninput="doSearch(this.value)" onkeydown="searchKey(event)">
+      <button class="nav-search-close" onclick="closeSearch()">ESC</button>
+    </div>
+    <div class="nav-search-results" id="searchResults"></div>
+  </div>
 </div>
 
 <div class="hero">
