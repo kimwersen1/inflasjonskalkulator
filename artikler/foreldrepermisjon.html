@@ -153,8 +153,6 @@ h1 span{color:#7dd8ea}
 .relatert h2{font-family:var(--fh);font-weight:700;font-size:1.1rem;color:var(--teal-dark);margin-bottom:1rem}
 .rl{display:flex;flex-wrap:wrap;gap:0.75rem}
 .rl a{background:var(--teal-light);color:var(--teal-dark);text-decoration:none;font-weight:500;font-size:0.88rem;padding:8px 16px;border-radius:99px;border:1px solid #a7d4dd;white-space:nowrap}
-footer{background:#0f172a;color:rgba(255,255,255,0.5);text-align:center;padding:2rem 1rem;font-size:0.82rem;margin-top:3rem}
-footer a{color:rgba(255,255,255,0.8);text-decoration:none}
 .fl{display:flex;justify-content:center;gap:2rem;margin-bottom:0.75rem;flex-wrap:wrap}
     
     
@@ -484,15 +482,6 @@ footer a{color:rgba(255,255,255,0.8);text-decoration:none}
   </div>
 </div>
 
-<footer>
-  <div class="fl">
-    <a href="/">Hjem</a>
-    <a href="/kalkulatorer">Kalkulatorer</a>
-    <a href="/artikler">Artikler</a>
-    <a href="/personvern">Personvern</a>
-  </div>
-  <p>© 2026 inflasjonskalkulator.no – Satser basert på NAV og Stortingets budsjettvedtak 2026. Sjekk alltid nav.no for oppdaterte tall.</p>
-</footer>
 <script src="/nav.js"></script>
 <script>
 function openSearch(){const s=document.createElement('div');s.id='search-overlay';s.innerHTML='<div class="search-box"><input id="s-inp" placeholder="Søk på nettstedet..." autofocus><div id="s-res"></div></div>';document.body.appendChild(s);document.getElementById('s-inp').addEventListener('input',function(){const q=this.value.toLowerCase();const pages=[{name:'Foreldrepermisjon 2026',url:'/artikler/foreldrepermisjon'},{name:'Foreldrepenger kalkulator',url:'/foreldrepenger-kalkulator'},{name:'Barnetrygd 2026',url:'/artikler/barnetrygd-satser'},{name:'Sykepenger kalkulator',url:'/sykepenger-kalkulator'},{name:'Skattekalkulator',url:'/skattekalkulator'},{name:'6G kalkulator',url:'/6g-kalkulator'}];const r=pages.filter(p=>p.name.toLowerCase().includes(q));document.getElementById('s-res').innerHTML=r.map(p=>'<a href="'+p.url+'">'+p.name+'</a>').join('');});s.addEventListener('click',function(e){if(e.target===s)s.remove();});}
