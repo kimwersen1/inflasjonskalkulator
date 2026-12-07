@@ -1,0 +1,32 @@
+# Redirects for gamle og feilskrevne URL-er (301).
+# Driftsoppsettet bruker kun statiske filer (wrangler.jsonc har ingen main), så _worker.js kjører ikke –
+# derfor ligger redirectene her. Hold i synk med tabellen i _worker.js.
+/mnd /kpi-rapport 301
+/%C3%A5r /kpi-rapport 301
+/nettolonn-kalkulator /nettol%C3%B8nn-kalkulator 301
+/artikler/nettolonn-kalkulator /nettol%C3%B8nn-kalkulator 301
+/l%C3%B8nn-etter-skatt /nettol%C3%B8nn-kalkulator 301
+/lonn-etter-skatt /nettol%C3%B8nn-kalkulator 301
+/artikler/valuta-kalkulator /valuta-kalkulator 301
+/artikler/l%C3%B8nnskalkulator /l%C3%B8nnskalkulator 301
+/kalkulatorer/lonnskalkulator /l%C3%B8nnskalkulator 301
+/l%C3%B8nn-kalkulator /l%C3%B8nnskalkulator 301
+/artikler/mva-kalkulator /mva-kalkulator 301
+/kalkulatorer/skattekalkulator /skattekalkulator 301
+/skatt-kalkulator /skattekalkulator 301
+/kalkulatorer/reallonnskalkulator /artikler/reallonnsvekst-2026 301
+/inflasjonsberegner / 301
+/inflasjonskalkulator / 301
+/kalkulator /kalkulatorer 301
+/artikler/minstel%C3%B8nn-norge /artikler/minstelonn-norge 301
+/aksjesparekonto /artikler/aksjesparekonto 301
+/boliglaanskalkulator /boligl%C3%A5nskalkulator 301
+/feriepenger-kalkulator /feriepengekalkulator 301
+/arslonn-kalkulator /artikler/arslonn-kalkulator 301
+/artikler/ingeni%C3%B8r-lonn /artikler/ingenior-lonn 301
+/artikler/inflasjon /artikler/hva-er-inflasjon 301
+/artikler/inflasjon-og-renter /artikler/rentehevinger-og-inflasjon 301
+/artikler/kapitalinntekt-skatt /artikler/skatt-aksjer 301
+/artikler/bsu /artikler/bsu-2026 301
+/artikler/studielaan-guide /artikler/studielaan-lanekassen 301
+/pensjonsalder-kalkulator /pensjonskalkulator 301
