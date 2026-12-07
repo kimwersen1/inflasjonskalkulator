@@ -99,7 +99,7 @@
     .wrap{max-width:800px;margin:0 auto;padding:0 20px}
 
     /* KURS GRID */
-    .kurs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin:20px 0 28px}
+    .kurs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:12px;margin:20px 0 28px}
     .kurs-card{background:var(--card-bg);border:2px solid var(--border);border-radius:var(--radius);padding:18px 20px;text-align:center}
     .kurs-card.featured{border-color:var(--rose-mid);background:var(--rose-light)}
     .kurs-pair{font-family:'Syne',sans-serif;font-size:.9rem;font-weight:700;color:var(--rose-dark);margin-bottom:4px;text-transform:uppercase}
@@ -117,7 +117,7 @@
     p{margin-bottom:14px}
 
     /* FAKTOR GRID */
-    .faktor-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin:16px 0 24px}
+    .faktor-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px;margin:16px 0 24px}
     .faktor-card{background:var(--card-bg);border:1.5px solid var(--border);border-radius:10px;padding:14px 16px}
     .faktor-card .faktor-ikon{font-size:1.4rem;margin-bottom:6px}
     .faktor-card .faktor-tittel{font-family:'Syne',sans-serif;font-size:.9rem;font-weight:700;color:var(--rose-dark);margin-bottom:4px}
@@ -163,8 +163,8 @@
     
     @media(max-width:600px){}
   </style>
-<link rel="stylesheet" href="/nav.css?v=20261207c">
-<link rel="stylesheet" href="/site.css?v=20261207c">
+<link rel="stylesheet" href="/nav.css?v=20261207d">
+<link rel="stylesheet" href="/site.css?v=20261207d">
 </head>
 <body>
 
@@ -542,6 +542,6 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
     </div>
   </div>
 </footer>
-<script src="/site.js?v=20261207c" defer></script>
+<script src="/site.js?v=20261207d" defer></script>
 </body>
 </html>

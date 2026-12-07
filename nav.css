@@ -412,3 +412,7 @@ footer a:hover {
   .footer-cols { grid-template-columns: 1fr 1fr !important; }
   .footer-bottom { flex-direction: column; align-items: flex-start; }
 }
+
+@media (max-width: 360px) {
+  .footer-cols { gap: 1.5rem 1rem !important; }
+}

@@ -283,3 +283,44 @@ figure.hero-img:has(> svg) > figcaption {
   font-size: 0.85rem;
   text-align: center;
 }
+
+/* ---------- 16. Brede tabeller rulles sideveis (se site.js) ---------- */
+.table-scroll { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-scroll:focus-visible { outline: 2px solid var(--sx-green, #1a7a4a); outline-offset: 2px; }
+
+
+/* ---------- 17. Kort og knapper skal aldri skyves ut av boksen sin ---------- */
+/* Rutenett med 1fr-spor kan ikke krympe under innholdets minstebredde med mindre barna får min-width:0. */
+:is(.fakta-grid, .facts-grid, .result-grid, .res-cards, .stat-row) > * { min-width: 0; overflow-wrap: break-word; }
+@media (max-width: 480px) {
+  /* Små skjermer: faktakort og nøkkeltall får hel linje hver, slik at ord som «Beregningsgrunnlag» og «Seeiendom.no» ikke deles. */
+  :is(.fakta-grid, .facts-grid, .result-grid, .stat-row, .career-steps) { grid-template-columns: minmax(0, 1fr) !important; }
+  .cta-card { flex-wrap: wrap !important; }
+  .cta-card .cta-text { flex: 1 1 12rem !important; min-width: 0; }
+  .relatert-lenke { white-space: normal !important; max-width: 100%; }
+  h1, h2, h3 { hyphens: auto; -webkit-hyphens: auto; }
+}
+
+/* ---------- 18. Studiepoeng-kalkulator: emnerader på svært smale skjermer (≤360 px) ---------- */
+/* Emnenavn får hel linje; karakter, studiepoeng og slett-knapp deler linjen under. Feltene har egne plassholdere. */
+@media (max-width: 360px) {
+  .fag-header { display: none; }
+  .fag-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 36px; }
+  .fag-row > :first-child { grid-column: 1 / -1; }
+}
+
+/* ---------- 19. Småjusteringer for smale mobiler ---------- */
+@media (max-width: 480px) {
+  /* Brødsmulesti uten mellomrom mellom leddene får bryte mellom leddene i stedet for å stikke ut */
+  .bc { display: flex !important; flex-wrap: wrap; align-items: baseline; row-gap: .15rem; }
+  /* Lange nettadresser i FAQ-svar får bryte når de ikke får plass */
+  .faq-a { overflow-wrap: anywhere; }
+}
+@media (max-width: 340px) {
+  .resultat .val { font-size: clamp(1.6rem, 8.6vw, 2.5rem) !important; }
+  .result-item .val { font-size: clamp(1.1rem, 6.4vw, 1.3rem) !important; }
+}
+
+
+/* ---------- 20. Tabeller som er litt for brede får trangere celler (settes av site.js) ---------- */
+table.tbl-compact :is(th, td) { padding-left: .4rem !important; padding-right: .4rem !important; }

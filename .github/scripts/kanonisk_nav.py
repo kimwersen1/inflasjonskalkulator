@@ -6,8 +6,8 @@ stiler (/nav.css og /site.css) som alle andre sider. Hold i synk med forsiden.
 import re
 
 CSS_LINKS = (
-    '<link rel="stylesheet" href="/nav.css?v=20261207c">\n'
-    '<link rel="stylesheet" href="/site.css?v=20261207c">\n'
+    '<link rel="stylesheet" href="/nav.css?v=20261207d">\n'
+    '<link rel="stylesheet" href="/site.css?v=20261207d">\n'
 )
 
 NAV_BLOCK = r'''<nav>
@@ -171,6 +171,7 @@ function searchKey(e){
 }
 document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA'){e.preventDefault();openSearch();}if(e.key==='Escape')closeSearch();});
 </script>
+<script src="/site.js?v=20261207d" defer></script>
 </body>
 </html>'''
 

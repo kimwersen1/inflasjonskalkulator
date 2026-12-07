@@ -114,7 +114,7 @@
     .calc-row:last-child{border-bottom:none;font-weight:700;padding-top:10px;font-size:1rem}
     .calc-row span:last-child{font-weight:600;color:var(--green-dark)}
 
-    .fritak-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin:1.5rem 0}
+    .fritak-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1rem;margin:1.5rem 0}
     .fritak-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--radius);padding:1.3rem}
     .fritak-card.yes{border-color:#b2dfc6;background:var(--green-light)}
     .fritak-card.no{border-color:#fca5a5;background:#fef2f2}
@@ -143,8 +143,8 @@
     @media(max-width:600px){.hero{padding:2rem 1rem 2.5rem;color:#fff}.hero h1{font-size:1.6rem}.stat-row{grid-template-columns:1fr 1fr}.fritak-grid{grid-template-columns:1fr}}
 @media(max-width:600px){}
 </style>
-<link rel="stylesheet" href="/nav.css?v=20261207c">
-<link rel="stylesheet" href="/site.css?v=20261207c">
+<link rel="stylesheet" href="/nav.css?v=20261207d">
+<link rel="stylesheet" href="/site.css?v=20261207d">
 </head>
 <body>
 <nav>
@@ -553,5 +553,6 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
     </div>
   </div>
 </footer>
+<script src="/site.js?v=20261207d" defer></script>
 </body>
 </html>

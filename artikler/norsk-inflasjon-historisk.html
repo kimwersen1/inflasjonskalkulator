@@ -54,7 +54,7 @@ body { font-family: var(--font-body); background: var(--bg); color: var(--text);
 .highlight-box strong { color: var(--green-dark); }
 .timeline { margin: 2rem 0; }
 .timeline-item { display: flex; gap: 1.25rem; margin-bottom: 0; }
-.timeline-left { display: flex; flex-direction: column; align-items: center; width: 80px; flex-shrink: 0; }
+.timeline-left { display: flex; flex-direction: column; align-items: center; width: 92px; flex-shrink: 0; }
 .timeline-year { font-family: var(--font-head); font-weight: 800; font-size: 0.9rem; color: var(--green-dark); background: var(--green-light); border: 2px solid var(--green); border-radius: var(--radius-sm); padding: 4px 8px; text-align: center; white-space: nowrap; }
 .timeline-line { width: 2px; background: var(--border); flex: 1; margin: 6px 0; min-height: 20px; }
 .timeline-item:last-child .timeline-line { display: none; }
@@ -105,8 +105,8 @@ footer { background: var(--green-dark); color: rgba(255,255,255,0.6); padding: 2
     
     @media(max-width:600px){}
   </style>
-<link rel="stylesheet" href="/nav.css?v=20261207c">
-<link rel="stylesheet" href="/site.css?v=20261207c">
+<link rel="stylesheet" href="/nav.css?v=20261207d">
+<link rel="stylesheet" href="/site.css?v=20261207d">
 
 <style>
 .see-also{background:#e8f5ee;border-radius:12px;padding:1.5rem;margin:2rem 0;border-left:4px solid #1a7a4a;}
@@ -525,5 +525,6 @@ function searchKey(e){
 }
 document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA'){e.preventDefault();openSearch();}if(e.key==='Escape')closeSearch();});
 </script>
+<script src="/site.js?v=20261207d" defer></script>
 </body>
 </html>

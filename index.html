@@ -492,6 +492,8 @@
   .kpi-bar-item .arrow.down { color: #ff8080; }
   .kpi-bar-item.hide-mobile { display: flex; }
   @media (max-width: 640px) { .kpi-bar-item.hide-mobile { display: none; } }
+  /* Smale mobiler (≤340 px): lange ord i tittel og FAQ-spørsmål får plass */
+  @media(max-width:340px){.kalk-title{font-size:1.2rem}.faq-q{font-size:.9rem}}
 </style>
 
 <script type="application/ld+json">
@@ -535,8 +537,8 @@
   }
 }
 </script>
-<link rel="stylesheet" href="/nav.css?v=20261207c">
-<link rel="stylesheet" href="/site.css?v=20261207c">
+<link rel="stylesheet" href="/nav.css?v=20261207d">
+<link rel="stylesheet" href="/site.css?v=20261207d">
 </head>
 <body>
 <nav>
@@ -2862,6 +2864,7 @@ function doSearch(v){
 function searchKey(e){if(e.key==='Escape')closeSearch();}
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSearch();});
 </script>
+<script src="/site.js?v=20261207d" defer></script>
 </body>
 </html>
 

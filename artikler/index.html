@@ -15,8 +15,8 @@
 <meta property="og:locale" content="nb_NO">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/nav.css?v=20261207c">
-<link rel="stylesheet" href="/site.css?v=20261207c">
+<link rel="stylesheet" href="/nav.css?v=20261207d">
+<link rel="stylesheet" href="/site.css?v=20261207d">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{--green:#1a7a4a;--green-light:#e8f5ee;--green-dark:#114d2e;--text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#ffffff;--border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px}
@@ -30,7 +30,7 @@ body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px
 .hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,4vw,2.8rem);color:#fff;letter-spacing:-0.03em;line-height:1.1;margin-bottom:0.75rem}
 .hero p{color:#fff;font-size:1.05rem;max-width:600px}
 .main{padding:3rem 1.5rem 5rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:1.25rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:1.25rem}
 .card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);padding:1.5rem;text-decoration:none;color:var(--text);transition:border-color 0.15s,box-shadow 0.15s;display:block}
 .card:hover{border-color:var(--green);box-shadow:0 4px 16px rgba(26,122,74,0.1)}
 .card-tag{display:inline-block;background:var(--green-light);color:var(--green);font-size:0.72rem;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;padding:3px 10px;border-radius:99px;margin-bottom:0.75rem}
@@ -1222,5 +1222,6 @@ function searchKey(e){
 }
 document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA'){e.preventDefault();openSearch();}if(e.key==='Escape')closeSearch();});
 </script>
+<script src="/site.js?v=20261207d" defer></script>
 </body>
 </html>

@@ -108,7 +108,7 @@
     .hl{background:#ede9fe!important}
     td:not(:first-child){font-weight:600}
 
-    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin:1.2rem 0}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:1rem;margin:1.2rem 0}
     .card-item{background:var(--white);border:1.5px solid var(--border);border-radius:var(--radius);padding:1.3rem}
     .card-item.featured{border-color:var(--green);background:var(--green-light)}
     .card-item h3{font-family:'Syne',sans-serif;font-size:1rem;margin-bottom:.5rem;color:var(--green-dark)}
@@ -137,8 +137,8 @@
     @media(max-width:600px){.hero{padding:2rem 1rem 2.5rem;color:#fff}.hero h1{font-size:1.6rem}.cards{grid-template-columns:1fr}}
 @media(max-width:600px){}
 </style>
-<link rel="stylesheet" href="/nav.css?v=20261207c">
-<link rel="stylesheet" href="/site.css?v=20261207c">
+<link rel="stylesheet" href="/nav.css?v=20261207d">
+<link rel="stylesheet" href="/site.css?v=20261207d">
 </head>
 <body>
 <nav>
@@ -644,5 +644,6 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
     </div>
   </div>
 </footer>
+<script src="/site.js?v=20261207d" defer></script>
 </body>
 </html>

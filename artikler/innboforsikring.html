@@ -107,7 +107,7 @@
     .ok{color:#047857;font-weight:700}
     .no{color:#b91c1c;font-weight:700}
 
-    .cover-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin:1.5rem 0}
+    .cover-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1rem;margin:1.5rem 0}
     .cover-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--radius);padding:1.3rem}
     .cover-card h4{font-family:'Syne',sans-serif;font-weight:700;margin-bottom:.5rem;font-size:.95rem;color:var(--green-dark)}
     .cover-card ul{margin:.3rem 0 0 1.2rem;font-size:.88rem}
@@ -134,8 +134,8 @@
     @media(max-width:600px){.hero{padding:2rem 1rem 2.5rem;color:#fff}.hero h1{font-size:1.6rem}.stat-row{grid-template-columns:1fr 1fr}.cover-grid{grid-template-columns:1fr}}
 @media(max-width:600px){}
 </style>
-<link rel="stylesheet" href="/nav.css?v=20261207c">
-<link rel="stylesheet" href="/site.css?v=20261207c">
+<link rel="stylesheet" href="/nav.css?v=20261207d">
+<link rel="stylesheet" href="/site.css?v=20261207d">
 </head>
 <body>
 <nav>
@@ -566,5 +566,6 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
     </div>
   </div>
 </footer>
+<script src="/site.js?v=20261207d" defer></script>
 </body>
 </html>

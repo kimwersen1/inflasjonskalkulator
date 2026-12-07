@@ -55,6 +55,7 @@ body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px
 .strekn-table tr:nth-child(even) td{background:#f7f8f5}
 .strekn-table td input[type=number]{width:70px;border:1px solid var(--border);border-radius:6px;padding:3px 6px;font-size:0.85rem;text-align:center}
 .strekn-table td .btn-remove{background:none;border:none;color:#c00;cursor:pointer;font-size:1rem;padding:2px 4px}
+@media(max-width:480px){.strekn-table th,.strekn-table td{padding:.45rem .3rem}.strekn-table td input[type=text]{width:100%!important;min-width:70px}.strekn-table td input[type=number]{width:52px}.strekn-table th{font-size:.72rem}}
 /* CHECKBOX */
 .check-row{display:flex;align-items:center;gap:0.6rem;margin-bottom:0.75rem}
 .check-row input[type=checkbox]{width:18px;height:18px;accent-color:var(--green);cursor:pointer}
@@ -91,8 +92,8 @@ footer a:hover{color:#fff}
 .add-btn{background:var(--green);color:#fff;border:none;border-radius:var(--rs);padding:0.5rem 1.1rem;font-size:0.9rem;font-weight:600;cursor:pointer;font-family:var(--fb);margin-bottom:0.5rem}
 .add-btn:hover{background:var(--green-mid)}
 </style>
-<link rel="stylesheet" href="/nav.css?v=20261207c">
-<link rel="stylesheet" href="/site.css?v=20261207c">
+<link rel="stylesheet" href="/nav.css?v=20261207d">
+<link rel="stylesheet" href="/site.css?v=20261207d">
 </head>
 <body>
 <nav>
@@ -464,5 +465,6 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
     </div>
   </div>
 </footer>
+<script src="/site.js?v=20261207d" defer></script>
 </body>
 </html>

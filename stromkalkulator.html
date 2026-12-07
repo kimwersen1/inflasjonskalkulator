@@ -139,8 +139,8 @@ footer { background: var(--green-dark); color: rgba(255,255,255,0.6); padding: 2
 .forbruk-tip .tip-title { font-family: var(--font-head); font-weight: 700; font-size: 0.95rem; color: var(--green-dark); margin-bottom: 0.4rem; }
 .forbruk-tip p { font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; }
 </style>
-<link rel="stylesheet" href="/nav.css?v=20261207c">
-<link rel="stylesheet" href="/site.css?v=20261207c">
+<link rel="stylesheet" href="/nav.css?v=20261207d">
+<link rel="stylesheet" href="/site.css?v=20261207d">
 </head>
 <body>
 <nav>
@@ -483,5 +483,6 @@ function navRender(p){return`<a href="${p.url}" class="nav-search-item"><span cl
 function searchKey(e){const items=document.querySelectorAll('.nav-search-item');if(e.key==='ArrowDown'){navSelIdx=Math.min(navSelIdx+1,items.length-1);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));e.preventDefault();}if(e.key==='ArrowUp'){navSelIdx=Math.max(navSelIdx-1,0);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));e.preventDefault();}if(e.key==='Enter'&&navSelIdx>=0)items[navSelIdx].click();if(e.key==='Escape')closeSearch();}
 document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA'){e.preventDefault();openSearch();}if(e.key==='Escape')closeSearch();});
 </script>
+<script src="/site.js?v=20261207d" defer></script>
 </body>
 </html>
