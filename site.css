@@ -1,0 +1,187 @@
+/* =====================================================================
+   inflasjonskalkulator.no – site.css
+   Felles designlag som lastes ETTER sidens egen <style> og /nav.css.
+   Mål: lik skrift, linjeavstand, bakgrunn, brødsmuler, FAQ og kontrast
+   på alle sider – med forsiden som mal. Ingen innhold fjernes.
+   ===================================================================== */
+
+/* Reserveverdier for variabler som enkelte sider bruker uten å definere dem
+   (null spesifisitet – sidens egne verdier vinner alltid). */
+:where(:root) {
+  --accent: #1a7a4a;
+  --accent-light: #e8f5ee;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --r: 12px;
+  --fh: 'Syne', sans-serif;
+  --text-secondary: #5a6472;
+  --warn: #b45309;
+  --warn-light: #fffbeb;
+  --card-bg: #ffffff;
+  --hero-grad: linear-gradient(135deg, #021a0e 0%, #064e3b 55%, #047857 100%);
+}
+
+:root {
+  --sx-green: #1a7a4a;
+  --sx-green-dark: #114d2e;
+  --sx-text: #1a1a1a;
+  --sx-muted: #5a6472;
+  --sx-bg: #f7f8f5;
+  --sx-border: #dde3d8;
+  --sx-on-dark: #ffffff;
+  --sx-on-dark-soft: rgba(255, 255, 255, 0.95);
+}
+
+/* ---------- 1. Grunnoppsett (som forsiden) ---------- */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  background-color: var(--sx-bg) !important;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 17px !important;
+  line-height: 1.7 !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; height: auto; }
+
+/* ---------- 2. Lik linjeavstand ---------- */
+:where(p, li, dd, dt, blockquote, figcaption, summary, label, small,
+       .faq-a, .faq-answer, .faq-body) {
+  line-height: 1.7 !important;
+}
+:where(td, th) { line-height: 1.5 !important; }
+:where(h1) { line-height: 1.15 !important; }
+:where(h2) { line-height: 1.25 !important; }
+:where(h3) { line-height: 1.3 !important; }
+:where(h4, h5, h6) { line-height: 1.35 !important; }
+
+/* ---------- 3. Hero: metadata, brødsmuler og etiketter alltid lesbare ---------- */
+:is(.hero, .article-hero, .page-hero, .hero-section, .art-hero)
+  :is(.bc, .breadcrumb, .crumbs) {
+  color: var(--sx-on-dark-soft) !important;
+  font-size: 0.85rem;
+}
+:is(.hero, .article-hero, .page-hero, .hero-section, .art-hero)
+  :is(.bc, .breadcrumb, .crumbs) :is(a, span, b, strong, em) {
+  color: var(--sx-on-dark) !important;
+  opacity: 1 !important;
+}
+:is(.hero, .article-hero, .page-hero, .hero-section, .art-hero)
+  :is(.bc, .breadcrumb, .crumbs) a:hover { color: #fff !important; text-decoration: underline; }
+
+/* Brødsmule flyttet inn i sentrert hero */
+.hero > .breadcrumb { max-width: none; margin: 0 auto 18px; padding: 0; text-align: center; }
+
+:is(.hero, .article-hero, .page-hero, .hero-section, .art-hero)
+  :is(.meta, .article-meta, .hero-meta, .hero-updated, .updated, .hero-date, .byline),
+:is(.hero, .article-hero, .page-hero, .hero-section, .art-hero)
+  :is(.meta, .article-meta, .hero-meta) :is(span, a, time) {
+  color: var(--sx-on-dark-soft) !important;
+  opacity: 1 !important;
+}
+:is(.hero, .article-hero, .page-hero, .hero-section, .art-hero) > p,
+:is(.hero, .article-hero, .page-hero, .hero-section, .art-hero) > :is(.wrap, .container, .hero-inner) > p {
+  color: var(--sx-on-dark) !important;
+  opacity: 1 !important;
+}
+:is(.hero, .article-hero) > .badge, :is(.hero, .article-hero) :is(.wrap, .container, .hero-inner) > .badge {
+  color: #fff !important;
+  background: rgba(0, 0, 0, 0.26) !important;
+  border-color: rgba(255, 255, 255, 0.32) !important;
+}
+/* Statistikkbokser i hero: lett mørknet bunn gir alltid nok kontrast for lys tekst */
+:is(.hero, .article-hero) :is(.stat, .stat-item, .hero-stat, .stat-pill, .hero-box) {
+  background-color: rgba(0, 0, 0, 0.2) !important;
+}
+/* Etiketter (piller) i hero: lys tekst på en lett mørknet pille – lesbar på alle hero-farger */
+:is(.hero, .article-hero, .page-hero, .hero-section, .art-hero)
+  :is(.tag, .hero-tag, .article-tag, .hero-badge, .hero-eyebrow, .eyebrow, .kicker) {
+  color: #e2fbee !important;
+  background: rgba(0, 0, 0, 0.26) !important;
+  border-color: rgba(255, 255, 255, 0.32) !important;
+  opacity: 1 !important;
+}
+:is(.hero, .article-hero, .page-hero, .hero-section, .art-hero)
+  :is(.stat-lbl, .stat-label, .hero-stat-label, .hero-stat-lbl, .hero-box .label, .hero-stat .label) {
+  color: var(--sx-on-dark) !important;
+  opacity: 1 !important;
+}
+:is(.hero, .article-hero, .page-hero, .hero-section, .art-hero) :is(.hero-lead, .hero-sub, .hero-text) {
+  color: var(--sx-on-dark) !important;
+  opacity: 1 !important;
+}
+
+/* Brødsmule utenfor hero (på sidens lyse bakgrunn) */
+main > nav.breadcrumb,
+body > .breadcrumb {
+  color: var(--sx-muted) !important;
+  font-size: 0.85rem;
+}
+main > nav.breadcrumb a,
+body > .breadcrumb a { color: var(--sx-green) !important; }
+
+/* ---------- 4. Hovedbilde i artikler ---------- */
+.hero-img, figure.hero-img {
+  max-width: 860px;
+  margin: 28px auto 0 !important;
+  padding: 0 20px;
+}
+.hero-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+.hero-img figcaption, figure figcaption { color: var(--sx-muted) !important; }
+
+/* ---------- 5. CTA-bokser (mørk bakgrunn → lys tekst) ---------- */
+:is(.cta-box, .cta) :is(h2, h3, h4, strong) { color: #fff !important; }
+:is(.cta-box, .cta) :is(p, span, li) { color: var(--sx-on-dark) !important; opacity: 1 !important; }
+:is(.cta-box, .cta) p a { color: #fff !important; text-decoration: underline; }
+
+/* ---------- 6. Merker og stjerner ---------- */
+:is(.badge-green, .tag-green, .text-green, .green, .good) { color: #065f46 !important; }
+:is(.badge-red, .tag-red, .text-red, .red) { color: #991b1b !important; }
+:is(.badge-amber, .badge-yellow, .tag-amber, .warn) { color: #92400e !important; }
+:is(.score-stars, .stars, .rating-stars) { color: #92400e !important; }
+
+/* ---------- 7. FAQ: samme utseende overalt ---------- */
+.faq-item {
+  background: #fff;
+  border: 1px solid var(--sx-border);
+  border-radius: 12px;
+  margin-bottom: 0.75rem;
+  overflow: hidden;
+}
+.faq-item .faq-q { color: var(--sx-green-dark); line-height: 1.4 !important; }
+.faq-item .faq-a { color: #3f4a57; font-size: 0.95rem; }
+
+/* ---------- 8. Skjemaer og knapper: aldri hvit tekst på lys bunn ---------- */
+button, input, select, textarea { font-family: 'DM Sans', sans-serif; }
+
+/* ---------- 9. Små hjelpere ---------- */
+.table-wrap, .tbl-wrap, .table-scroll { -webkit-overflow-scrolling: touch; }
+
+/* ---------- 10. Etiketter på mørk/grønn bunn (kalkulatorer) ---------- */
+.res-mini .l, .res-pill .formel, .res-item.ok .l { color: rgba(255, 255, 255, 0.92) !important; }
+
+/* ---------- 11. Tabellfarger og dempet tekst med nok kontrast ---------- */
+:is(td.pos, td.ok, td.yes, li.pro, .pro) { color: #065f46 !important; }
+:is(td.neg, td.no, td.bad, li.con, .con) { color: #991b1b !important; }
+:is(td.part, td.warn, td.mid) { color: #92400e !important; }
+:is(.kb-desc, .calc-hint, .stat-card-sub, .stat-card .sub, figcaption) { color: #4b5563 !important; }
+.calc-res-lbl { color: rgba(255, 255, 255, 0.92) !important; }
+.res-card .res-tag.orange { color: #8a4300 !important; }
+
+/* Energimerke C og D (lys bunn) trenger mørk tekst */
+.energy-row.e-c .letter, .energy-row.e-d .letter { color: #1a1a1a !important; }
+
+/* Bompenge-kalkulator: etiketter i resultatboks på mørk bunn */
+.res-box .l { color: rgba(255, 255, 255, 0.92) !important; }
+
+/* Beskrivelsestekster i kort/bokser: samme linjeavstand som brødtekst */
+:where(.res-desc, .featured-desc, .age-info, .rc-desc, .tl-desc, .disclaimer, .formula-box, .letter-body) {
+  line-height: 1.7 !important;
+}

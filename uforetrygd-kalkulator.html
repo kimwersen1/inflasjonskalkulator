@@ -161,7 +161,8 @@
   .btn-calc { display: block; width: 100%; padding: .85rem; background: var(--green); color: white; font-family: var(--font-head); font-weight: 700; font-size: 1rem; border: none; border-radius: var(--radius-sm); cursor: pointer; margin-top: 1rem; }
   .btn-calc:hover { background: var(--green-dark); }
 </style>
-<link rel="stylesheet" href="/nav.css">
+<link rel="stylesheet" href="/nav.css?v=20261207">
+<link rel="stylesheet" href="/site.css?v=20261207">
 </head>
 <body>
 <nav>
@@ -169,13 +170,10 @@
     <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
     <ul class="nav-links">
       <li><a href="/">Hjem</a></li>
-      <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
+      <li><a href="/kalkulatorer">Kalkulatorer</a></li>
       <li><a href="/artikler/">Artikler</a></li>
       <li><a href="/ressurser">Ressurser</a></li>
     </ul>
-    <button class="nav-burger" id="navBurger" aria-label="Meny" onclick="toggleMobileNav()">
-      <span></span><span></span><span></span>
-    </button>
       <button class="nav-search-btn" onclick="openSearch()" aria-label="Søk">
       <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
       <span class="nav-search-label">Søk</span>
@@ -566,10 +564,10 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
     <div class="footer-cols">
       <div>
         <div class="footer-col-title">Lønn &amp; skatt</div>
-        <a href="/lonnskalkulator">Lønnskalkulator</a>
+        <a href="/lønnskalkulator">Lønnskalkulator</a>
         <a href="/skattekalkulator">Skattekalkulator</a>
-        <a href="/kalkulatorer/reallonnskalkulator">Reallønn kalkulator</a>
-        <a href="/kalkulatorer/kjopekraft">Kjøpekraft</a>
+        <a href="/artikler/reallonnsvekst-2026">Reallønn kalkulator</a>
+        <a href="/#kalkulator">Kjøpekraft</a>
         <a href="/artikler/ingenior-lonn">Ingeniørlønn</a>
         <a href="/artikler/lege-lonn">Legelønn</a>
       </div>

@@ -29,7 +29,7 @@
   --green:#1a7a4a;--green-light:#e8f5ee;
   --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
   --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
-  --bmi-under:#3b82f6;--bmi-normal:#1a7a4a;--bmi-over:#f6b93b;--bmi-fedme:#e55039;--bmi-fedme2:#c0392b;
+  --bmi-under:#1d4ed8;--bmi-normal:#1a7a4a;--bmi-over:#f6b93b;--bmi-fedme:#e55039;--bmi-fedme2:#c0392b;
 }
 body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
 a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
@@ -38,7 +38,7 @@ header a{color:#fff;font-family:var(--fh);font-weight:700;font-size:1.1rem}
 .hero{background:linear-gradient(135deg,var(--blue-dark) 0%,var(--blue) 100%);color:#fff;padding:48px 20px 40px;text-align:center}
 .hero-tag{display:inline-block;background:rgba(100,160,255,0.2);border:1px solid rgba(100,160,255,0.35);color:#90b8ff;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
 .hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,5vw,2.8rem);margin-bottom:12px;letter-spacing:-0.02em}
-.hero p {font-size:1.05rem;opacity:.88;max-width:520px;margin:0 auto
+.hero p {font-size:1.05rem;opacity:.88;max-width:520px;margin:0 auto;
       color: #fff;
     }
 .container{max-width:760px;margin:0 auto;padding:0 16px}
@@ -95,7 +95,8 @@ ul li{margin-bottom:6px;line-height:1.6}
 footer a:hover{color:#fff}
 @media(max-width:520px){.form-row{grid-template-columns:1fr}.res-grid{grid-template-columns:1fr 1fr}}
 </style>
-<link rel="stylesheet" href="/nav.css">
+<link rel="stylesheet" href="/nav.css?v=20261207">
+<link rel="stylesheet" href="/site.css?v=20261207">
 </head>
 <body>
 <nav>
@@ -349,10 +350,10 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
     <div class="footer-cols">
       <div>
         <div class="footer-col-title">Lønn &amp; skatt</div>
-        <a href="/lonnskalkulator">Lønnskalkulator</a>
+        <a href="/lønnskalkulator">Lønnskalkulator</a>
         <a href="/skattekalkulator">Skattekalkulator</a>
-        <a href="/kalkulatorer/reallonnskalkulator">Reallønn kalkulator</a>
-        <a href="/kalkulatorer/kjopekraft">Kjøpekraft</a>
+        <a href="/artikler/reallonnsvekst-2026">Reallønn kalkulator</a>
+        <a href="/#kalkulator">Kjøpekraft</a>
         <a href="/artikler/ingenior-lonn">Ingeniørlønn</a>
         <a href="/artikler/lege-lonn">Legelønn</a>
       </div>

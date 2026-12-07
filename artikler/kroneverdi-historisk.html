@@ -82,7 +82,6 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.6rem,4vw,2.8rem);colo
 .faq-item.open .faq-q::after{transform:rotate(45deg)}
 .faq-a{padding:0 1.25rem;font-size:0.93rem;color:var(--text-muted);line-height:1.6;max-height:0;overflow:hidden;transition:max-height 0.3s ease,padding 0.3s ease}
 .faq-item.open .faq-a{max-height:400px;padding:0 1.25rem 1.1rem}
-.faq-a{padding:0 1.25rem 1.1rem;font-size:0.93rem;color:var(--text-muted);line-height:1.6}
 .relatert{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:1.5rem 2rem;margin:2rem 0}
 .relatert h2{font-family:var(--fh);font-weight:700;font-size:1.1rem;color:var(--green-dark);margin-bottom:1rem}
 .rl{display:flex;flex-wrap:wrap;gap:0.75rem}
@@ -96,7 +95,8 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.6rem,4vw,2.8rem);colo
     
     @media(max-width:600px){}
   </style>
-<link rel="stylesheet" href="/nav.css">
+<link rel="stylesheet" href="/nav.css?v=20261207">
+<link rel="stylesheet" href="/site.css?v=20261207">
 
 <style>
 .see-also{background:#e8f5ee;border-radius:12px;padding:1.5rem;margin:2rem 0;border-left:4px solid #1a7a4a;}
@@ -121,7 +121,7 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.6rem,4vw,2.8rem);colo
     <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
     <ul class="nav-links">
       <li><a href="/">Hjem</a></li>
-      <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
+      <li><a href="/kalkulatorer">Kalkulatorer</a></li>
       <li><a href="/artikler/">Artikler</a></li>
       <li><a href="/ressurser">Ressurser</a></li>
     </ul>
@@ -171,6 +171,9 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.6rem,4vw,2.8rem);colo
 
     <div class="cta-box">
       <div><strong>Beregn kroneverdi selv</strong><p>Bruk vår inflasjonskalkulator og se hva et beløp fra et hvilket som helst år er verdt i dag.</p></div>
+      <a href="/" class="cta-btn">Beregn kroneverdi →</a>
+
+    </div>
     <h2>Hva tilsvarer 1 000 kr fra ulike år i 2026?</h2>
     <table class="kpi-tabell">
       <thead><tr><th>År</th><th>1 000 kr tilsvarer i 2026</th><th>Prisvekst totalt</th></tr></thead>
@@ -237,11 +240,11 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.6rem,4vw,2.8rem);colo
       <div>
         <div class="footer-col-title">Lønn &amp; skatt</div>
         <a href="/lønnskalkulator">Lønnskalkulator</a>
-        <a href="/nettolønn-kalkulator">Nettolønnskalkulator</a>
-        <a href="/timelønnskalkulator">Timelønn kalkulator</a>
-        <a href="/tabelltrekk-kalkulator">Tabelltrekk kalkulator</a>
-        <a href="/kjøregodtgjørelse-kalkulator">Kjøregodtgjørelse</a>
-        <a href="/feriepengekalkulator">Feriepengekalkulator</a>
+        <a href="/skattekalkulator">Skattekalkulator</a>
+        <a href="/artikler/reallonnsvekst-2026">Reallønn kalkulator</a>
+        <a href="/#kalkulator">Kjøpekraft</a>
+        <a href="/artikler/ingenior-lonn">Ingeniørlønn</a>
+        <a href="/artikler/lege-lonn">Legelønn</a>
       </div>
       <div>
         <div class="footer-col-title">Trygd &amp; støtte</div>

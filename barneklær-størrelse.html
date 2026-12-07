@@ -30,7 +30,8 @@
   --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
   --blue:#1a4fa0;--blue-light:#e8f0ff;
 }
-body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}@media(max-width:600px){.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden;color:#fff}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
+.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden;color:#fff}
 .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(46,160,90,0.25) 0%,transparent 70%);pointer-events:none}
 .hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
 .hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,4.5vw,2.6rem);color:#fff;letter-spacing:-0.03em;line-height:1.15;margin-bottom:0.75rem}
@@ -76,7 +77,8 @@ footer a:hover{color:#fff}
 /* ANKERTAGGER for spesifikke størrelser */
 .anker{color:var(--text-muted);font-size:0.75rem;text-decoration:none;}
 </style>
-<link rel="stylesheet" href="/nav.css">
+<link rel="stylesheet" href="/nav.css?v=20261207">
+<link rel="stylesheet" href="/site.css?v=20261207">
 </head>
 <body>
 <nav>
@@ -232,7 +234,7 @@ const STORR = [
   {str:164, hoyMin:161, hoyMax:167, alder:'13–15 år',       vekt:'49–65 kg',  kat:'Junior'},
 ];
 
-const KAT_FARGER = {Baby:'#2e86c1',Småbarn:'#1a7a4a',Barn:'#117a65',Junior:'#6c3483'};
+const KAT_FARGER = {Baby:'#1f6aa5',Småbarn:'#1a7a4a',Barn:'#117a65',Junior:'#6c3483'};
 
 function renderTabell(highlightStr=null){
   const tbody = document.getElementById('strBody');
@@ -382,10 +384,10 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
     <div class="footer-cols">
       <div>
         <div class="footer-col-title">Lønn &amp; skatt</div>
-        <a href="/lonnskalkulator">Lønnskalkulator</a>
+        <a href="/lønnskalkulator">Lønnskalkulator</a>
         <a href="/skattekalkulator">Skattekalkulator</a>
-        <a href="/kalkulatorer/reallonnskalkulator">Reallønn kalkulator</a>
-        <a href="/kalkulatorer/kjopekraft">Kjøpekraft</a>
+        <a href="/artikler/reallonnsvekst-2026">Reallønn kalkulator</a>
+        <a href="/#kalkulator">Kjøpekraft</a>
         <a href="/artikler/ingenior-lonn">Ingeniørlønn</a>
         <a href="/artikler/lege-lonn">Legelønn</a>
       </div>

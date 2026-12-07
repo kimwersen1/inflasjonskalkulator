@@ -25,7 +25,7 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
   --green:#1a7a4a;--green-light:#e8f5ee;--green-mid:#2a9d60;--green-dark:#114d2e;
-  --amber:#b45309;--amber-light:#fef3c7;--amber-mid:#d97706;--amber-dark:#78350f;
+  --amber:#b45309;--amber-light:#fef3c7;--amber-mid:#b45309;--amber-dark:#78350f;
   --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
   --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
 }
@@ -35,7 +35,7 @@ header{background:var(--green-dark);padding:16px 20px;display:flex;align-items:c
 header a{color:#fff;font-family:var(--fh);font-weight:700;font-size:1.1rem}
 .hero{background:linear-gradient(135deg,var(--amber-dark) 0%,var(--amber-mid) 100%);color:#fff;padding:48px 20px 40px;text-align:center}
 .hero h1{font-family:var(--fh);font-size:clamp(1.7rem,5vw,2.6rem);font-weight:800;margin-bottom:12px}
-.hero p {font-size:1.1rem;opacity:.92;max-width:580px;margin:0 auto
+.hero p {font-size:1.1rem;opacity:.92;max-width:580px;margin:0 auto;
       color: #fff;
     }
 .container{max-width:760px;margin:0 auto;padding:0 20px}
@@ -100,7 +100,8 @@ ul li,ol li{margin-bottom:7px;line-height:1.6}
 .rl a:hover{background:#d4eddb;text-decoration:none}
 @media(max-width:600px){}
 </style>
-<link rel="stylesheet" href="/nav.css">
+<link rel="stylesheet" href="/nav.css?v=20261207">
+<link rel="stylesheet" href="/site.css?v=20261207">
 </head>
 <body>
 <nav>
@@ -108,7 +109,7 @@ ul li,ol li{margin-bottom:7px;line-height:1.6}
     <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
     <ul class="nav-links">
       <li><a href="/">Hjem</a></li>
-      <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
+      <li><a href="/kalkulatorer">Kalkulatorer</a></li>
       <li><a href="/artikler/">Artikler</a></li>
       <li><a href="/ressurser">Ressurser</a></li>
     </ul>
@@ -400,10 +401,10 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
     <div class="footer-cols">
       <div>
         <div class="footer-col-title">Lønn &amp; skatt</div>
-        <a href="/lonnskalkulator">Lønnskalkulator</a>
+        <a href="/lønnskalkulator">Lønnskalkulator</a>
         <a href="/skattekalkulator">Skattekalkulator</a>
-        <a href="/kalkulatorer/reallonnskalkulator">Reallønn kalkulator</a>
-        <a href="/kalkulatorer/kjopekraft">Kjøpekraft</a>
+        <a href="/artikler/reallonnsvekst-2026">Reallønn kalkulator</a>
+        <a href="/#kalkulator">Kjøpekraft</a>
         <a href="/artikler/ingenior-lonn">Ingeniørlønn</a>
         <a href="/artikler/lege-lonn">Legelønn</a>
       </div>

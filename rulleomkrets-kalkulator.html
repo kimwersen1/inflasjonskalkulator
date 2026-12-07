@@ -29,7 +29,8 @@
   --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
   --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
 }
-body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}@media(max-width:600px){.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden;color:#fff}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
+.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden;color:#fff}
 .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(46,160,90,0.25) 0%,transparent 70%);pointer-events:none}
 .hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
 .hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,4.5vw,2.6rem);color:#fff;letter-spacing:-0.03em;line-height:1.15;margin-bottom:0.75rem}
@@ -80,7 +81,8 @@ details .faq-body{padding:0 1.25rem 1rem;font-size:0.93rem;color:var(--text)}
 .rl a{background:var(--green-light);color:var(--green-dark);text-decoration:none;font-size:0.85rem;font-weight:600;padding:6px 14px;border-radius:99px;border:1.5px solid #c0dbc8;transition:background .15s}
 .rl a:hover{background:#d0ead9}
 </style>
-<link rel="stylesheet" href="/nav.css">
+<link rel="stylesheet" href="/nav.css?v=20261207">
+<link rel="stylesheet" href="/site.css?v=20261207">
 </head>
 <body>
 <nav>
@@ -279,36 +281,36 @@ const DEKK = {
     ['700×40c', 622, 40],
   ],
   mtb275: [
-    ['27,5×1.9''', 584, 48],
-    ['27,5×2.0''', 584, 50],
-    ['27,5×2.1''', 584, 54],
-    ['27,5×2.25''', 584, 57],
-    ['27,5×2.4''', 584, 61],
+    ['27,5×1.9\'\'', 584, 48],
+    ['27,5×2.0\'\'', 584, 50],
+    ['27,5×2.1\'\'', 584, 54],
+    ['27,5×2.25\'\'', 584, 57],
+    ['27,5×2.4\'\'', 584, 61],
   ],
   mtb29: [
-    ['29×2.0''', 622, 50],
-    ['29×2.1''', 622, 54],
-    ['29×2.25''', 622, 57],
-    ['29×2.4''', 622, 61],
+    ['29×2.0\'\'', 622, 50],
+    ['29×2.1\'\'', 622, 54],
+    ['29×2.25\'\'', 622, 57],
+    ['29×2.4\'\'', 622, 61],
   ],
   '26': [
-    ['26×1.5''', 559, 37],
-    ['26×1.75''', 559, 44],
-    ['26×2.0''', 559, 50],
-    ['26×2.1''', 559, 54],
-    ['26×2.25''', 559, 57],
+    ['26×1.5\'\'', 559, 37],
+    ['26×1.75\'\'', 559, 44],
+    ['26×2.0\'\'', 559, 50],
+    ['26×2.1\'\'', 559, 54],
+    ['26×2.25\'\'', 559, 57],
   ],
   '28': [
-    ['28×1.5''', 622, 40],
-    ['28×1.6''', 622, 42],
-    ['28×1.75''', 622, 44],
-    ['28×2.0''', 622, 50],
+    ['28×1.5\'\'', 622, 40],
+    ['28×1.6\'\'', 622, 42],
+    ['28×1.75\'\'', 622, 44],
+    ['28×2.0\'\'', 622, 50],
   ],
   '20': [
-    ['20×1.5''', 406, 40],
-    ['20×1.75''', 406, 44],
-    ['20×2.0''', 406, 50],
-    ['20×2.125''', 406, 54],
+    ['20×1.5\'\'', 406, 40],
+    ['20×1.75\'\'', 406, 44],
+    ['20×2.0\'\'', 406, 50],
+    ['20×2.125\'\'', 406, 54],
   ],
 };
 
@@ -431,10 +433,10 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
     <div class="footer-cols">
       <div>
         <div class="footer-col-title">Lønn &amp; skatt</div>
-        <a href="/lonnskalkulator">Lønnskalkulator</a>
+        <a href="/lønnskalkulator">Lønnskalkulator</a>
         <a href="/skattekalkulator">Skattekalkulator</a>
-        <a href="/kalkulatorer/reallonnskalkulator">Reallønn kalkulator</a>
-        <a href="/kalkulatorer/kjopekraft">Kjøpekraft</a>
+        <a href="/artikler/reallonnsvekst-2026">Reallønn kalkulator</a>
+        <a href="/#kalkulator">Kjøpekraft</a>
         <a href="/artikler/ingenior-lonn">Ingeniørlønn</a>
         <a href="/artikler/lege-lonn">Legelønn</a>
       </div>

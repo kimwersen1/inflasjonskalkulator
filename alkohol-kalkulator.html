@@ -29,7 +29,8 @@
   --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f5;--white:#fff;
   --border:#dde3d8;--fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;
 }
-body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}@media(max-width:600px){.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden;color:#fff}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px;line-height:1.7}
+.hero{background:var(--green-dark);padding:2.5rem 1.5rem 3.5rem;text-align:center;position:relative;overflow:hidden;color:#fff}
 .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 60% 0%,rgba(46,160,90,0.25) 0%,transparent 70%);pointer-events:none}
 .hero-tag{display:inline-block;background:rgba(110,224,158,0.15);border:1px solid rgba(110,224,158,0.3);color:#6ee09e;font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:4px 16px;border-radius:99px;margin-bottom:1rem}
 .hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.8rem,4.5vw,2.6rem);color:#fff;letter-spacing:-0.03em;line-height:1.15;margin-bottom:0.75rem}
@@ -51,7 +52,7 @@ body{font-family:var(--fb);background:var(--bg);color:var(--text);font-size:17px
 .drikke-rad .kalk-label{font-size:0.78rem}
 .btn-add{background:var(--green-light);color:var(--green-dark);border:1.5px solid #c0dbc8;border-radius:var(--rs);padding:0.6rem 1rem;font-size:0.9rem;font-weight:600;cursor:pointer;white-space:nowrap;width:100%;font-family:var(--fb);margin-top:0.5rem}
 .btn-add:hover{background:#d0ead9}
-.btn-remove{background:none;border:none;color:#e55039;font-size:1.2rem;cursor:pointer;padding:0.4rem;line-height:1;align-self:center}
+.btn-remove{background:none;border:none;color:#c0392b;font-size:1.2rem;cursor:pointer;padding:0.4rem;line-height:1;align-self:center}
 /* RESULTAT */
 .resultat{margin-top:1.5rem;border-top:1.5px solid var(--border);padding-top:1.5rem}
 .promille-display{text-align:center;padding:1.5rem;background:var(--green-light);border-radius:var(--r);margin-bottom:1rem;border:1.5px solid #c0dbc8}
@@ -97,7 +98,8 @@ details .faq-body{padding:0 1.25rem 1rem;font-size:0.93rem;color:var(--text)}
 .rl a{background:var(--green-light);color:var(--green-dark);text-decoration:none;font-size:0.85rem;font-weight:600;padding:6px 14px;border-radius:99px;border:1.5px solid #c0dbc8;transition:background .15s}
 .rl a:hover{background:#d0ead9}
 </style>
-<link rel="stylesheet" href="/nav.css">
+<link rel="stylesheet" href="/nav.css?v=20261207">
+<link rel="stylesheet" href="/site.css?v=20261207">
 </head>
 <body>
 <nav>
@@ -202,9 +204,9 @@ details .faq-body{padding:0 1.25rem 1rem;font-size:0.93rem;color:var(--text)}
 <h2>Promilleskala – effekter og grenser</h2>
 <div class="skala" id="promille-skala">
   <div class="skala-rad" data-min="0" data-max="0.2"><span class="nivå" style="color:#1a7a4a">0–0,2 ‰</span><span>Edru. Under lovlig grense. Mulig lett avslapning.</span></div>
-  <div class="skala-rad" data-min="0.2" data-max="0.5"><span class="nivå" style="color:#f9a825">0,2–0,5 ‰</span><span>Svakt påvirket. <strong>Ulovlig å kjøre i Norge.</strong> Redusert reaksjonsevne.</span></div>
-  <div class="skala-rad" data-min="0.5" data-max="1.0"><span class="nivå" style="color:#e67e22">0,5–1,0 ‰</span><span>Tydelig påvirket. Svekket balanse og koordinasjon. Strengere straff.</span></div>
-  <div class="skala-rad" data-min="1.0" data-max="2.0"><span class="nivå" style="color:#e55039">1,0–2,0 ‰</span><span>Kraftig beruset. Kraftig nedsatt kognitiv funksjon. Risiko for ulykker.</span></div>
+  <div class="skala-rad" data-min="0.2" data-max="0.5"><span class="nivå" style="color:#8a5a00">0,2–0,5 ‰</span><span>Svakt påvirket. <strong>Ulovlig å kjøre i Norge.</strong> Redusert reaksjonsevne.</span></div>
+  <div class="skala-rad" data-min="0.5" data-max="1.0"><span class="nivå" style="color:#b45309">0,5–1,0 ‰</span><span>Tydelig påvirket. Svekket balanse og koordinasjon. Strengere straff.</span></div>
+  <div class="skala-rad" data-min="1.0" data-max="2.0"><span class="nivå" style="color:#c0392b">1,0–2,0 ‰</span><span>Kraftig beruset. Kraftig nedsatt kognitiv funksjon. Risiko for ulykker.</span></div>
   <div class="skala-rad" data-min="2.0" data-max="99"><span class="nivå" style="color:#922b21">Over 2,0 ‰</span><span>Svært beruset. Risiko for alkoholforgiftning. Ring 113 ved bevisstløshet.</span></div>
 </div>
 
@@ -503,10 +505,10 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
     <div class="footer-cols">
       <div>
         <div class="footer-col-title">Lønn &amp; skatt</div>
-        <a href="/lonnskalkulator">Lønnskalkulator</a>
+        <a href="/lønnskalkulator">Lønnskalkulator</a>
         <a href="/skattekalkulator">Skattekalkulator</a>
-        <a href="/kalkulatorer/reallonnskalkulator">Reallønn kalkulator</a>
-        <a href="/kalkulatorer/kjopekraft">Kjøpekraft</a>
+        <a href="/artikler/reallonnsvekst-2026">Reallønn kalkulator</a>
+        <a href="/#kalkulator">Kjøpekraft</a>
         <a href="/artikler/ingenior-lonn">Ingeniørlønn</a>
         <a href="/artikler/lege-lonn">Legelønn</a>
       </div>

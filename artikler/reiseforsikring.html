@@ -106,9 +106,9 @@
     tr:last-child td{border-bottom:none}
     tr:nth-child(even) td{background:#ecfeff}
     .hl{background:#cffafe!important}
-    .ok{color:#059669;font-weight:700}
-    .no{color:#dc2626;font-weight:700}
-    .part{color:#d97706;font-weight:700}
+    .ok{color:#047857;font-weight:700}
+    .no{color:#b91c1c;font-weight:700}
+    .part{color:#b45309;font-weight:700}
 
     .cover-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin:1.5rem 0}
     .cover-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--radius);padding:1.3rem}
@@ -137,7 +137,8 @@
     @media(max-width:600px){.hero{padding:2rem 1rem 2.5rem;color:#fff}.hero h1{font-size:1.6rem}.stat-row{grid-template-columns:1fr 1fr}.cover-grid{grid-template-columns:1fr}}
 @media(max-width:600px){}
 </style>
-<link rel="stylesheet" href="/nav.css">
+<link rel="stylesheet" href="/nav.css?v=20261207">
+<link rel="stylesheet" href="/site.css?v=20261207">
 </head>
 <body>
 <nav>
@@ -145,7 +146,7 @@
     <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
     <ul class="nav-links">
       <li><a href="/">Hjem</a></li>
-      <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
+      <li><a href="/kalkulatorer">Kalkulatorer</a></li>
       <li><a href="/artikler/">Artikler</a></li>
       <li><a href="/ressurser">Ressurser</a></li>
     </ul>
@@ -540,10 +541,10 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
     <div class="footer-cols">
       <div>
         <div class="footer-col-title">Lønn &amp; skatt</div>
-        <a href="/lonnskalkulator">Lønnskalkulator</a>
+        <a href="/lønnskalkulator">Lønnskalkulator</a>
         <a href="/skattekalkulator">Skattekalkulator</a>
-        <a href="/kalkulatorer/reallonnskalkulator">Reallønn kalkulator</a>
-        <a href="/kalkulatorer/kjopekraft">Kjøpekraft</a>
+        <a href="/artikler/reallonnsvekst-2026">Reallønn kalkulator</a>
+        <a href="/#kalkulator">Kjøpekraft</a>
         <a href="/artikler/ingenior-lonn">Ingeniørlønn</a>
         <a href="/artikler/lege-lonn">Legelønn</a>
       </div>

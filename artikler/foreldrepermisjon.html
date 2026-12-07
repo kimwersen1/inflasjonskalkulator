@@ -79,7 +79,7 @@
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --teal:#0e6678;--teal-dark:#094855;--teal-light:#e6f4f7;--teal-mid:#1a8fa8;
+  --teal:#0e6678;--teal-dark:#094855;--teal-light:#e6f4f7;--teal-mid:#147184;
   --text:#1a1a1a;--text-muted:#5a6472;--bg:#f7f8f7;--white:#ffffff;--border:#dde3d8;
   --fh:'Syne',sans-serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px
 }
@@ -122,10 +122,10 @@ h1 span{color:#7dd8ea}
 .perm-block{padding:1rem 0.75rem;text-align:center;flex:1;min-width:100px}
 .pb-label{font-family:var(--fh);font-size:0.75rem;font-weight:700;color:#fff;margin-bottom:4px;line-height:1.2}
 .pb-weeks{font-size:1.4rem;font-weight:800;color:#fff;font-family:var(--fh)}
-.pb-sub{font-size:0.7rem;color:rgba(255,255,255,0.75);margin-top:2px}
+.pb-sub{font-size:0.7rem;color:rgba(255,255,255,0.95);margin-top:2px}
 .pb-mor{background:#0e6678}
-.pb-modrkvote{background:#1a8fa8}
-.pb-felles{background:#2bb5d0}
+.pb-modrkvote{background:#147184}
+.pb-felles{background:#187a91}
 .pb-fedrekvote{background:#094855}
 /* CARDS GRID */
 .cards-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin:1.25rem 0}
@@ -162,7 +162,8 @@ h1 span{color:#7dd8ea}
     
     @media(max-width:600px){}
   </style>
-<link rel="stylesheet" href="/nav.css">
+<link rel="stylesheet" href="/nav.css?v=20261207">
+<link rel="stylesheet" href="/site.css?v=20261207">
 </head>
 <body>
 <nav>
@@ -170,7 +171,7 @@ h1 span{color:#7dd8ea}
     <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
     <ul class="nav-links">
       <li><a href="/">Hjem</a></li>
-      <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
+      <li><a href="/kalkulatorer">Kalkulatorer</a></li>
       <li><a href="/artikler/">Artikler</a></li>
       <li><a href="/ressurser">Ressurser</a></li>
     </ul>
@@ -580,10 +581,10 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
     <div class="footer-cols">
       <div>
         <div class="footer-col-title">Lønn &amp; skatt</div>
-        <a href="/lonnskalkulator">Lønnskalkulator</a>
+        <a href="/lønnskalkulator">Lønnskalkulator</a>
         <a href="/skattekalkulator">Skattekalkulator</a>
-        <a href="/kalkulatorer/reallonnskalkulator">Reallønn kalkulator</a>
-        <a href="/kalkulatorer/kjopekraft">Kjøpekraft</a>
+        <a href="/artikler/reallonnsvekst-2026">Reallønn kalkulator</a>
+        <a href="/#kalkulator">Kjøpekraft</a>
         <a href="/artikler/ingenior-lonn">Ingeniørlønn</a>
         <a href="/artikler/lege-lonn">Legelønn</a>
       </div>

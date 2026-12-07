@@ -91,15 +91,9 @@ details .faq-body{padding:0 1.25rem 1rem;font-size:0.93rem;color:var(--text)}
 .rl a{background:var(--green-light);color:var(--green-dark);text-decoration:none;font-size:0.85rem;font-weight:600;padding:6px 14px;border-radius:99px;border:1.5px solid #c0dbc8;transition:background .15s}
 .rl a:hover{background:#d0ead9}
 /* FOOTER */
-@media(max-width:600px){    
-    
-    
-    
-    
-    
-    @media(max-width:600px){}
   </style>
-<link rel="stylesheet" href="/nav.css">
+<link rel="stylesheet" href="/nav.css?v=20261207">
+<link rel="stylesheet" href="/site.css?v=20261207">
 </head>
 <body>
 <nav>
@@ -119,16 +113,6 @@ details .faq-body{padding:0 1.25rem 1rem;font-size:0.93rem;color:var(--text)}
       <span></span><span></span><span></span>
     </button>
   </div>
-<div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
-  <div class="nav-search-box">
-    <div class="nav-search-input-wrap">
-      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-      <input class="nav-search-input" id="searchInput" placeholder="Søk etter kalkulator eller artikkel..." autocomplete="off" oninput="doSearch(this.value)" onkeydown="searchKey(event)">
-      <button class="nav-search-close" onclick="closeSearch()">ESC</button>
-    </div>
-    <div class="nav-search-results" id="searchResults"></div>
-  </div>
-</div>
 </nav>
 <div class="nav-mobile" id="nav-mobile">
   <a href="/">Hjem</a>
@@ -393,10 +377,10 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
     <div class="footer-cols">
       <div>
         <div class="footer-col-title">Lønn &amp; skatt</div>
-        <a href="/lonnskalkulator">Lønnskalkulator</a>
+        <a href="/lønnskalkulator">Lønnskalkulator</a>
         <a href="/skattekalkulator">Skattekalkulator</a>
-        <a href="/kalkulatorer/reallonnskalkulator">Reallønn kalkulator</a>
-        <a href="/kalkulatorer/kjopekraft">Kjøpekraft</a>
+        <a href="/artikler/reallonnsvekst-2026">Reallønn kalkulator</a>
+        <a href="/#kalkulator">Kjøpekraft</a>
         <a href="/artikler/ingenior-lonn">Ingeniørlønn</a>
         <a href="/artikler/lege-lonn">Legelønn</a>
       </div>

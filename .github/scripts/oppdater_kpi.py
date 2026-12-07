@@ -11,6 +11,7 @@ import requests
 import re
 import os
 from datetime import datetime, timedelta
+from kanonisk_nav import kanoniser
 
 SSB_API_URL = "https://data.ssb.no/api/v0/no/table/14700"
 
@@ -444,6 +445,7 @@ document.addEventListener('click',function(e){{const m=document.getElementById('
 </script>
 </body>
 </html>"""
+    html = kanoniser(html, aar)
     return html, slug, aar
 
 

@@ -136,7 +136,8 @@ tr:nth-child(even) td{background:#f1f5f9}
 
 @media(max-width:600px){}
 </style>
-<link rel="stylesheet" href="/nav.css">
+<link rel="stylesheet" href="/nav.css?v=20261207">
+<link rel="stylesheet" href="/site.css?v=20261207">
 </head>
 <body>
 <nav>
@@ -144,7 +145,7 @@ tr:nth-child(even) td{background:#f1f5f9}
     <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
     <ul class="nav-links">
       <li><a href="/">Hjem</a></li>
-      <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
+      <li><a href="/kalkulatorer">Kalkulatorer</a></li>
       <li><a href="/artikler/">Artikler</a></li>
       <li><a href="/ressurser">Ressurser</a></li>
     </ul>
@@ -289,7 +290,7 @@ tr:nth-child(even) td{background:#f1f5f9}
         <thead><tr><th>Spesialisering</th><th>Typisk årslønn (erfaren)</th><th>Trend</th></tr></thead>
         <tbody>
           <tr><td><strong>Petroleum / prosess</strong></td><td>900 000 – 1 300 000 kr</td><td>↔ Stabil (noe usikkerhet fra energiomstilling)</td></tr>
-          <tr><td><strong>IT / programvareutvikling</strong></td><td>800 000 – 1 100 000 kr</td><td>↑ Sterk vekst (AI/ML, sky, sikkerhet)</td></div></td></tr>
+          <tr><td><strong>IT / programvareutvikling</strong></td><td>800 000 – 1 100 000 kr</td><td>↑ Sterk vekst (AI/ML, sky, sikkerhet)</td></tr>
           <tr><td><strong>Kybernetikk / automasjon</strong></td><td>820 000 – 1 050 000 kr</td><td>↑ Vekst (robotikk, automasjon)</td></tr>
           <tr><td><strong>Elektronikk / elektroteknikk</strong></td><td>780 000 – 980 000 kr</td><td>↑ Vekst (elbil, fornybar)</td></tr>
           <tr><td><strong>Maskin / mekanikk</strong></td><td>720 000 – 900 000 kr</td><td>↔ Stabil</td></tr>
@@ -383,6 +384,8 @@ tr:nth-child(even) td{background:#f1f5f9}
         <strong>Beregn netto lønn etter skatt</strong>
         <p>Bruk nettolønn-kalkulatoren for å se hva du faktisk sitter igjen med av ingeniørlønnen.</p>
       </div>
+      <a href="/artikler/nettolonn-kalkulator" class="cta-btn">Nettolønn-kalkulator →</a>
+    </div>
 
     <h2>Spørsmål og svar – ingeniørlønn 2026</h2>
     <div class="faq-list">
@@ -431,6 +434,23 @@ tr:nth-child(even) td{background:#f1f5f9}
 
 
 <script>
+function toggleMobileNav() {
+  const m = document.getElementById('nav-mobile');
+  const b = document.getElementById('navBurger');
+  if (!m || !b) return;
+  const open = m.classList.toggle('open');
+  b.classList.toggle('open', open);
+  b.setAttribute('aria-expanded', open);
+}
+document.addEventListener('click', function(e) {
+  const m = document.getElementById('nav-mobile');
+  const b = document.getElementById('navBurger');
+  if (!m || !m.classList.contains('open')) return;
+  if (!m.contains(e.target) && !b.contains(e.target)) {
+    m.classList.remove('open'); b.classList.remove('open'); b.setAttribute('aria-expanded','false');
+  }
+});
+
 const NAV_PAGES=[
   {icon:'📊',name:'Inflasjonskalkulator',url:'/',type:'Kalkulator'},
   {icon:'💰',name:'Lønnskalkulator',url:'/kalkulatorer/lonnskalkulator',type:'Kalkulator'},
@@ -541,10 +561,10 @@ function beregnIngLonn(){
     <div class="footer-cols">
       <div>
         <div class="footer-col-title">Lønn &amp; skatt</div>
-        <a href="/lonnskalkulator">Lønnskalkulator</a>
+        <a href="/lønnskalkulator">Lønnskalkulator</a>
         <a href="/skattekalkulator">Skattekalkulator</a>
-        <a href="/kalkulatorer/reallonnskalkulator">Reallønn kalkulator</a>
-        <a href="/kalkulatorer/kjopekraft">Kjøpekraft</a>
+        <a href="/artikler/reallonnsvekst-2026">Reallønn kalkulator</a>
+        <a href="/#kalkulator">Kjøpekraft</a>
         <a href="/artikler/ingenior-lonn">Ingeniørlønn</a>
         <a href="/artikler/lege-lonn">Legelønn</a>
       </div>

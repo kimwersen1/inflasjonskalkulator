@@ -125,8 +125,8 @@ select.kalk-input{cursor:pointer}
 .cg-box ul{list-style:none;margin:0;padding:0}
 .cg-box ul li{font-size:0.88rem;padding:5px 0;border-bottom:1px solid var(--border)}
 .cg-box ul li:last-child{border:none}
-.cg-box ul li::before{content:'✓ ';color:#22c55e;font-weight:700}
-.cg-box.red ul li::before{content:'✗ ';color:#ef4444}
+.cg-box ul li::before{content:'✓ ';color:#15803d;font-weight:700}
+.cg-box.red ul li::before{content:'✗ ';color:#b91c1c}
 .tl{margin:1.5rem 0;padding:0}
 .tl-item{display:flex;gap:1rem;margin-bottom:1.25rem}
 .tl-dot{width:36px;height:36px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--fh);font-weight:800;font-size:0.85rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:3px}
@@ -153,7 +153,8 @@ select.kalk-input{cursor:pointer}
 
 @media(max-width:600px){}
 </style>
-<link rel="stylesheet" href="/nav.css">
+<link rel="stylesheet" href="/nav.css?v=20261207">
+<link rel="stylesheet" href="/site.css?v=20261207">
 </head>
 <body>
 <nav>
@@ -161,7 +162,7 @@ select.kalk-input{cursor:pointer}
     <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
     <ul class="nav-links">
       <li><a href="/">Hjem</a></li>
-      <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
+      <li><a href="/kalkulatorer">Kalkulatorer</a></li>
       <li><a href="/artikler/">Artikler</a></li>
       <li><a href="/ressurser">Ressurser</a></li>
     </ul>
@@ -479,6 +480,8 @@ select.kalk-input{cursor:pointer}
         <strong>Skal du kjøpe bolig?</strong>
         <p>Les om dokumentavgift (2,5 %) og andre eiendomskostnader ved boligkjøp.</p>
       </div>
+      <a href="/artikler/dokumentavgift" class="cta-btn">Les om dokumentavgift →</a>
+    </div>
 
     <h2>Spørsmål og svar om eiendomsskatt</h2>
     <div class="faq-list">
@@ -619,10 +622,10 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
     <div class="footer-cols">
       <div>
         <div class="footer-col-title">Lønn &amp; skatt</div>
-        <a href="/lonnskalkulator">Lønnskalkulator</a>
+        <a href="/lønnskalkulator">Lønnskalkulator</a>
         <a href="/skattekalkulator">Skattekalkulator</a>
-        <a href="/kalkulatorer/reallonnskalkulator">Reallønn kalkulator</a>
-        <a href="/kalkulatorer/kjopekraft">Kjøpekraft</a>
+        <a href="/artikler/reallonnsvekst-2026">Reallønn kalkulator</a>
+        <a href="/#kalkulator">Kjøpekraft</a>
         <a href="/artikler/ingenior-lonn">Ingeniørlønn</a>
         <a href="/artikler/lege-lonn">Legelønn</a>
       </div>

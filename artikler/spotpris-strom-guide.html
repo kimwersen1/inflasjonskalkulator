@@ -63,9 +63,9 @@
   </script>
   <style>
     :root {
-      --teal:#0d9488;
+      --teal:#0f766e;
       --teal-dark:#134e4a;
-      --teal-mid:#14b8a6;
+      --teal-mid:#0f766e;
       --teal-light:#f0fdfa;
       --teal-border:#99f6e4;
       --text:#1a1a1a;
@@ -122,9 +122,9 @@
     .hour-bar-wrap{flex:1;background:#e5e7eb;border-radius:99px;height:16px;overflow:hidden}
     .hour-bar{height:100%;border-radius:99px;background:var(--teal)}
     .hour-price{font-size:.8rem;font-weight:700;color:var(--teal-dark);min-width:60px;text-align:right}
-    .hour-row.high .hour-bar{background:#ef4444}
-    .hour-row.mid .hour-bar{background:#f59e0b}
-    .hour-row.low .hour-bar{background:#22c55e}
+    .hour-row.high .hour-bar{background:#b91c1c}
+    .hour-row.mid .hour-bar{background:#b45309}
+    .hour-row.low .hour-bar{background:#15803d}
 
     /* TABLE */
     .tbl-wrap{overflow-x:auto;margin:16px 0 24px}
@@ -173,7 +173,8 @@
     
     @media(max-width:600px){}
   </style>
-<link rel="stylesheet" href="/nav.css">
+<link rel="stylesheet" href="/nav.css?v=20261207">
+<link rel="stylesheet" href="/site.css?v=20261207">
 </head>
 <body>
 
@@ -182,7 +183,7 @@
     <a href="/" class="nav-logo">💰 Inflasjonskalkulator.no</a>
     <ul class="nav-links">
       <li><a href="/">Hjem</a></li>
-      <li><a href="/kalkulatorer.html">Kalkulatorer</a></li>
+      <li><a href="/kalkulatorer">Kalkulatorer</a></li>
       <li><a href="/artikler/">Artikler</a></li>
       <li><a href="/ressurser">Ressurser</a></li>
     </ul>
@@ -531,10 +532,10 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
     <div class="footer-cols">
       <div>
         <div class="footer-col-title">Lønn &amp; skatt</div>
-        <a href="/lonnskalkulator">Lønnskalkulator</a>
+        <a href="/lønnskalkulator">Lønnskalkulator</a>
         <a href="/skattekalkulator">Skattekalkulator</a>
-        <a href="/kalkulatorer/reallonnskalkulator">Reallønn kalkulator</a>
-        <a href="/kalkulatorer/kjopekraft">Kjøpekraft</a>
+        <a href="/artikler/reallonnsvekst-2026">Reallønn kalkulator</a>
+        <a href="/#kalkulator">Kjøpekraft</a>
         <a href="/artikler/ingenior-lonn">Ingeniørlønn</a>
         <a href="/artikler/lege-lonn">Legelønn</a>
       </div>

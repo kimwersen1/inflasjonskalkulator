@@ -3,13 +3,15 @@
    Versjon 4: logo flex:1, lenker sentrert absolutt
    ===================== */
 
-nav {
+nav:not(.breadcrumb) {
   background: #114d2e !important;
   padding: 0 !important;
   position: sticky !important;
   top: 0 !important;
   z-index: 200 !important;
   width: 100% !important;
+  border: 0 !important;
+  box-sizing: border-box !important;
 }
 
 /* nav-inner brukes av de fleste sider */
@@ -359,7 +361,7 @@ footer a:hover {
   font-weight: 700 !important;
   letter-spacing: 0.08em !important;
   text-transform: uppercase !important;
-  color: rgba(255,255,255,0.4) !important;
+  color: rgba(255,255,255,0.68) !important;
   margin-bottom: 0.75rem !important;
 }
 
@@ -382,17 +384,19 @@ footer a:hover {
   align-items: center !important;
   flex-wrap: wrap !important;
   gap: 0.5rem !important;
-  color: rgba(255,255,255,0.3) !important;
+  color: rgba(255,255,255,0.66) !important;
   font-size: 0.78rem !important;
 }
 
 .footer-bottom a {
-  color: rgba(255,255,255,0.4) !important;
+  color: rgba(255,255,255,0.78) !important;
   display: inline !important;
   padding: 0 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 2px !important;
 }
 
-.footer-bottom a:hover { color: rgba(255,255,255,0.7) !important; }
+.footer-bottom a:hover { color: #fff !important; }
 
 @media (max-width: 600px) {
   .footer-cols { grid-template-columns: 1fr 1fr !important; }

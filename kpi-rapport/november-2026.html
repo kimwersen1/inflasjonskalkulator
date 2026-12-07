@@ -64,7 +64,8 @@ footer{background:var(--green-dark);color:rgba(255,255,255,0.6);padding:2rem 1.5
 footer a{color:rgba(255,255,255,0.8);text-decoration:none}
 .fl{display:flex;justify-content:center;gap:2rem;margin-bottom:0.75rem;flex-wrap:wrap}
 </style>
-<link rel="stylesheet" href="/nav.css">
+<link rel="stylesheet" href="/nav.css?v=20261207">
+<link rel="stylesheet" href="/site.css?v=20261207">
 </head>
 <body>
 <nav>
@@ -84,16 +85,6 @@ footer a{color:rgba(255,255,255,0.8);text-decoration:none}
       <span></span><span></span><span></span>
     </button>
   </div>
-<div class="nav-search-overlay" id="searchOverlay" onclick="closeSearchOnBg(event)">
-  <div class="nav-search-box">
-    <div class="nav-search-input-wrap">
-      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-      <input class="nav-search-input" id="searchInput" placeholder="Søk etter kalkulator eller artikkel..." autocomplete="off" oninput="doSearch(this.value)" onkeydown="searchKey(event)">
-      <button class="nav-search-close" onclick="closeSearch()">ESC</button>
-    </div>
-    <div class="nav-search-results" id="searchResults"></div>
-  </div>
-</div>
 </nav>
 <div class="nav-mobile" id="nav-mobile">
   <a href="/">Hjem</a>
@@ -161,6 +152,8 @@ footer a{color:rgba(255,255,255,0.8);text-decoration:none}
 
     <div class="cta">
       <div><strong>Beregn din kjøpekraft</strong><p>Se hva pengene dine er verdt etter prisvekst.</p></div>
+      <a href="/" class="cta-btn">Åpne kalkulator →</a>
+    </div>
 
     <h2>Tidligere KPI-rapporter</h2>
     <p>Se utviklingen i norsk inflasjon måned for måned:</p>
@@ -188,14 +181,48 @@ footer a{color:rgba(255,255,255,0.8);text-decoration:none}
 
 <footer class="site-footer">
   <div class="footer-inner">
-    <div class="fl">
-      <a href="/">Inflasjonskalkulator</a>
-      <a href="/kpi-rapport">KPI-rapporter</a>
-      <a href="/artikler">Artikler</a>
-      <a href="/ressurser">Ressurser</a>
+    <div class="footer-cols">
+      <div>
+        <div class="footer-col-title">Lønn &amp; skatt</div>
+        <a href="/lønnskalkulator">Lønnskalkulator</a>
+        <a href="/skattekalkulator">Skattekalkulator</a>
+        <a href="/artikler/reallonnsvekst-2026">Reallønn kalkulator</a>
+        <a href="/#kalkulator">Kjøpekraft</a>
+        <a href="/artikler/ingenior-lonn">Ingeniørlønn</a>
+        <a href="/artikler/lege-lonn">Legelønn</a>
+      </div>
+      <div>
+        <div class="footer-col-title">Trygd &amp; støtte</div>
+        <a href="/sykepenger-kalkulator">Sykepengekalkulator</a>
+        <a href="/foreldrepenger-kalkulator">Foreldrepenger</a>
+        <a href="/uforetrygd-kalkulator">Uføretrygd kalkulator</a>
+        <a href="/dagpenger-kalkulator">Dagpenger kalkulator</a>
+        <a href="/bostøtte-kalkulator">Bostøtte kalkulator</a>
+        <a href="/barnebidrag-kalkulator">Barnebidrag kalkulator</a>
+      </div>
+      <div>
+        <div class="footer-col-title">Pensjon &amp; sparing</div>
+        <a href="/pensjonskalkulator">Pensjonskalkulator</a>
+        <a href="/skatt-pensjon-kalkulator">Skatt på pensjon</a>
+        <a href="/formuesskatt-kalkulator">Formuesskatt</a>
+        <a href="/renters-rente-kalkulator">Renters rente</a>
+        <a href="/mva-kalkulator">MVA-kalkulator</a>
+        <a href="/">Inflasjonskalkulator</a>
+      </div>
+      <div>
+        <div class="footer-col-title">Artikler</div>
+        <a href="/artikler/beste-sparekonto-2026">Beste sparekonto</a>
+        <a href="/artikler/beste-kredittkort-2026">Beste kredittkort</a>
+        <a href="/artikler/beste-forbrukslan-2026">Beste forbrukslån</a>
+        <a href="/artikler/bsu-2026">BSU 2026</a>
+        <a href="/artikler/skatt-pa-aksjegevinst">Skatt aksjegevinst</a>
+        <a href="/artikler">Alle artikler →</a>
+      </div>
     </div>
-    <span>Tall basert på <a href="https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen" target="_blank" rel="noopener">SSBs Konsumprisindeks</a>. Kun veiledende.</span><br>
-    <span style="display:block;margin-top:4px;">© 2026 inflasjonskalkulator.no</span>
+    <div class="footer-bottom">
+      <span>Tall basert på <a href="https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen" target="_blank" rel="noopener">SSBs Konsumprisindeks</a>. Kun veiledende.</span>
+      <span>&copy; 2026 inflasjonskalkulator.no</span>
+    </div>
   </div>
 </footer>
 <script>
