@@ -12,9 +12,40 @@ export default {
     const redirects = {
       '/mnd': '/kpi-rapport',
       '/år': '/kpi-rapport',
+      // Feilskrevne interne lenker som ellers ga 404 (301 til riktig side)
+      '/nettolonn-kalkulator': '/nettolønn-kalkulator',
+      '/artikler/nettolonn-kalkulator': '/nettolønn-kalkulator',
+      '/lønn-etter-skatt': '/nettolønn-kalkulator',
+      '/lonn-etter-skatt': '/nettolønn-kalkulator',
+      '/artikler/valuta-kalkulator': '/valuta-kalkulator',
+      '/artikler/lønnskalkulator': '/lønnskalkulator',
+      '/kalkulatorer/lonnskalkulator': '/lønnskalkulator',
+      '/lønn-kalkulator': '/lønnskalkulator',
+      '/artikler/mva-kalkulator': '/mva-kalkulator',
+      '/kalkulatorer/skattekalkulator': '/skattekalkulator',
+      '/skatt-kalkulator': '/skattekalkulator',
+      '/kalkulatorer/reallonnskalkulator': '/artikler/reallonnsvekst-2026',
+      '/inflasjonsberegner': '/',
+      '/inflasjonskalkulator': '/',
+      '/kalkulator': '/kalkulatorer',
+      '/artikler/minstelønn-norge': '/artikler/minstelonn-norge',
+      '/aksjesparekonto': '/artikler/aksjesparekonto',
+      '/boliglaanskalkulator': '/boliglånskalkulator',
+      '/feriepenger-kalkulator': '/feriepengekalkulator',
+      '/arslonn-kalkulator': '/artikler/arslonn-kalkulator',
+      '/artikler/ingeniør-lonn': '/artikler/ingenior-lonn',
+      '/artikler/inflasjon': '/artikler/hva-er-inflasjon',
+      '/artikler/inflasjon-og-renter': '/artikler/rentehevinger-og-inflasjon',
+      '/artikler/kapitalinntekt-skatt': '/artikler/skatt-aksjer',
+      '/artikler/bsu': '/artikler/bsu-2026',
+      '/artikler/studielaan-guide': '/artikler/studielaan-lanekassen',
+      '/pensjonsalder-kalkulator': '/pensjonskalkulator',
     };
-    if (redirects[path]) {
-      return Response.redirect(url.origin + redirects[path], 301);
+    // Slå opp på avkodet sti, slik at tegn som å/ø/æ også matcher
+    let redirectKey = path;
+    try { redirectKey = decodeURIComponent(path).normalize('NFC'); } catch (e) {}
+    if (redirects[redirectKey] && redirects[redirectKey] !== redirectKey) {
+      return Response.redirect(url.origin + encodeURI(redirects[redirectKey]), 301);
     }
 
     // Prøv å hente filen direkte

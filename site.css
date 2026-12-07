@@ -185,3 +185,87 @@ button, input, select, textarea { font-family: 'DM Sans', sans-serif; }
 :where(.res-desc, .featured-desc, .age-info, .rc-desc, .tl-desc, .disclaimer, .formula-box, .letter-body) {
   line-height: 1.7 !important;
 }
+
+/* Egen illustrasjon i toppbanner (erstatter stockfoto) */
+:is(.hero-img-wrap, .hero-img) > svg { display: block; width: 100%; height: auto; }
+:is(.hero-img-wrap, .hero-img):has(> svg) {
+  max-width: 900px;
+  margin: 2.5rem auto 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+/* ---------- 12. Illustrasjonskort: samme uttrykk som på feriepenger-kalkulator ---------- */
+:is(figure.fig, figure[role="img"][style*="text-align:center"]) {
+  display: block !important;
+  margin: 2rem 0 2.25rem !important;
+  padding: 1.5rem 1.25rem 1.25rem !important;
+  background: linear-gradient(135deg, #f1f8f3 0%, #ffffff 100%) !important;
+  border: 1px solid #d9e7de !important;
+  border-radius: 14px !important;
+  text-align: center !important;
+}
+:is(figure.fig, figure[role="img"][style*="text-align:center"]) > svg {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  margin: 0 auto;
+}
+:is(figure.fig, figure[role="img"][style*="text-align:center"]) > figcaption {
+  display: block;
+  max-width: 620px;
+  margin: 1.1rem auto 0 !important;
+  padding-top: 0.9rem;
+  border-top: 1px solid #d9e7de;
+  font-size: 0.92rem !important;
+  color: #4b5563 !important;
+  text-align: center !important;
+}
+
+/* ---------- 13. Statistikkbokser i toppbanner ---------- */
+:where(.hero, .article-hero, header.hero) :where(.stat-item, .hero-stat) {
+  padding: 14px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+}
+:where(.hero, .article-hero, header.hero) :where(.stat-box) { border-radius: 12px; }
+:is(.hero, .article-hero, header.hero) :is(.stat-box, .stat, .stat-item, .hero-stat, .hero-box) { line-height: 1.35; }
+:is(.hero, .article-hero, header.hero) :is(.stat-box, .stat, .stat-item, .hero-stat, .hero-box)
+  :is(.stat-lbl, .stat-label, .lbl, .label, .l, .hero-stat-lbl, .hero-stat-label) {
+  display: block;
+  line-height: 1.4 !important;
+}
+
+/* ---------- 14. FAQ som trekkspill på sider som lastet /site.js ---------- */
+html.faq-js .faq-item > .faq-q {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  cursor: pointer;
+  user-select: none;
+}
+html.faq-js .faq-item > .faq-q::after {
+  content: "+";
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--sx-green, #1a7a4a);
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+html.faq-js .faq-item.open > .faq-q::after { transform: rotate(45deg); }
+html.faq-js .faq-item > .faq-q:focus-visible { outline: 2px solid var(--sx-green, #1a7a4a); outline-offset: -2px; border-radius: 12px; }
+html.faq-js .faq-item > .faq-a {
+  max-height: 0;
+  overflow: hidden;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+}
+html.faq-js .faq-item.open > .faq-a { max-height: 1200px; padding-bottom: 1.1rem !important; }
+html.faq-init .faq-item > .faq-a, html.faq-init .faq-item > .faq-q::after { transition: none !important; }
+

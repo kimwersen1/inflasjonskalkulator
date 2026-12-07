@@ -126,8 +126,8 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.35rem,3.2vw,2.3rem);c
 .fl{display:flex;justify-content:center;gap:2rem;margin-bottom:0.75rem;flex-wrap:wrap}
 
 </style>
-<link rel="stylesheet" href="/nav.css?v=20261207">
-<link rel="stylesheet" href="/site.css?v=20261207">
+<link rel="stylesheet" href="/nav.css?v=20261207b">
+<link rel="stylesheet" href="/site.css?v=20261207b">
 </head>
 <body>
 <nav>
@@ -461,5 +461,6 @@ function navRender(p){return`<a href="${p.url}" class="nav-search-item"><span cl
 function searchKey(e){const items=document.querySelectorAll('.nav-search-item');if(e.key==='ArrowDown'){navSelIdx=Math.min(navSelIdx+1,items.length-1);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));e.preventDefault();}if(e.key==='ArrowUp'){navSelIdx=Math.max(navSelIdx-1,0);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));e.preventDefault();}if(e.key==='Enter'&&navSelIdx>=0)items[navSelIdx].click();if(e.key==='Escape')closeSearch();}
 document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA'){e.preventDefault();openSearch();}if(e.key==='Escape')closeSearch();});
 </script>
+<script src="/site.js?v=20261207b" defer></script>
 </body>
 </html>

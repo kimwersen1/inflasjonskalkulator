@@ -6,8 +6,8 @@ stiler (/nav.css og /site.css) som alle andre sider. Hold i synk med forsiden.
 import re
 
 CSS_LINKS = (
-    '<link rel="stylesheet" href="/nav.css?v=20261207">\n'
-    '<link rel="stylesheet" href="/site.css?v=20261207">\n'
+    '<link rel="stylesheet" href="/nav.css?v=20261207b">\n'
+    '<link rel="stylesheet" href="/site.css?v=20261207b">\n'
 )
 
 NAV_BLOCK = r'''<nav>
