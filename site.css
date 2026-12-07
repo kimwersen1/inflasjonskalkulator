@@ -269,3 +269,17 @@ html.faq-js .faq-item > .faq-a {
 html.faq-js .faq-item.open > .faq-a { max-height: 1200px; padding-bottom: 1.1rem !important; }
 html.faq-init .faq-item > .faq-a, html.faq-init .faq-item > .faq-q::after { transition: none !important; }
 
+
+/* ---------- 15. Egen illustrasjon som ligger under toppseksjonen (ikke på mørk bakgrunn) ---------- */
+:is(.hero, header) ~ :is(figure.hero-img, .hero-img-wrap):has(> svg) {
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.18);
+  background: #fff;
+}
+figure.hero-img:has(> svg) > figcaption {
+  margin: 0 !important;
+  padding: 0.6rem 1rem 0.7rem;
+  border-top: 1px solid #e5e7eb;
+  background: #fff;
+  font-size: 0.85rem;
+  text-align: center;
+}

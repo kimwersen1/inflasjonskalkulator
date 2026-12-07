@@ -128,8 +128,8 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.35rem,3.2vw,2.3rem);c
 .fl{display:flex;justify-content:center;gap:2rem;margin-bottom:0.75rem;flex-wrap:wrap}
 
 </style>
-<link rel="stylesheet" href="/nav.css?v=20261207b">
-<link rel="stylesheet" href="/site.css?v=20261207b">
+<link rel="stylesheet" href="/nav.css?v=20261207c">
+<link rel="stylesheet" href="/site.css?v=20261207c">
 </head>
 <body>
 <nav>
@@ -171,7 +171,7 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.35rem,3.2vw,2.3rem);c
   <div class="wrap">
     <div class="bc"><a href="/">Hjem</a><span>›</span> Timelønn kalkulator</div>
     <div class="hero-tag">Gratis verktøy</div>
-    <h1>Timelønn kalkulator 2026 – beregn timelønn fra årslønn</h1>
+    <h1>Timelønn kalkulator 2026 – Beregn timelønn fra årslønn</h1>
     <p>Konverter mellom timelønn, månedlønn og årslønn. Inkluderer feriepenger, arbeidstimer og skatt.</p>
   </div>
 </div>
@@ -524,6 +524,6 @@ function navRender(p){return`<a href="${p.url}" class="nav-search-item"><span cl
 function searchKey(e){const items=document.querySelectorAll('.nav-search-item');if(e.key==='ArrowDown'){navSelIdx=Math.min(navSelIdx+1,items.length-1);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));e.preventDefault();}if(e.key==='ArrowUp'){navSelIdx=Math.max(navSelIdx-1,0);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));e.preventDefault();}if(e.key==='Enter'&&navSelIdx>=0)items[navSelIdx].click();if(e.key==='Escape')closeSearch();}
 document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA'){e.preventDefault();openSearch();}if(e.key==='Escape')closeSearch();});
 </script>
-<script src="/site.js?v=20261207b" defer></script>
+<script src="/site.js?v=20261207c" defer></script>
 </body>
 </html>
