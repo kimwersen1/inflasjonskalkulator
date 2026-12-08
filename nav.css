@@ -313,6 +313,8 @@ nav > ul.nav-links {
 
 @media (max-width: 480px) {
   .nav-search-btn { display: none !important; }
+  /* Logoteksten skal få plass uten å kuttes med «…» (bredden følger skjermen, men aldri under .74rem) */
+  .nav-logo { font-size: clamp(.74rem, calc((100vw - 96px) / 18.8), 1.1rem) !important; }
 }
 
 @media (min-width: 769px) {

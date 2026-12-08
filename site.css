@@ -332,3 +332,43 @@ table.tbl-compact :is(th, td) { padding-left: .4rem !important; padding-right: .
 @media (max-width: 600px) {
   .cta-btn { white-space: normal !important; max-width: 100%; box-sizing: border-box; text-align: center; flex-shrink: 1 !important; }
 }
+
+/* ---------- 22. Boks som blir bredere enn skjermen fordi innholdet ikke får krympe ---------- */
+@media (max-width: 480px) {
+  /* Energiskala: bokstav, stolpe og kWh på første linje, beskrivelsen får hele bredden på linjen under */
+  .energy-scale { grid-template-columns: minmax(0, 1fr) !important; }
+  .energy-row { display: grid !important; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: .6rem !important; row-gap: .4rem !important; min-width: 0; }
+  .energy-row .letter { grid-column: 1; grid-row: 1; }
+  .energy-row .kwh { grid-column: 2; grid-row: 1; text-align: right; }
+  .energy-row .bar { grid-column: 1 / -1; grid-row: 2; min-width: 0; }
+  .energy-row .desc { grid-column: 1 / -1; grid-row: 3; min-width: 0; }
+  /* Datoen i fristbanneret (nowrap) får bryte på smale skjermer */
+  .frist-banner .dato { white-space: normal !important; max-width: 100%; }
+  /* Store tall i kort skal ikke brytes midt i tallet; site.js skalerer dem ned om de ikke får plass */
+  .stat-card .stat-num, .res-box .val { white-space: nowrap !important; }
+}
+@media (max-width: 360px) {
+  .energy-row { padding-left: .6rem !important; padding-right: .6rem !important; }
+}
+
+/* Knapper i CTA-bokser får mindre sidepolstring på de smaleste skjermene, så teksten ikke må krympes så mye */
+@media (max-width: 360px) {
+  .cta-btn { padding-left: 1rem !important; padding-right: 1rem !important; }
+}
+
+/* Ett enkeltord som er bredere enn linjen (f.eks. «næringsdrivende/konsulentmodellen») får bryte i stedet for å stikke ut */
+@media (max-width: 360px) {
+  p, li { overflow-wrap: break-word; }
+}
+
+/* KPI-kortene: tre kolonner ga etiketter som «Teletjenester» for lite plass ved siden av prosenttallet. To kolonner gir rom. */
+.kg { grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)) !important; }
+
+/* Tall med enhet («37,84 %») skal ikke bryte mellom tall og enhet; site.js skalerer ned om det ikke får plass */
+.stat-card .stat-num { white-space: nowrap !important; }
+
+/* Steg-lister: teksten får krympe og bryte lange sammensatte ord i stedet for å presse boksen ut */
+@media (max-width: 480px) {
+  .step-body { min-width: 0; }
+  .step-body p, .step-body h4 { overflow-wrap: break-word; }
+}
