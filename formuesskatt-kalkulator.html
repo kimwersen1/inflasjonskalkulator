@@ -9,8 +9,8 @@
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/nav.css?v=20261207d">
-<link rel="stylesheet" href="/site.css?v=20261207d">
+<link rel="stylesheet" href="/nav.css?v=20261207e">
+<link rel="stylesheet" href="/site.css?v=20261207e">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Formuesskatt-kalkulator 2026 – Beregn din formuesskatt">
 <meta property="og:description" content="Finn ut hva du skal betale i formuesskatt i 2026. Gratis kalkulator basert på Skatteetatens satser.">
@@ -452,6 +452,6 @@ function navRender(p){return`<a href="${p.url}" class="nav-search-item"><span cl
 function searchKey(e){const items=document.querySelectorAll('.nav-search-item');if(e.key==='ArrowDown'){navSelIdx=Math.min(navSelIdx+1,items.length-1);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));e.preventDefault();}if(e.key==='ArrowUp'){navSelIdx=Math.max(navSelIdx-1,0);items.forEach((el,i)=>el.classList.toggle('selected',i===navSelIdx));e.preventDefault();}if(e.key==='Enter'&&navSelIdx>=0)items[navSelIdx].click();if(e.key==='Escape')closeSearch();}
 document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA'){e.preventDefault();openSearch();}if(e.key==='Escape')closeSearch();});
 </script>
-<script src="/site.js?v=20261207d" defer></script>
+<script src="/site.js?v=20261207e" defer></script>
 </body>
 </html>

@@ -1,7 +1,9 @@
 /* inflasjonskalkulator.no – site.js
-   FAQ som trekkspill (samme oppførsel som forsiden) på sider uten egen FAQ-kode.
-   Uten JavaScript vises alle svar åpne, slik at innholdet alltid er tilgjengelig. */
+   FAQ som trekkspill (samme oppførsel som forsiden) – KUN på sider som har <html data-faq-accordion>.
+   Sider med egen FAQ-kode (egen pil, onclick eller eget skript) skal ikke ha dette, ellers får de to indikatorer
+   og klikkene veksler to ganger. Uten JavaScript vises alle svar åpne, slik at innholdet alltid er tilgjengelig. */
 (function () {
+  if (!document.documentElement.hasAttribute('data-faq-accordion')) return;
   var items = document.querySelectorAll('.faq-item');
   var bound = false;
   Array.prototype.forEach.call(items, function (item) {
@@ -73,6 +75,11 @@
   else wrapTables();
   window.addEventListener('load', wrapTables);
   window.addEventListener('resize', later);
+  /* Nettfonter lastes ofte etter første visning og gjør teksten bredere – mål da på nytt */
+  if (document.fonts) {
+    if (document.fonts.ready) document.fonts.ready.then(later);
+    if (document.fonts.addEventListener) document.fonts.addEventListener('loadingdone', later);
+  }
 })();
 
 /* Kortrutenett som ellers ender med ett enslig kort på siste rad (4 kort som 3+1, 5 kort som 4+1)
@@ -117,4 +124,8 @@
   else balance();
   window.addEventListener('load', balance);
   window.addEventListener('resize', later);
+  if (document.fonts) {
+    if (document.fonts.ready) document.fonts.ready.then(later);
+    if (document.fonts.addEventListener) document.fonts.addEventListener('loadingdone', later);
+  }
 })();

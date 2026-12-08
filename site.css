@@ -291,10 +291,10 @@ figure.hero-img:has(> svg) > figcaption {
 
 /* ---------- 17. Kort og knapper skal aldri skyves ut av boksen sin ---------- */
 /* Rutenett med 1fr-spor kan ikke krympe under innholdets minstebredde med mindre barna får min-width:0. */
-:is(.fakta-grid, .facts-grid, .result-grid, .res-cards, .stat-row) > * { min-width: 0; overflow-wrap: break-word; }
+:is(.fakta-grid, .facts-grid, .result-grid, .res-cards, .stat-row, .three-grid) > * { min-width: 0; overflow-wrap: break-word; }
 @media (max-width: 480px) {
   /* Små skjermer: faktakort og nøkkeltall får hel linje hver, slik at ord som «Beregningsgrunnlag» og «Seeiendom.no» ikke deles. */
-  :is(.fakta-grid, .facts-grid, .result-grid, .stat-row, .career-steps) { grid-template-columns: minmax(0, 1fr) !important; }
+  :is(.fakta-grid, .facts-grid, .result-grid, .stat-row, .career-steps, .three-grid) { grid-template-columns: minmax(0, 1fr) !important; }
   .cta-card { flex-wrap: wrap !important; }
   .cta-card .cta-text { flex: 1 1 12rem !important; min-width: 0; }
   .relatert-lenke { white-space: normal !important; max-width: 100%; }
@@ -316,11 +316,19 @@ figure.hero-img:has(> svg) > figcaption {
   /* Lange nettadresser i FAQ-svar får bryte når de ikke får plass */
   .faq-a { overflow-wrap: anywhere; }
 }
+@media (max-width: 480px) {
+  /* Store tall i resultatbokser (f.eks. «6 000 000 kr») er bredere i Syne enn i reservefonten */
+  .resultat .val { font-size: clamp(1.4rem, 7vw, 2.5rem) !important; }
+}
 @media (max-width: 340px) {
-  .resultat .val { font-size: clamp(1.6rem, 8.6vw, 2.5rem) !important; }
   .result-item .val { font-size: clamp(1.1rem, 6.4vw, 1.3rem) !important; }
 }
 
 
 /* ---------- 20. Tabeller som er litt for brede får trangere celler (settes av site.js) ---------- */
 table.tbl-compact :is(th, td) { padding-left: .4rem !important; padding-right: .4rem !important; }
+
+/* ---------- 21. Knapper i CTA-bokser kan bryte over to linjer på små skjermer (brede nettfonter) ---------- */
+@media (max-width: 600px) {
+  .cta-btn { white-space: normal !important; max-width: 100%; box-sizing: border-box; text-align: center; flex-shrink: 1 !important; }
+}
