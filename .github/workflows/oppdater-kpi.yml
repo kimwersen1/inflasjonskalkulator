@@ -21,18 +21,26 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Sett opp Node (til PNG-bildene)
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
       - name: Installer avhengigheter
-        run: pip install requests google-auth google-auth-httplib2
+        run: |
+          pip install requests google-auth google-auth-httplib2 pillow
+          npm install --no-save --prefix /tmp/resvg @resvg/resvg-js
 
       - name: Hent KPI-tall fra SSB og oppdater index.html
         env:
           GOOGLE_INDEXING_SA: ${{ secrets.GOOGLE_INDEXING_SA }}
+          NODE_PATH: /tmp/resvg/node_modules
         run: python3 .github/scripts/oppdater_kpi.py
 
       - name: Commit og push endringer
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add index.html sitemap.xml kpi-rapport/ artikler/ husleiekalkulator.html lønnskalkulator.html og-*.svg
+          git add index.html sitemap.xml kpi-rapport/ artikler/ husleiekalkulator.html lønnskalkulator.html og-*.svg og-*.png
           git diff --staged --quiet || git commit -m "Automatisk oppdatering av KPI-tall fra SSB $(date +'%Y-%m-%d')"
           git push

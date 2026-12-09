@@ -12,6 +12,14 @@ import re
 import os
 from datetime import datetime, timedelta
 from kanonisk_nav import kanoniser
+import html as _html
+import json as _json
+
+try:
+    import og_bilder  # lager PNG-delingsbilder (se og_bilder.py)
+except Exception as _feil:  # bildene skal aldri stoppe selve KPI-oppdateringen
+    og_bilder = None
+    print("OG-bildegenerator er ikke tilgjengelig:", _feil)
 
 SSB_API_URL = "https://data.ssb.no/api/v0/no/table/14700"
 
@@ -279,6 +287,16 @@ def generer_kpi_rapport(e, forrige_mnd, pub_dato):
 
     def fg(v): return "neg" if v < 0 else ""
 
+    # Delingsbilde (PNG) for denne måneden – lages i generer_og_bilder() i samme kjøring
+    bilde_url = f"https://inflasjonskalkulator.no/kpi-rapport/og-{slug}-{aar}.png"
+    if og_bilder:
+        bilde_alt = og_bilder.kpi_alt(mnd_str, aar, kpi, mat, strom)
+    else:
+        bilde_alt = f"KPI {mnd_str} {aar}: norsk inflasjon {fp(kpi)}. Tall fra SSB. Bilde fra inflasjonskalkulator.no"
+    bilde_alt_attr = _html.escape(bilde_alt, quote=True)
+    bilde_ld = _json.dumps({"@type": "ImageObject", "url": bilde_url, "width": 1200, "height": 630, "caption": bilde_alt},
+                           ensure_ascii=False, separators=(",", ":"))
+
     html = f"""<!DOCTYPE html>
 <html lang="no">
 <head>
@@ -294,10 +312,20 @@ def generer_kpi_rapport(e, forrige_mnd, pub_dato):
 <meta property="og:title" content="KPI {mnd_str} {aar} – Norsk inflasjon {fp(kpi)}">
 <meta property="og:description" content="Norsk inflasjon i {mnd_str} {aar}: KPI {fp(kpi)}. Se alle tall fra SSB.">
 <meta property="og:url" content="https://inflasjonskalkulator.no/kpi-rapport/{slug}-{aar}">
-<meta property="og:image" content="https://inflasjonskalkulator.no/og-kpi-rapport.svg">
+<meta property="og:image" content="{bilde_url}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="{bilde_alt_attr}">
 <meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="inflasjonskalkulator.no">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="KPI {mnd_str} {aar} – Norsk inflasjon {fp(kpi)}">
+<meta name="twitter:description" content="Norsk inflasjon i {mnd_str} {aar}: KPI {fp(kpi)}. Se alle tall fra SSB.">
+<meta name="twitter:image" content="{bilde_url}">
+<meta name="twitter:image:alt" content="{bilde_alt_attr}">
 <script type="application/ld+json">
-{{"@context":"https://schema.org","@type":"NewsArticle","headline":"KPI {mnd_str} {aar} – Norsk inflasjon","datePublished":"{pub_dato}","dateModified":"{pub_dato}","publisher":{{"@type":"Organization","name":"inflasjonskalkulator.no","url":"https://inflasjonskalkulator.no"}}}}
+{{"@context":"https://schema.org","@type":"NewsArticle","image":{bilde_ld},"headline":"KPI {mnd_str} {aar} – Norsk inflasjon","datePublished":"{pub_dato}","dateModified":"{pub_dato}","publisher":{{"@type":"Organization","name":"inflasjonskalkulator.no","url":"https://inflasjonskalkulator.no"}}}}
 </script>
 <style>
 *,*::before,*::after{{box-sizing:border-box;margin:0;padding:0}}
@@ -875,6 +903,24 @@ def generer_og_bilder(endringer, forrige_mnd):
     with open("og-kpi-rapport.svg", "w", encoding="utf-8") as f:
         f.write(rapport_svg)
     print(f"OG KPI-rapport-bilde oppdatert: {mnd_str} {aar} – KPI {fp(kpi)}")
+
+    # PNG-versjoner (Facebook, X, LinkedIn og Google viser ikke SVG som delingsbilde):
+    #   og-kpi-rapport.png            – siste måned (KPI-oversikten)
+    #   og-index.png                  – forsiden med siste KPI-tall
+    #   kpi-rapport/og-<mnd>-<år>.png – egen bilde for månedens rapport
+    if og_bilder:
+        try:
+            svg_mnd, _ = og_bilder.kpi_bilde(mnd_str, aar, kpi, mat, strom, "m")
+            svg_rapport, _ = og_bilder.kpi_bilde(mnd_str, aar, kpi, mat, strom, "rapport")
+            svg_forside = og_bilder.index_svg(mnd_str, aar, kpi, mat, strom)
+            resultat = og_bilder.lag_png({
+                f"kpi-rapport/og-{slug}-{aar}.png": svg_mnd,
+                "og-kpi-rapport.png": svg_rapport,
+                "og-index.png": svg_forside,
+            }, rot=os.getcwd())
+            print("PNG-bilder:", resultat)
+        except Exception as feil:
+            print("Kunne ikke lage PNG-bilder (SVG er oppdatert som før):", feil)
 
 
 
