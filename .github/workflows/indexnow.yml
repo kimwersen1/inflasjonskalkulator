@@ -1,0 +1,75 @@
+name: Varsle Bing om oppdaterte sider (IndexNow)
+
+# Kjøres manuelt: Actions → «Varsle Bing om oppdaterte sider (IndexNow)» → Run workflow.
+# Sender alle adresser fra sitemap.xml (eller bare adressene du limer inn) til IndexNow, som deler dem med Bing m.fl.
+# Nøkkelfilen ligger i roten av nettstedet: https://inflasjonskalkulator.no/c91b4e6ef092129e276786a534c7a603.txt
+
+on:
+  workflow_dispatch:
+    inputs:
+      urler:
+        description: "Valgfritt: bare disse adressene (mellomrom mellom hver). Tomt = alle fra sitemap.xml"
+        required: false
+        default: ""
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Hent kode
+        uses: actions/checkout@v4
+
+      - name: Send adresser til IndexNow
+        env:
+          INDEXNOW_KEY: c91b4e6ef092129e276786a534c7a603
+          EKSTRA_URLER: ${{ github.event.inputs.urler }}
+        run: |
+          python3 - <<'PY'
+          import os, re, sys, json, urllib.request, urllib.error
+
+          host = "inflasjonskalkulator.no"
+          key = os.environ["INDEXNOW_KEY"]
+          key_location = f"https://{host}/{key}.txt"
+
+          # 1. Nøkkelfilen må være publisert før IndexNow godtar innsendingen
+          try:
+              with urllib.request.urlopen(key_location, timeout=30) as r:
+                  body = r.read().decode("utf-8").strip()
+          except Exception as e:
+              print(f"Fant ikke nøkkelfilen på {key_location} ({e}). Vent til siste publisering er ferdig, og prøv igjen.")
+              sys.exit(1)
+          if body != key:
+              print("Nøkkelfilen på nettstedet har et annet innhold enn nøkkelen i denne jobben. Avbryter.")
+              sys.exit(1)
+          print("Nøkkelfilen er publisert og stemmer.")
+
+          # 2. Adresser: de som er limt inn, ellers alle fra sitemap.xml
+          ekstra = os.environ.get("EKSTRA_URLER", "").split()
+          if ekstra:
+              urls = ekstra
+          else:
+              xml = open("sitemap.xml", encoding="utf-8").read()
+              urls = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", xml)
+          urls = [u for u in dict.fromkeys(urls) if u.startswith(f"https://{host}/")]
+          if not urls:
+              print("Ingen adresser å sende.")
+              sys.exit(1)
+          print(f"Sender {len(urls)} adresser.")
+
+          # 3. Send til IndexNow (maks 10 000 per kall)
+          for i in range(0, len(urls), 10000):
+              payload = {"host": host, "key": key, "keyLocation": key_location, "urlList": urls[i:i + 10000]}
+              req = urllib.request.Request(
+                  "https://api.indexnow.org/indexnow",
+                  data=json.dumps(payload).encode("utf-8"),
+                  headers={"Content-Type": "application/json; charset=utf-8"},
+                  method="POST",
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as r:
+                      print("IndexNow svarte", r.status, "(200 = mottatt, 202 = mottatt, nøkkelen verifiseres)")
+              except urllib.error.HTTPError as e:
+                  print("IndexNow svarte", e.code, e.read().decode("utf-8", "replace")[:300])
+                  sys.exit(1)
+          PY
