@@ -391,6 +391,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://inflasjonskalkulator.no/arbeidsgiver-kalkulator</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://inflasjonskalkulator.no/kpi-kalkulator</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>

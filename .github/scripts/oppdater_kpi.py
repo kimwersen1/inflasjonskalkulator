@@ -28,10 +28,10 @@ SSB_API_URL = "https://data.ssb.no/api/v0/no/table/14700"
 GRUPPER = {
     "00":    "kpi_total",     # I alt
     "01":    "matvarer",      # Matvarer og alkoholfrie drikkevarer
-    "04.5":  "elektrisitet",  # Elektrisitet inkl. nettleie
+    "04.5.1":"elektrisitet",  # Elektrisitet inkl. nettleie
     "04.1":  "husleie",       # Betalt husleie
     "07.2.2":"drivstoff",     # Drivstoff og smøremidler
-    "08.1":  "teletjenester", # Teletjenester
+    "08.3":  "teletjenester", # Teletjenester (informasjons- og kommunikasjonstjenester)
 }
 AKTIVE_KODER = {}  # Fylles ut dynamisk ved API-kall
 
@@ -112,6 +112,12 @@ def finn_konsumgruppe_koder(metadata):
             if kategori in funnet:
                 break
     
+    # Eksakte koder (GRUPPER) går foran fritekstsøket over, som kan treffe feil
+    # gruppe (f.eks. "04 Bolig, elektrisitet og brensel" i stedet for elektrisitet).
+    for kode, navn in GRUPPER.items():
+        if kode in values:
+            funnet[navn] = kode
+
     # Finn ContentsCode
     contents_var = None
     contents_code = None
@@ -213,7 +219,13 @@ def beregn_endringer(data, mnd_kode, fjor_kode):
 
 
 def fp(v):
-    return f"+{v:.1f} %" if v >= 0 else f"{v:.1f} %"
+    """+3,6 % / -1,2 % (norsk desimalkomma)."""
+    return (f"+{v:.1f} %" if v >= 0 else f"{v:.1f} %").replace(".", ",")
+
+
+def kf(v):
+    """3,6 (norsk desimalkomma, uten fortegn)."""
+    return f"{v:.1f}".replace(".", ",")
 
 def farge(v):
     return "pos" if v >= 0 else "neg"
@@ -237,11 +249,11 @@ def oppdater_kpi_bar(html, e, mnd_label):
 
 def oppdater_kategori_kort(html, e, mnd_label):
     mapping = {
-        "kpi_total": "KPI totalt \\(alle varer\\)",
-        "matvarer": "Matvarer og alkoholfrie drikkevarer",
-        "elektrisitet": "Elektrisitet inkl\\. nettleie",
+        "kpi_total": "KPI totalt(?: \\(alle varer\\))?",
+        "matvarer": "Matvarer og (?:alkoholfrie )?drikkevarer",
+        "elektrisitet": "Elektrisitet(?: inkl\\. nettleie)?",
         "husleie": "Husleie",
-        "drivstoff": "Drivstoff og sm\\xf8remidler",
+        "drivstoff": "Drivstoff(?: og sm\\xf8remidler)?",
         "teletjenester": "Teletjenester",
     }
     for key, pattern in mapping.items():
@@ -424,7 +436,7 @@ footer a{{color:rgba(255,255,255,0.8);text-decoration:none}}
     <div class="sc"><span class="sv">{fp(husleie)}</span><div class="sl">Husleie</div></div>
   </div>
   <div class="ab">
-    <p>Konsumprisindeksen (KPI) steg <strong>{kpi:.1f} prosent</strong> fra {mnd_str} {aar_fjor} til {mnd_str} {aar}, viser tall fra SSB. Matvarer steg {mat:.1f} %, mens strømprisene endret seg med {strom:.1f} %.</p>
+    <p>Konsumprisindeksen (KPI) steg <strong>{kf(kpi)} prosent</strong> fra {mnd_str} {aar_fjor} til {mnd_str} {aar}, viser tall fra SSB. Matvarer steg {kf(mat)} %, mens strømprisene endret seg med {kf(strom)} %.</p>
     <div class="hb"><strong>Kort oppsummert:</strong> Norsk inflasjon var {fp(kpi)} i {mnd_str} {aar}. Det som kostet 10 000 kr i {mnd_str} {aar_fjor} koster {pris_10k} kr i {mnd_str} {aar}.</div>
     <h2>Inflasjon per kategori – {mnd_str} {aar}</h2>
     <div class="kg">
@@ -436,9 +448,9 @@ footer a{{color:rgba(255,255,255,0.8);text-decoration:none}}
       <div class="kc"><div class="ki">📊</div><div class="kinfo"><div class="kn">KPI totalt</div><div class="ks">SSB KPI, {mnd_kort} {aar}</div></div><div class="kp {fg(kpi)}">{fp(kpi)}</div></div>
     </div>
     <h2>Hva betyr dette for deg?</h2>
-    <p>En inflasjon på {kpi:.1f} % betyr at det som kostet 10 000 kr i {mnd_str} {aar_fjor} koster {pris_10k} kr i {mnd_str} {aar}. Bruk vår <a href="/" style="color:var(--green-dark);">inflasjonskalkulator</a> for å beregne hva dine konkrete beløp er verdt etter prisvekst.</p>
+    <p>En inflasjon på {kf(kpi)} % betyr at det som kostet 10 000 kr i {mnd_str} {aar_fjor} koster {pris_10k} kr i {mnd_str} {aar}. Bruk vår <a href="/" style="color:var(--green-dark);">inflasjonskalkulator</a> for å beregne hva dine konkrete beløp er verdt etter prisvekst.</p>
     <div class="cta">
-      <div><strong>Beregn din kjøpekraft</strong><p>Se hva pengene dine er verdt etter {kpi:.1f} % prisvekst.</p></div>
+      <div><strong>Beregn din kjøpekraft</strong><p>Se hva pengene dine er verdt etter {kf(kpi)} % prisvekst.</p></div>
       <a href="/" class="cta-btn">Åpne inflasjonskalkulator →</a>
     </div>
     <div class="relatert">
@@ -764,13 +776,15 @@ def oppdater_konsumprisindeksen_artikkel(endringer, forrige_mnd, pub_dato):
     # 3. Legg til ny tabellrad øverst i tabellen (unngå duplikater)
     ny_rad = f'        <tr><td>{mnd_str} {aar}</td><td>+{kpi_str} %</td><td>{pub_dato_str}</td></tr>'
     if f'<td>{mnd_str} {aar}</td>' not in html:
-        html = html.replace(
-            '<thead><tr><th>Måned</th><th>KPI (12 mnd)</th><th>Publisert</th></tr></thead>\n',
-            f'<thead><tr><th>Måned</th><th>KPI (12 mnd)</th><th>Publisert</th></tr></thead>\n      <tbody>\n{ny_rad}\n'
-        )
-        # Lukk tbody om den ikke finnes
-        if '<tbody>' in html and '</tbody>' not in html:
-            html = html.replace('</table>', '      </tbody>\n    </table>')
+        thead = '<thead><tr><th>Måned</th><th>KPI (12 mnd)</th><th>Publisert</th></tr></thead>\n'
+        if thead + '      <tbody>\n' in html:
+            # Tabellen har allerede en tbody: legg raden øverst i den (ikke åpne en ny)
+            html = html.replace(thead + '      <tbody>\n', thead + '      <tbody>\n' + ny_rad + '\n', 1)
+        else:
+            html = html.replace(thead, thead + '      <tbody>\n' + ny_rad + '\n', 1)
+            # Lukk tbody om den ikke finnes
+            if '<tbody>' in html and '</tbody>' not in html:
+                html = html.replace('</table>', '      </tbody>\n    </table>')
 
     # 4. Oppdater FAQ-svar med siste tall
     html = re.sub(
@@ -817,7 +831,7 @@ def generer_og_bilder(endringer, forrige_mnd):
     aar = forrige_mnd.year
 
     def fp(v):
-        return f"+{v:.1f} %" if v >= 0 else f"{v:.1f} %"
+        return (f"+{v:.1f} %" if v >= 0 else f"{v:.1f} %").replace(".", ",")
 
     def lag_base_svg(tittel_linjer, undertittel, emoji, bilde_id):
         tittel_html = ""
@@ -939,7 +953,7 @@ def oppdater_kpi_oversikt(endringer, forrige_mnd, pub_dato):
     aar = forrige_mnd.year
     pub_mnd = MND_LANG[datetime.now().month]
     pub_dag = datetime.now().day
-    fp_val = f"+{kpi:.1f} %" if kpi >= 0 else f"{kpi:.1f} %"
+    fp_val = fp(kpi)
     hoy_klasse = "hoy" if kpi >= 3.0 else ""
 
     with open(oversikt_fil, "r", encoding="utf-8") as f:

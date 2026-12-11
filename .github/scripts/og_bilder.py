@@ -242,8 +242,8 @@ def kpi_svg(mnd_str, aar, kpi=None, mat=None, strom=None, undertekst=None, id_="
 
 
 def fp(v):
-    """+3.6 % / -1.2 % (samme skrivemåte som KPI-sidene)."""
-    return f"+{v:.1f} %" if v >= 0 else f"{v:.1f} %"
+    """+3,6 % / -1,2 % (samme skrivemåte som KPI-sidene)."""
+    return (f"+{v:.1f} %" if v >= 0 else f"{v:.1f} %").replace(".", ",")
 
 
 def index_svg(mnd_str, aar, kpi, mat, strom, id_="index"):
