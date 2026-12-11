@@ -3057,21 +3057,7 @@ function toggleMobileNav(){
   if(m){m.classList.toggle('open');}
   if(b){b.classList.toggle('open');}
 }
-function closeSearch(){
-  var o=document.getElementById('searchOverlay');
-  if(o){o.classList.remove('open');}
-}
-function closeSearchOnBg(e){
-  if(e.target===document.getElementById('searchOverlay'))closeSearch();
-}
-function doSearch(v){
-  var r=document.getElementById('searchResults');
-  if(!r)return;
-  if(!v||v.length<2){r.innerHTML='';return;}
-  r.innerHTML='<div class="nav-search-empty">Søker...</div>';
-}
-function searchKey(e){if(e.key==='Escape')closeSearch();}
-document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSearch();});
+// Søk: den ekte søkefunksjonen (doSearch/searchKey/closeSearch) er definert i skriptet over
 </script>
 <script src="/site.js?v=20261207f" defer></script>
 </body>

@@ -30,7 +30,7 @@
 {"@context":"https://schema.org","@type":"WebApplication","image":{"@type":"ImageObject","url":"https://inflasjonskalkulator.no/og/bompenge-kalkulator.png","width":1200,"height":630,"caption":"Bompenge Kalkulator 2026 – Beregn bompenger på norske veier. Illustrasjon fra inflasjonskalkulator.no"},"name":"Bompenge Kalkulator","url":"https://inflasjonskalkulator.no/bompenge-kalkulator","description":"Beregn bompenger for norske veier med AutoPASS-rabatt. Kalkulatoren viser kostnad per passering, per dag, per måned og per år.","applicationCategory":"FinanceApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"},"datePublished":"2026-12-01"}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er AutoPASS-rabatt?","acceptedAnswer":{"@type":"Answer","text":"AutoPASS er det norske elektroniske betalingssystemet for bompenger. Med en AutoPASS-brikke i bilen får du automatisk rabatt på bompenger — vanligvis 10–20% avhengig av bompengeselskap. I tillegg slipper du å stoppe i betalingsautomater. AutoPASS-brikken koster typisk 200–300 kr og er koblet til en avtale med et bompengeselskap."}},{"@type":"Question","name":"Hva koster bompenger i Norge?","acceptedAnswer":{"@type":"Answer","text":"Bompengesatser varierer mye avhengig av strekning og kjøretøytype. Typiske satser i 2026: personbil uten AutoPASS 15–80 kr per passering, med AutoPASS 12–65 kr. Tunge kjøretøy betaler mer. El-biler betaler halv sats i de fleste bomringer, men noen bomringer har opphevet elbilrabatt etter 2023. Konkrete satser finner du på bompengeselskapets egne nettsider."}},{"@type":"Question","name":"Betaler el-biler bompenger?","acceptedAnswer":{"@type":"Answer","text":"Ja, el-biler betaler bompenger i Norge, men med rabatt. Fra 2023 besluttet Stortinget at el-biler kan belastes opp til 50% av ordinær sats i by-bomringene. Mange bomselskaper har innført halv sats for el-biler. Hydrogen-biler og andre nullutslippsbiler har tilsvarende regler. Sjekk det aktuelle bompengeselskapets nettsider for gjeldende satser for el-biler."}},{"@type":"Question","name":"Hva er månedstaket for bompenger?","acceptedAnswer":{"@type":"Answer","text":"Mange bompengeselskaper har et månedlig tak på antall passeringer du betaler for. Når du har passert et visst antall ganger i måneden, er resten gratis. Typisk tak er 60–80 passeringer per kjøretøy per måned. Dette er særlig relevant for pendlere som passerer bommen mange ganger daglig. Kalkulatoren tar ikke hensyn til månedstaket — sjekk ditt bompengeselskap for konkrete regler."}},{"@type":"Question","name":"Kan jeg trekke bompenger på skatten?","acceptedAnswer":{"@type":"Answer","text":"Nei, bompenger til og fra jobb er ikke fradragsberettiget på skatten i Norge. Derimot er det reisefradrag for pendlere (reiseavstand over 9 km til jobb, fradrag for 22 øre per km over 9 km), men dette er uavhengig av om du betaler bompenger. Kjøregodtgjørelse fra arbeidsgiver dekker noen ganger bompenger — sjekk din arbeidsavtale."}}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er AutoPASS-rabatt?","acceptedAnswer":{"@type":"Answer","text":"AutoPASS er det norske elektroniske betalingssystemet for bompenger. Med en AutoPASS-brikke i bilen får du automatisk rabatt på bompenger — vanligvis 20 %. I tillegg slipper du å stoppe i betalingsautomater. AutoPASS-brikken koster typisk 200–300 kr og er koblet til en avtale med et bompengeselskap."}},{"@type":"Question","name":"Hva koster bompenger i Norge?","acceptedAnswer":{"@type":"Answer","text":"Bompengesatser varierer mye avhengig av strekning og kjøretøytype. Typiske satser i 2026: personbil uten AutoPASS 15–80 kr per passering, med AutoPASS 12–65 kr. Tunge kjøretøy betaler mer. Elbiler betaler maks 70 % av ordinær sats. Konkrete satser finner du på bompengeselskapets egne nettsider."}},{"@type":"Question","name":"Betaler el-biler bompenger?","acceptedAnswer":{"@type":"Answer","text":"Ja, elbiler betaler bompenger i Norge, men med rabatt. Elbiler kan belastes maks 70 % av ordinær sats (grensen var tidligere 50 %), og rabatten gjelder normalt bare med AutoPASS-avtale. Satsene varierer: i Oslo er elbilsatsen ca. 55 % av satsen for bensinbil. Hydrogen-biler og andre nullutslippsbiler har tilsvarende regler. Sjekk det aktuelle bompengeselskapets nettsider for gjeldende satser for el-biler."}},{"@type":"Question","name":"Hva er månedstaket for bompenger?","acceptedAnswer":{"@type":"Answer","text":"Mange bompengeselskaper har et månedlig tak på antall passeringer du betaler for. Når du har passert et visst antall ganger i måneden, er resten gratis. Taket varierer mellom selskapene (for eksempel 40 passeringer per måned i Ryfylke). Dette er særlig relevant for pendlere som passerer bommen mange ganger daglig. Kalkulatoren tar ikke hensyn til månedstaket — sjekk ditt bompengeselskap for konkrete regler."}},{"@type":"Question","name":"Kan jeg trekke bompenger på skatten?","acceptedAnswer":{"@type":"Answer","text":"Nei, bompenger til og fra jobb er ikke fradragsberettiget på skatten i Norge. Derimot kan dokumenterte bompenger på arbeidsreisen tas med i reisefradraget for pendlere (1,90 kr per km i 2026 pluss faktiske bom- og fergeutgifter, men bare samlede kostnader over 12 000 kr gir fradrag). Kjøregodtgjørelse fra arbeidsgiver dekker noen ganger bompenger — sjekk din arbeidsavtale."}}]}
 </script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -156,13 +156,13 @@ footer a:hover{color:#fff}
     <label class="kalk-label">Kjøretøytype</label>
     <div class="hurtig" id="kjoretoyHurtig">
       <button class="active" onclick="settKjoretoey('personbil')" data-v="personbil">Personbil</button>
-      <button onclick="settKjoretoey('elbil')" data-v="elbil">Elbil (50% rabatt)</button>
+      <button onclick="settKjoretoey('elbil')" data-v="elbil">Elbil (maks 70 % av sats)</button>
       <button onclick="settKjoretoey('tung')" data-v="tung">Tung kjøretøy (3,5t+)</button>
     </div>
 
     <div class="check-row">
       <input type="checkbox" id="autopass" checked onchange="beregn()">
-      <label for="autopass">Jeg har AutoPASS-brikke (10–20% rabatt)</label>
+      <label for="autopass">Jeg har AutoPASS-brikke (typisk 20 % rabatt)</label>
     </div>
 
     <div style="margin:1.25rem 0 0.5rem">
@@ -208,24 +208,19 @@ footer a:hover{color:#fff}
 
   <div class="kalk-card" style="padding:1.5rem">
     <h2>📋 Typiske bompengesatser 2026 (veiledende)</h2>
-    <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:1rem">Personbil med AutoPASS. Priser kan ha endret seg — sjekk aktuelle bomselskaper.</p>
+    <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:1rem">Personbil med AutoPASS-avtale. Lav sats = utenom rush, høy sats = rush. Priser kan ha endret seg — sjekk aktuelle bomselskaper.</p>
     <div style="overflow-x:auto">
       <table class="ref-table">
         <thead><tr><th>Bomring / strekning</th><th>Lav sats</th><th>Høy sats</th><th>Elbil</th></tr></thead>
         <tbody>
-          <tr><td>Oslo Bomring (indre)</td><td>6 kr</td><td>22 kr</td><td>50%</td></tr>
-          <tr><td>Oslo Bomring (ytre)</td><td>5 kr</td><td>18 kr</td><td>50%</td></tr>
-          <tr><td>Fjellinjen (Oslo)</td><td>6 kr</td><td>22 kr</td><td>50%</td></tr>
-          <tr><td>Vegamot (Trondheim)</td><td>8 kr</td><td>19 kr</td><td>50%</td></tr>
-          <tr><td>Bomvegselskap Vest (Bergen)</td><td>9 kr</td><td>26 kr</td><td>50%</td></tr>
-          <tr><td>North Sea Road (Stavanger)</td><td>12 kr</td><td>35 kr</td><td>50%</td></tr>
-          <tr><td>Ryfast tunnel</td><td>42 kr</td><td>42 kr</td><td>50%</td></tr>
-          <tr><td>Rennfast</td><td>50 kr</td><td>50 kr</td><td>50%</td></tr>
-          <tr><td>Fjord1 ferge (alternativ vei)</td><td>80 kr</td><td>120 kr</td><td>50%</td></tr>
+          <tr><td>Oslo – Fjellinjen (bensin/hybrid)</td><td>30,40 kr</td><td>37,60 kr</td><td>16,80 / 20,80 kr</td></tr>
+          <tr><td>Oslo – Fjellinjen (diesel)</td><td>33,60 kr</td><td>40,00 kr</td><td>16,80 / 20,80 kr</td></tr>
+          <tr><td>Trondheim – Miljøpakken (fossil, sats fra 3. des. 2024)</td><td>17,60 kr</td><td>35,20 kr</td><td>12,32 / 24,64 kr</td></tr>
+          <tr><td>Ryfast / Ryfylketunnelen (sats fra 1. juli 2024)</td><td>133,60 kr</td><td>133,60 kr</td><td>93,52 kr</td></tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:0.8rem;color:var(--text-muted)">Kilde: Fjellinjen, Vegamot, Bomvegselskap Vest, Ferde (veiledende 2026)</p>
+    <p style="font-size:0.8rem;color:var(--text-muted)">Kilde: Fjellinjen (satser fra 1. januar 2026), Vegamot, Ferde. Fra 1. januar 2027 øker satsene i Oslo. Veiledende – sjekk alltid bomselskapet.</p>
   </div>
 
   <div class="content">
@@ -233,26 +228,26 @@ footer a:hover{color:#fff}
     <p>Bompenger er avgifter du betaler for å kjøre gjennom bomstasjoner på norske veier, tunneler og broer. Pengene brukes til å finansiere utbygging og vedlikehold av veier og kollektivtrafikk. Norge er ett av landene med flest bomstasjoner per innbygger i verden.</p>
 
     <h2>AutoPASS — spar penger med brikke</h2>
-    <p>AutoPASS er det elektroniske betalingssystemet for norske bommer. Med en AutoPASS-brikke skjer betalingen automatisk uten å stoppe. Du får rabatt (vanligvis 10–20% avhengig av bomselskap) og slipper fakturagebyr. Brikken koster 200–300 kr og er koblet til en avtale med et bompengeselskap (Fremtind, Fjellinjen, Vegamot m.fl.).</p>
+    <p>AutoPASS er det elektroniske betalingssystemet for norske bommer. Med en AutoPASS-brikke skjer betalingen automatisk uten å stoppe. Du får rabatt (vanligvis 20 %) og slipper fakturagebyr. Brikken er koblet til en avtale med et bompengeselskap (Fjellinjen, Ferde, Vegamot m.fl.), og prisen på brikken varierer – sjekk hos bompengeselskapet.</p>
 
     <h2>El-biler og bompenger</h2>
-    <p>Etter Stortingets vedtak kan el-biler belastes opptil 50% av ordinær sats i by-bomringene. I praksis varierer det: noen bomringer tar halv sats av el-biler, andre har egne satser. Kalkulatoren inkluderer 50% el-bilrabatt som et veiledende estimat.</p>
+    <p>Etter Stortingets vedtak kan elbiler belastes maks 70 % av ordinær sats (grensen var tidligere 50 %), og rabatten gjelder normalt bare med AutoPASS-avtale. I praksis varierer det: i Oslo betaler elbil ca. 55 % av sats for bensinbil, i Ryfast 70 %. Kalkulatoren bruker 70 % som veiledende estimat (øvre grense).</p>
 
     <h2>Månedlig tak og frikort</h2>
-    <p>Mange bompengeselskaper har et månedlig tak. Når du har passert et visst antall ganger, betaler du ikke mer den måneden. Typisk tak er 60–80 passeringer per kjøretøy per måned. Pensjonister og andre grupper kan søke om redusert sats i noen bomringer.</p>
+    <p>Mange bompengeselskaper har et månedlig tak. Når du har passert et visst antall ganger, betaler du ikke mer den måneden. Taket varierer mellom selskapene (for eksempel 40 passeringer per måned i Ryfylke med AutoPASS-avtale). Pensjonister og andre grupper kan søke om redusert sats i noen bomringer.</p>
 
     <h2>Reisefradrag og bompenger</h2>
-    <p>Bompenger kan ikke trekkes fra på skatten direkte. Du kan imidlertid kreve reisefradrag (minstefradraget) som pendler, basert på avstand — uavhengig av om du passerer bommer. Noen arbeidsgivere gir kjøregodtgjørelse som dekker bompenger.</p>
+    <p>Bompenger kan ikke trekkes fra på skatten alene, men dokumenterte bompenger på arbeidsreisen kan tas med i reisefradraget sammen med kilometersatsen (1,90 kr per km i 2026). Du får bare fradrag for samlede reisekostnader over 12 000 kr i året. Noen arbeidsgivere gir kjøregodtgjørelse som dekker bompenger.</p>
   </div>
 
   <section>
     <h2 style="font-family:var(--fh);font-weight:700;font-size:1.3rem;color:var(--green-dark);margin:1.5rem 0 0.75rem">Vanlige spørsmål om bompenger</h2>
     <div class="faq-list">
-      <details><summary>Hva er AutoPASS-rabatt?</summary><div class="faq-body">AutoPASS er det norske elektroniske betalingssystemet for bompenger. Med en AutoPASS-brikke i bilen får du automatisk rabatt på bompenger — vanligvis 10–20% avhengig av bompengeselskap. I tillegg slipper du å stoppe i betalingsautomater. AutoPASS-brikken koster typisk 200–300 kr.</div></details>
-      <details><summary>Hva koster bompenger i Norge?</summary><div class="faq-body">Bompengesatser varierer mye avhengig av strekning og kjøretøytype. Typiske satser i 2026: personbil uten AutoPASS 15–80 kr per passering, med AutoPASS 12–65 kr. Tunge kjøretøy betaler mer. El-biler betaler halv sats i de fleste bomringer.</div></details>
-      <details><summary>Betaler el-biler bompenger?</summary><div class="faq-body">Ja, el-biler betaler bompenger i Norge, men med rabatt. Fra 2023 besluttet Stortinget at el-biler kan belastes opp til 50% av ordinær sats i by-bomringene. Mange bomselskaper har innført halv sats for el-biler. Sjekk det aktuelle bompengeselskapets nettsider for gjeldende satser.</div></details>
-      <details><summary>Hva er månedstaket for bompenger?</summary><div class="faq-body">Mange bompengeselskaper har et månedlig tak på antall passeringer du betaler for. Når du har passert et visst antall ganger i måneden, er resten gratis. Typisk tak er 60–80 passeringer per kjøretøy per måned. Dette er særlig relevant for pendlere som passerer bommen mange ganger daglig.</div></details>
-      <details><summary>Kan jeg trekke bompenger på skatten?</summary><div class="faq-body">Nei, bompenger til og fra jobb er ikke fradragsberettiget på skatten i Norge. Derimot er det reisefradrag for pendlere (reiseavstand over 9 km til jobb, fradrag for 22 øre per km over 9 km), men dette er uavhengig av om du betaler bompenger.</div></details>
+      <details><summary>Hva er AutoPASS-rabatt?</summary><div class="faq-body">AutoPASS er det norske elektroniske betalingssystemet for bompenger. Med en AutoPASS-brikke i bilen får du automatisk rabatt på bompenger — vanligvis 20 %. I tillegg slipper du å stoppe i betalingsautomater. AutoPASS-brikken koster typisk 200–300 kr.</div></details>
+      <details><summary>Hva koster bompenger i Norge?</summary><div class="faq-body">Bompengesatser varierer mye avhengig av strekning og kjøretøytype. Typiske satser i 2026: i Oslo betaler en bensinbil med AutoPASS 30,40 kr utenom rush og 37,60 kr i rush (dieselbil 33,60 og 40 kr, elbil 16,80 og 20,80 kr). I Trondheim betaler en fossilbil med brikke 17,60–35,20 kr, og Ryfast koster ca. 134 kr. Tunge kjøretøy betaler mer. Elbiler betaler maks 70 % av ordinær sats.</div></details>
+      <details><summary>Betaler el-biler bompenger?</summary><div class="faq-body">Ja, elbiler betaler bompenger i Norge, men med rabatt. Elbiler kan belastes maks 70 % av ordinær sats (grensen var tidligere 50 %), og rabatten gjelder normalt bare med AutoPASS-avtale. Satsene varierer: i Oslo er elbilsatsen ca. 55 % av satsen for bensinbil. Sjekk det aktuelle bompengeselskapets nettsider for gjeldende satser.</div></details>
+      <details><summary>Hva er månedstaket for bompenger?</summary><div class="faq-body">Mange bompengeselskaper har et månedlig tak på antall passeringer du betaler for. Når du har passert et visst antall ganger i måneden, er resten gratis. Taket varierer mellom selskapene (for eksempel 40 passeringer per måned i Ryfylke). Dette er særlig relevant for pendlere som passerer bommen mange ganger daglig.</div></details>
+      <details><summary>Kan jeg trekke bompenger på skatten?</summary><div class="faq-body">Nei, bompenger til og fra jobb er ikke fradragsberettiget på skatten i Norge. Derimot kan dokumenterte bompenger på arbeidsreisen tas med i reisefradraget for pendlere (1,90 kr per km i 2026 pluss faktiske bom- og fergeutgifter, men bare samlede kostnader over 12 000 kr gir fradrag).</div></details>
     </div>
   </section>
 
@@ -275,8 +270,8 @@ let rader = [];
 let radId = 0;
 
 const FORHANDS_RADER = [
-  {navn:'Jobb tur (bom)', sats:22, antall:1},
-  {navn:'Jobb retur (bom)', sats:22, antall:1},
+  {navn:'Jobb tur (bom)', sats:38, antall:1},
+  {navn:'Jobb retur (bom)', sats:38, antall:1},
 ];
 
 function settKjoretoey(v){
@@ -338,14 +333,11 @@ function beregn(){
   const ukerAar = parseFloat(document.getElementById('ukerAar').value)||46;
 
   // Beregn rabattfaktor
-  let rabatt = 1.0;
-  if(kjoretoey === 'elbil') rabatt *= 0.5;
-  if(harAutopass) rabatt *= 0.85; // 15% AutoPASS rabatt (veiledende)
-  if(kjoretoey === 'tung') rabatt = harAutopass ? 2.5 * 0.9 : 2.5; // tunge kjøretøy ~2.5x sats
+  // Faktorer (veiledende): elbil maks 70 % av ordinær sats, AutoPASS-brikke typisk 20 % rabatt, tunge kjøretøy ca. 2,5 x sats
 
   let totalPerDag = 0;
   rader.forEach(r=>{
-    const netto = r.sats * r.antall * (kjoretoey==='tung' ? 2.5 : 1) * (kjoretoey==='elbil' ? 0.5 : 1) * (harAutopass ? 0.85 : 1);
+    const netto = r.sats * r.antall * (kjoretoey==='tung' ? 2.5 : 1) * (kjoretoey==='elbil' ? 0.7 : 1) * (harAutopass ? 0.8 : 1);
     totalPerDag += netto;
   });
 
