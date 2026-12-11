@@ -125,6 +125,9 @@ IKONER = {
 
 
 def velg_ikon(slug, tittel, kind):
+    if kind == "info":
+        return {"om-oss": "person", "kontakt": "snakkebobler", "personvern": "skjold", "annonseinformasjon": "dokument"}.get(
+            os.path.splitext(os.path.basename(slug))[0], "dokument")
     t = (slug + " " + rens_tittel(tittel)).lower()
     if "ferie" in slug.lower() and "oppsigelse" not in slug.lower():
         return "sol"
@@ -360,7 +363,12 @@ def kort_tekst(filrel, tittel, beskr):
     return over, stor_forst(under)
 
 
+INFOSIDER = ("om-oss.html", "kontakt.html", "personvern.html", "annonseinformasjon.html")
+
+
 def side_type(filrel):
+    if filrel in INFOSIDER:
+        return "info"
     if filrel.startswith("kpi-rapport/") and not filrel.endswith("index.html"):
         return "kpi"
     if filrel.startswith("artikler/") and not filrel.endswith("index.html"):
@@ -370,7 +378,7 @@ def side_type(filrel):
     return "kalkulator"
 
 
-MERKELAPP = {"artikkel": "Artikkel", "kalkulator": "Gratis kalkulator", "oversikt": "Oversikt", "kpi": "Kilde: SSB / KPI"}
+MERKELAPP = {"artikkel": "Artikkel", "kalkulator": "Gratis kalkulator", "oversikt": "Oversikt", "kpi": "Kilde: SSB / KPI", "info": "Om nettstedet"}
 
 _TRANS = str.maketrans({"æ": "ae", "ø": "o", "å": "a", "é": "e", "ö": "o", "ä": "a", "ü": "u", "о": "o"})
 
