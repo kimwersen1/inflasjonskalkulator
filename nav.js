@@ -16,7 +16,7 @@
   /* Toggle mobilmeny */
   window.toggleMenu = function () {
     const m = document.getElementById('nav-mobile');
-    const b = document.getElementById('nav-burger');
+    const b = (document.getElementById('navBurger') || document.getElementById('nav-burger'));
     if (!m || !b) return;
     const open = m.classList.toggle('open');
     b.classList.toggle('open', open);
@@ -26,12 +26,11 @@
   /* Lukk meny ved klikk utenfor */
   document.addEventListener('click', function (e) {
     const m = document.getElementById('nav-mobile');
-    const b = document.getElementById('nav-burger');
+    const b = (document.getElementById('navBurger') || document.getElementById('nav-burger'));
     if (!m || !m.classList.contains('open')) return;
-    if (!m.contains(e.target) && !b.contains(e.target)) {
+    if (!m.contains(e.target) && !(b && b.contains(e.target))) {
       m.classList.remove('open');
-      b.classList.remove('open');
-      b.setAttribute('aria-expanded', 'false');
+      if (b) { b.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); }
     }
   });
 
@@ -39,7 +38,7 @@
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') {
       const m = document.getElementById('nav-mobile');
-      const b = document.getElementById('nav-burger');
+      const b = (document.getElementById('navBurger') || document.getElementById('nav-burger'));
       if (m) { m.classList.remove('open'); }
       if (b) { b.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); }
     }
