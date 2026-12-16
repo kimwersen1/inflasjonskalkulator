@@ -143,7 +143,7 @@ def velg_ikon(slug, tittel, kind):
         (r"bolig|husleie|eiendom|dokumentavgift|energimerking|hvem-eier|bsu|gjeldsrenter", "hus"),
         (r"netto", "prosent"),
         (r"bmi|kmi|kalori|vekt|promille|alkohol|gravid|svangerskap|frikort|egenandel", "hjerte"),
-        (r"kredittkort|aksje|fond|spar|rente|lån|laan|refinans|gjeld|budsjett|terminbel|termin|\bips\b|ips-", "mynter"),
+        (r"kredittkort|aksje|fond|spar|rente|lån|laan|refinans|gjeld|budsjett|terminbel|termin|\bips\b|ips-|egenkapital|depositum", "mynter"),
         (r"barn|foreldre|pappa|kontantst|engangsst|\bsfo\b|sfo-|klær", "smilefjes"),
         (r"\barv|arveavgift|\bgave|gave-", "vekt"),
         (r"dagpenger|sykepenger|uføre|ufore|\baap\b|aap-|arbeidsavklaring|bostøtte|bostotte|sosialhjelp|nav-|alderspensjon|\bafp\b|afp-|pensjon|sykemelding|permittering", "person"),

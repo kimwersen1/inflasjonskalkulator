@@ -33,7 +33,7 @@
   "headline": "Skatt ved Boligsalg 2026 – Skattefritak, Gevinstskatt og Regler",
   "description": "Alt om skatt ved boligsalg 2026: skattefritak primærbolig, gevinstskatt sekundærbolig, botidskrav og kalkulator.",
   "datePublished": "2026-12-03",
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-16",
   "author": {"@type": "Organization", "name": "inflasjonskalkulator.no"},
   "publisher": {"@type": "Organization", "name": "inflasjonskalkulator.no", "url": "https://inflasjonskalkulator.no"},
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://inflasjonskalkulator.no/artikler/skatt-boligsalg"},
@@ -198,7 +198,7 @@ tr:nth-child(even) td{background:#eff6ff}
     <div class="bc"><a href="/">Hjem</a><span>›</span><a href="/artikler/">Artikler</a><span>›</span> Skatt ved boligsalg 2026</div>
     <div class="tag">Bolig & Skatt</div>
     <h1>Skatt ved boligsalg 2026 – Skattefritak, gevinstskatt og regler</h1>
-    <p class="meta">Oppdatert: 3. desember 2026 · 10 min lesetid</p>
+    <p class="meta">Oppdatert: 16. desember 2026 · 10 min lesetid</p>
     <div class="stat-row">
       <div class="stat-box"><span class="stat-num">0 %</span><span class="stat-lbl">skatt primærbolig (12 mnd botid)</span></div>
       <div class="stat-box"><span class="stat-num">22 %</span><span class="stat-lbl">gevinstskatt sekundærbolig</span></div>
@@ -361,7 +361,7 @@ tr:nth-child(even) td{background:#eff6ff}
         <tbody>
           <tr><td><strong>Opprinnelig kjøpspris</strong></td><td>✅ Ja</td><td>3 500 000 kr</td></tr>
           <tr><td><strong>Dokumentavgift (2,5 %)</strong></td><td>✅ Ja</td><td>87 500 kr</td></tr>
-          <tr><td><strong>Tinglysningsgebyr kjøp</strong></td><td>✅ Ja</td><td>ca. 585 kr</td></tr>
+          <tr><td><strong>Tinglysningsgebyr kjøp</strong></td><td>✅ Ja</td><td>ca. 545 kr</td></tr>
           <tr><td><strong>Meglerkostnader kjøp</strong></td><td>✅ Ja</td><td>varierer</td></tr>
           <tr><td><strong>Påkostninger/forbedringer</strong></td><td>✅ Ja (dokumentert)</td><td>Nytt kjøkken, bad, tilbygg</td></tr>
           <tr><td><strong>Vedlikehold (tilbake til original stand)</strong></td><td>❌ Nei</td><td>Maling, reparasjoner</td></tr>
@@ -471,9 +471,9 @@ function beregnBoligSkatt(){
   const paakostr = parseFloat(document.getElementById('b-paakostr').value)||0;
   const ksalg = parseFloat(document.getElementById('b-kostnader').value)||0;
 
-  // Dokumentavgift 2.5 % + tinglysingsgebyr ca. 585 kr
+  // Dokumentavgift 2.5 % + tinglysingsgebyr ca. 545 kr
   const dokAvgift = kjop * 0.025;
-  const tingl = 585;
+  const tingl = 545;
   const kostpris = kjop + dokAvgift + tingl + paakostr;
 
   const gevinst = salg - ksalg - kostpris;
@@ -545,6 +545,12 @@ const NAV_PAGES=[
   {icon:'🔄',name:'Refinansieringskalkulator – samle gjeld og lån',url:'/refinansieringskalkulator',type:'Kalkulator'},
   {icon:'💸',name:'Forbrukslånskalkulator – hva koster forbrukslånet?',url:'/forbrukslanskalkulator',type:'Kalkulator'},
   {icon:'💳',name:'Kredittkortgjeld-kalkulator – hvor lenge tar det å betale ned?',url:'/kredittkortgjeld-kalkulator',type:'Kalkulator'},
+  {icon:'🏠',name:'Hvor mye kan jeg låne? – låneevne-kalkulator for bolig og boliglån',url:'/hvor-mye-kan-jeg-lane',type:'Kalkulator'},
+  {icon:'💰',name:'Egenkapital-kalkulator – hvor mye egenkapital trenger du?',url:'/egenkapital-kalkulator',type:'Kalkulator'},
+  {icon:'📋',name:'Dokumentavgift-kalkulator – avgift og gebyrer ved boligkjøp',url:'/dokumentavgift-kalkulator',type:'Kalkulator'},
+  {icon:'⚖️',name:'Kjøpe eller leie bolig? – hva lønner seg?',url:'/kjope-eller-leie-kalkulator',type:'Kalkulator'},
+  {icon:'🔑',name:'Depositum-kalkulator – hvor mye depositum kan du kreve?',url:'/depositum-kalkulator',type:'Kalkulator'},
+  {icon:'🔑',name:'Råd til å leie? – hvor mye husleie har du råd til?',url:'/rad-til-a-leie-kalkulator',type:'Kalkulator'},
   {icon:'⚡',name:'Strømkalkulator',url:'/stromkalkulator',type:'Kalkulator'},
   {icon:'🏠',name:'Husleiekalkulator',url:'/husleiekalkulator',type:'Kalkulator'},
   {icon:'📊',name:'Indeksregulering Kalkulator',url:'/indeksregulering-kalkulator',type:'Kalkulator'},
