@@ -229,29 +229,43 @@ tr:nth-child(even) td{background:#fff7ed}
 <div class="ab">
   <div class="wrap">
 
-    <figure class="fig" role="img" aria-label="Illustrasjon av en student med bøker og en laptop, med en pengepung og en kalender som symboliserer studiestøtte fra Lånekassen og tilbakebetaling">
-      <svg width="340" height="150" viewBox="0 0 340 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <!-- Student bøker -->
-        <rect x="30" y="80" width="30" height="40" rx="3" fill="#fed7aa" stroke="#a3540a" stroke-width="1.5"/>
-        <rect x="45" y="75" width="30" height="45" rx="3" fill="#fdba74" stroke="#a3540a" stroke-width="1.5"/>
-        <rect x="60" y="70" width="30" height="50" rx="3" fill="#fb923c" stroke="#a3540a" stroke-width="1.5"/>
-        <!-- Student person -->
-        <circle cx="130" cy="60" r="15" fill="#fed7aa" stroke="#a3540a" stroke-width="1.5"/>
-        <rect x="118" y="77" width="24" height="28" rx="4" fill="#a3540a" opacity="0.8"/>
-        <!-- Laptop -->
-        <rect x="118" y="108" width="34" height="22" rx="2" fill="#3c1c00"/>
-        <rect x="120" y="110" width="30" height="17" rx="1" fill="#fed7aa" opacity="0.3"/>
-        <!-- Pengepung -->
-        <rect x="195" y="65" width="45" height="30" rx="8" fill="#3c1c00"/>
-        <circle cx="218" cy="80" r="8" fill="#fed7aa"/>
-        <circle cx="218" cy="80" r="4" fill="#a3540a"/>
-        <!-- Kalender -->
-        <rect x="260" y="60" width="50" height="45" rx="4" fill="#fff7ed" stroke="#a3540a" stroke-width="1.5"/>
-        <line x1="260" y1="72" x2="310" y2="72" stroke="#a3540a" stroke-width="1.5"/>
-        <text x="285" y="92" font-family="Syne,sans-serif" font-size="11" fill="#a3540a" text-anchor="middle" font-weight="800">20 år</text>
-        <text x="285" y="104" font-family="DM Sans,sans-serif" font-size="8" fill="#3c1c00" text-anchor="middle">tilbake-</text>
-        <text x="285" y="114" font-family="DM Sans,sans-serif" font-size="8" fill="#3c1c00" text-anchor="middle">betaling</text>
-        <text x="170" y="145" font-family="DM Sans,sans-serif" font-size="9" fill="#a3540a" text-anchor="middle" font-weight="600">Lånekassen gir 15 488 kr/mnd – inntil 40 % kan bli stipend</text>
+    <figure class="fig" role="img" aria-label="Illustrasjon i tre steg: utbetaling av 15 488 kr per måned fra Lånekassen, fordeling mellom lån og stipend (inntil 40 % kan bli stipend) og 20 års standard nedbetaling">
+      <svg viewBox="0 0 340 150" width="340" height="150" style="width:100%;max-width:520px;height:auto" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs><clipPath id="sl-bar"><rect x="132" y="34" width="76" height="22" rx="7"/></clipPath></defs>
+        <!-- Kort 1: utbetaling -->
+        <rect x="10" y="8" width="100" height="104" rx="10" fill="#fff7ed" stroke="#fdba74" stroke-width="1"/>
+        <text x="60" y="25" font-family="DM Sans,sans-serif" font-size="9" fill="#a3540a" text-anchor="middle" font-weight="700">UTBETALING</text>
+        <rect x="36" y="34" width="48" height="28" rx="5" fill="#fed7aa" stroke="#a3540a" stroke-width="1.5"/>
+        <circle cx="60" cy="48" r="8" fill="#fb923c" stroke="#a3540a" stroke-width="1.5"/>
+        <circle cx="44" cy="48" r="2" fill="#a3540a"/>
+        <circle cx="76" cy="48" r="2" fill="#a3540a"/>
+        <text x="60" y="83" font-family="Syne,sans-serif" font-size="13" fill="#3c1c00" text-anchor="middle" font-weight="800">15 488 kr</text>
+        <text x="60" y="97" font-family="DM Sans,sans-serif" font-size="9.5" fill="#3c1c00" text-anchor="middle">per måned</text>
+        <path d="M113 56 L118 60 L113 64" stroke="#a3540a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Kort 2: fordeling -->
+        <rect x="120" y="8" width="100" height="104" rx="10" fill="#fff7ed" stroke="#fdba74" stroke-width="1"/>
+        <text x="170" y="25" font-family="DM Sans,sans-serif" font-size="9" fill="#a3540a" text-anchor="middle" font-weight="700">FORDELING</text>
+        <g clip-path="url(#sl-bar)">
+          <rect x="132" y="34" width="76" height="22" fill="#3c1c00"/>
+          <rect x="177.6" y="34" width="30.4" height="22" fill="#fb923c"/>
+        </g>
+        <rect x="132" y="34" width="76" height="22" rx="7" stroke="#a3540a" stroke-width="1.5"/>
+        <text x="154.8" y="67" font-family="DM Sans,sans-serif" font-size="8.5" fill="#3c1c00" text-anchor="middle">Lån</text>
+        <text x="192.8" y="67" font-family="DM Sans,sans-serif" font-size="8.5" fill="#3c1c00" text-anchor="middle">Stipend</text>
+        <text x="170" y="83" font-family="Syne,sans-serif" font-size="13" fill="#3c1c00" text-anchor="middle" font-weight="800">Inntil 40 %</text>
+        <text x="170" y="97" font-family="DM Sans,sans-serif" font-size="9.5" fill="#3c1c00" text-anchor="middle">kan bli stipend</text>
+        <path d="M223 56 L228 60 L223 64" stroke="#a3540a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Kort 3: tilbakebetaling -->
+        <rect x="230" y="8" width="100" height="104" rx="10" fill="#fff7ed" stroke="#fdba74" stroke-width="1"/>
+        <text x="280" y="25" font-family="DM Sans,sans-serif" font-size="9" fill="#a3540a" text-anchor="middle" font-weight="700">TILBAKEBETALING</text>
+        <rect x="256" y="34" width="48" height="29" rx="5" fill="#fff" stroke="#a3540a" stroke-width="1.5"/>
+        <path d="M256 39a5 5 0 0 1 5-5h38a5 5 0 0 1 5 5v5H256z" fill="#fb923c" stroke="#a3540a" stroke-width="1.5" stroke-linejoin="round"/>
+        <rect x="264" y="50" width="6" height="5" rx="1" fill="#fdba74"/>
+        <rect x="277" y="50" width="6" height="5" rx="1" fill="#fdba74"/>
+        <rect x="290" y="50" width="6" height="5" rx="1" fill="#fdba74"/>
+        <text x="280" y="83" font-family="Syne,sans-serif" font-size="13" fill="#3c1c00" text-anchor="middle" font-weight="800">20 år</text>
+        <text x="280" y="97" font-family="DM Sans,sans-serif" font-size="9.5" fill="#3c1c00" text-anchor="middle">nedbetalingstid</text>
+        <text x="170" y="136" font-family="DM Sans,sans-serif" font-size="10" fill="#a3540a" text-anchor="middle" font-weight="600">Lånekassen gir 15 488 kr/mnd – inntil 40 % kan bli stipend</text>
       </svg>
       <figcaption>Lånekassen gir 15 488 kr per måned i studieåret 2026/2027. Deler av beløpet kan omgjøres til stipend som ikke trenger å tilbakebetales.</figcaption>
     </figure>
