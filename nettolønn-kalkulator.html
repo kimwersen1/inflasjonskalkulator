@@ -203,10 +203,10 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.35rem,3.2vw,2.3rem);c
         </div>
         <div class="field">
           <label>Skatteklasse</label>
-          <select id="skatteklasse">
-            <option value="1">Klasse 1 (standard)</option>
-            <option value="2">Klasse 2 (forsørger)</option>
+          <select id="skatteklasse" disabled>
+            <option value="1">Skatteklasse 1 – gjelder alle</option>
           </select>
+          <div class="field-hint">Fra 2018 finnes bare skatteklasse 1. Skatteklasse 2 er avviklet.</div>
         </div>
         <div class="field">
           <label>Fagforeningskontingent (kr/år)</label>
@@ -288,7 +288,7 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.35rem,3.2vw,2.3rem);c
   </div>
 
   <div class="faq-item"><div class="faq-q">Hva er nettolønn?</div><div class="faq-a">Nettolønn er det du faktisk får utbetalt etter at alle skatter er trukket fra bruttolønnen. Skattene som trekkes er trygdeavgift (7,6%), trinnskatt og skatt på alminnelig inntekt (22%).</div></div>
-  <div class="faq-item"><div class="faq-q">Hva er skatteklasse 2?</div><div class="faq-a">Skatteklasse 2 gir dobbelt personfradrag (229 080 kr mot 114 540 kr). Den gjelder ektefeller der den ene har lav eller ingen inntekt, eller enslige forsørgere i visse tilfeller. Klasse 2 gir lavere skatt totalt for husholdningen.</div></div>
+  <div class="faq-item"><div class="faq-q">Hva er skatteklasse 2?</div><div class="faq-a">Skatteklasse 2 ble avviklet fra skatteåret 2018. Den ga tidligere dobbelt personfradrag til ektefeller der den ene hadde lav eller ingen inntekt. I dag skattlegges alle i én klasse med personfradrag 114 540 kr (2026). Særfradraget for enslig forsørger ble avviklet 1. mars 2023 og erstattet av høyere utvidet barnetrygd.</div></div>
   <div class="faq-item"><div class="faq-q">Hva er minstefradraget?</div><div class="faq-a">Minstefradraget er et standardisert fradrag som reduserer alminnelig inntekt. I 2026 er det 46% av lønnsinntekten, med et maksimum på 95 700 kr og et minimum på 31 800 kr. Du trenger ikke dokumentere utgifter for å få minstefradraget.</div></div>
   <div class="faq-item"><div class="faq-q">Er fagforeningskontingent fradragsberettiget?</div><div class="faq-a">Ja, fagforeningskontingent er fradragsberettiget med inntil 8 700 kr per år. Fradraget reduserer alminnelig inntekt og gir dermed lavere skatt på 22% av fradraget, altså inntil 1 914 kr i skattebesparelse.</div></div>
 
@@ -358,7 +358,6 @@ function fmtPct(n){return n.toFixed(1).replace('.',',')+' %'}
 
 function beregnNettolonn(){
   const bruttoAr = parseFloat(document.getElementById('bruttolonn').value)||0;
-  const skatteklasse = parseInt(document.getElementById('skatteklasse').value);
   const fagRaw = parseFloat(document.getElementById('fagforbund').value)||0;
   const fagforbund = Math.min(fagRaw, 8700);
   const periode = document.getElementById('periode').value;
@@ -367,7 +366,7 @@ function beregnNettolonn(){
 
   // === SKATTEREGLER 2026 ===
   // Personfradrag
-  const personfradrag = skatteklasse===2 ? 229080 : 114540;
+  const personfradrag = 114540;
 
   // Minstefradrag (46 %, min 31 800, maks 95 700)
   const minstefradragRaw = bruttoAr * 0.46;
@@ -652,7 +651,7 @@ const NAV_PAGES=[
   {icon:'🎁',name:'Naturalytelser og skatt 2026 – telefon, firmabil, treningsstudio og mer',url:'/artikler/naturalytelser-skatt',type:'Artikkel'},
   {icon:'🌿',name:'Tjenestepensjon 2026 – OTP, innskuddspensjon og regler',url:'/artikler/tjenestepensjon-regler',type:'Artikkel'},
   {icon:'₿',name:'Kryptoskatt 2026 – Skatt på Bitcoin og Kryptovaluta i Norge',url:'/artikler/kryptoskatt',type:'Artikkel'},
-  {icon:'💜',name:'Enslig forsørger – Skatteklasse 2 og rettigheter 2026',url:'/artikler/enslig-forsorger',type:'Artikkel'},
+  {icon:'💜',name:'Enslig forsørger – Skatteklasse 2 (avviklet) og rettigheter 2026',url:'/artikler/enslig-forsorger',type:'Artikkel'},
   {icon:'🏢',name:'Selvstendig næringsdrivende skatt 2026 – ENK og Frilans',url:'/artikler/selvstendig-naeringsdrivende-skatt',type:'Artikkel'},
   {icon:'🚨',name:'Permittering 2026 – Regler, Varselfrist og Dagpenger',url:'/artikler/permittering',type:'Artikkel'},
   {icon:'🎓',name:'Studielån fra Lånekassen 2026 – Satser, Stipend og Tilbakebetaling',url:'/artikler/studielan-lanekassen',type:'Artikkel'},

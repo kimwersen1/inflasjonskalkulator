@@ -198,12 +198,10 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.35rem,3.2vw,2.3rem);c
         </div>
         <div class="field">
           <label>Skatteklasse</label>
-          <select id="skatteklasse">
-            <option value="1">Skatteklasse 1 – Standard</option>
-            <option value="1E">Skatteklasse 1E – Enslig forsørger</option>
-            <option value="2">Skatteklasse 2 – Ektefeller (lav inntekt)</option>
+          <select id="skatteklasse" disabled>
+            <option value="1">Skatteklasse 1 – gjelder alle</option>
           </select>
-          <div class="field-hint">De fleste er i skatteklasse 1</div>
+          <div class="field-hint">Fra 2018 finnes bare skatteklasse 1. Skatteklasse 2 og særfradraget for enslig forsørger er avviklet.</div>
         </div>
         <div class="field">
           <label>Trekkprosent fra skattekortet (%)</label>
@@ -398,8 +396,6 @@ function beregnTabelltrekk(){
   let totalSkattAr=skattAlminnelig+trinnskatt+trygdeavgift;
 
   // Skatteklasse-justering
-  if(klasse==='1E') totalSkattAr=Math.max(0,totalSkattAr-6250*2);
-  if(klasse==='2') totalSkattAr=Math.max(0,totalSkattAr-personfradrag*0.22);
 
   let mndSkatt=totalSkattAr/10.5; // Fordelt på 10,5 måneder
 
@@ -649,7 +645,7 @@ const NAV_PAGES=[
   {icon:'🎁',name:'Naturalytelser og skatt 2026 – telefon, firmabil, treningsstudio og mer',url:'/artikler/naturalytelser-skatt',type:'Artikkel'},
   {icon:'🌿',name:'Tjenestepensjon 2026 – OTP, innskuddspensjon og regler',url:'/artikler/tjenestepensjon-regler',type:'Artikkel'},
   {icon:'₿',name:'Kryptoskatt 2026 – Skatt på Bitcoin og Kryptovaluta i Norge',url:'/artikler/kryptoskatt',type:'Artikkel'},
-  {icon:'💜',name:'Enslig forsørger – Skatteklasse 2 og rettigheter 2026',url:'/artikler/enslig-forsorger',type:'Artikkel'},
+  {icon:'💜',name:'Enslig forsørger – Skatteklasse 2 (avviklet) og rettigheter 2026',url:'/artikler/enslig-forsorger',type:'Artikkel'},
   {icon:'🏢',name:'Selvstendig næringsdrivende skatt 2026 – ENK og Frilans',url:'/artikler/selvstendig-naeringsdrivende-skatt',type:'Artikkel'},
   {icon:'🚨',name:'Permittering 2026 – Regler, Varselfrist og Dagpenger',url:'/artikler/permittering',type:'Artikkel'},
   {icon:'🎓',name:'Studielån fra Lånekassen 2026 – Satser, Stipend og Tilbakebetaling',url:'/artikler/studielan-lanekassen',type:'Artikkel'},
