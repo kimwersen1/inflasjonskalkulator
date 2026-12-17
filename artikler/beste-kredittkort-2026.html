@@ -79,7 +79,10 @@ body { font-family: var(--font-body); background: var(--bg); color: var(--text);
 .rente-tall { font-family: var(--font-head); font-weight: 800; font-size: 1.1rem; color: var(--green); }
 .badge-top { display: inline-block; background: var(--green); color: #fff; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 8px; border-radius: 99px; margin-left: 6px; vertical-align: middle; }
 .score-cell { font-family: var(--font-head); font-weight: 800; font-size: 1rem; color: var(--green-dark); white-space: nowrap; }
-.score-stars { color: #e6a817; font-size: 0.8rem; display: block; }
+.score-stars { color: #92400e; font-size: 0.8rem; display: block; width: max-content; line-height: 1.3; }
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .score-stars[style*="--p"] { background: linear-gradient(90deg, #92400e var(--p), #d9d5cd var(--p)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent !important; }
+}
 .badge-free { display: inline-block; background: #2a7a9d; color: #fff; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 8px; border-radius: 99px; margin-left: 6px; vertical-align: middle; }
 /* CTA card */
 .cta-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem 1.75rem; margin: 2.5rem 0; display: flex; align-items: center; gap: 1.25rem; }
@@ -216,42 +219,42 @@ footer { background: var(--green-dark); color: rgba(255,255,255,0.6); padding: 2
         <td><span class="rente-tall">1,0 %</span> cashback alle kjøp</td>
         <td>395 kr/år</td>
         <td>45 dager</td>
-        <td><span class="score-cell">9,1/10</span><span class="score-stars">★★★★★</span></td>
+        <td><span class="score-cell">9,1/10</span><span class="score-stars" style="--p:91%" aria-hidden="true">★★★★★</span></td>
       </tr>
       <tr>
         <td><span class="bank-name">Bank Norwegian Cashback</span></td>
         <td><span class="rente-tall">0,5 %</span> cashback alle kjøp</td>
         <td>0 kr <span class="badge-free">Gratis</span></td>
         <td>45 dager</td>
-        <td><span class="score-cell">8,8/10</span><span class="score-stars">★★★★½</span></td>
+        <td><span class="score-cell">8,8/10</span><span class="score-stars" style="--p:88%" aria-hidden="true">★★★★★</span></td>
       </tr>
       <tr>
         <td><span class="bank-name">Santander Cashback</span></td>
         <td><span class="rente-tall">1,0 %</span> cashback opp til 1 000 kr/mnd</td>
         <td>398 kr/år</td>
         <td>42 dager</td>
-        <td><span class="score-cell">8,6/10</span><span class="score-stars">★★★★½</span></td>
+        <td><span class="score-cell">8,6/10</span><span class="score-stars" style="--p:86%" aria-hidden="true">★★★★★</span></td>
       </tr>
       <tr>
         <td><span class="bank-name">SAS EuroBonus Mastercard</span></td>
         <td><span class="rente-tall">1 poeng</span> per 10 kr brukt</td>
         <td>495 kr/år</td>
         <td>45 dager</td>
-        <td><span class="score-cell">8,0/10</span><span class="score-stars">★★★★</span></td>
+        <td><span class="score-cell">8,0/10</span><span class="score-stars" style="--p:80%" aria-hidden="true">★★★★★</span></td>
       </tr>
       <tr>
         <td><span class="bank-name">Re:member Cashback</span></td>
         <td><span class="rente-tall">0,5–1,5 %</span> cashback (varierer)</td>
         <td>0 kr <span class="badge-free">Gratis</span></td>
         <td>51 dager</td>
-        <td><span class="score-cell">8,3/10</span><span class="score-stars">★★★★</span></td>
+        <td><span class="score-cell">8,3/10</span><span class="score-stars" style="--p:83%" aria-hidden="true">★★★★★</span></td>
       </tr>
       <tr>
         <td><span class="bank-name">TF Bank Mastercard</span></td>
         <td>Ingen cashback</td>
         <td>0 kr <span class="badge-free">Gratis</span></td>
         <td>51 dager</td>
-        <td><span class="score-cell">7,5/10</span><span class="score-stars">★★★★</span></td>
+        <td><span class="score-cell">7,5/10</span><span class="score-stars" style="--p:75%" aria-hidden="true">★★★★★</span></td>
       </tr>
     </tbody>
   </table>
