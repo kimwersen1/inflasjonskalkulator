@@ -38,8 +38,14 @@ export default {
       '/artikler/inflasjon-og-renter': '/artikler/rentehevinger-og-inflasjon',
       '/artikler/kapitalinntekt-skatt': '/artikler/skatt-aksjer',
       '/artikler/bsu': '/artikler/bsu-2026',
-      '/artikler/studielaan-guide': '/artikler/studielaan-lanekassen',
+      '/artikler/studielaan-guide': '/artikler/studielan-lanekassen',
+      '/artikler/studielaan-lanekassen': '/artikler/studielan-lanekassen',
       '/pensjonsalder-kalkulator': '/pensjonskalkulator',
+      '/lonnskalkulator': '/lønnskalkulator',
+      '/boliglanskalkulator': '/boliglånskalkulator',
+      '/kalkulatorer/pensjonskalkulator': '/pensjonskalkulator',
+      '/kalkulatorer/boligpriskalkulator': '/boligverdi-kalkulator',
+      '/kalkulatorer/kjopekraft': '/',
     };
     // Slå opp på avkodet sti, slik at tegn som å/ø/æ også matcher
     let redirectKey = path;
