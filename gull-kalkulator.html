@@ -86,6 +86,14 @@
     },
     {
       "@type": "Question",
+      "name": "Kan jeg regne i kilo, troy ounce eller andre valutaer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Velg gram, kilo eller troy ounce (31,1 gram) som enhet, og NOK, USD, EUR, GBP, SEK eller DKK som valuta. Prisen regnes om med dagens kurs fra Norges Bank."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Hvor kommer gullprisen i kalkulatoren fra?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -195,7 +203,7 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.35rem,3.2vw,2.3rem);c
     <div class="bc"><a href="/">Hjem</a><span>›</span>Gull kalkulator</div>
     <div class="hero-tag">Gratis verktøy</div>
     <h1>Gull kalkulator</h1>
-    <p>Beregn hva gullet ditt er verdt i kroner. Velg vekt og karat, og se metallverdien med dagens pris per gram.</p>
+    <p>Beregn hva gullet ditt er verdt. Velg vekt, karat og valuta, og se metallverdien med dagens pris per gram.</p>
   </div>
 </div>
 
@@ -205,8 +213,17 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.35rem,3.2vw,2.3rem);c
       <div class="kalk-title">Beregn hva gullet er verdt</div>
       <div class="grid2">
         <div class="field">
-          <label for="vekt">Vekt (gram)</label>
+          <label for="vekt">Vekt</label>
           <input type="number" id="vekt" value="10" inputmode="decimal" step="any" min="0">
+          <div class="field-hint">Velg enhet ved siden av.</div>
+        </div>
+        <div class="field">
+          <label for="enhet">Enhet</label>
+          <select id="enhet">
+            <option value="g" selected>Gram</option>
+            <option value="kg">Kilo</option>
+            <option value="ozt">Troy ounce (31,1 g)</option>
+          </select>
         </div>
         <div class="field">
           <label for="karat">Karat / stempel</label>
@@ -222,7 +239,18 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.35rem,3.2vw,2.3rem);c
           </select>
         </div>
         <div class="field">
-          <label for="pris-rent">Pris per gram rent gull (kr)</label>
+          <label for="valuta">Valuta</label>
+          <select id="valuta">
+            <option value="NOK" selected>NOK – norske kroner</option>
+            <option value="USD">USD – amerikanske dollar</option>
+            <option value="EUR">EUR – euro</option>
+            <option value="GBP">GBP – britiske pund</option>
+            <option value="SEK">SEK – svenske kroner</option>
+            <option value="DKK">DKK – danske kroner</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="pris-rent">Pris per gram rent gull (<span id="pris-lbl">NOK</span>)</label>
           <input type="number" id="pris-rent" value="" inputmode="decimal" step="any" min="0" placeholder="Henter pris …">
           <div class="field-hint">Fylles ut automatisk. Du kan skrive inn din egen pris.</div>
         </div>
@@ -274,7 +302,7 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.35rem,3.2vw,2.3rem);c
   <div class="section">
     <h2 class="sec-title">Hvor kommer prisen fra?</h2>
     <div class="prose">
-      <p>Prisen på gull hentes når du åpner siden. Spotprisen er oppgitt i amerikanske dollar per troy ounce (31,1035 gram) og kommer fra gold-api.com. Den regnes om til kroner med dagens USD/NOK-kurs fra Norges Bank, og deles på antall gram i en unse. Kursen under kalkulatoren viser hvilke tall som er brukt. Se <a href="/gullpris-i-dag" style="color:var(--green);">gullpris i dag</a> for en oversikt per karat, per unse og per kilo.</p>
+      <p>Prisen på gull hentes når du åpner siden. Spotprisen er oppgitt i amerikanske dollar per troy ounce (31,1035 gram) og kommer fra gold-api.com. Den regnes om til kroner med dagens USD/NOK-kurs fra Norges Bank, og deles på antall gram i en unse. Velger du en annen valuta (USD, EUR, GBP, SEK eller DKK), brukes Norges Banks kurs for den valutaen. Kursen under kalkulatoren viser hvilke tall som er brukt. Se <a href="/gullpris-i-dag" style="color:var(--green);">gullpris i dag</a> for en oversikt per karat, per unse og per kilo.</p>
     </div>
   </div>
 
@@ -297,6 +325,7 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.35rem,3.2vw,2.3rem);c
   <div class="faq-item"><div class="faq-q">Hva er forskjellen på 14 og 18 karat?</div><div class="faq-a">14 karat (585) er ca. 58,5 % rent gull, mens 18 karat (750) er 75 %. 18 karat inneholder mer gull per gram og er derfor mer verdt, men noe mykere. Se tabellen over.</div></div>
   <div class="faq-item"><div class="faq-q">Hva er 585 gull?</div><div class="faq-a">585 er stempelet for gull med 58,5 % gullinnhold, det vil si 14 karat. Les mer på siden <a href="/585-gull">585 gull</a>.</div></div>
   <div class="faq-item"><div class="faq-q">Hvorfor får jeg mindre enn spotprisen når jeg selger gull?</div><div class="faq-a">Spotprisen er markedsprisen på rent gull. En kjøper må dekke omsmelting, drift og fortjeneste, og tilbyr derfor normalt en pris under spotpris. Legg inn den prosenten du er tilbudt i feltet «Andel av spotpris».</div></div>
+  <div class="faq-item"><div class="faq-q">Kan jeg regne i kilo, troy ounce eller andre valutaer?</div><div class="faq-a">Ja. Velg gram, kilo eller troy ounce (31,1 gram) som enhet, og NOK, USD, EUR, GBP, SEK eller DKK som valuta. Prisen regnes om med dagens kurs fra Norges Bank.</div></div>
   <div class="faq-item"><div class="faq-q">Hvor kommer gullprisen i kalkulatoren fra?</div><div class="faq-a">Spotprisen på gull i USD hentes fra gold-api.com, og USD/NOK-kursen kommer fra Norges Bank. Prisen regnes om til kroner per gram.</div></div>
 
     <div class="relatert">
@@ -376,17 +405,25 @@ function sett(id,t){document.getElementById(id).textContent=t;}
 
 // ---- hent kurser ----
 function gullKurser(){
-  var KEY='gullkurs_v1';
+  var KEY='gullkurs_v2';
   try{var c=JSON.parse(sessionStorage.getItem(KEY)||'null');if(c&&Date.now()-c.t<600000)return Promise.resolve(c);}catch(e){}
   function j(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});}
   return Promise.all([
     j('https://api.gold-api.com/price/XAU'),
     j('https://api.gold-api.com/price/XAG'),
-    j('https://data.norges-bank.no/api/data/EXR/B.USD.NOK.SP?format=sdmx-json&lastNObservations=1')
+    j('https://data.norges-bank.no/api/data/EXR/B.USD+EUR+GBP+SEK+DKK.NOK.SP?format=sdmx-json&lastNObservations=1')
   ]).then(function(r){
-    var s=r[2].data.dataSets[0].series, sk=Object.keys(s)[0], o=s[sk].observations, ok=Object.keys(o);
-    var tv=r[2].data.structure.dimensions.observation[0].values;
-    var kurs={xau:parseFloat(r[0].price),xag:parseFloat(r[1].price),usdnok:parseFloat(o[ok[ok.length-1]][0]),
+    var d=r[2].data, st=d.structure, ser=d.dataSets[0].series;
+    var dims=st.dimensions.series.map(function(x){return x.id;}), ci=dims.indexOf('BASE_CUR'), cur=st.dimensions.series[ci].values;
+    var ai=(st.attributes.series||[]).map(function(a){return a.id;}).indexOf('UNIT_MULT');
+    var valuta={NOK:1};
+    Object.keys(ser).forEach(function(key){
+      var kode=cur[parseInt(key.split(':')[ci],10)].id, obs=ser[key].observations, ok=Object.keys(obs), v=parseFloat(obs[ok[ok.length-1]][0]);
+      var mult=ai>=0?(parseInt(st.attributes.series[ai].values[ser[key].attributes[ai]].id,10)||0):0;
+      valuta[kode]=v/Math.pow(10,mult);
+    });
+    var tv=st.dimensions.observation[0].values;
+    var kurs={xau:parseFloat(r[0].price),xag:parseFloat(r[1].price),usdnok:valuta.USD,valuta:valuta,
               valutadato:tv[tv.length-1].id,tid:r[0].updatedAt,t:Date.now()};
     if(!(kurs.xau>0&&kurs.xag>0&&kurs.usdnok>0))throw new Error('ugyldig');
     try{sessionStorage.setItem(KEY,JSON.stringify(kurs));}catch(e){}
@@ -405,25 +442,35 @@ var KARAT=[[8,333],[9,375],[10,417],[14,585],[18,750],[21,875],[22,916],[24,999.
 function gullVerdi(vektG,finhet,prisRent,andel){return vektG*finhet/1000*prisRent*andel/100;}
 function lytt(ids,fn){ids.forEach(function(id){var el=document.getElementById(id);if(el){el.addEventListener('input',fn);el.addEventListener('change',fn);}});}
 
+var ENHET={g:1,kg:1000,ozt:31.1034768}, KURS=null;
+function kodeV(){return document.getElementById('valuta').value;}
+function fmtV(n,d){var k=kodeV();if(k==='NOK')return d?fmtKr2(n):fmtKr(n);return (d?fmtTall(n,2):Math.round(n).toLocaleString('nb-NO'))+' '+k;}
 function beregnGull(){
-  var vekt=Math.max(0,num('vekt',0)), fin=num('karat',585), pris=Math.max(0,num('pris-rent',0)), andel=Math.max(0,num('andel',100));
+  var vekt=Math.max(0,num('vekt',0))*ENHET[document.getElementById('enhet').value], fin=num('karat',585), pris=Math.max(0,num('pris-rent',0)), andel=Math.max(0,num('andel',100));
   var box=document.getElementById('result-box');
   if(!(vekt>0&&pris>0)){box.classList.remove('show');return;}
   var v=gullVerdi(vekt,fin,pris,andel);
-  sett('res-verdi',fmtKr(v));
+  sett('res-verdi',fmtV(v));
   sett('res-rent',fmtTall(vekt*fin/1000,2)+' g');
-  sett('res-pergram',fmtKr2(fin/1000*pris*andel/100)+' per g');
-  sett('res-spot',fmtKr2(pris)+' per g');
-  document.getElementById('res-tekst').textContent='Gjenstanden på '+fmtTall(vekt,1)+' gram inneholder '+fmtTall(vekt*fin/1000,2)+' gram rent gull. Med '+fmtPct(andel,0)+' av spotprisen er metallverdien '+fmtKr(v)+'. Dette er metallverdien, ikke nødvendigvis det en kjøper tilbyr.';
+  sett('res-pergram',fmtV(fin/1000*pris*andel/100,true)+' per g');
+  sett('res-spot',fmtV(pris,true)+' per g');
+  document.getElementById('res-tekst').textContent='Gjenstanden på '+fmtTall(vekt,2)+' gram inneholder '+fmtTall(vekt*fin/1000,2)+' gram rent gull. Med '+fmtPct(andel,0)+' av spotprisen er metallverdien '+fmtV(v)+'. Dette er metallverdien, ikke nødvendigvis det en kjøper tilbyr.';
   document.getElementById('tabell-body').innerHTML=KARAT.map(function(x){
-    var f=x[1];return '<tr><td style="white-space:nowrap">'+x[0]+' karat</td><td>'+fmtTall(f/10,1)+' %</td><td>'+fmtKr2(f/1000*pris*andel/100)+'</td><td>'+fmtKr(gullVerdi(vekt,f,pris,andel))+'</td></tr>';}).join('');
+    var f=x[1];return '<tr><td style="white-space:nowrap">'+x[0]+' karat</td><td>'+fmtTall(f/10,1)+' %</td><td>'+fmtV(f/1000*pris*andel/100,true)+'</td><td>'+fmtV(gullVerdi(vekt,f,pris,andel))+'</td></tr>';}).join('');
   box.classList.add('show');
 }
-lytt(['vekt','karat','pris-rent','andel'],beregnGull);
-gullKurser().then(function(k){
-  document.getElementById('pris-rent').value=Math.round(rentGull(k)*100)/100;
-  sett('kurs-status',kursStatus(k,'gull')); beregnGull();
-}).catch(function(){sett('kurs-status','Kunne ikke hente dagens pris akkurat nå. Skriv inn prisen per gram rent gull i feltet over.');});
+function fyllPris(){
+  if(!KURS)return;
+  var kode=kodeV(), r=KURS.valuta[kode];
+  document.getElementById('pris-rent').value=Math.round(rentGull(KURS)/r*100)/100;
+  sett('pris-lbl',kode);
+  sett('kurs-status',kursStatus(KURS,'gull')+(kode==='NOK'?'':' Omregnet til '+kode+' med kursen '+fmtTall(r,4)+' NOK per '+kode+'.'));
+  beregnGull();
+}
+lytt(['vekt','enhet','karat','pris-rent','andel'],beregnGull);
+document.getElementById('valuta').addEventListener('change',function(){if(KURS){fyllPris();}else{sett('pris-lbl',kodeV());beregnGull();}});
+gullKurser().then(function(k){KURS=k;fyllPris();})
+ .catch(function(){sett('kurs-status','Kunne ikke hente dagens pris akkurat nå. Skriv inn prisen per gram rent gull i feltet over.');});
 
 </script>
 

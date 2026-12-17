@@ -340,17 +340,25 @@ function sett(id,t){document.getElementById(id).textContent=t;}
 
 // ---- hent kurser ----
 function gullKurser(){
-  var KEY='gullkurs_v1';
+  var KEY='gullkurs_v2';
   try{var c=JSON.parse(sessionStorage.getItem(KEY)||'null');if(c&&Date.now()-c.t<600000)return Promise.resolve(c);}catch(e){}
   function j(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});}
   return Promise.all([
     j('https://api.gold-api.com/price/XAU'),
     j('https://api.gold-api.com/price/XAG'),
-    j('https://data.norges-bank.no/api/data/EXR/B.USD.NOK.SP?format=sdmx-json&lastNObservations=1')
+    j('https://data.norges-bank.no/api/data/EXR/B.USD+EUR+GBP+SEK+DKK.NOK.SP?format=sdmx-json&lastNObservations=1')
   ]).then(function(r){
-    var s=r[2].data.dataSets[0].series, sk=Object.keys(s)[0], o=s[sk].observations, ok=Object.keys(o);
-    var tv=r[2].data.structure.dimensions.observation[0].values;
-    var kurs={xau:parseFloat(r[0].price),xag:parseFloat(r[1].price),usdnok:parseFloat(o[ok[ok.length-1]][0]),
+    var d=r[2].data, st=d.structure, ser=d.dataSets[0].series;
+    var dims=st.dimensions.series.map(function(x){return x.id;}), ci=dims.indexOf('BASE_CUR'), cur=st.dimensions.series[ci].values;
+    var ai=(st.attributes.series||[]).map(function(a){return a.id;}).indexOf('UNIT_MULT');
+    var valuta={NOK:1};
+    Object.keys(ser).forEach(function(key){
+      var kode=cur[parseInt(key.split(':')[ci],10)].id, obs=ser[key].observations, ok=Object.keys(obs), v=parseFloat(obs[ok[ok.length-1]][0]);
+      var mult=ai>=0?(parseInt(st.attributes.series[ai].values[ser[key].attributes[ai]].id,10)||0):0;
+      valuta[kode]=v/Math.pow(10,mult);
+    });
+    var tv=st.dimensions.observation[0].values;
+    var kurs={xau:parseFloat(r[0].price),xag:parseFloat(r[1].price),usdnok:valuta.USD,valuta:valuta,
               valutadato:tv[tv.length-1].id,tid:r[0].updatedAt,t:Date.now()};
     if(!(kurs.xau>0&&kurs.xag>0&&kurs.usdnok>0))throw new Error('ugyldig');
     try{sessionStorage.setItem(KEY,JSON.stringify(kurs));}catch(e){}
