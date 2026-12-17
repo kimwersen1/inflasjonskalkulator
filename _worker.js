@@ -40,6 +40,7 @@ export default {
       '/artikler/bsu': '/artikler/bsu-2026',
       '/artikler/studielaan-guide': '/artikler/studielan-lanekassen',
       '/artikler/studielaan-lanekassen': '/artikler/studielan-lanekassen',
+      '/artikler/aksjesparekonto-ask': '/artikler/aksjesparekonto',
       '/pensjonsalder-kalkulator': '/pensjonskalkulator',
       '/lonnskalkulator': '/lønnskalkulator',
       '/boliglanskalkulator': '/boliglånskalkulator',
