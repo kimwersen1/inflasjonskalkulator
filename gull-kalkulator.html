@@ -86,10 +86,10 @@
     },
     {
       "@type": "Question",
-      "name": "Kan jeg regne i kilo, troy ounce eller andre valutaer?",
+      "name": "Kan jeg regne i kilo eller andre valutaer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Velg gram, kilo eller troy ounce (31,1 gram) som enhet, og NOK, USD, EUR, GBP, SEK eller DKK som valuta. Prisen regnes om med dagens kurs fra Norges Bank."
+        "text": "Ja. Velg gram eller kilo som enhet, og NOK, USD, EUR, GBP, SEK eller DKK som valuta. Prisen regnes om med dagens kurs fra Norges Bank."
       }
     },
     {
@@ -222,7 +222,6 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.35rem,3.2vw,2.3rem);c
           <select id="enhet">
             <option value="g" selected>Gram</option>
             <option value="kg">Kilo</option>
-            <option value="ozt">Troy ounce (31,1 g)</option>
           </select>
         </div>
         <div class="field">
@@ -325,7 +324,7 @@ h1{font-family:var(--fh);font-weight:800;font-size:clamp(1.35rem,3.2vw,2.3rem);c
   <div class="faq-item"><div class="faq-q">Hva er forskjellen på 14 og 18 karat?</div><div class="faq-a">14 karat (585) er ca. 58,5 % rent gull, mens 18 karat (750) er 75 %. 18 karat inneholder mer gull per gram og er derfor mer verdt, men noe mykere. Se tabellen over.</div></div>
   <div class="faq-item"><div class="faq-q">Hva er 585 gull?</div><div class="faq-a">585 er stempelet for gull med 58,5 % gullinnhold, det vil si 14 karat. Les mer på siden <a href="/585-gull">585 gull</a>.</div></div>
   <div class="faq-item"><div class="faq-q">Hvorfor får jeg mindre enn spotprisen når jeg selger gull?</div><div class="faq-a">Spotprisen er markedsprisen på rent gull. En kjøper må dekke omsmelting, drift og fortjeneste, og tilbyr derfor normalt en pris under spotpris. Legg inn den prosenten du er tilbudt i feltet «Andel av spotpris».</div></div>
-  <div class="faq-item"><div class="faq-q">Kan jeg regne i kilo, troy ounce eller andre valutaer?</div><div class="faq-a">Ja. Velg gram, kilo eller troy ounce (31,1 gram) som enhet, og NOK, USD, EUR, GBP, SEK eller DKK som valuta. Prisen regnes om med dagens kurs fra Norges Bank.</div></div>
+  <div class="faq-item"><div class="faq-q">Kan jeg regne i kilo eller andre valutaer?</div><div class="faq-a">Ja. Velg gram eller kilo som enhet, og NOK, USD, EUR, GBP, SEK eller DKK som valuta. Prisen regnes om med dagens kurs fra Norges Bank.</div></div>
   <div class="faq-item"><div class="faq-q">Hvor kommer gullprisen i kalkulatoren fra?</div><div class="faq-a">Spotprisen på gull i USD hentes fra gold-api.com, og USD/NOK-kursen kommer fra Norges Bank. Prisen regnes om til kroner per gram.</div></div>
 
     <div class="relatert">
@@ -442,7 +441,7 @@ var KARAT=[[8,333],[9,375],[10,417],[14,585],[18,750],[21,875],[22,916],[24,999.
 function gullVerdi(vektG,finhet,prisRent,andel){return vektG*finhet/1000*prisRent*andel/100;}
 function lytt(ids,fn){ids.forEach(function(id){var el=document.getElementById(id);if(el){el.addEventListener('input',fn);el.addEventListener('change',fn);}});}
 
-var ENHET={g:1,kg:1000,ozt:31.1034768}, KURS=null;
+var ENHET={g:1,kg:1000}, KURS=null;
 function kodeV(){return document.getElementById('valuta').value;}
 function fmtV(n,d){var k=kodeV();if(k==='NOK')return d?fmtKr2(n):fmtKr(n);return (d?fmtTall(n,2):Math.round(n).toLocaleString('nb-NO'))+' '+k;}
 function beregnGull(){
